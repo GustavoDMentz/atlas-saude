@@ -420,3 +420,15 @@ Coleta em dezembro de 2026. As fontes corrigem dados depois da coleta; cada fase
 ## Como citar
 
 Se usar algo daqui, cite o **Projeto Atlas** e a fonte original dos dados.
+
+## Licença
+
+Use, copie, mude e publique à vontade, inclusive para fins comerciais, **desde que cite o Projeto Atlas**.
+
+| O que | Licença | O que pede |
+|:---|:---|:---|
+| Código (`src/`, `testes/` e scripts) | [MIT](LICENSE) | Manter o aviso de autoria |
+| Textos e gráficos | [CC BY 4.0](LICENSE-TEXTOS.txt) | Citar o projeto |
+| Tabelas (pastas `data/`) | [ODbL 1.0](LICENSE-TABELAS.txt) | Citar o projeto e publicar bases derivadas com a mesma licença |
+
+Os dados e trechos das fontes oficiais seguem as condições de cada uma. As concentrações em `ambiente/` vêm de uma [revisão em CC BY 4.0](https://doi.org/10.3390/ijerph182211765), traduzida e reorganizada.
