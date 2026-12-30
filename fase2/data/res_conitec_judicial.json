@@ -1,0 +1,1179 @@
+{
+ "pdms_em_pcdt": 401,
+ "ms_disp_n": 9710,
+ "ms_disp_exclui_publico": 942800000.0,
+ "api_ms_judicial_share_itens": {
+  "2021": 0.0,
+  "2022": 0.0,
+  "2023": 0.018,
+  "2024": 0.153,
+  "2025": 0.369,
+  "2026": 0.325
+ },
+ "api_ms_valor": {
+  "2021": 0.82,
+  "2022": 6.34,
+  "2023": 7.12,
+  "2024": 8.73,
+  "2025": 14.56,
+  "2026": 7.5
+ },
+ "ms_judicial_ano": {
+  "2010": {
+   "itens": 1606,
+   "nominal_mi": 104.01,
+   "real_mi": 258.35,
+   "principios": 328,
+   "top5": 0.77
+  },
+  "2011": {
+   "itens": 1133,
+   "nominal_mi": 185.59,
+   "real_mi": 432.3,
+   "principios": 330,
+   "top5": 0.87
+  },
+  "2012": {
+   "itens": 923,
+   "nominal_mi": 260.81,
+   "real_mi": 576.36,
+   "principios": 252,
+   "top5": 0.81
+  },
+  "2013": {
+   "itens": 583,
+   "nominal_mi": 409.17,
+   "real_mi": 851.36,
+   "principios": 145,
+   "top5": 0.9
+  },
+  "2014": {
+   "itens": 942,
+   "nominal_mi": 671.95,
+   "real_mi": 1315.01,
+   "principios": 208,
+   "top5": 0.83
+  },
+  "2015": {
+   "itens": 952,
+   "nominal_mi": 520.32,
+   "real_mi": 934.3,
+   "principios": 185,
+   "top5": 0.93
+  },
+  "2016": {
+   "itens": 1003,
+   "nominal_mi": 1154.45,
+   "real_mi": 1905.54,
+   "principios": 173,
+   "top5": 0.86
+  },
+  "2017": {
+   "itens": 498,
+   "nominal_mi": 867.32,
+   "real_mi": 1383.67,
+   "principios": 134,
+   "top5": 0.81
+  },
+  "2018": {
+   "itens": 553,
+   "nominal_mi": 1174.53,
+   "real_mi": 1807.72,
+   "principios": 112,
+   "top5": 0.78
+  },
+  "2019": {
+   "itens": 124,
+   "nominal_mi": 627.55,
+   "real_mi": 931.05,
+   "principios": 63,
+   "top5": 0.95
+  },
+  "2020": {
+   "itens": 137,
+   "nominal_mi": 348.19,
+   "real_mi": 500.55,
+   "principios": 77,
+   "top5": 0.86
+  },
+  "2021": {
+   "itens": 148,
+   "nominal_mi": 637.76,
+   "real_mi": 847.14,
+   "principios": 80,
+   "top5": 0.95
+  }
+ },
+ "ms_judicial_total_real": 11743357212.773275,
+ "ms_judicial_situacao": {
+  "antes da 1ª decisão": {
+   "real_mi": 8901.99,
+   "itens": 4127,
+   "share": 0.758
+  },
+  "com decisão favorável": {
+   "real_mi": 1994.576,
+   "itens": 566,
+   "share": 0.17
+  },
+  "sem decisão da CONITEC (2012–26)": {
+   "real_mi": 753.611,
+   "itens": 3051,
+   "share": 0.064
+  },
+  "só desfavoráveis e fora de PCDT": {
+   "real_mi": 15.344,
+   "itens": 157,
+   "share": 0.001
+  },
+  "só desfavoráveis, mas em PCDT": {
+   "real_mi": 77.836,
+   "itens": 701,
+   "share": 0.007
+  }
+ },
+ "ms_judicial_top": [
+  {
+   "nome": "ECULIZUMABE",
+   "real_mi": 5094.988,
+   "itens": 291,
+   "primeiro": 2010,
+   "ultimo": 2021,
+   "pdm": 2554,
+   "share": 0.434,
+   "incorporado_em": 2018.0,
+   "1a_decisao": 2018.0
+  },
+  {
+   "nome": "GALSULFASE",
+   "real_mi": 1644.314,
+   "itens": 98,
+   "primeiro": 2010,
+   "ultimo": 2019,
+   "pdm": 18971,
+   "share": 0.14,
+   "incorporado_em": 2018.0,
+   "1a_decisao": 2018.0
+  },
+  {
+   "nome": "IDURSULFASE",
+   "real_mi": 1076.533,
+   "itens": 105,
+   "primeiro": 2010,
+   "ultimo": 2021,
+   "pdm": 18999,
+   "share": 0.092,
+   "incorporado_em": 2017.0,
+   "1a_decisao": 2017.0
+  },
+  {
+   "nome": "ALFAGALSIDASE",
+   "real_mi": 844.249,
+   "itens": 201,
+   "primeiro": 2010,
+   "ultimo": 2019,
+   "pdm": 2120,
+   "share": 0.072,
+   "incorporado_em": 2023.0,
+   "1a_decisao": 2018.0
+  },
+  {
+   "nome": "ELOSULFASE ALFA",
+   "real_mi": 700.666,
+   "itens": 113,
+   "primeiro": 2014,
+   "ultimo": 2019,
+   "pdm": 8502,
+   "share": 0.06,
+   "incorporado_em": 2018.0,
+   "1a_decisao": 2018.0
+  },
+  {
+   "nome": "BETA-AGALSIDASE",
+   "real_mi": 430.816,
+   "itens": 86,
+   "primeiro": 2010,
+   "ultimo": 2019,
+   "pdm": 2209,
+   "share": 0.037,
+   "incorporado_em": 2023.0,
+   "1a_decisao": 2018.0
+  },
+  {
+   "nome": "NUSINERSENA",
+   "real_mi": 304.393,
+   "itens": 86,
+   "primeiro": 2018,
+   "ultimo": 2019,
+   "pdm": 19479,
+   "share": 0.026,
+   "incorporado_em": 2019.0,
+   "1a_decisao": 2019.0
+  },
+  {
+   "nome": "METRELEPTINA",
+   "real_mi": 278.451,
+   "itens": 18,
+   "primeiro": 2016,
+   "ultimo": 2021,
+   "pdm": 2566,
+   "share": 0.024,
+   "incorporado_em": NaN,
+   "1a_decisao": NaN
+  },
+  {
+   "nome": "ALFA-ALGLICOSIDASE",
+   "real_mi": 273.603,
+   "itens": 69,
+   "primeiro": 2010,
+   "ultimo": 2020,
+   "pdm": 1769,
+   "share": 0.023,
+   "incorporado_em": 2019.0,
+   "1a_decisao": 2019.0
+  },
+  {
+   "nome": "LARONIDASE",
+   "real_mi": 154.595,
+   "itens": 73,
+   "primeiro": 2010,
+   "ultimo": 2018,
+   "pdm": 18727,
+   "share": 0.013,
+   "incorporado_em": 2017.0,
+   "1a_decisao": 2017.0
+  },
+  {
+   "nome": "ATALURENO",
+   "real_mi": 135.646,
+   "itens": 72,
+   "primeiro": 2015,
+   "ultimo": 2021,
+   "pdm": 8271,
+   "share": 0.012,
+   "incorporado_em": NaN,
+   "1a_decisao": NaN
+  },
+  {
+   "nome": "ESTERASE",
+   "real_mi": 97.905,
+   "itens": 115,
+   "primeiro": 2013,
+   "ultimo": 2021,
+   "pdm": 3120,
+   "share": 0.008,
+   "incorporado_em": NaN,
+   "1a_decisao": NaN
+  },
+  {
+   "nome": "SEBELIPASE",
+   "real_mi": 76.197,
+   "itens": 32,
+   "primeiro": 2016,
+   "ultimo": 2021,
+   "pdm": 18290,
+   "share": 0.006,
+   "incorporado_em": NaN,
+   "1a_decisao": NaN
+  },
+  {
+   "nome": "LOMITAPIDA",
+   "real_mi": 73.017,
+   "itens": 70,
+   "primeiro": 2013,
+   "ultimo": 2020,
+   "pdm": 3514,
+   "share": 0.006,
+   "incorporado_em": NaN,
+   "1a_decisao": 2023.0
+  },
+  {
+   "nome": "TRASTUZUMABE",
+   "real_mi": 69.15,
+   "itens": 75,
+   "primeiro": 2010,
+   "ultimo": 2021,
+   "pdm": 18503,
+   "share": 0.006,
+   "incorporado_em": 2012.0,
+   "1a_decisao": 2012.0
+  }
+ ],
+ "ms_judicial_top10_share": 0.9198908654008965,
+ "ms_judicial_custo_unit": [
+  {
+   "pu": 362439.7,
+   "n": 86,
+   "real_mi": 304.39,
+   "descricao": "NUSINERSENA, CONCENTRAÇÃO: 2,4 MG/ML, FORMA FARMACÊUTICA: SOLUÇÃO INJETÁVEL "
+  },
+  {
+   "pu": 58800.33,
+   "n": 11,
+   "real_mi": 3.81,
+   "descricao": "CANAQUINUMABE, CONCENTRAÇÃO: 150 MG, FORMA FARMACÊUTICA: PÓ LIÓFILO P/ INJETÁVEL "
+  },
+  {
+   "pu": 41569.71,
+   "n": 5,
+   "real_mi": 1.42,
+   "descricao": "BUROSUMABE, CONCENTRAÇÃO: 20 MG/ML, FORMA FARMACÊUTICA: SOLUÇÃO INJETÁVEL "
+  },
+  {
+   "pu": 41060.85,
+   "n": 8,
+   "real_mi": 1.36,
+   "descricao": "ALENTUZUMABE, CONCENTRAÇÃO: 10 MG/ML, FORMA FARMACÊUTICA: SOLUÇÃO INJETÁVEL "
+  },
+  {
+   "pu": 37002.15,
+   "n": 32,
+   "real_mi": 76.2,
+   "descricao": "SEBELIPASE, COMPOSIÇÃO: ALFA , CONCENTRAÇÃO: 2 MG/ML, FORMA FARMACÊUTICA: SOLUÇÃO INJETÁVEL "
+  },
+  {
+   "pu": 33287.84,
+   "n": 33,
+   "real_mi": 38.99,
+   "descricao": "MIPOMERSEN, COMPOSIÇÃO: SÓDICO , CONCENTRAÇÃO: 200 MG/ML, FORMA FARMACÊUTICA: SOLUÇÃO INJETÁVEL "
+  },
+  {
+   "pu": 32068.68,
+   "n": 291,
+   "real_mi": 5094.99,
+   "descricao": "ECULIZUMABE, CONCENTRAÇÃO: 10 MG/ML, FORMA FARMACÊUTICA: SOLUÇÃO INJETÁVEL "
+  },
+  {
+   "pu": 20292.27,
+   "n": 33,
+   "real_mi": 20.49,
+   "descricao": "BRENTUXIMABE VEDOTINA, CONCENTRAÇÃO: 50 MG, FORMA FARMACÊUTICA: PÓ LIÓFILO P/ INJETÁVEL "
+  }
+ ],
+ "jud_pos_incorp": {
+  "n": 23,
+  "caiu": 20,
+  "antes_mi": 1190.8819922204484,
+  "depois_mi": 597.4661998604737,
+  "maiores": [
+   {
+    "pdm": 2554,
+    "nome": "ECULIZUMABE",
+    "ano0": 2018,
+    "antes": 728.6,
+    "depois": 501.4,
+    "d": 1229.9
+   },
+   {
+    "pdm": 18971,
+    "nome": "GALSULFASE",
+    "ano0": 2018,
+    "antes": 231.6,
+    "depois": 26.0,
+    "d": 257.6
+   },
+   {
+    "pdm": 8502,
+    "nome": "ELOSULFASE ALFA",
+    "ano0": 2018,
+    "antes": 149.9,
+    "depois": 18.0,
+    "d": 167.9
+   },
+   {
+    "pdm": 18999,
+    "nome": "IDURSULFASE",
+    "ano0": 2017,
+    "antes": 61.7,
+    "depois": 48.4,
+    "d": 110.0
+   },
+   {
+    "pdm": 18727,
+    "nome": "LARONIDASE",
+    "ano0": 2017,
+    "antes": 6.3,
+    "depois": 1.7,
+    "d": 8.1
+   },
+   {
+    "pdm": 18503,
+    "nome": "TRASTUZUMABE",
+    "ano0": 2012,
+    "antes": 3.6,
+    "depois": 0.4,
+    "d": 4.1
+   },
+   {
+    "pdm": 15443,
+    "nome": "TAFAMIDIS",
+    "ano0": 2018,
+    "antes": 2.1,
+    "depois": 0.0,
+    "d": 2.1
+   },
+   {
+    "pdm": 11761,
+    "nome": "RITUXIMABE",
+    "ano0": 2012,
+    "antes": 0.7,
+    "depois": 0.6,
+    "d": 1.3
+   }
+  ]
+ },
+ "grandes_nao_verificados": {
+  "n": 183,
+  "bi": 248.2471142230101
+ },
+ "compras_situacao": [
+  {
+   "grupo": "BPS",
+   "sit": "antes da 1ª decisão",
+   "registros": 80528,
+   "real_mi": 11296.8
+  },
+  {
+   "grupo": "BPS",
+   "sit": "com decisão favorável",
+   "registros": 63706,
+   "real_mi": 23398.2
+  },
+  {
+   "grupo": "BPS",
+   "sit": "sem decisão da CONITEC (2012–26)",
+   "registros": 611643,
+   "real_mi": 34107.9
+  },
+  {
+   "grupo": "BPS",
+   "sit": "só desfavoráveis e fora de PCDT",
+   "registros": 19103,
+   "real_mi": 5679.7
+  },
+  {
+   "grupo": "BPS",
+   "sit": "só desfavoráveis, mas em PCDT",
+   "registros": 14377,
+   "real_mi": 4370.6
+  },
+  {
+   "grupo": "Compras.gov.br, demais",
+   "sit": "antes da 1ª decisão",
+   "registros": 14238,
+   "real_mi": 2098.7
+  },
+  {
+   "grupo": "Compras.gov.br, demais",
+   "sit": "com decisão favorável",
+   "registros": 71771,
+   "real_mi": 20975.9
+  },
+  {
+   "grupo": "Compras.gov.br, demais",
+   "sit": "sem decisão da CONITEC (2012–26)",
+   "registros": 1941,
+   "real_mi": 254.5
+  },
+  {
+   "grupo": "Compras.gov.br, demais",
+   "sit": "só desfavoráveis e fora de PCDT",
+   "registros": 36810,
+   "real_mi": 5238.8
+  },
+  {
+   "grupo": "Compras.gov.br, demais",
+   "sit": "só desfavoráveis, mas em PCDT",
+   "registros": 10755,
+   "real_mi": 1156.6
+  },
+  {
+   "grupo": "MS centralizado",
+   "sit": "antes da 1ª decisão",
+   "registros": 323,
+   "real_mi": 6506.5
+  },
+  {
+   "grupo": "MS centralizado",
+   "sit": "com decisão favorável",
+   "registros": 1365,
+   "real_mi": 36958.5
+  },
+  {
+   "grupo": "MS centralizado",
+   "sit": "sem decisão da CONITEC (2012–26)",
+   "registros": 26,
+   "real_mi": 1068.1
+  },
+  {
+   "grupo": "MS centralizado",
+   "sit": "só desfavoráveis e fora de PCDT",
+   "registros": 590,
+   "real_mi": 3340.6
+  },
+  {
+   "grupo": "MS centralizado",
+   "sit": "só desfavoráveis, mas em PCDT",
+   "registros": 88,
+   "real_mi": 1535.0
+  }
+ ],
+ "nao_incorporados_top": [
+  {
+   "nome_pdm": "VOSORITIDA",
+   "real_mi": 1151.76,
+   "registros": 13,
+   "judicial": 0.38
+  },
+  {
+   "nome_pdm": "NINTEDANIBE",
+   "real_mi": 1105.6,
+   "registros": 544,
+   "judicial": 0.45
+  },
+  {
+   "nome_pdm": "INOTERSENA",
+   "real_mi": 661.19,
+   "registros": 17,
+   "judicial": 0.47
+  },
+  {
+   "nome_pdm": "CETUXIMABE",
+   "real_mi": 639.62,
+   "registros": 227,
+   "judicial": 0.26
+  },
+  {
+   "nome_pdm": "DARATUMUMABE",
+   "real_mi": 624.65,
+   "registros": 266,
+   "judicial": 0.42
+  },
+  {
+   "nome_pdm": "OCRELIZUMABE",
+   "real_mi": 593.29,
+   "registros": 185,
+   "judicial": 0.44
+  },
+  {
+   "nome_pdm": "BELIMUMABE",
+   "real_mi": 558.0,
+   "registros": 216,
+   "judicial": 0.4
+  },
+  {
+   "nome_pdm": "RUXOLITINIBE",
+   "real_mi": 485.54,
+   "registros": 365,
+   "judicial": 0.34
+  },
+  {
+   "nome_pdm": "IBRUTINIBE",
+   "real_mi": 478.89,
+   "registros": 138,
+   "judicial": 0.36
+  },
+  {
+   "nome_pdm": "HEPARINA SÓDICA",
+   "real_mi": 476.57,
+   "registros": 4752,
+   "judicial": 0.02
+  },
+  {
+   "nome_pdm": "CANABIDIOL",
+   "real_mi": 435.9,
+   "registros": 1207,
+   "judicial": 0.56
+  },
+  {
+   "nome_pdm": "CANAQUINUMABE",
+   "real_mi": 395.93,
+   "registros": 75,
+   "judicial": 0.57
+  },
+  {
+   "nome_pdm": "VUTRISIRANA",
+   "real_mi": 361.73,
+   "registros": 3,
+   "judicial": 0.0
+  },
+  {
+   "nome_pdm": "LIDOCAÍNA CLORIDRATO",
+   "real_mi": 345.82,
+   "registros": 9844,
+   "judicial": 0.02
+  },
+  {
+   "nome_pdm": "PATISIRANA",
+   "real_mi": 343.57,
+   "registros": 8,
+   "judicial": 0.38
+  }
+ ],
+ "share_judicial_por_situacao": {
+  "antes da 1ª decisão": 0.096,
+  "com decisão favorável": 0.106,
+  "sem decisão da CONITEC (2012–26)": 0.052,
+  "só desfavoráveis e fora de PCDT": 0.176,
+  "só desfavoráveis, mas em PCDT": 0.099
+ },
+ "evento": [
+  {
+   "fav": false,
+   "rel": -4.0,
+   "mean": -0.0,
+   "sem": 0.06,
+   "size": 145,
+   "indice": 99.54,
+   "inf": 88.32,
+   "sup": 112.19
+  },
+  {
+   "fav": false,
+   "rel": -3.0,
+   "mean": -0.03,
+   "sem": 0.03,
+   "size": 186,
+   "indice": 97.16,
+   "inf": 90.86,
+   "sup": 103.88
+  },
+  {
+   "fav": false,
+   "rel": -2.0,
+   "mean": 0.0,
+   "sem": 0.02,
+   "size": 220,
+   "indice": 100.45,
+   "inf": 97.53,
+   "sup": 103.45
+  },
+  {
+   "fav": false,
+   "rel": -1.0,
+   "mean": -0.0,
+   "sem": 0.01,
+   "size": 239,
+   "indice": 99.53,
+   "inf": 98.08,
+   "sup": 101.01
+  },
+  {
+   "fav": false,
+   "rel": 0.0,
+   "mean": -0.01,
+   "sem": 0.01,
+   "size": 321,
+   "indice": 99.16,
+   "inf": 96.59,
+   "sup": 101.8
+  },
+  {
+   "fav": false,
+   "rel": 1.0,
+   "mean": -0.02,
+   "sem": 0.03,
+   "size": 270,
+   "indice": 97.92,
+   "inf": 92.53,
+   "sup": 103.61
+  },
+  {
+   "fav": false,
+   "rel": 2.0,
+   "mean": -0.05,
+   "sem": 0.03,
+   "size": 224,
+   "indice": 95.59,
+   "inf": 90.02,
+   "sup": 101.51
+  },
+  {
+   "fav": false,
+   "rel": 3.0,
+   "mean": -0.08,
+   "sem": 0.04,
+   "size": 210,
+   "indice": 92.18,
+   "inf": 85.74,
+   "sup": 99.1
+  },
+  {
+   "fav": false,
+   "rel": 4.0,
+   "mean": -0.28,
+   "sem": 0.05,
+   "size": 195,
+   "indice": 75.91,
+   "inf": 69.29,
+   "sup": 83.17
+  },
+  {
+   "fav": false,
+   "rel": 5.0,
+   "mean": -0.28,
+   "sem": 0.05,
+   "size": 182,
+   "indice": 75.38,
+   "inf": 68.63,
+   "sup": 82.78
+  },
+  {
+   "fav": true,
+   "rel": -4.0,
+   "mean": -0.01,
+   "sem": 0.04,
+   "size": 185,
+   "indice": 99.47,
+   "inf": 91.82,
+   "sup": 107.75
+  },
+  {
+   "fav": true,
+   "rel": -3.0,
+   "mean": -0.03,
+   "sem": 0.03,
+   "size": 202,
+   "indice": 96.82,
+   "inf": 91.65,
+   "sup": 102.28
+  },
+  {
+   "fav": true,
+   "rel": -2.0,
+   "mean": -0.03,
+   "sem": 0.02,
+   "size": 253,
+   "indice": 97.06,
+   "inf": 93.51,
+   "sup": 100.75
+  },
+  {
+   "fav": true,
+   "rel": -1.0,
+   "mean": -0.0,
+   "sem": 0.01,
+   "size": 327,
+   "indice": 99.79,
+   "inf": 98.26,
+   "sup": 101.35
+  },
+  {
+   "fav": true,
+   "rel": 0.0,
+   "mean": 0.01,
+   "sem": 0.01,
+   "size": 373,
+   "indice": 100.59,
+   "inf": 97.97,
+   "sup": 103.29
+  },
+  {
+   "fav": true,
+   "rel": 1.0,
+   "mean": -0.03,
+   "sem": 0.02,
+   "size": 278,
+   "indice": 97.24,
+   "inf": 92.8,
+   "sup": 101.89
+  },
+  {
+   "fav": true,
+   "rel": 2.0,
+   "mean": -0.08,
+   "sem": 0.03,
+   "size": 255,
+   "indice": 91.99,
+   "inf": 87.15,
+   "sup": 97.1
+  },
+  {
+   "fav": true,
+   "rel": 3.0,
+   "mean": -0.17,
+   "sem": 0.04,
+   "size": 237,
+   "indice": 84.49,
+   "inf": 78.89,
+   "sup": 90.5
+  },
+  {
+   "fav": true,
+   "rel": 4.0,
+   "mean": -0.21,
+   "sem": 0.05,
+   "size": 168,
+   "indice": 80.75,
+   "inf": 72.54,
+   "sup": 89.88
+  },
+  {
+   "fav": true,
+   "rel": 5.0,
+   "mean": -0.27,
+   "sem": 0.07,
+   "size": 132,
+   "indice": 76.14,
+   "inf": 65.94,
+   "sup": 87.9
+  }
+ ],
+ "concorrencia_fabricantes": {
+  "x": {
+   "coef": -0.0701,
+   "inf": -0.1221,
+   "sup": -0.0182
+  },
+  "ln": {
+   "coef": -0.1025,
+   "inf": -0.1474,
+   "sup": -0.0576
+  },
+  "n": 13276
+ },
+ "entrada_generico": {
+  "-3.0": {
+   "mean": 0.01,
+   "sem": 0.01,
+   "n": 778,
+   "pdms": 206,
+   "indice": 100.79,
+   "inf": 98.05,
+   "sup": 103.6
+  },
+  "-2.0": {
+   "mean": -0.0,
+   "sem": 0.0,
+   "n": 926,
+   "pdms": 211,
+   "indice": 99.79,
+   "inf": 98.88,
+   "sup": 100.71
+  },
+  "-1.0": {
+   "mean": -0.02,
+   "sem": 0.0,
+   "n": 942,
+   "pdms": 212,
+   "indice": 98.29,
+   "inf": 97.35,
+   "sup": 99.23
+  },
+  "0.0": {
+   "mean": -0.06,
+   "sem": 0.01,
+   "n": 843,
+   "pdms": 206,
+   "indice": 94.32,
+   "inf": 92.04,
+   "sup": 96.66
+  },
+  "1.0": {
+   "mean": -0.11,
+   "sem": 0.02,
+   "n": 744,
+   "pdms": 194,
+   "indice": 89.56,
+   "inf": 86.39,
+   "sup": 92.86
+  },
+  "2.0": {
+   "mean": -0.18,
+   "sem": 0.02,
+   "n": 694,
+   "pdms": 177,
+   "indice": 83.6,
+   "inf": 79.93,
+   "sup": 87.44
+  },
+  "3.0": {
+   "mean": -0.15,
+   "sem": 0.02,
+   "n": 578,
+   "pdms": 146,
+   "indice": 86.44,
+   "inf": 82.4,
+   "sup": 90.67
+  },
+  "4.0": {
+   "mean": -0.25,
+   "sem": 0.03,
+   "n": 517,
+   "pdms": 142,
+   "indice": 77.58,
+   "inf": 73.57,
+   "sup": 81.81
+  },
+  "5.0": {
+   "mean": -0.27,
+   "sem": 0.03,
+   "n": 494,
+   "pdms": 132,
+   "indice": 76.71,
+   "inf": 72.65,
+   "sup": 80.99
+  }
+ },
+ "hhi_mediano": 0.2338336890302238,
+ "execucao_medicamentos": [
+  {
+   "ano": "2024",
+   "Código Ação": "20AE",
+   "Nome Ação": "PROMOCAO DA ASSISTENCIA FARMACEUTICA E INSUMOS ESTRATEGICOS NA ATENCAO BASICA EM SAUDE",
+   "Valor Empenhado (R$)": 2.8,
+   "Valor Liquidado (R$)": 2.51,
+   "Valor Pago (R$)": 2.51,
+   "Valor Restos a Pagar Pagos (R$)": 0.32
+  },
+  {
+   "ano": "2024",
+   "Código Ação": "20AH",
+   "Nome Ação": "ORGANIZACAO DOS SERVICOS DE ASSISTENCIA FARMACEUTICA NO SUS",
+   "Valor Empenhado (R$)": 0.12,
+   "Valor Liquidado (R$)": 0.1,
+   "Valor Pago (R$)": 0.1,
+   "Valor Restos a Pagar Pagos (R$)": 0.03
+  },
+  {
+   "ano": "2024",
+   "Código Ação": "20YE",
+   "Nome Ação": "AQUISICAO E DISTRIBUICAO DE IMUNOBIOLOGICOS E INSUMOS PARA PREVENCAO E CONTROLE DE DOENCAS",
+   "Valor Empenhado (R$)": 8.13,
+   "Valor Liquidado (R$)": 6.3,
+   "Valor Pago (R$)": 6.25,
+   "Valor Restos a Pagar Pagos (R$)": 2.29
+  },
+  {
+   "ano": "2024",
+   "Código Ação": "20YR",
+   "Nome Ação": "MANUTENCAO E FUNCIONAMENTO DO PROGRAMA FARMACIA POPULAR DO BRASIL PELO SISTEMA DE GRATUIDADE",
+   "Valor Empenhado (R$)": 3.03,
+   "Valor Liquidado (R$)": 2.74,
+   "Valor Pago (R$)": 2.74,
+   "Valor Restos a Pagar Pagos (R$)": 0.21
+  },
+  {
+   "ano": "2024",
+   "Código Ação": "20YS",
+   "Nome Ação": "MANUTENCAO E FUNCIONAMENTO DO PROGRAMA FARMACIA POPULAR DO BRASIL PELO SISTEMA DE CO-PAGAMENTO",
+   "Valor Empenhado (R$)": 0.6,
+   "Valor Liquidado (R$)": 0.56,
+   "Valor Pago (R$)": 0.56,
+   "Valor Restos a Pagar Pagos (R$)": 0.05
+  },
+  {
+   "ano": "2024",
+   "Código Ação": "4368",
+   "Nome Ação": "PROMOCAO DA ASSISTENCIA FARMACEUTICA POR MEIO DA DISPONIBILIZACAO DE MEDICAMENTOS E INSUMOS EM SAUDE DO COMPONENTE ESTRATEGICO",
+   "Valor Empenhado (R$)": 0.61,
+   "Valor Liquidado (R$)": 0.3,
+   "Valor Pago (R$)": 0.3,
+   "Valor Restos a Pagar Pagos (R$)": 0.35
+  },
+  {
+   "ano": "2024",
+   "Código Ação": "4705",
+   "Nome Ação": "PROMOCAO DA ASSISTENCIA FARMACEUTICA POR MEIO DA DISPONIBILIZACAO DE MEDICAMENTOS DO COMPONENTE ESPECIALIZADO",
+   "Valor Empenhado (R$)": 13.55,
+   "Valor Liquidado (R$)": 10.01,
+   "Valor Pago (R$)": 9.79,
+   "Valor Restos a Pagar Pagos (R$)": 4.82
+  },
+  {
+   "ano": "2025",
+   "Código Ação": "09LP",
+   "Nome Ação": "PARTICIPACAO DA UNIAO NO CAPITAL SOCIAL - EMPRESA BRASILEIRA DE HEMODERIVADOS E BIOTECNOLOGIA - HEMOBRAS",
+   "Valor Empenhado (R$)": 0.15,
+   "Valor Liquidado (R$)": 0.15,
+   "Valor Pago (R$)": 0.15,
+   "Valor Restos a Pagar Pagos (R$)": 0.0
+  },
+  {
+   "ano": "2025",
+   "Código Ação": "20AE",
+   "Nome Ação": "PROMOCAO DA ASSISTENCIA FARMACEUTICA E INSUMOS ESTRATEGICOS NA ATENCAO BASICA EM SAUDE",
+   "Valor Empenhado (R$)": 3.01,
+   "Valor Liquidado (R$)": 2.81,
+   "Valor Pago (R$)": 2.81,
+   "Valor Restos a Pagar Pagos (R$)": 0.28
+  },
+  {
+   "ano": "2025",
+   "Código Ação": "20AH",
+   "Nome Ação": "ORGANIZACAO DOS SERVICOS DE ASSISTENCIA FARMACEUTICA NO SUS",
+   "Valor Empenhado (R$)": 0.14,
+   "Valor Liquidado (R$)": 0.11,
+   "Valor Pago (R$)": 0.11,
+   "Valor Restos a Pagar Pagos (R$)": 0.02
+  },
+  {
+   "ano": "2025",
+   "Código Ação": "20YE",
+   "Nome Ação": "AQUISICAO E DISTRIBUICAO DE IMUNOBIOLOGICOS E INSUMOS PARA PREVENCAO E CONTROLE DE DOENCAS",
+   "Valor Empenhado (R$)": 8.93,
+   "Valor Liquidado (R$)": 6.46,
+   "Valor Pago (R$)": 6.21,
+   "Valor Restos a Pagar Pagos (R$)": 1.89
+  },
+  {
+   "ano": "2025",
+   "Código Ação": "20YR",
+   "Nome Ação": "MANUTENCAO E FUNCIONAMENTO DO PROGRAMA FARMACIA POPULAR DO BRASIL PELO SISTEMA DE GRATUIDADE",
+   "Valor Empenhado (R$)": 5.92,
+   "Valor Liquidado (R$)": 4.72,
+   "Valor Pago (R$)": 4.72,
+   "Valor Restos a Pagar Pagos (R$)": 0.28
+  },
+  {
+   "ano": "2025",
+   "Código Ação": "4368",
+   "Nome Ação": "PROMOCAO DA ASSISTENCIA FARMACEUTICA POR MEIO DA DISPONIBILIZACAO DE MEDICAMENTOS E INSUMOS EM SAUDE DO COMPONENTE ESTRATEGICO",
+   "Valor Empenhado (R$)": 0.68,
+   "Valor Liquidado (R$)": 0.47,
+   "Valor Pago (R$)": 0.45,
+   "Valor Restos a Pagar Pagos (R$)": 0.3
+  },
+  {
+   "ano": "2025",
+   "Código Ação": "4705",
+   "Nome Ação": "PROMOCAO DA ASSISTENCIA FARMACEUTICA POR MEIO DA DISPONIBILIZACAO DE MEDICAMENTOS DO COMPONENTE ESPECIALIZADO",
+   "Valor Empenhado (R$)": 15.37,
+   "Valor Liquidado (R$)": 13.05,
+   "Valor Pago (R$)": 12.8,
+   "Valor Restos a Pagar Pagos (R$)": 3.68
+  }
+ ],
+ "sentencas_judiciais": [
+  {
+   "ano": "2024",
+   "Nome Ação": "APOSENTADORIAS E PENSOES CIVIS DA UNIAO",
+   "Valor Empenhado (R$)": 0.028,
+   "Valor Liquidado (R$)": 0.028,
+   "Valor Pago (R$)": 0.026,
+   "Valor Restos a Pagar Pagos (R$)": 0.002
+  },
+  {
+   "ano": "2024",
+   "Nome Ação": "ATENCAO A SAUDE DA POPULACAO PARA PROCEDIMENTOS EM MEDIA E ALTA COMPLEXIDADE",
+   "Valor Empenhado (R$)": 0.828,
+   "Valor Liquidado (R$)": 0.828,
+   "Valor Pago (R$)": 0.828,
+   "Valor Restos a Pagar Pagos (R$)": 0.0
+  },
+  {
+   "ano": "2024",
+   "Nome Ação": "ATIVOS CIVIS DA UNIAO",
+   "Valor Empenhado (R$)": 0.041,
+   "Valor Liquidado (R$)": 0.041,
+   "Valor Pago (R$)": 0.037,
+   "Valor Restos a Pagar Pagos (R$)": 0.003
+  },
+  {
+   "ano": "2024",
+   "Nome Ação": "PROMOCAO DA ASSISTENCIA FARMACEUTICA POR MEIO DA DISPONIBILIZACAO DE MEDICAMENTOS DO COMPONENTE ESPECIALIZADO",
+   "Valor Empenhado (R$)": 0.453,
+   "Valor Liquidado (R$)": 0.453,
+   "Valor Pago (R$)": 0.453,
+   "Valor Restos a Pagar Pagos (R$)": 0.0
+  },
+  {
+   "ano": "2025",
+   "Nome Ação": "APOSENTADORIAS E PENSOES CIVIS DA UNIAO",
+   "Valor Empenhado (R$)": 0.031,
+   "Valor Liquidado (R$)": 0.031,
+   "Valor Pago (R$)": 0.029,
+   "Valor Restos a Pagar Pagos (R$)": 0.002
+  },
+  {
+   "ano": "2025",
+   "Nome Ação": "ATENCAO A SAUDE DA POPULACAO PARA PROCEDIMENTOS EM MEDIA E ALTA COMPLEXIDADE",
+   "Valor Empenhado (R$)": 0.247,
+   "Valor Liquidado (R$)": 0.247,
+   "Valor Pago (R$)": 0.247,
+   "Valor Restos a Pagar Pagos (R$)": 0.0
+  },
+  {
+   "ano": "2025",
+   "Nome Ação": "ATIVOS CIVIS DA UNIAO",
+   "Valor Empenhado (R$)": 0.036,
+   "Valor Liquidado (R$)": 0.036,
+   "Valor Pago (R$)": 0.033,
+   "Valor Restos a Pagar Pagos (R$)": 0.004
+  },
+  {
+   "ano": "2025",
+   "Nome Ação": "PROMOCAO DA ASSISTENCIA FARMACEUTICA POR MEIO DA DISPONIBILIZACAO DE MEDICAMENTOS DO COMPONENTE ESPECIALIZADO",
+   "Valor Empenhado (R$)": 0.438,
+   "Valor Liquidado (R$)": 0.438,
+   "Valor Pago (R$)": 0.438,
+   "Valor Restos a Pagar Pagos (R$)": 0.0
+  },
+  {
+   "ano": "2025",
+   "Nome Ação": "SENTENCAS JUDICIAIS TRANSITADAS EM JULGADO DE PEQUENO VALOR",
+   "Valor Empenhado (R$)": 0.022,
+   "Valor Liquidado (R$)": 0.022,
+   "Valor Pago (R$)": 0.022,
+   "Valor Restos a Pagar Pagos (R$)": 0.0
+  }
+ ],
+ "plano_judicial": [
+  {
+   "ano": "2024",
+   "Plano Orçamentário": "ATENDIMENTO DE SENTENCAS JUDICIAIS",
+   "Valor Empenhado (R$)": 1.882,
+   "Valor Liquidado (R$)": 1.62,
+   "Valor Pago (R$)": 1.62,
+   "Valor Restos a Pagar Pagos (R$)": 0.562
+  },
+  {
+   "ano": "2024",
+   "Plano Orçamentário": "DESPESAS COM PENSOES ESPECIAIS E BENEFICIOS DE CARATER INDENIZATORIO, EM DECORRENCIA DE LEGISLACAO ESPECIAL OU DE SENTENCAS JUDICIAIS, CUJO PAGAMENTO OCORRE EM PARCELAS MENSAIS E RECORRENTES",
+   "Valor Empenhado (R$)": 0.008,
+   "Valor Liquidado (R$)": 0.008,
+   "Valor Pago (R$)": 0.008,
+   "Valor Restos a Pagar Pagos (R$)": 0.001
+  },
+  {
+   "ano": "2024",
+   "Plano Orçamentário": "SENTENCAS JUDICIAIS DE EMPRESAS ESTATAIS DEPENDENTES",
+   "Valor Empenhado (R$)": 0.002,
+   "Valor Liquidado (R$)": 0.002,
+   "Valor Pago (R$)": 0.002,
+   "Valor Restos a Pagar Pagos (R$)": 0.0
+  },
+  {
+   "ano": "2025",
+   "Plano Orçamentário": "ATENDIMENTO DE SENTENCAS JUDICIAIS",
+   "Valor Empenhado (R$)": 1.987,
+   "Valor Liquidado (R$)": 1.518,
+   "Valor Pago (R$)": 1.517,
+   "Valor Restos a Pagar Pagos (R$)": 0.26
+  },
+  {
+   "ano": "2025",
+   "Plano Orçamentário": "DESPESAS COM PENSOES ESPECIAIS E BENEFICIOS DE CARATER INDENIZATORIO, EM DECORRENCIA DE LEGISLACAO ESPECIAL OU DE SENTENCAS JUDICIAIS, CUJO PAGAMENTO OCORRE EM PARCELAS MENSAIS E RECORRENTES",
+   "Valor Empenhado (R$)": 0.009,
+   "Valor Liquidado (R$)": 0.009,
+   "Valor Pago (R$)": 0.009,
+   "Valor Restos a Pagar Pagos (R$)": 0.001
+  },
+  {
+   "ano": "2025",
+   "Plano Orçamentário": "RESSARCIMENTO INTERFEDERATIVO DE ORDENS JUDICIAIS REFERENTES AO FORNECIMENTO DE MEDICAMENTOS DO COMPONENTE ESPECIALIZADO DA ASSISTENCIA FARMACEUTICA",
+   "Valor Empenhado (R$)": 0.003,
+   "Valor Liquidado (R$)": 0.003,
+   "Valor Pago (R$)": 0.003,
+   "Valor Restos a Pagar Pagos (R$)": 0.0
+  },
+  {
+   "ano": "2025",
+   "Plano Orçamentário": "SENTENCAS JUDICIAIS DE EMPRESAS ESTATAIS DEPENDENTES",
+   "Valor Empenhado (R$)": 0.001,
+   "Valor Liquidado (R$)": 0.001,
+   "Valor Pago (R$)": 0.001,
+   "Valor Restos a Pagar Pagos (R$)": 0.0
+  }
+ ]
+}

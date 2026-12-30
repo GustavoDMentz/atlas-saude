@@ -1,0 +1,23 @@
+"""Acordos de compartilhamento de risco: base documental (cláusula + página) e simulação de contratos. Taxas de falha são CENÁRIOS, não dado observado: os resultados do acordo brasileiro não são públicos."""
+from cb import *; import pandas as pd, numpy as np
+C6 = "CONITEC, relatório "
+L = [("Brasil","onasemnogeno (Zolgensma)","por resultado, pagamento parcelado","vigente (assinado em 03/2025)","40% na infusão e 20% aos 24, 36 e 48 meses, condicionados a resultado; preço = PMVG 0% menos 5,26% (R$ 6.203.205,89); AME tipo I, até 6 meses, sem ventilação invasiva acima de 16 h/dia",C6+"1.064/2025, p. 64 e 97","documento oficial"),
+("Brasil","onasemnogeno, ampliação a 6-24 meses","por resultado","proposta analisada; SubAG considerou os desfechos inadequados para AME II e III","mesmo cronograma 40/20/20/20",C6+"1.064/2025, p. 64 e 65","documento oficial"),
+("Brasil","delandistrogeno (Elevidys)","por resultado, parcelado","recusado com a não incorporação","75% do valor pago no primeiro ano; acompanhamento de 3 anos; CONITEC: não configura compartilhamento efetivo de risco",C6+"1.028/2025, p. 13, 83 e 87","documento oficial"),
+("Brasil","vosoritida (Voxzogo)","financeiro, preço-volume","não recomendado pela SubAG","desconto de 30%, subindo a 32%, 34% e 35% com 400, 650 e 900 pacientes por ano",C6+"1.116/2026, p. 14 e 103","documento oficial"),
+("Brasil","ravulizumabe (Ultomiris), SHUa","financeiro, teto de volume","proposto na avaliação","frascos sem custo para até 64 pacientes no 1º ano (acima de 402) e 67 no 2º (acima de 421); desconto de 3,8%",C6+"992/2025, p. 13, 15 e 109","documento oficial"),
+("Brasil","nusinersena (Spinraza), AME II e III","projeto-piloto, acesso com geração de evidência","instituído em 2019; não achei avaliação final publicada","redução de preço obrigatória, critérios de elegibilidade, reavaliação pela CONITEC em até 3 anos","Portaria GM/MS 1.297/2019 (bvsms.saude.gov.br/bvs/saudelegis/gm/2019/prt1297_12_06_2019.html); "+C6+"595/2021, p. 57","documento oficial"),
+("Itália","onasemnogeno","pagamento por resultado","vigente desde 2021","verificações aos 12, 24, 36 e 48 meses; desconto obrigatório não divulgado; lista de € 2.155.124,65","eversana.com/2021/03/18 (cita a Gazzetta Ufficiale)","fonte secundária"),
+("Inglaterra","nusinersena","acesso gerenciado com coleta de dados","2019 a 2026; depois, recomendação definitiva (TA1162)","critérios de início e parada, coleta de dados, desconto confidencial","nice.org.uk/guidance/ta588; nice.org.uk/guidance/ta1162","documento oficial"),
+("Estados Unidos","terapias gênicas para anemia falciforme (CMS)","por resultado e por volume","vigente; 34 agências Medicaid","descontos garantidos e reembolso se a terapia falhar; percentuais não divulgados","cms.gov/priorities/innovation/innovation-models/cgt","documento oficial")]
+pd.DataFrame(L, columns=["pais","tecnologia","tipo","situacao","clausulas","fonte","qualidade_da_fonte"]).to_csv(DB/"acordos_risco.csv", index=False)
+P = 6228162.04; T = np.array([0, 2, 3, 4.]); CT = {"à vista": [1,0,0,0], "vigente 40/20/20/20": [.4,.2,.2,.2], "Elevidys proposto (75% no 1º ano)*": [.75,.125,.125,0], "parcelas iguais (25%)": [.25]*4, "10% + 30/30/30": [.1,.3,.3,.3]}; O = []
+for nome, w in CT.items():
+    for f in (0, .02, .05, .10, .20, .30):      # falha anual: morte, ventilação ou perda do marco
+        for r in (0, .03, .05, .07):
+            for ad in (0, 20000.): s = (1-f)**T; vp = P*(np.array(w)*s/(1+r)**T).sum()+(ad if nome != "à vista" else 0); ev = 1-s[-1]; O.append(dict(contrato=nome, falha_anual=f, desconto=r, custo_adm=ad, custo_vp=vp, economia_pct=1-vp/P, economia_por_risco_pct=1-(np.array(w)*s).sum(), falha_48m=ev, custo_por_sucesso=vp/s[-1]))
+O = pd.DataFrame(O); O.to_csv(DB/"contratos_simulados.csv", index=False)
+# preço-volume da vosoritida: desconto médio por nº de pacientes (interpretação: nível vale para todos no ano)
+R = {"vosoritida_desconto": {str(n): float(np.select([n >= 900, n >= 650, n >= 400], [.35,.34,.32], .30)) for n in (200, 400, 650, 900, 1500)}, "zolgensma": {f"falha {int(f*100)}%/ano": float(O[(O.contrato == "vigente 40/20/20/20")&(O.falha_anual == f)&(O.desconto == 0)&(O.custo_adm == 0)].economia_pct.iloc[0]) for f in (.02,.05,.10,.20)}}
+R["so_parcelar_5%"] = float(O[(O.contrato == "vigente 40/20/20/20")&(O.falha_anual == 0)&(O.desconto == .05)&(O.custo_adm == 0)].economia_pct.iloc[0]); assert abs(O[(O.contrato == "à vista")&(O.custo_adm == 0)].economia_pct).max() < 1e-12
+json.dump(R, open(DB/"res_contratos.json","w"), ensure_ascii=False, indent=1); print(json.dumps(R, ensure_ascii=False)); print(O[(O.desconto == .05)&(O.custo_adm == 0)].pivot(index="contrato", columns="falha_anual", values="economia_pct").round(3).to_string())

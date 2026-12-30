@@ -1,0 +1,93 @@
+{
+ "n": 1054,
+ "por_ramo": {
+  "estadual": 1054
+ },
+ "custo_mediano": 59848.100000000006,
+ "sm": 1621.0,
+ "faixas": {
+  "até 7": [
+   269,
+   0.9
+  ],
+  "7 a 210": [
+   683,
+   41.5
+  ],
+  "210 a 500": [
+   75,
+   29.0
+  ],
+  "500 a 1000": [
+   19,
+   17.0
+  ],
+  "acima de 1000": [
+   8,
+   11.5
+  ]
+ },
+ "rev": {
+  "estadual": {
+   "n_tutela_com_sentenca": 37149,
+   "pct_tutela_improcedente": 6.305843078769205,
+   "dias_mediana": 440.0,
+   "dias_q": [
+    233.5,
+    714.5
+   ],
+   "revogacao_registrada": 0.7704618992824229,
+   "n_sent_recurso": 15660,
+   "pct_sentenca_reformada_max": 17.04425164955115,
+   "dias_reforma": 248.0,
+   "dias_reforma_q": [
+    160.0,
+    382.75
+   ],
+   "tutelas_ano": 0.5821303136926356,
+   "sent_pct": 0.026308684146745906
+  },
+  "federal": {
+   "n_tutela_com_sentenca": 7800,
+   "pct_tutela_improcedente": 8.281763447883984,
+   "dias_mediana": 403.0,
+   "dias_q": [
+    188.0,
+    725.0
+   ],
+   "revogacao_registrada": 1.1334698928503903,
+   "n_sent_recurso": 5300,
+   "pct_sentenca_reformada_max": 4.944786227587355,
+   "dias_reforma": 309.0,
+   "dias_reforma_q": [
+    171.5,
+    570.75
+   ],
+   "tutelas_ano": 0.3041266776540448,
+   "sent_pct": 0.017300969710138878
+  }
+ },
+ "exposicao_tutela_revertida_ano": {
+  "estadual": {
+   "casos_ano": 1562,
+   "mi": [
+    16,
+    40,
+    81
+   ]
+  },
+  "federal": {
+   "casos_ano": 350,
+   "mi": [
+    17,
+    47,
+    111
+   ]
+  },
+  "total_mi": [
+   47,
+   92,
+   162
+  ]
+ }
+}

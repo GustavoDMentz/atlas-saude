@@ -1,0 +1,217 @@
+cod,nome,per,valor,Sexo,Grupo de idade
+11,Rondônia,2025,9.5,Total,15 anos ou mais
+12,Acre,2025,9.6,Total,15 anos ou mais
+13,Amazonas,2025,10.5,Total,15 anos ou mais
+14,Roraima,2025,11.1,Total,15 anos ou mais
+15,Pará,2025,9.7,Total,15 anos ou mais
+16,Amapá,2025,10.8,Total,15 anos ou mais
+17,Tocantins,2025,10.3,Total,15 anos ou mais
+21,Maranhão,2025,9.3,Total,15 anos ou mais
+22,Piauí,2025,9.1,Total,15 anos ou mais
+23,Ceará,2025,9.3,Total,15 anos ou mais
+24,Rio Grande do Norte,2025,9.7,Total,15 anos ou mais
+25,Paraíba,2025,9.0,Total,15 anos ou mais
+26,Pernambuco,2025,9.6,Total,15 anos ou mais
+27,Alagoas,2025,9.1,Total,15 anos ou mais
+28,Sergipe,2025,9.3,Total,15 anos ou mais
+29,Bahia,2025,9.2,Total,15 anos ou mais
+31,Minas Gerais,2025,10.2,Total,15 anos ou mais
+32,Espírito Santo,2025,10.3,Total,15 anos ou mais
+33,Rio de Janeiro,2025,11.4,Total,15 anos ou mais
+35,São Paulo,2025,11.2,Total,15 anos ou mais
+41,Paraná,2025,10.5,Total,15 anos ou mais
+42,Santa Catarina,2025,10.9,Total,15 anos ou mais
+43,Rio Grande do Sul,2025,10.6,Total,15 anos ou mais
+50,Mato Grosso do Sul,2025,10.4,Total,15 anos ou mais
+51,Mato Grosso,2025,10.6,Total,15 anos ou mais
+52,Goiás,2025,10.7,Total,15 anos ou mais
+53,Distrito Federal,2025,12.1,Total,15 anos ou mais
+11,Rondônia,2025,9.4,Total,15 a 17 anos
+12,Acre,2025,9.2,Total,15 a 17 anos
+13,Amazonas,2025,9.1,Total,15 a 17 anos
+14,Roraima,2025,9.4,Total,15 a 17 anos
+15,Pará,2025,9.1,Total,15 a 17 anos
+16,Amapá,2025,9.1,Total,15 a 17 anos
+17,Tocantins,2025,9.7,Total,15 a 17 anos
+21,Maranhão,2025,9.3,Total,15 a 17 anos
+22,Piauí,2025,9.2,Total,15 a 17 anos
+23,Ceará,2025,9.7,Total,15 a 17 anos
+24,Rio Grande do Norte,2025,9.1,Total,15 a 17 anos
+25,Paraíba,2025,9.1,Total,15 a 17 anos
+26,Pernambuco,2025,9.4,Total,15 a 17 anos
+27,Alagoas,2025,9.3,Total,15 a 17 anos
+28,Sergipe,2025,9.1,Total,15 a 17 anos
+29,Bahia,2025,9.2,Total,15 a 17 anos
+31,Minas Gerais,2025,9.6,Total,15 a 17 anos
+32,Espírito Santo,2025,9.3,Total,15 a 17 anos
+33,Rio de Janeiro,2025,9.4,Total,15 a 17 anos
+35,São Paulo,2025,9.6,Total,15 a 17 anos
+41,Paraná,2025,9.8,Total,15 a 17 anos
+42,Santa Catarina,2025,9.6,Total,15 a 17 anos
+43,Rio Grande do Sul,2025,9.3,Total,15 a 17 anos
+50,Mato Grosso do Sul,2025,9.3,Total,15 a 17 anos
+51,Mato Grosso,2025,9.6,Total,15 a 17 anos
+52,Goiás,2025,9.5,Total,15 a 17 anos
+53,Distrito Federal,2025,9.6,Total,15 a 17 anos
+11,Rondônia,2025,11.3,Total,18 a 29 anos
+12,Acre,2025,11.3,Total,18 a 29 anos
+13,Amazonas,2025,11.6,Total,18 a 29 anos
+14,Roraima,2025,11.9,Total,18 a 29 anos
+15,Pará,2025,11.3,Total,18 a 29 anos
+16,Amapá,2025,11.8,Total,18 a 29 anos
+17,Tocantins,2025,12.0,Total,18 a 29 anos
+21,Maranhão,2025,11.5,Total,18 a 29 anos
+22,Piauí,2025,11.6,Total,18 a 29 anos
+23,Ceará,2025,11.7,Total,18 a 29 anos
+24,Rio Grande do Norte,2025,11.5,Total,18 a 29 anos
+25,Paraíba,2025,11.2,Total,18 a 29 anos
+26,Pernambuco,2025,11.7,Total,18 a 29 anos
+27,Alagoas,2025,11.2,Total,18 a 29 anos
+28,Sergipe,2025,11.3,Total,18 a 29 anos
+29,Bahia,2025,11.4,Total,18 a 29 anos
+31,Minas Gerais,2025,11.8,Total,18 a 29 anos
+32,Espírito Santo,2025,11.7,Total,18 a 29 anos
+33,Rio de Janeiro,2025,12.0,Total,18 a 29 anos
+35,São Paulo,2025,12.3,Total,18 a 29 anos
+41,Paraná,2025,12.0,Total,18 a 29 anos
+42,Santa Catarina,2025,12.0,Total,18 a 29 anos
+43,Rio Grande do Sul,2025,11.8,Total,18 a 29 anos
+50,Mato Grosso do Sul,2025,11.6,Total,18 a 29 anos
+51,Mato Grosso,2025,11.9,Total,18 a 29 anos
+52,Goiás,2025,12.0,Total,18 a 29 anos
+53,Distrito Federal,2025,12.3,Total,18 a 29 anos
+11,Rondônia,2025,11.5,Total,18 a 24 anos
+12,Acre,2025,11.4,Total,18 a 24 anos
+13,Amazonas,2025,11.8,Total,18 a 24 anos
+14,Roraima,2025,12.0,Total,18 a 24 anos
+15,Pará,2025,11.3,Total,18 a 24 anos
+16,Amapá,2025,12.0,Total,18 a 24 anos
+17,Tocantins,2025,12.2,Total,18 a 24 anos
+21,Maranhão,2025,11.5,Total,18 a 24 anos
+22,Piauí,2025,11.7,Total,18 a 24 anos
+23,Ceará,2025,11.7,Total,18 a 24 anos
+24,Rio Grande do Norte,2025,11.7,Total,18 a 24 anos
+25,Paraíba,2025,11.3,Total,18 a 24 anos
+26,Pernambuco,2025,11.7,Total,18 a 24 anos
+27,Alagoas,2025,11.3,Total,18 a 24 anos
+28,Sergipe,2025,11.2,Total,18 a 24 anos
+29,Bahia,2025,11.4,Total,18 a 24 anos
+31,Minas Gerais,2025,12.0,Total,18 a 24 anos
+32,Espírito Santo,2025,11.9,Total,18 a 24 anos
+33,Rio de Janeiro,2025,12.3,Total,18 a 24 anos
+35,São Paulo,2025,12.5,Total,18 a 24 anos
+41,Paraná,2025,12.1,Total,18 a 24 anos
+42,Santa Catarina,2025,12.2,Total,18 a 24 anos
+43,Rio Grande do Sul,2025,12.1,Total,18 a 24 anos
+50,Mato Grosso do Sul,2025,11.9,Total,18 a 24 anos
+51,Mato Grosso,2025,12.1,Total,18 a 24 anos
+52,Goiás,2025,12.2,Total,18 a 24 anos
+53,Distrito Federal,2025,12.8,Total,18 a 24 anos
+11,Rondônia,2025,9.2,Total,25 anos ou mais
+12,Acre,2025,9.3,Total,25 anos ou mais
+13,Amazonas,2025,10.4,Total,25 anos ou mais
+14,Roraima,2025,11.0,Total,25 anos ou mais
+15,Pará,2025,9.4,Total,25 anos ou mais
+16,Amapá,2025,10.7,Total,25 anos ou mais
+17,Tocantins,2025,10.0,Total,25 anos ou mais
+21,Maranhão,2025,8.8,Total,25 anos ou mais
+22,Piauí,2025,8.7,Total,25 anos ou mais
+23,Ceará,2025,8.9,Total,25 anos ou mais
+24,Rio Grande do Norte,2025,9.4,Total,25 anos ou mais
+25,Paraíba,2025,8.6,Total,25 anos ou mais
+26,Pernambuco,2025,9.3,Total,25 anos ou mais
+27,Alagoas,2025,8.6,Total,25 anos ou mais
+28,Sergipe,2025,9.0,Total,25 anos ou mais
+29,Bahia,2025,8.9,Total,25 anos ou mais
+31,Minas Gerais,2025,10.0,Total,25 anos ou mais
+32,Espírito Santo,2025,10.2,Total,25 anos ou mais
+33,Rio de Janeiro,2025,11.4,Total,25 anos ou mais
+35,São Paulo,2025,11.2,Total,25 anos ou mais
+41,Paraná,2025,10.3,Total,25 anos ou mais
+42,Santa Catarina,2025,10.8,Total,25 anos ou mais
+43,Rio Grande do Sul,2025,10.6,Total,25 anos ou mais
+50,Mato Grosso do Sul,2025,10.3,Total,25 anos ou mais
+51,Mato Grosso,2025,10.4,Total,25 anos ou mais
+52,Goiás,2025,10.5,Total,25 anos ou mais
+53,Distrito Federal,2025,12.2,Total,25 anos ou mais
+11,Rondônia,2025,11.4,Total,25 a 39 anos
+12,Acre,2025,11.2,Total,25 a 39 anos
+13,Amazonas,2025,11.8,Total,25 a 39 anos
+14,Roraima,2025,12.4,Total,25 a 39 anos
+15,Pará,2025,11.1,Total,25 a 39 anos
+16,Amapá,2025,11.9,Total,25 a 39 anos
+17,Tocantins,2025,12.2,Total,25 a 39 anos
+21,Maranhão,2025,11.1,Total,25 a 39 anos
+22,Piauí,2025,11.3,Total,25 a 39 anos
+23,Ceará,2025,11.4,Total,25 a 39 anos
+24,Rio Grande do Norte,2025,11.6,Total,25 a 39 anos
+25,Paraíba,2025,11.1,Total,25 a 39 anos
+26,Pernambuco,2025,11.4,Total,25 a 39 anos
+27,Alagoas,2025,10.8,Total,25 a 39 anos
+28,Sergipe,2025,10.9,Total,25 a 39 anos
+29,Bahia,2025,11.1,Total,25 a 39 anos
+31,Minas Gerais,2025,12.1,Total,25 a 39 anos
+32,Espírito Santo,2025,12.1,Total,25 a 39 anos
+33,Rio de Janeiro,2025,12.7,Total,25 a 39 anos
+35,São Paulo,2025,12.8,Total,25 a 39 anos
+41,Paraná,2025,12.3,Total,25 a 39 anos
+42,Santa Catarina,2025,12.5,Total,25 a 39 anos
+43,Rio Grande do Sul,2025,12.3,Total,25 a 39 anos
+50,Mato Grosso do Sul,2025,12.2,Total,25 a 39 anos
+51,Mato Grosso,2025,12.1,Total,25 a 39 anos
+52,Goiás,2025,12.4,Total,25 a 39 anos
+53,Distrito Federal,2025,13.4,Total,25 a 39 anos
+11,Rondônia,2025,9.1,Total,40 a 59 anos
+12,Acre,2025,9.0,Total,40 a 59 anos
+13,Amazonas,2025,10.4,Total,40 a 59 anos
+14,Roraima,2025,11.0,Total,40 a 59 anos
+15,Pará,2025,9.1,Total,40 a 59 anos
+16,Amapá,2025,10.9,Total,40 a 59 anos
+17,Tocantins,2025,9.8,Total,40 a 59 anos
+21,Maranhão,2025,8.7,Total,40 a 59 anos
+22,Piauí,2025,8.5,Total,40 a 59 anos
+23,Ceará,2025,8.7,Total,40 a 59 anos
+24,Rio Grande do Norte,2025,9.4,Total,40 a 59 anos
+25,Paraíba,2025,8.2,Total,40 a 59 anos
+26,Pernambuco,2025,9.3,Total,40 a 59 anos
+27,Alagoas,2025,8.3,Total,40 a 59 anos
+28,Sergipe,2025,8.7,Total,40 a 59 anos
+29,Bahia,2025,9.2,Total,40 a 59 anos
+31,Minas Gerais,2025,10.0,Total,40 a 59 anos
+32,Espírito Santo,2025,10.4,Total,40 a 59 anos
+33,Rio de Janeiro,2025,11.6,Total,40 a 59 anos
+35,São Paulo,2025,11.5,Total,40 a 59 anos
+41,Paraná,2025,10.5,Total,40 a 59 anos
+42,Santa Catarina,2025,10.8,Total,40 a 59 anos
+43,Rio Grande do Sul,2025,10.9,Total,40 a 59 anos
+50,Mato Grosso do Sul,2025,10.4,Total,40 a 59 anos
+51,Mato Grosso,2025,10.3,Total,40 a 59 anos
+52,Goiás,2025,10.4,Total,40 a 59 anos
+53,Distrito Federal,2025,12.4,Total,40 a 59 anos
+11,Rondônia,2025,5.9,Total,60 anos ou mais
+12,Acre,2025,5.6,Total,60 anos ou mais
+13,Amazonas,2025,7.1,Total,60 anos ou mais
+14,Roraima,2025,7.5,Total,60 anos ou mais
+15,Pará,2025,6.5,Total,60 anos ou mais
+16,Amapá,2025,7.3,Total,60 anos ou mais
+17,Tocantins,2025,6.1,Total,60 anos ou mais
+21,Maranhão,2025,5.2,Total,60 anos ou mais
+22,Piauí,2025,5.4,Total,60 anos ou mais
+23,Ceará,2025,5.6,Total,60 anos ou mais
+24,Rio Grande do Norte,2025,6.7,Total,60 anos ou mais
+25,Paraíba,2025,5.5,Total,60 anos ou mais
+26,Pernambuco,2025,6.5,Total,60 anos ou mais
+27,Alagoas,2025,5.6,Total,60 anos ou mais
+28,Sergipe,2025,6.0,Total,60 anos ou mais
+29,Bahia,2025,5.6,Total,60 anos ou mais
+31,Minas Gerais,2025,7.1,Total,60 anos ou mais
+32,Espírito Santo,2025,7.4,Total,60 anos ou mais
+33,Rio de Janeiro,2025,9.8,Total,60 anos ou mais
+35,São Paulo,2025,8.6,Total,60 anos ou mais
+41,Paraná,2025,7.2,Total,60 anos ou mais
+42,Santa Catarina,2025,8.0,Total,60 anos ou mais
+43,Rio Grande do Sul,2025,8.3,Total,60 anos ou mais
+50,Mato Grosso do Sul,2025,7.2,Total,60 anos ou mais
+51,Mato Grosso,2025,6.9,Total,60 anos ou mais
+52,Goiás,2025,7.5,Total,60 anos ou mais
+53,Distrito Federal,2025,10.1,Total,60 anos ou mais

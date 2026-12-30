@@ -1,0 +1,9 @@
+"""Gabarito do lote de teste do TJDFT (40 acórdãos lidos sem ver a classificação) x regras congeladas."""
+from c3 import *; import pandas as pd
+C, N, F, D = "concedido", "negado", "favoravel", "desfavoravel"
+G = {1:(N,D),2:(N,D),3:(C,F),4:(N,D),5:(C,F),6:(C,F),7:(C,F),8:(C,F),9:(N,F),10:(C,F),11:(N,D),12:(C,F),13:(N,D),14:(C,F),15:(N,D),16:(N,None),17:(C,D),18:(C,F),19:(C,F),20:(C,F),21:(N,D),22:(C,F),23:(C,F),24:(C,F),25:(N,D),26:(C,None),27:(None,None),28:(N,None),29:(C,None),30:(None,None),31:(C,None),32:(C,None),33:(C,None),34:(C,None),35:(C,None),36:(C,None),37:(C,None),38:(None,None),39:(C,None),40:(C,None)}
+s = pd.read_csv(D3 / "amostra_tjdft.csv"); d = pd.read_csv(D3 / "tjdft_decisoes.csv").set_index("uuid"); L = []
+for k, u in enumerate(s.uuid, 1): L.append(dict(k=k, uuid=u, acesso_ref=G[k][0], acesso=d.at[u, "acesso"], natjus_ref=G[k][1], natjus=d.at[u, "natjus_conclusao"]))
+v = pd.DataFrame(L); v.to_csv(D3 / "validacao_tjdft.csv", index=False); a = v[v.acesso_ref.notna()]; m = a[a.acesso.notna()]; R = {"acesso": dict(n=len(a), classificados=len(m), acertos=int((m.acesso == m.acesso_ref).sum()))}
+n = v[v.natjus_ref.notna()]; q = n[n.natjus.isin([F, D])]; R["natjus"] = dict(n=len(n), classificados=len(q), acertos=int((q.natjus == q.natjus_ref).sum())); fp = v[v.natjus_ref.isna() & v.natjus.isin([F, D])]; R["natjus"]["falsos"] = len(fp)
+j = v[v.acesso_ref.notna() & v.natjus_ref.notna() & v.acesso.notna() & v.natjus.isin([F, D])]; R["conjunto"] = dict(n=len(j), ambos_certos=int(((j.acesso == j.acesso_ref) & (j.natjus == j.natjus_ref)).sum())); json.dump(R, open(D3 / "res_validacao_juridico.json", "w"), indent=1); print(R); print(v[(v.acesso_ref.notna() & v.acesso.notna() & (v.acesso != v.acesso_ref)) | (v.natjus_ref.notna() & v.natjus.isin([F, D]) & (v.natjus != v.natjus_ref))].drop(columns="uuid").to_string())

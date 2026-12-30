@@ -1,0 +1,103 @@
+<meta charset=utf-8><meta name=viewport content='width=device-width'><style>body{font:16px/1.55 system-ui;max-width:900px;margin:2rem auto;padding:0 1rem;color:#191919}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:14px}td,th{border:1px solid #ddd;padding:.35rem .6rem}img{max-width:100%}</style><h1>Atlas, Fase VIII: método, validação e lacunas</h1>
+<h2>Fontes</h2>
+<table>
+<thead>
+<tr>
+<th>Fonte</th>
+<th>Uso</th>
+<th>Período</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DATASUS, autorizações de medicamentos</td>
+<td>Pacientes por doença, idade, peso, residência</td>
+<td>set/2025, ago e set/2026</td>
+</tr>
+<tr>
+<td>CNES, profissionais e habilitações</td>
+<td>Especialistas e centros</td>
+<td>out/2026</td>
+</tr>
+<tr>
+<td>SIM</td>
+<td>Óbitos com menção às doenças</td>
+<td>2024</td>
+</tr>
+<tr>
+<td>IBGE</td>
+<td>População, renda, educação, longevidade</td>
+<td>2022 a 2026</td>
+</tr>
+<tr>
+<td>ANS</td>
+<td>Planos privados</td>
+<td>out/2026</td>
+</tr>
+<tr>
+<td>OAB</td>
+<td>Advogados</td>
+<td>consulta em dez/2026</td>
+</tr>
+<tr>
+<td>Hemovida (Ministério da Saúde)</td>
+<td>Hemofilia por estado</td>
+<td>2025</td>
+</tr>
+<tr>
+<td>Fases II a VII</td>
+<td>Preços, custos, processos, gasto judicial</td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h2>Tipos de evidência</h2>
+<ul>
+<li><strong>Observação direta:</strong> pacientes em tratamento, especialistas, processos, gasto registrado, saída em 12 meses.</li>
+<li><strong>Estimativa epidemiológica:</strong> casos esperados.</li>
+<li><strong>Reconstrução:</strong> pacientes de SP e GO, custo por paciente.</li>
+<li><strong>Simulação:</strong> convergência, equalização, projeções.</li>
+<li><strong>Não identificável:</strong> número de não diagnosticados; propensão individual a ajuizar; separação entre custo e duração.</li>
+</ul>
+<h2>Validações</h2>
+<ul>
+<li>Hemofilia e advogados somam os totais nacionais publicados.</li>
+<li>Fatores multiplicados reproduzem o gasto; parcelas somam 100%.</li>
+<li>Modelos testados deixando cada estado de fora e contra dados embaralhados.</li>
+<li>Contagem de pacientes não usa a mesma fonte dos casos esperados.</li>
+<li>Testes automáticos em <code>testes/</code>. <strong>Não houve</strong> revisão por equipe independente.</li>
+</ul>
+<h2>Problemas encontrados</h2>
+<ul>
+<li><strong>SP e GO</strong> têm o identificador do paciente inutilizado. Usei autorizações, corrigidas pela razão dos outros 25 estados (Neuromielite óptica 0,00, SHUa 0,00, Duchenne 0,00; demais acima de 0,97).</li>
+<li><strong>Paraná</strong> quase não registra AME e fibrose cística nesse sistema; seus zeros não são ausência de doença.</li>
+<li><strong>Pesos</strong> implausíveis (abaixo de 2 kg ou acima de 180 kg) foram ignorados no custo.</li>
+<li>A primeira leitura da OAB pegou a tabela errada; corrigida antes de qualquer resultado.</li>
+<li>Amiloidose: a apresentação de 61 mg foi excluída, por tratar também formas não hereditárias.</li>
+</ul>
+<h2>Divergências com fases anteriores</h2>
+<ul>
+<li>Saída de tratamento: suposta na Fase VII, medida aqui. Os resultados congelados não mudaram.</li>
+<li>Preço: as Fases V e VII usaram a mediana de todas as compras; o Ministério paga perto da metade em modulador, nusinersena, risdiplam e alfagalsidase.</li>
+<li>
+<p>Ações por estado incluem a Justiça Federal, repartida pelo município da vara; as fases anteriores mostravam por tribunal.</p>
+</li>
+<li>
+<p><strong>Santa Catarina:</strong> com só as ações estaduais, parecia um caso de tratamento caro; incluir a Justiça Federal inverteu a leitura.</p>
+</li>
+<li>A primeira versão usava registro e preço mediano; a conferência com o volume comprado mostrou erro nos dois sentidos e levou à correção.</li>
+</ul>
+<h2>Lacunas</h2>
+<ul>
+<li>Neoplasias, asma grave e dermatite: a fração elegível a biológicos não é identificável nessas bases; sem projeção.</li>
+<li>IDH: usei renda, educação e longevidade separadas, não o índice composto.</li>
+<li>Defensoria: sem dado atual por estado. Laboratórios moleculares e tempo de viagem: não obtidos.</li>
+<li>Prevalências marcadas como "literatura, não relida" vieram de conhecimento geral, não de documento conferido. Vale revisá-las antes de citar.</li>
+<li>Município de residência do autor não existe na base judicial; só o da vara.</li>
+<li>Incidência, progressão e mortalidade por doença não foram modeladas separadamente.</li>
+<li>Nenhum pedido de informação foi enviado.</li>
+</ul>
+<h2>Privacidade</h2>
+<p>O identificador criptografado só foi usado em memória e em arquivos intermediários fora do projeto, para contar pessoas entre meses. Nada foi cruzado com outra base. O painel oculta contagens estaduais menores que 5.</p>
+<h2>Fontes consultadas na web</h2>
+<p><a href="https://www.gov.br/saude/pt-br/composicao/saes/doacao-de-sangue/publicacoes/coagulopatias/dados-perfil-coagulopatias-hereditarias-brasil-2025.pdf">Hemofilia 2025</a> · <a href="https://www.gov.br/conitec/pt-br/midias/relatorios/2026/relatorio-de-recomendacao-no-1134-ravulizumabe-crovalimabe-pegcetacoplana-e-iptacopana.pdf/@@display-file/file">HPN, CONITEC 1.134</a> · <a href="https://medicinasa.com.br/?p=167771">Triagem de AME em São Paulo</a> · <a href="https://agenciabrasil.ebc.com.br/saude/noticia/2026-08/organizacoes-pedem-mais-agilidade-no-diagnostico-da-ame-no-pais">Estados com triagem de AME</a> · <a href="https://agenciagov.ebc.com.br/noticias/202406/ministerio-desenvolve-acoes-para-reestruturar-o-programa-nacional-de-triagem-neonatal">Cobertura do teste do pezinho</a> · <a href="https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-permanentes/cssf/apresentacoes-em-eventos/eventos-2026/20-05-2026-audiencia-publica-incorporacao-da-terapia-tripla-para-o-tratamento-da-fibrose-cistica/apresentacao-grupo-brasileiro-de-estudos-em-fibrose-cistica-gbefc/view">Fibrose cística, GBEFC</a> · <a href="https://www.oab.org.br/institucionalconselhofederal/quadroadvogados">Quadro da OAB</a></p>

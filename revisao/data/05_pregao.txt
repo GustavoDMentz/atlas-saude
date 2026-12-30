@@ -1,0 +1,25 @@
+original (preço vencedor): n=71396 abaixo=14% falha abaixo 36.8% acima 13.1%
+alternativa: contra a REFERÊNCIA mediana do trimestre anterior (sem usar vencedores): n=77665 abaixo=50% falha abaixo 24.3% acima 12.5%
+só razão 0,5 a 2 (sem erro de unidade): n=46147 abaixo=21% falha abaixo 36.6% acima 16.3%
+só razão 0,8 a 1,25: n=21839 abaixo=33% falha abaixo 33.4% acima 21.7%
+valor do item 0-1000: n=18700 abaixo=12% falha abaixo 56.9% acima 26.8%
+valor do item 1000-10000: n=25415 abaixo=14% falha abaixo 36.7% acima 10.0%
+valor do item 10000-1000000000000: n=27487 abaixo=17% falha abaixo 26.9% acima 6.2%
+mesma licitação: diferença 20.6 p.p.; itens 61855 editais 3398
+mesma licitação + mesma formulação: 17.4 p.p.
+nova tentativa após fracasso: variação da referência x nova falha (%)
+              size  mean
+fx                      
+(0.0, 0.95]   1449  60.4
+(0.95, 1.05]  2283  60.7
+(1.05, 1.25]  1744  48.3
+(1.25, 1.5]    939  37.9
+(1.5, 5.0]    1324  29.4
+comparação: itens que haviam dado certo
+              size  mean
+fx                      
+(0.0, 0.95]   4422  16.8
+(0.95, 1.05]  1594  16.1
+(1.05, 1.25]  1490  13.0
+(1.25, 1.5]    781  10.9
+(1.5, 5.0]    1053  12.0

@@ -1,0 +1,37 @@
+1. teto x nº de laboratórios da formulação (não extremos, sem atas)
+laboratorios     n  mediana_pct  ponderada_pct
+           1  8052         91.3           78.4
+           2  7666         84.4           71.5
+         3-5 22726         59.3           68.6
+        6-10 26601         39.9           45.1
+         >10 45806         16.3           26.6 
+
+2. 'duas evidências': quantas compras têm registro PRÓPRIO coerente
+ proprio_coerente  sem_registro  divergencia_quando_ha_registro  confirmado
+             39.7          58.8                            1.98        93.8 
+
+3. município: compradores por ano x 5.570
+ ano  cnpjs
+2020    450
+2021    439
+2022    388
+2023    254
+2024    231
+2025    207
+2026    140 
+
+4. judiciais: nº de registros, UF, e peso dos extremos
+uf     n   bi  extremo  ata
+RS  4652 4.40      NaN 0.01
+SP 33641 2.61     0.15 0.03
+PR  3249 2.20      NaN 0.52
+RJ  2726 0.94      NaN 0.00
+MG  2596 0.93      NaN  NaN
+PB   977 0.80     0.58 0.00 
+
+                      tipo_valor  extremo     n    bi
+               compra registrada    False 51018 11.39
+ata de registro de preços (teto)    False  9271  3.67
+               compra registrada     True     3  1.14
+               compra homologada    False  4934  0.73 
+

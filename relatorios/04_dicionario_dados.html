@@ -1,0 +1,161 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>04_dicionario_dados</title><style>body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#191919}table{border-collapse:collapse;font-size:.88rem;display:block;overflow-x:auto}td,th{border:1px solid #ddd;padding:.35rem .6rem;text-align:left}img{max-width:100%}h2{margin-top:2.2rem}code{background:#f3f3f3;padding:0 .25em}</style><h1>Dicionário de dados</h1>
+<p>Chaves: <code>linha_planilha</code> (linha do Excel oficial) e <code>id</code> (10 primeiros caracteres do SHA-1 da URL do PDF).</p>
+<table>
+<thead>
+<tr>
+<th>Arquivo em data/</th>
+<th>Unidade</th>
+<th>Conteúdo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>inventario_urls.csv</td>
+<td>URL</td>
+<td>URL, data do sitemap, classe, ano</td>
+</tr>
+<tr>
+<td>manifesto.csv</td>
+<td>tentativa de download</td>
+<td>URL, arquivo, SHA-256, bytes, tipo, status, data de coleta. Vale a última linha por URL</td>
+</tr>
+<tr>
+<td>manifesto_externo.csv</td>
+<td>arquivo</td>
+<td>Séries do IBGE e do BCB</td>
+</tr>
+<tr>
+<td>recomendacoes.csv</td>
+<td>linha oficial</td>
+<td>Decisões normalizadas</td>
+</tr>
+<tr>
+<td>demandas.csv</td>
+<td>processo</td>
+<td>Painel de demandas; nomes de pessoas físicas ocultados</td>
+</tr>
+<tr>
+<td>ligacao.csv, ligacao_demandas.csv</td>
+<td>linha oficial</td>
+<td>Ligação com PDF e com demanda, método e escore</td>
+</tr>
+<tr>
+<td>parametros_ocorrencias.csv.gz</td>
+<td>ocorrência</td>
+<td>Todo valor encontrado: <code>id, parametro, pagina, no_resumo, secao, valor_num, valor_texto, unidade, trecho</code></td>
+</tr>
+<tr>
+<td>relatorios_parametros.csv</td>
+<td>relatório</td>
+<td>Consolidação</td>
+</tr>
+<tr>
+<td>base_analitica.csv</td>
+<td>linha oficial</td>
+<td>Decisão + parâmetros do relatório</td>
+</tr>
+<tr>
+<td>base_relatorios_analise.csv</td>
+<td>relatório</td>
+<td>Base usada nas análises (sem PCDT)</td>
+</tr>
+<tr>
+<td>resultados.json, tab_*.csv</td>
+<td>-</td>
+<td>Resultados numéricos</td>
+</tr>
+</tbody>
+</table>
+<h2>Variáveis derivadas</h2>
+<table>
+<thead>
+<tr>
+<th>Variável</th>
+<th>Origem</th>
+<th>Definição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>universo_acesso</td>
+<td>inferida</td>
+<td>Incorporar ou ampliar, exceto Protocolos e Diretrizes</td>
+</tr>
+<tr>
+<td>rec_positiva, decisao_positiva</td>
+<td>observada</td>
+<td>Falso quando o texto oficial começa com "Não"</td>
+</tr>
+<tr>
+<td>tipo_demandante, area</td>
+<td>inferida</td>
+<td>Regras de texto em 04_normalizar.py</td>
+</tr>
+<tr>
+<td>dias_ate_decisao</td>
+<td>calculada</td>
+<td>Data da decisão menos data do protocolo, dias corridos</td>
+</tr>
+<tr>
+<td>rcei_qaly, rcei_avg</td>
+<td>observada</td>
+<td>Valor principal em R$ nominais: melhor nível disponível, mediana inferior dos valores distintos</td>
+</tr>
+<tr>
+<td>*_nivel</td>
+<td>-</td>
+<td>1 compêndio econômico; 2 recomendação final ou consulta pública; 3 resumo executivo; 4 corpo do relatório</td>
+</tr>
+<tr>
+<td>*_min, *_max, *_pagina, *_trecho</td>
+<td>observada</td>
+<td>Faixa dos cenários e localização. Página é a física do PDF</td>
+</tr>
+<tr>
+<td>rcei_qaly_explicita</td>
+<td>-</td>
+<td>Verdadeiro se a unidade está colada ao valor; falso se deduzida da frase</td>
+</tr>
+<tr>
+<td>dominante_resumo</td>
+<td>observada</td>
+<td>Resumo ou compêndio descreve a tecnologia como dominante</td>
+</tr>
+<tr>
+<td>io5a, io1a</td>
+<td>observada</td>
+<td>Impacto incremental em 5 anos e no 1º ano; negativo = economia</td>
+</tr>
+<tr>
+<td>horizonte_ae</td>
+<td>observada</td>
+<td>Anos, ou "vida_toda"</td>
+</tr>
+<tr>
+<td>taxa_desconto</td>
+<td>observada</td>
+<td>% ao ano mais frequente nas seções econômicas</td>
+</tr>
+<tr>
+<td>limiares_citados</td>
+<td>observada</td>
+<td>Valores de limiar citados, separados por barra</td>
+</tr>
+<tr>
+<td>rec_inicial_pdf</td>
+<td>observada</td>
+<td>Direção da recomendação preliminar</td>
+</tr>
+<tr>
+<td>decisao_homogenea</td>
+<td>calculada</td>
+<td>Todas as tecnologias do relatório tiveram a mesma decisão</td>
+</tr>
+<tr>
+<td>pib_ref, fator_ipca</td>
+<td>estimada</td>
+<td>PIB per capita do ano (último disponível para anos recentes); fator até nov/2026</td>
+</tr>
+</tbody>
+</table>
+<p>Vazio significa "não encontrado"; nada foi imputado.</p></html>

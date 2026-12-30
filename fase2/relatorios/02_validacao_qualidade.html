@@ -1,0 +1,94 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Atlas II – 02_validacao_qualidade</title><style>body{max-width:880px;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#191919}table{border-collapse:collapse;font-size:.88rem;display:block;overflow-x:auto}td,th{border:1px solid #ddd;padding:.35rem .6rem;text-align:left}img{max-width:100%}h2{margin-top:2.2rem}code{background:#f3f3f3;padding:0 .25em}</style><h1>Validação e qualidade, Fase II</h1>
+<h2>Vínculos conferidos por leitura</h2>
+<p>Amostras sorteadas (sementes 77 e 78) e lidas uma a uma. Um único leitor, sem segundo avaliador.</p>
+<table>
+<thead>
+<tr>
+<th>Vínculo</th>
+<th>Corretos</th>
+<th>Precisão</th>
+<th>IC 95% (Wilson)</th>
+<th>Cobertura</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Compra–CMED (fármaco, dose, unidades por embalagem)</td>
+<td>60/60</td>
+<td>100%</td>
+<td>94–100%</td>
+<td>37% das compras</td>
+</tr>
+<tr>
+<td>CONITEC–CATMAT, princípio ativo</td>
+<td>58/60</td>
+<td>97%</td>
+<td>89–99%</td>
+<td>744 de 804 recomendações</td>
+</tr>
+<tr>
+<td>CONITEC–CATMAT, mesma tecnologia exata</td>
+<td>51/60</td>
+<td>85%</td>
+<td>74–92%</td>
+<td>idem</td>
+</tr>
+</tbody>
+</table>
+<p>Os dois erros (micofenolato de sódio com citrato de sódio; hidróxido com acetato de alumínio) foram corrigidos depois da medição. Os outros sete são componentes de associações ou outra forma farmacêutica.</p>
+<h2>Problemas encontrados nas fontes</h2>
+<table>
+<thead>
+<tr>
+<th>Problema</th>
+<th>Evidência</th>
+<th>Tratamento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Marca "judicial" apagada no BPS de dados abertos</td>
+<td>2020: 4.283 compras judiciais na planilha antiga, 0 na nova</td>
+<td>12.340 marcas recuperadas por chave exata; o que não pôde ser verificado virou desconhecido</td>
+</tr>
+<tr>
+<td>Quantidades impossíveis</td>
+<td>2,2 milhões de seringas em um hospital; 250 milhões de frascos em um município pequeno</td>
+<td>183 registros fora das somas</td>
+</tr>
+<tr>
+<td>Preços fora de escala</td>
+<td>3,0% dos registros a mais de 10× da mediana, com 57% do valor declarado</td>
+<td>Excluídos das análises de preço e valor</td>
+</tr>
+<tr>
+<td>Preço da caixa lançado como unidade</td>
+<td>1,5% dos comparáveis</td>
+<td>Classe própria</td>
+</tr>
+<tr>
+<td>Duplicidade entre sistemas</td>
+<td>4.272 itens do Compras.gov.br já no BPS; 5.939 repetidos no BPS</td>
+<td>Removidos</td>
+</tr>
+<tr>
+<td>Dispensas repetidas na API</td>
+<td>32.474 linhas, 10.988 itens únicos</td>
+<td>Só itens únicos</td>
+</tr>
+</tbody>
+</table>
+<h2>Fontes não obtidas</h2>
+<ul>
+<li><strong>Portal da Transparência antes de 2024:</strong> passou a exigir CAPTCHA, que não foi contornado.</li>
+<li><strong>Pregões do Ministério antes de 2021:</strong> o serviço não respondeu em tempo útil. O preço centralizado anterior a 2021 vem só de dispensas.</li>
+<li><strong>PNCP e contratos na íntegra:</strong> não coletados.</li>
+</ul>
+<h2>Escolhas que afetam resultados</h2>
+<ul>
+<li>Teto com ICMS de 18% para todos: em estados com alíquota diferente, a classificação perto do limite pode mudar.</li>
+<li>PMVG aplicado a compras judiciais e a itens com CAP; PF nas demais. Com o mesmo teto (PF), 12,8% das judiciais e 9,5% das administrativas passam de 1,05×.</li>
+<li>Excluir preços a mais de 10× da mediana reduz a dispersão medida.</li>
+<li>"Sem decisão da CONITEC" inclui medicamentos antigos, já fornecidos antes de 2012.</li>
+<li>Todos os arquivos da Fase I continuam idênticos (<code>data/fase1_arquivos.sha256</code>).</li>
+</ul></html>

@@ -1,0 +1,3 @@
+from c3 import *
+r = requests.get("https://dadosabertos.web.stj.jus.br/api/3/action/package_show?id=precedentes-qualificados", headers=UA, timeout=60).json()["result"]["resources"]; u = [x["url"] for x in r if x["name"].lower() == "temas.csv"][-1]
+p = baixar("juridico", u, "stj_temas.csv"); print("stj", bool(p)); q = baixar("juridico", "https://www.tjes.jus.br/wp-content/uploads/Planilha_Temas_STF_TJES_NUGEPNAC-30-09-2026.pdf", "tjes_temas_stf.pdf", b"%PDF"); print("tjes", bool(q)); s = baixar("juridico", "https://www.trf3.jus.br/documentos/natjus/Comunicados/Sumula_Vinculante_61.pdf", "sv61.pdf", b"%PDF"); print("sv61", bool(s))

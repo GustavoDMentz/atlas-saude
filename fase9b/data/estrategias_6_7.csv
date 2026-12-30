@@ -1,0 +1,78 @@
+estrategia,medicamento,comprador,razao,gasto_ano_mi,economia_ano_mi,viavel
+6. Menor preço de lista estrangeiro,onasemnogeno,Ministério,0.5308493127309436,755.1576052099011,0.0,True
+6. Menor preço de lista estrangeiro,nusinersena,Ministério,0.48852237579939145,319.2369854738345,0.0,True
+6. Menor preço de lista estrangeiro,nusinersena,demais,1.0376447963906439,340.13211121574915,12.339679355763176,True
+6. Menor preço de lista estrangeiro,risdiplam,Ministério,0.6293482544086542,119.15558504097373,0.0,True
+6. Menor preço de lista estrangeiro,risdiplam,demais,1.3213974657371865,15.66536594450173,3.810215355301627,True
+6. Menor preço de lista estrangeiro,vosoritida,Ministério,0.9568789914141342,549.9359557188423,0.0,True
+6. Menor preço de lista estrangeiro,vosoritida,demais,0.9894313593373211,16.4250474352599,0.0,True
+6. Menor preço de lista estrangeiro,lumasirana,Ministério,1.0416029821101567,66.2103182429787,2.644526496832848,True
+6. Menor preço de lista estrangeiro,patisirana,Ministério,1.0138774864578368,92.11891432825857,1.2608811253589283,True
+6. Menor preço de lista estrangeiro,patisirana,demais,1.2482310834830874,3.5870146707313824,0.7133362964338047,True
+6. Menor preço de lista estrangeiro,vutrisirana,Ministério,1.6349872890978336,93.86061455918797,36.45306455249701,True
+6. Menor preço de lista estrangeiro,vutrisirana,demais,2.3822134747276125,3.42808871253845,1.9890536516984783,True
+6. Menor preço de lista estrangeiro,eculizumabe,Ministério,0.7128860877739852,609.1316457398516,0.0,True
+6. Menor preço de lista estrangeiro,eculizumabe,demais,0.8150146524938636,17.19539800920165,0.0,True
+6. Menor preço de lista estrangeiro,ravulizumabe,Ministério,0.8087731607604194,3.722942943162237,0.0,True
+6. Menor preço de lista estrangeiro,ravulizumabe,demais,0.8344880494721221,0.7334510258356943,0.0,True
+6. Menor preço de lista estrangeiro,elexacaftor,Ministério,0.3895595807429742,792.3621355409928,0.0,True
+6. Menor preço de lista estrangeiro,elexacaftor,demais,0.8520563810266873,3.263115449243831,0.0,True
+6. Menor preço de lista estrangeiro,inebilizumabe,Ministério,0.8001932214733896,0.3847987004148738,0.0,True
+6. Menor preço de lista estrangeiro,inebilizumabe,demais,0.9352257425557114,0.6842796655085923,0.0,True
+6. Menor preço de lista estrangeiro,burosumabe,Ministério,1.2013723669902983,204.1196165953347,34.2142465336783,True
+6. Menor preço de lista estrangeiro,burosumabe,demais,1.387494482242546,0.8832063984888698,0.2466587150260986,True
+6. Menor preço de lista estrangeiro,alfagalsidase,Ministério,0.3353969765728104,81.1672002763144,0.0,True
+6. Menor preço de lista estrangeiro,alfagalsidase,demais,0.7119791747851056,13.44400388212239,0.0,True
+6. Menor preço de lista estrangeiro,galsulfase,Ministério,0.6438752897990219,171.42458617400376,0.0,True
+6. Menor preço de lista estrangeiro,pembrolizumabe,Ministério,2.2590135212186433,70.61098391340002,39.353542003398374,True
+6. Menor preço de lista estrangeiro,pembrolizumabe,demais,2.3378449024408523,442.8215168035801,253.4071051198762,True
+6. Menor preço de lista estrangeiro,nivolumabe,Ministério,1.5192276704845662,101.5889712943581,34.72014493737388,True
+6. Menor preço de lista estrangeiro,nivolumabe,demais,1.8286271259911082,210.9719201860464,95.60016550330838,True
+6. Menor preço de lista estrangeiro,durvalumabe,Ministério,1.3130175101092827,0.9126060033740193,0.2175611952525626,True
+6. Menor preço de lista estrangeiro,durvalumabe,demais,1.1669327273876562,24.88529501229184,3.5599054433480597,True
+6. Menor preço de lista estrangeiro,blinatumomabe,Ministério,0.9062834667261571,3.210908500464021,0.0,True
+6. Menor preço de lista estrangeiro,blinatumomabe,demais,0.9629568486298858,47.450365653407076,0.0,True
+6. Menor preço de lista estrangeiro,olaparibe,Ministério,1.5329694684060908,0.8138664832721234,0.28295800789436965,True
+6. Menor preço de lista estrangeiro,olaparibe,demais,1.519712864235661,56.444960792187,19.303101878874468,True
+6. Menor preço de lista estrangeiro,mepolizumabe,Ministério,1.142699793744954,0.05394249220535971,0.0067363121564645015,True
+6. Menor preço de lista estrangeiro,mepolizumabe,demais,0.36932259172737236,123.8225811773297,0.0,True
+6. Menor preço de lista estrangeiro,tafamidis,Ministério,0.33766671690547134,91.99575970822946,0.0,True
+6. Menor preço de lista estrangeiro,aflibercepte,demais,1.5297362769502567,89.18380557681974,30.883687497237986,True
+7. Preço compatível com R$ 120 mil/QALY,olaparibe,todos,1.4960700979765673,57.258827275459126,18.986003459983095,True
+7. Preço compatível com R$ 500 mil/QALY,olaparibe,todos,0.37004758749914884,57.258827275459126,0.0,True
+7. Preço compatível com R$ 120 mil/QALY,blinatumomabe,todos,1.6948385207636703,50.6612741538711,20.769769132470092,True
+7. Preço compatível com R$ 500 mil/QALY,blinatumomabe,todos,0.4007995496177267,50.6612741538711,0.0,True
+7. Preço compatível com R$ 120 mil/QALY,mepolizumabe,todos,6.775344746548971,123.87652366953506,105.59309628635553,True
+7. Preço compatível com R$ 500 mil/QALY,mepolizumabe,todos,1.0143347227095287,123.87652366953506,1.7506406684765359,True
+7. Preço compatível com R$ 120 mil/QALY,nivolumabe,todos,2.9401444033638957,312.5608914804045,206.2528845938055,True
+7. Preço compatível com R$ 500 mil/QALY,nivolumabe,todos,0.7035545432710215,312.5608914804045,0.0,True
+7. Preço compatível com R$ 120 mil/QALY,elexacaftor,todos,7.271952539396168,795.6252509902366,686.2151239741572,True
+7. Preço compatível com R$ 500 mil/QALY,elexacaftor,todos,1.2855442178218743,795.6252509902366,176.7237461176295,True
+7. Preço compatível com R$ 120 mil/QALY,lumasirana,todos,187.40831458378875,66.2103182429787,65.85702378862098,True
+7. Preço compatível com R$ 500 mil/QALY,lumasirana,todos,16.126091609096175,66.2103182429787,62.10452994362217,True
+7. Preço compatível com R$ 120 mil/QALY,delandistrogeno,todos,47.22674491392426,554.1740894159952,542.4397619617945,True
+7. Preço compatível com R$ 500 mil/QALY,delandistrogeno,todos,13.261146775386244,554.1740894159952,512.3847857605537,True
+7. Preço compatível com R$ 120 mil/QALY,onasemnogeno,todos,,755.1576052099011,0.0,False
+7. Preço compatível com R$ 500 mil/QALY,onasemnogeno,todos,,755.1576052099011,0.0,False
+7. Preço compatível com R$ 120 mil/QALY,alfagalsidase,todos,2.1507301815297724,94.61120415843679,50.62093286780856,True
+7. Preço compatível com R$ 500 mil/QALY,alfagalsidase,todos,0.5149672890938836,94.61120415843679,0.0,True
+7. Preço compatível com R$ 120 mil/QALY,inebilizumabe,todos,12.245792204442802,1.0690783659234662,0.9817766750181115,True
+7. Preço compatível com R$ 500 mil/QALY,inebilizumabe,todos,2.087924995736115,1.0690783659234662,0.5570492613786673,True
+7. Preço compatível com R$ 120 mil/QALY,durvalumabe,todos,1.7098616648066312,25.79790101566586,10.710188631293905,True
+7. Preço compatível com R$ 500 mil/QALY,durvalumabe,todos,0.434178723267143,25.79790101566586,0.0,True
+7. Preço compatível com R$ 120 mil/QALY,vosoritida,todos,11.133727184099198,566.3610031541021,515.4920538984603,True
+7. Preço compatível com R$ 500 mil/QALY,vosoritida,todos,2.6720945241838074,566.3610031541021,354.4070479222612,True
+7. Preço compatível com R$ 120 mil/QALY,tafamidis,todos,1.4569667540217737,123.90502663368011,38.86188732274123,True
+7. Preço compatível com R$ 500 mil/QALY,tafamidis,todos,0.3496720209652257,123.90502663368011,0.0,True
+7. Preço compatível com R$ 120 mil/QALY,nusinersena,todos,31.18708316963952,659.3690966895837,638.2267188306797,True
+7. Preço compatível com R$ 500 mil/QALY,nusinersena,todos,7.484899960713486,659.3690966895837,571.2758556108171,True
+7. Preço compatível com R$ 120 mil/QALY,risdiplam,todos,39.47064665367353,134.82095098547546,131.40522404873607,True
+7. Preço compatível com R$ 500 mil/QALY,risdiplam,todos,9.472955196881646,134.82095098547546,120.58875541572796,True
+7. Preço compatível com R$ 120 mil/QALY,pembrolizumabe,todos,3.5133309380975106,513.4325007169801,367.29411814974986,True
+7. Preço compatível com R$ 500 mil/QALY,pembrolizumabe,todos,0.8431994251434024,513.4325007169801,0.0,True
+7. Preço compatível com R$ 120 mil/QALY,brentuximabe,todos,5.002763153654217,184.0051178783328,147.224420446369,True
+7. Preço compatível com R$ 500 mil/QALY,brentuximabe,todos,1.200663156877012,184.0051178783328,30.752211911816957,True
+7. Preço compatível com R$ 120 mil/QALY,patisirana,todos,11.369668760148382,95.70592899898995,87.28827576581511,True
+7. Preço compatível com R$ 500 mil/QALY,patisirana,todos,2.728720502435612,95.70592899898995,60.63237386076147,True
+7. Preço compatível com R$ 120 mil/QALY,burosumabe,todos,17.536967286940516,205.00282299382357,193.31306959236255,True
+7. Preço compatível com R$ 500 mil/QALY,burosumabe,todos,4.208872148865725,205.00282299382357,156.29551715440263,True

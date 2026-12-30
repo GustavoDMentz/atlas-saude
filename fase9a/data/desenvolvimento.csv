@@ -1,0 +1,14 @@
+med,item,valor,unidade,fonte,natureza
+galsulfase,custo direto do programa,142.1,"USD mi, desde o início até 2010","BioMarin, relatório anual à SEC 2010","custo diretamente atribuível; exclui P&D não alocado, fracassos e custo de capital"
+elosulfase,custo direto do programa,62.2,"USD mi, desde o início até 2010; o programa seguiu até 2014","BioMarin, relatório anual à SEC 2010","custo diretamente atribuível, parcial"
+atalureno,custo direto do programa,475.9,"USD mi, soma de 2014 a 2019","PTC, relatório anual à SEC 2016/2019","custo diretamente atribuível, parcial; inclui indicações que fracassaram (fibrose cística)"
+delandistrogeno,custo direto do programa,744.4,"USD mi, 2021 e 2022","Sarepta, relatório anual à SEC 2022","custo diretamente atribuível, parcial; após o acordo com a Roche"
+elexacaftor,P&D total da empresa até o lançamento,18500,"USD mi de 2024, 2001 a 2019",PMID 41136304,"despesa corporativa agregada: teto, não custo do produto"
+elexacaftor,custo de capital sobre esse P&D,24800,USD mi (13.200 a 41.600),PMID 41136304,"custo de capital modelado a 10,5%"
+elexacaftor,receita acumulada dos moduladores,63800,"USD mi, 2012 a 2024",PMID 41136304,receita
+onasemnogeno,valor de aquisição da AveXis,8700,USD mi,"Novartis, relatório anual à SEC 2019",valor de aquisição: não é custo de desenvolvimento
+onasemnogeno,financiamento público à ciência da AME,450,"USD mi do NIH, para a doença, não para o produto",ProPublica,jornalístico
+nusinersena,origem acadêmica,,"alvo ISS-N1 descrito na Universidade de Massachusetts (2004) e composto com o Cold Spring Harbor, com apoio do NIH",NINDS/NIH,"documentado, sem valor"
+referência geral,"P&D por medicamento novo, média",1559.1,"USD mi, capitalizado, com fracassos (IC 1.271 a 1.894)","JAMA 2020, corrigido em 2022 (PMC7054832)",média de 2009 a 2018; não se aplica a um produto específico
+referência geral,NIH em 18 terapias aprovadas,670,"USD mi, contra 44.300 mi privados",PMID 36057746,participação pública em terapias específicas
+referência geral,NIH ligado a 356 medicamentos aprovados de 2010 a 2019,187000,"USD mi, sobretudo pesquisa básica",PMID 37494368,pesquisa básica e aplicada relacionada

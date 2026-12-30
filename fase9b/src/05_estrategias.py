@@ -1,0 +1,30 @@
+"""Estratégias de aquisição sobre as compras registradas de 2023 a 2026 (volumes observados). Base = valor registrado/homologado, não pago. 'só se menor' = troca de preço apenas quando o de referência é menor; 'líquida' = troca sempre."""
+from cb import *; import pandas as pd, numpy as np
+d = pd.read_parquet(DB/"painel_precos.parquet", columns=["item","ano","data","qtd","preco_real","valor_real","comprador","uf","judicial","g_fab","n_fab","med","nome_pdm","fonte","forma"]); d = d[d.ano >= 2023].copy(); d["v"] = d.qtd*d.preco_real; AN = 3.92; R = {"anos": AN}
+d = d[d.comprador.ne("Fiocruz")]; d["ms"] = d.comprador.eq("Ministério da Saúde"); d["chave"] = d.uf.astype(str); mo = pd.concat([pd.read_csv(DB/f"modelos_preco_{b}.csv") for b in "ab"])
+def cf(m, a, v): return float(mo[(mo.modelo == m)&(mo.amostra == a)&(mo.variavel == v)].coef.iloc[0])
+faixa = lambda n: np.select([n == 1, (n >= 2)&(n <= 3), (n >= 4)&(n <= 9)], ["1 fabricante","2 a 3","4 a 9"], "10 ou mais"); BV = {k: cf("volume por nº de fabricantes", k, "lq") for k in ("1 fabricante","2 a 3","4 a 9","10 ou mais")}; BM = {k: cf("volume por nº de fabricantes", k, "ms") for k in BV}
+d["fx"] = faixa(d.n_fab.fillna(1)); g = d.groupby(["item","ano"]); o = d[~d.ms].copy(); ms = d[d.ms]; key = ["item","ano"]
+p_ms = ms.groupby(key).preco_real.median().rename("p_ms"); p_msf = ms.groupby(key+["g_fab"]).preco_real.median().rename("p_msf"); o = o.join(p_ms, on=key).join(p_msf, on=key+["g_fab"]); n_out = o.groupby(key).preco_real.transform("size"); med = o.groupby(key).qtd.transform("median")
+gr = o[o.qtd >= med].groupby(key).preco_real; o = o.join(gr.quantile(.25).rename("p25"), on=key).join(gr.quantile(.10).rename("p10"), on=key).join(gr.size().rename("ng"), on=key)      # referência só com compras de tamanho igual ou maior que o mediano
+qt = o.groupby(key).qtd.transform("sum"); q95 = o.groupby(key).qtd.transform("max"); o["mult"] = np.clip(np.minimum(qt, 3*q95)/o.qtd, 1, None); quf = o.groupby(key+["uf"]).qtd.transform("sum"); o["mult_uf"] = np.clip(np.minimum(quf, 3*q95)/o.qtd, 1, None); bv = o.fx.map(BV); bm = o.fx.map(BM)
+ref = {"2. Preço do Ministério (aritmética)": o.p_ms, "2b. Preço do Ministério, mesmo fabricante (precedente)": o.p_msf.where(n_out >= 3), "3. Consórcio estadual (volume)": o.preco_real*np.exp(bv*np.log(o.mult_uf)), "3b. Compra nacional conjunta (volume)": o.preco_real*np.exp(bv*np.log(o.mult)), "4. Centralização + volume (modelo)": o.preco_real*np.exp(bv*np.log(o.mult)+np.minimum(bm, 0)), "5. Quartil inferior, compras de porte comparável": o.p25.where(o.ng >= 4), "5b. Decil inferior, compras de porte comparável": o.p10.where(o.ng >= 10)}
+S, H = [], []; tot = o.v.sum(); jud = o.judicial
+for k, p in ref.items():
+    e = (o.v-o.qtd*p); s = e.clip(lower=0).fillna(0); cob = p.notna(); o["_s"] = s
+    S.append(dict(estrategia=k, base_ano_mi=tot/AN/1e6, coberto=float(o.v[cob].sum()/tot), economia_ano_mi=s.sum()/AN/1e6, pct_da_base=s.sum()/tot, liquida_ano_mi=e.fillna(0).sum()/AN/1e6, liquida_pct=e.fillna(0).sum()/tot, pct_do_coberto=s.sum()/o.v[cob].sum(), judicial_ano_mi=s[jud].sum()/AN/1e6, judicial_pct=s[jud].sum()/o.v[jud].sum(), judicial_coberto=float(o.v[cob&jud].sum()/o.v[jud].sum())))
+    for c in ("comprador","uf","nome_pdm"): x = o.groupby(c, observed=True).agg(economia=("_s","sum"), gasto=("v","sum")); x = x[x.economia > 0].nlargest(40, "economia"); H += [dict(estrategia=k, recorte=c, chave=str(i), economia_ano_mi=r.economia/AN/1e6, gasto_ano_mi=r.gasto/AN/1e6) for i, r in x.iterrows()]
+S = pd.DataFrame(S); S.to_csv(DB/"estrategias.csv", index=False); H = pd.DataFrame(H); H.to_csv(DB/"estrategias_recortes.csv", index=False); R["base_descentralizada_ano_mi"] = tot/AN/1e6; R["base_judicial_ano_mi"] = o.v[jud].sum()/AN/1e6; R["base_ministerio_ano_mi"] = ms.v.sum()/AN/1e6
+# concentração da economia; retirar os 5 maiores itens; imposto
+k2 = "2b. Preço do Ministério, mesmo fabricante (precedente)"; x = o.assign(s=(o.v-o.qtd*ref[k2]).clip(lower=0).fillna(0)).groupby("nome_pdm").s.sum().sort_values(ascending=False); R["precedente_top5"] = float(x.head(5).sum()/x.sum()); R["precedente_top"] = (x.head(15)/AN/1e6).round(1).to_dict()
+R["imposto"] = {}
+for t in (0, .12, .17, .20): f = 1-t; R["imposto"][f"ICMS {int(t*100)}%"] = {"mediana_ms_sobre_outros": float((pd.read_csv(DB/"pares_centralizado.csv").query("nivel=='apresentação×ano'").r/f).median()), "economia_precedente_ano_mi": float((o.v*f-o.qtd*ref[k2]).clip(lower=0).sum()/AN/1e6)}
+# aparar extremos: excluir razão p_ms/p < 0,2
+z = ref[k2]/o.preco_real; R["precedente_sem_razao_<0,2"] = float((o.v-o.qtd*ref[k2])[z >= .2].clip(lower=0).sum()/AN/1e6)
+# trajetória do preço do Ministério: o que já foi negociado, item com um fabricante
+a = pd.read_parquet(DB/"painel_precos.parquet", columns=["item","ano","qtd","preco_real","comprador","g_fab","n_fab","nome_pdm"]); a = a[a.comprador.eq("Ministério da Saúde")]; w = a.assign(v=a.qtd*a.preco_real).groupby(["item","ano"]).agg(v=("v","sum"), q=("qtd","sum"), nf=("n_fab","max"), nome=("nome_pdm","first")).reset_index(); w["p"] = w.v/w.q; T = []
+for i, h in w[w.ano >= 2019].groupby("item"):
+    h = h.sort_values("ano")
+    if len(h) >= 2 and h.ano.iloc[-1]-h.ano.iloc[0] >= 2: n = h.ano.iloc[-1]-h.ano.iloc[0]; T.append(dict(item=i, nome=h.nome.iloc[0], anos=n, p0=h.p.iloc[0], p1=h.p.iloc[-1], var=h.p.iloc[-1]/h.p.iloc[0]-1, aa=(h.p.iloc[-1]/h.p.iloc[0])**(1/n)-1, um_fab=bool(h.nf.max() <= 1), v_ano_mi=h.v.iloc[-1]/1e6))
+T = pd.DataFrame(T); T.to_csv(DB/"trajetoria_ministerio.csv", index=False); u = T[T.um_fab]; R["trajetoria_ms"] = {n: dict(itens=len(t), var_aa=[float(q) for q in t.aa.quantile([.1,.25,.5,.75,.9])], cairam=float((t.aa < 0).mean())) for n, t in (("um fabricante", u), ("dois ou mais", T[~T.um_fab]))}
+json.dump(R, open(DB/"res_estrategias.json","w"), ensure_ascii=False, indent=1); print(S.round(3).to_string()); print(json.dumps(R, ensure_ascii=False)); print(H[(H.estrategia == k2)&(H.recorte != "nome_pdm")].head(34).round(1).to_string())

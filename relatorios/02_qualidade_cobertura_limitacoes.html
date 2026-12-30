@@ -1,0 +1,296 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>02_qualidade_cobertura_limitacoes</title><style>body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#191919}table{border-collapse:collapse;font-size:.88rem;display:block;overflow-x:auto}td,th{border:1px solid #ddd;padding:.35rem .6rem;text-align:left}img{max-width:100%}h2{margin-top:2.2rem}code{background:#f3f3f3;padding:0 .25em}</style><h1>Relatório de qualidade, cobertura e limitações</h1>
+<h2>1. Cobertura do acervo</h2>
+<table>
+<thead>
+<tr>
+<th>classe</th>
+<th>inventariados</th>
+<th>tentados</th>
+<th>arquivos</th>
+<th>hash_ok</th>
+<th>MB</th>
+<th>conteudo_unico</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>contribuicoes_cp</td>
+<td>1816</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0.0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>imagem</td>
+<td>1626</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0.0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>relatorio_sociedade</td>
+<td>1235</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0.0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>noticia</td>
+<td>1226</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0.0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>relatorio_final</td>
+<td>1212</td>
+<td>1212</td>
+<td>1191</td>
+<td>1191</td>
+<td>3022.4</td>
+<td>1178</td>
+</tr>
+<tr>
+<td>portaria</td>
+<td>978</td>
+<td>978</td>
+<td>957</td>
+<td>957</td>
+<td>335.9</td>
+<td>921</td>
+</tr>
+<tr>
+<td>relatorio_preliminar</td>
+<td>974</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0.0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>consulta_publica_dou</td>
+<td>940</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0.0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>outra_midia</td>
+<td>786</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0.0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>pagina</td>
+<td>760</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0.0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>protocolo</td>
+<td>571</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0.0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>ata_reuniao</td>
+<td>508</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0.0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>dossie</td>
+<td>284</td>
+<td>84</td>
+<td>80</td>
+<td>80</td>
+<td>297.6</td>
+<td>79</td>
+</tr>
+<tr>
+<td>relatorio_traduzido</td>
+<td>85</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0.0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>planilha_oficial</td>
+<td>47</td>
+<td>47</td>
+<td>47</td>
+<td>47</td>
+<td>5.7</td>
+<td>44</td>
+</tr>
+<tr>
+<td>diretriz_metodologica</td>
+<td>35</td>
+<td>35</td>
+<td>34</td>
+<td>34</td>
+<td>124.6</td>
+<td>33</td>
+</tr>
+<tr>
+<td>legislacao</td>
+<td>31</td>
+<td>31</td>
+<td>31</td>
+<td>31</td>
+<td>4.3</td>
+<td>26</td>
+</tr>
+<tr>
+<td>limiar</td>
+<td>11</td>
+<td>11</td>
+<td>11</td>
+<td>11</td>
+<td>21.3</td>
+<td>8</td>
+</tr>
+</tbody>
+</table>
+<p><code>tentados</code> = 0 indica classe inventariada (URL registrada) e <strong>não baixada</strong>: contribuições de consulta pública (contêm dados de pessoas), relatórios preliminares e para a sociedade, atas, protocolos, notícias e imagens. Tentados sem arquivo são, em geral, pastas do portal.</p>
+<h2>2. Problemas encontrados nas fontes oficiais</h2>
+<ul>
+<li><strong>Planilhas sobrescritas sem versão.</strong> 18 instantâneos da planilha de recomendações foram comparados. O arquivo com nome de 15/06/2026 traz portarias até 19/08/2026. Linhas têm redação e chaves alteradas entre versões.</li>
+<li><strong>Relatórios finais em pastas erradas:</strong> o bloco nº 532–573 de 2020 está em "consultas/relatorios" e parte de 2012–2015 em "artigos_publicacoes".</li>
+<li><strong>HTML com status 200:</strong> o portal devolveu páginas no lugar de PDFs de forma intermitente; por isso existe <code>02b_repescar.py</code>.</li>
+<li><strong>Sitemap instável:</strong> uma leitura trouxe 5.005 URLs prefixadas por um endereço interno de proxy; o inventário agora as normaliza e arquiva o sitemap bruto.</li>
+<li><strong>6 linhas</strong> têm ANO diferente do ano da data de publicação; ficam marcadas em <code>ano_divergente</code>.</li>
+<li><strong>Contagens que não batem:</strong> o documento de limiar orçamentário de 2026 conta 344 análises de medicamentos em 2020–2024, com 38,2% favoráveis; a planilha oficial, no mesmo recorte, tem 276 linhas e 48,9%. As unidades de contagem parecem diferir; não foi possível reconciliar.</li>
+</ul>
+<h2>3. Validação da extração</h2>
+<p><strong>Leitura manual (lote B):</strong> 25 relatórios sorteados por período. As regras foram congeladas (hash em <code>data/regras_congeladas_antes_lote_B.sha256</code>) antes da leitura.</p>
+<table>
+<thead>
+<tr>
+<th>Parâmetro</th>
+<th>Corretos</th>
+<th>Errados</th>
+<th>Perdidos</th>
+<th>Precisão</th>
+<th>Sensibilidade</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Horizonte temporal</td>
+<td>6</td>
+<td>0</td>
+<td>1</td>
+<td>100%</td>
+<td>86%</td>
+</tr>
+<tr>
+<td>Impacto no 1º ano</td>
+<td>10</td>
+<td>1</td>
+<td>0</td>
+<td>91%</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>Impacto em 5 anos</td>
+<td>9</td>
+<td>4</td>
+<td>0</td>
+<td>69%</td>
+<td>69%</td>
+</tr>
+<tr>
+<td>RCEI por ano de vida</td>
+<td>4</td>
+<td>0</td>
+<td>1</td>
+<td>100%</td>
+<td>80%</td>
+</tr>
+<tr>
+<td>RCEI por QALY</td>
+<td>8</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>Recomendação inicial</td>
+<td>11</td>
+<td>0</td>
+<td>2</td>
+<td>100%</td>
+<td>85%</td>
+</tr>
+</tbody>
+</table>
+<p>Na versão congelada, RCEI por QALY tinha 8 corretos e 1 falso (o próprio limiar de R$ 40 mil lido como RCEI), precisão de 89%. Depois foram feitas só duas correções: excluir valores idênticos aos limiares e valores de impacto acima de R$ 110 bi. A tabela mostra a versão atual, portanto levemente otimista. Com 25 relatórios, os intervalos são largos: 8 acertos em 8 são compatíveis com precisão real a partir de cerca de 63%.</p>
+<p><strong>Referência externa:</strong> dos 45 valores do Anexo A do relatório oficial de limiares (2022), 76% foram recuperados entre os que têm possível relatório no acervo. As perdas se concentram em relatórios antigos com tabelas em imagem ou formato livre.</p>
+<h2>4. Limitações por variável</h2>
+<table>
+<thead>
+<tr>
+<th>Variável</th>
+<th>Uso recomendado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Decisão, data, tipo, origem</td>
+<td>Confiável (planilhas oficiais)</td>
+</tr>
+<tr>
+<td>RCEI por QALY, níveis 1 a 3</td>
+<td>Bom para análise agregada; conferir a página antes de citar um caso</td>
+</tr>
+<tr>
+<td>Impacto em 5 anos</td>
+<td>Só ordem de grandeza</td>
+</tr>
+<tr>
+<td>Recomendação inicial</td>
+<td>Boa quando presente</td>
+</tr>
+<tr>
+<td>Modelo, tipo de análise, sensibilidade, certeza da evidência</td>
+<td>Indica menção no texto, não validada à parte nem atribuída a demandante ou parecerista</td>
+</tr>
+<tr>
+<td>Valores de nível 4 (corpo do relatório)</td>
+<td>Evitar</td>
+</tr>
+</tbody>
+</table>
+<h2>5. O que não foi feito</h2>
+<ul>
+<li>A base de Curado e Silva (Mendeley, 10.17632/ytybvjj3br.1) não foi usada: o download direto tem bloqueio anti-robô. Baixada manualmente, serviria de terceira validação.</li>
+<li>Dossiês e portarias foram arquivados, mas não minerados. PDFs sem camada de texto não passaram por OCR.</li>
+<li>Não houve segundo leitor independente na validação manual.</li>
+</ul></html>

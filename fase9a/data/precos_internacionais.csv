@@ -1,0 +1,177 @@
+med,unidade,pais,tipo,valor,moeda,data,fonte,imposto,brl,comparavel_lista,brl_ppc,pct_pib_pc,x_gasto_publico_saude_pc
+patisirana,frasco 10 mg,Estados Unidos,líquido médio de venda (ASP),9542.264150943396,USD,2027-01,"CMS, J0222, limite/1,06",sem imposto,52253.53893545183,False,24374.83926699998,0.10599392871189567,1.3126815130293314
+lumasirana,"frasco 94,5 mg",Estados Unidos,líquido médio de venda (ASP),59977.366981132065,USD,2027-01,"CMS, J0224, limite/1,06",sem imposto,328436.6929293842,False,153206.6872911322,0.66621890356041,8.250786143718745
+vutrisirana,seringa 25 mg,Estados Unidos,líquido médio de venda (ASP),117845.11792452828,USD,2027-01,"CMS, J0225, limite/1,06",sem imposto,645321.1062296423,False,301024.5537509093,1.3090045329653215,16.211362969342662
+burosumabe,frasco 20 mg,Estados Unidos,líquido médio de venda (ASP),10039.0,USD,2027-01,"CMS, J0584, limite/1,06",sem imposto,54973.669673684206,False,25643.705469756947,0.11151159027949578,1.3810149772471572
+eculizumabe,frasco 300 mg,Estados Unidos,líquido médio de venda (ASP),6147.594339622641,USD,2027-01,"CMS, J1299, limite/1,06",sem imposto,33664.29131529295,False,15703.466340554634,0.06828648482961923,0.8456937799640118
+ravulizumabe,frasco 300 mg,Estados Unidos,líquido médio de venda (ASP),6394.103773584905,USD,2027-01,"CMS, J1303, limite/1,06",sem imposto,35014.17957050644,False,16333.152098104669,0.07102467180043606,0.8796048488288991
+elosulfase,frasco 5 mg,Estados Unidos,líquido médio de venda (ASP),1549.9858490566035,USD,2027-01,"CMS, J1322, limite/1,06",sem imposto,8487.738825074475,False,3959.2968020219832,0.017216992423450178,0.2132237944086384
+galsulfase,frasco 5 mg,Estados Unidos,líquido médio de venda (ASP),2559.3820754716985,USD,2027-01,"CMS, J1458, limite/1,06",sem imposto,14015.203186146971,False,6537.706955670035,0.028429202646547025,0.3520813804885277
+inebilizumabe,frasco 100 mg,Estados Unidos,líquido médio de venda (ASP),49883.58490566037,USD,2027-01,"CMS, J1823, limite/1,06",sem imposto,273163.03603376355,False,127423.04603011932,0.5540988028361827,6.862235070574477
+mepolizumabe,dose 100 mg,Estados Unidos,líquido médio de venda (ASP),3088.3962264150946,USD,2027-01,"CMS, J2182, limite/1,06",sem imposto,16912.09024528302,False,7889.025122432262,0.034305406377203,0.42485520911971797
+blinatumomabe,"frasco 38,5 mcg",Estados Unidos,líquido médio de venda (ASP),5731.018867924528,USD,2027-01,"CMS, J9039, limite/1,06",sem imposto,31383.11964726911,False,14639.362475413536,0.06365923178444663,0.7883875775963564
+durvalumabe,frasco 500 mg,Estados Unidos,líquido médio de venda (ASP),4257.688679245283,USD,2027-01,"CMS, J9173, limite/1,06",sem imposto,23315.14802532274,False,10875.875532671032,0.047293718053356665,0.5857089186665408
+pembrolizumabe,frasco 100 mg,Estados Unidos,líquido médio de venda (ASP),5805.2830188679245,USD,2027-01,"CMS, J9271, limite/1,06",sem imposto,31789.790919563053,False,14829.063443015293,0.06448414597634369,0.7986037250936542
+nivolumabe,frasco 100 mg,Estados Unidos,líquido médio de venda (ASP),3286.6981132075466,USD,2027-01,"CMS, J9299, limite/1,06",sem imposto,17997.993464746767,False,8395.569118746907,0.036508111701602924,0.4521346070355209
+aflibercepte,frasco 40 mg/mL,Estados Unidos,líquido médio de venda (ASP),1346.2169811320755,USD,2027-01,"CMS, J0178, limite/1,06",sem imposto,7371.898359384309,False,3438.787903430251,0.014953560755782419,0.18519233126485207
+nusinersena,frasco 12 mg,Itália,lista ex-factory,63175.0,EUR,2026-07,"AIFA, classe H",sem imposto,381078.36083333334,True,264429.5568207991,1.602664724085266,29.002717954738944
+risdiplam,frasco 60 mg,Itália,lista ex-factory,7477.21,EUR,2026-07,"AIFA, classe H",sem imposto,45103.33091264912,True,31297.116368121042,0.18968675427902798,3.432677684501046
+onasemnogeno,tratamento,Itália,lista ex-factory,1945000.0,EUR,2026-07,"AIFA, classe H",sem imposto,11732448.149122806,True,8141123.6725991955,49.342032265070706,892.9210355673484
+vosoritida,frasco,Itália,lista ex-factory,593.421,EUR,2026-07,"AIFA, classe H",sem imposto,3579.578978457895,True,2483.8631110115616,0.015054292097054259,0.2724308965796461
+lumasirana,"frasco 94,5 mg",Itália,lista ex-factory,61283.46,EUR,2026-07,"AIFA, classe H",sem imposto,369668.3891253684,True,256512.19894333466,1.5546789000694963,28.134339622802145
+patisirana,frasco 10 mg,Itália,lista ex-factory,7697.79,EUR,2026-07,"AIFA, classe H",sem imposto,46433.89307857895,True,32220.390948944656,0.19528257200500704,3.533942734385594
+vutrisirana,seringa 25 mg,Itália,lista ex-factory,89573.13,EUR,2026-07,"AIFA, classe H",sem imposto,540314.7060563684,True,374923.3568492572,2.2723497534927373,41.12171310982455
+eculizumabe,frasco 300 mg,Itália,lista ex-factory,4151.5,EUR,2026-07,"AIFA, classe H",sem imposto,25042.292283333332,True,17376.799448223937,0.10531796758274604,1.905892894168559
+ravulizumabe,frasco 300 mg,Itália,lista ex-factory,4528.91,EUR,2026-07,"AIFA, classe H",sem imposto,27318.86979282456,True,18956.51229412402,0.11489235133449943,2.079156301897851
+inebilizumabe,frasco 100 mg,Itália,lista ex-factory,15838.876666666665,EUR,2026-07,"AIFA, classe H",sem imposto,95541.79909101168,True,66296.27443618458,0.40181098381961033,7.271396480937537
+burosumabe,frasco 20 mg,Itália,lista ex-factory,6114.44,EUR,2026-07,"AIFA, classe H",sem imposto,36882.956432350875,True,25593.01399932515,0.15511511350274496,2.8070499211899325
+alfagalsidase,"frasco 3,5 mg",Itália,lista ex-factory,1538.84,EUR,2026-07,"AIFA, classe H",sem imposto,9282.447562877192,True,6441.072880381771,0.03903829970734263,0.7064589235848115
+galsulfase,frasco 5 mg,Itália,lista ex-factory,1344.73,EUR,2026-07,"AIFA, classe H",sem imposto,8111.555269701755,True,5628.59292352407,0.034113990255942694,0.6173458633205556
+elosulfase,frasco 5 mg,Itália,lista ex-factory,803.23,EUR,2026-07,"AIFA, classe H",sem imposto,4845.169319701755,True,3362.053865060078,0.020376864049497557,0.36875113799422177
+alfacerliponase,kit 2 x 150 mg,Itália,lista ex-factory,20826.92,EUR,2026-07,"AIFA, classe H",sem imposto,125630.21028582455,True,87174.56629271446,0.5283509298828003,9.56133417690402
+pembrolizumabe,frasco 100 mg,Itália,lista ex-factory,3428.0,EUR,2026-07,"AIFA, classe H",sem imposto,20678.06285614035,True,14348.468868724956,0.08696374632630458,1.5737446323521185
+nivolumabe,frasco 100 mg,Itália,lista ex-factory,1344.0,EUR,2026-07,"AIFA, classe H",sem imposto,8107.151831578947,True,5625.537386104534,0.03409547113843447,0.6170107310038645
+durvalumabe,frasco 500 mg,Itália,lista ex-factory,2500.01,EUR,2026-07,"AIFA, classe H",sem imposto,15080.327864929826,True,10464.211101663092,0.06342188898868867,1.1477180041792943
+blinatumomabe,"frasco 38,5 mcg",Itália,lista ex-factory,2550.54,EUR,2026-07,"AIFA, classe H",sem imposto,15385.130232526315,True,10675.712890442752,0.06470376708141565,1.1709155876894317
+olaparibe,comprimido 150 mg,Itália,lista ex-factory,43.590357142857144,EUR,2026-07,"AIFA, classe H",sem imposto,262.94169921867166,True,182.45474983689857,0.0011058286933618574,0.02001169503380492
+tafamidis,cápsula 61 mg,Itália,lista ex-factory,447.222,EUR,2026-07,"AIFA, classe H",sem imposto,2697.6909646,True,1871.9226792324714,0.011345420233238795,0.20531307525372788
+aflibercepte,frasco 40 mg/mL,Itália,lista ex-factory,667.85,EUR,2026-07,"AIFA, classe H",sem imposto,4028.5426716666666,True,2795.3981721055898,0.01694245565461567,0.3066001612358117
+mepolizumabe,dose 100 mg,Itália,varejo ao público,1792.47,EUR,2026-07,"AIFA, classe A",com imposto,10812.370865736842,True,7502.683778624103,0.04547255145201609,0.8228967447935246
+elexacaftor,"ano de tratamento, adulto",Itália,varejo ao público,365653.07946428575,EUR,2026-07,"AIFA, classe A: Kaftrio + Kalydeco",com imposto,2205658.5066230404,True,1530502.2833858568,9.276126501156426,167.86597756999484
+nusinersena,frasco 12 mg,Japão,regulado de reembolso (NHI),9493024.0,JPY,2026-03,"MHLW, tarifa NHI",com imposto,326158.6538835088,True,249784.17104295443,1.6567352533687145,19.29978913230979
+risdiplam,frasco 60 mg,Japão,regulado de reembolso (NHI),974463.7,JPY,2026-03,"MHLW, tarifa NHI",com imposto,33480.35027092983,True,25640.47109919349,0.17006470908723237,1.9811330854204503
+patisirana,frasco 10 mg,Japão,regulado de reembolso (NHI),1141315.909090909,JPY,2026-03,"MHLW, tarifa NHI",com imposto,39213.011635167466,True,30030.751871101205,0.199183979922675,2.3203519109195336
+vutrisirana,seringa 25 mg,Japão,regulado de reembolso (NHI),7810923.0,JPY,2026-03,"MHLW, tarifa NHI",com imposto,268365.49989421054,True,205524.06974166998,1.3631727356265526,15.879994280927614
+vosoritida,frasco,Japão,regulado de reembolso (NHI),106850.0,JPY,2026-03,"MHLW, tarifa NHI",com imposto,3671.1223070175442,True,2811.4791109702956,0.018647605001572434,0.21723135523383286
+eculizumabe,frasco 300 mg,Japão,regulado de reembolso (NHI),615752.0,JPY,2026-03,"MHLW, tarifa NHI",com imposto,21155.834373333335,True,16201.908147292294,0.1074618631252057,1.251854388843641
+ravulizumabe,frasco 300 mg,Japão,regulado de reembolso (NHI),659985.0,JPY,2026-03,"MHLW, tarifa NHI",com imposto,22675.579371052634,True,17365.7841932965,0.11518146548397551,1.3417822740664596
+inebilizumabe,frasco 100 mg,Japão,regulado de reembolso (NHI),3495304.0,JPY,2026-03,"MHLW, tarifa NHI",com imposto,120090.6736940351,True,91969.80985017239,0.610005131983305,7.1061265781397935
+burosumabe,frasco 20 mg,Japão,regulado de reembolso (NHI),608282.0,JPY,2026-03,"MHLW, tarifa NHI",com imposto,20899.18221017544,True,16005.354577250666,0.10615818872780985,1.2366675079489595
+alfagalsidase,"frasco 3,5 mg",Japão,regulado de reembolso (NHI),259210.0,JPY,2026-03,"MHLW, tarifa NHI",com imposto,8905.864419298247,True,6820.435192836785,0.04523767611097417,0.5269868000951036
+galsulfase,frasco 5 mg,Japão,regulado de reembolso (NHI),268320.0,JPY,2026-03,"MHLW, tarifa NHI",com imposto,9218.863242105264,True,7060.1410861539525,0.04682756550324675,0.545507882417801
+elosulfase,frasco 5 mg,Japão,regulado de reembolso (NHI),132314.0,JPY,2026-03,"MHLW, tarifa NHI",com imposto,4546.007271228071,True,3481.497866999754,0.023091616361048714,0.2690009315527315
+alfacerliponase,kit 2 x 150 mg,Japão,regulado de reembolso (NHI),2655290.0,JPY,2026-03,"MHLW, tarifa NHI",com imposto,91229.7084754386,True,69867.03199408813,0.46340476447941287,5.398336408412204
+pembrolizumabe,frasco 100 mg,Japão,regulado de reembolso (NHI),199462.0,JPY,2026-03,"MHLW, tarifa NHI",com imposto,6853.059406666667,True,5248.322381210642,0.03481037518786748,0.4055161495334653
+nivolumabe,frasco 100 mg,Japão,regulado de reembolso (NHI),131811.0,JPY,2026-03,"MHLW, tarifa NHI",com imposto,4528.7253384210535,True,3468.2627337024396,0.02300383212786396,0.26797830757816327
+durvalumabe,frasco 500 mg,Japão,regulado de reembolso (NHI),275693.0,JPY,2026-03,"MHLW, tarifa NHI",com imposto,9472.182706491229,True,7254.142354148187,0.04811431133082366,0.5604975574963134
+blinatumomabe,"frasco 38,5 mcg",Japão,regulado de reembolso (NHI),285961.0,JPY,2026-03,"MHLW, tarifa NHI",com imposto,9824.967768245615,True,7524.317997680643,0.049906296432893356,0.5813729113151341
+olaparibe,comprimido 150 mg,Japão,regulado de reembolso (NHI),4788.0,JPY,2026-03,"MHLW, tarifa NHI",com imposto,164.50476,True,125.98373405077938,0.0008356081679693852,0.009734241730085089
+mepolizumabe,dose 100 mg,Japão,regulado de reembolso (NHI),159891.0,JPY,2026-03,"MHLW, tarifa NHI",com imposto,5493.49009631579,True,4207.1147078348295,0.02790439130843629,0.3250663417846773
+tafamidis,cápsula 61 mg,Japão,regulado de reembolso (NHI),35983.7,JPY,2026-03,"MHLW, tarifa NHI",com imposto,1236.3178639122807,True,946.8172286890203,0.006279923482406007,0.07315664873493374
+aflibercepte,frasco 40 mg/mL,Japão,regulado de reembolso (NHI),117440.0,JPY,2026-03,"MHLW, tarifa NHI",com imposto,4034.9705543859654,True,3090.1273448044135,0.020495785974587427,0.2387613510403494
+risdiplam,frasco 60 mg,França,varejo ao público,7658.22,EUR,2026-12,BDPM,com imposto,46195.20260389474,True,28869.09903187909,0.1722142884446108,2.3141099052475913
+vosoritida,frasco,França,varejo ao público,527.554,EUR,2026-12,BDPM,com imposto,3182.262185533333,True,1988.7139140249224,0.011863375134967161,0.15941275347965816
+lumasirana,"frasco 94,5 mg",França,varejo ao público,46930.69,EUR,2026-12,BDPM,com imposto,283090.94448717544,True,176914.0527752425,1.0553542970252372,14.181203280802078
+vutrisirana,seringa 25 mg,França,varejo ao público,66596.25,EUR,2026-12,BDPM,com imposto,401715.7069671053,True,251047.0757436817,1.4975837475065241,20.123611201734203
+burosumabe,frasco 20 mg,França,varejo ao público,3725.4,EUR,2026-12,BDPM,com imposto,22472.011483157894,True,14043.595187048997,0.08377496470087738,1.1257165556760418
+olaparibe,comprimido 150 mg,França,varejo ao público,35.55607142857143,EUR,2026-12,BDPM,com imposto,214.47802798057643,True,134.0352911324035,0.0007995674635825537,0.010744096811602176
+tafamidis,cápsula 61 mg,França,varejo ao público,218.27333333333334,EUR,2026-12,BDPM,com imposto,1316.6481057426902,True,822.822336785618,0.0049084234700013,0.06595638186394175
+aflibercepte,frasco 40 mg/mL,França,varejo ao público,324.92,EUR,2026-12,BDPM,com imposto,1959.9522121403509,True,1224.8469823846997,0.007306641308479379,0.09818216118276145
+mepolizumabe,dose 100 mg,França,varejo ao público,917.64,EUR,2026-12,BDPM,com imposto,5535.302683578947,True,3459.216376078714,0.02063543743171555,0.27728634244659983
+elexacaftor,"ano de tratamento, adulto",França,varejo ao público,240551.95419642856,EUR,2026-12,BDPM: Kaftrio 56 + Kalydeco 28 comprimidos,com imposto,1451035.1309921658,True,906805.7835905392,5.4094141492277,72.68838710987936
+ravulizumabe,frasco 300 mg,Reino Unido,lista,4533.0,GBP,2021,NICE TA698,sem imposto,32633.997457894737,True,17100.23447456557,0.10332057211536017,1.3478377219399498
+burosumabe,frasco 20 mg,Reino Unido,lista,5984.0,GBP,2018,"NICE HST8, 2 x 10 mg",sem imposto,43080.04429473684,True,22573.969357114573,0.13639318410287124,1.7792766221241254
+patisirana,frasco 10 mg,Reino Unido,lista,7676.45,GBP,2019,NICE HST10,sem imposto,55264.33924236842,True,28958.547304716274,0.1749691607798272,2.2825080257193755
+lumasirana,"frasco 94,5 mg",Reino Unido,lista,61068.98,GBP,2023,NICE HST25,sem imposto,439648.1222316842,True,230375.88288607,1.3919439559014977,18.15818991493412
+nivolumabe,frasco 100 mg,Reino Unido,lista,1097.0833333333335,GBP,2020-03,NICE TA655,sem imposto,7898.128107456141,True,4138.623921936461,0.025005796968503507,0.3262056697062181
+durvalumabe,frasco 500 mg,Reino Unido,lista,2466.0,GBP,2022-04,NICE TA798,sem imposto,17753.24017894737,True,9302.708628784181,0.05620748529373002,0.7332379930077028
+mepolizumabe,dose 100 mg,Reino Unido,lista,840.0,GBP,2020-11,NICE TA671,sem imposto,6047.332421052632,True,3168.805858953249,0.01914610204652604,0.2497647664746433
+tafamidis,cápsula 61 mg,Reino Unido,lista,356.1666666666667,GBP,2024-04,NICE TA984,sem imposto,2564.11694122807,True,1343.5988334490264,0.008118099220917887,0.10590224324530012
+aflibercepte,frasco 40 mg/mL,Reino Unido,lista,816.0,GBP,2012,NICE TA294,sem imposto,5874.551494736842,True,3078.2685486974415,0.01859907055948244,0.24262863028965345
+nusinersena,frasco 12 mg,Reino Unido,lista,75000.0,GBP,2026,NICE TA1162,sem imposto,539940.3947368421,True,282929.09454939724,1.7094733970112537,22.30042557809315
+risdiplam,frasco 60 mg,Reino Unido,lista,7900.0,GBP,2026-05,NICE TA1162,sem imposto,56873.72157894737,True,29801.864625869843,0.18006453115185206,2.3489781608924782
+olaparibe,comprimido 150 mg,Reino Unido,lista,41.38392857142857,GBP,2023-01,NICE TA886,sem imposto,297.9313963815789,True,156.11623252814954,0.0009432629994222809,0.01230505625648354
+onasemnogeno,tratamento,Reino Unido,lista,1795000.0,GBP,2021,NICE HST15,sem imposto,12922573.44736842,True,6771436.3295489075,40.913396635136,533.723518835696
+vosoritida,frasco,Canadá,proposto à avaliação,950.0,CAD,2025,CDA-AMC SR0873,sem imposto,3657.1066666666666,False,2079.9891115871937,0.01198385355155008,0.1491764286053092
+elexacaftor,"ano de tratamento, adulto",Canadá,lista,306810.0,CAD,2025,CDA-AMC SR0837; custo anual por paciente,sem imposto,1181091.4698947368,True,671748.9045537546,3.870280113843243,48.1777053267315
+aflibercepte,frasco 40 mg/mL,Brasil,"aquisição pública, demais compradores",2998.21,BRL,2024-2026,"compras registradas, n=158",conforme contrato,2998.21,False,2998.21,0.051106376235182195,1.2287036751744884
+alfagalsidase,"frasco 3,5 mg",Brasil,"aquisição pública, Ministério da Saúde",2987.0,BRL,2024-2026,"compras registradas, n=1",conforme contrato,2987.0,False,2987.0,0.050915294730685706,1.224109678023286
+alfagalsidase,"frasco 3,5 mg",Brasil,"aquisição pública, demais compradores",6340.79,BRL,2024-2026,"compras registradas, n=40",conforme contrato,6340.79,False,6340.79,0.10808275583374108,2.598534451059013
+atalureno,,Brasil,"aquisição pública, demais compradores",1317.78,BRL,2024-2026,"compras registradas, n=5",conforme contrato,1317.78,False,1317.78,0.022462389384065286,0.5400426017762056
+blinatumomabe,"frasco 38,5 mcg",Brasil,"aquisição pública, Ministério da Saúde",8904.20584947839,BRL,2024-2026,"compras registradas, n=3",conforme contrato,8904.20584947839,False,8904.20584947839,0.15177779215563708,3.6490540861928538
+blinatumomabe,"frasco 38,5 mcg",Brasil,"aquisição pública, demais compradores",9461.02,BRL,2024-2026,"compras registradas, n=63",conforme contrato,9461.02,False,9461.02,0.16126903975658258,3.877243436883787
+burosumabe,frasco 20 mg,Brasil,"aquisição pública, Ministério da Saúde",25107.7,BRL,2024-2026,"compras registradas, n=2",conforme contrato,25107.7,False,25107.7,0.4279765468729955,10.289447125177523
+burosumabe,frasco 20 mg,Brasil,"aquisição pública, demais compradores",28997.5,BRL,2024-2026,"compras registradas, n=5",conforme contrato,28997.5,False,28997.5,0.49428063573922293,11.883535449775776
+delandistrogeno,tratamento,Brasil,"aquisição pública, Ministério da Saúde",14527838.29787234,BRL,2024-2026,"compras registradas, n=2",conforme contrato,14527838.29787234,False,14527838.29787234,247.63614621222416,5953.688470432834
+durvalumabe,frasco 500 mg,Brasil,"aquisição pública, Ministério da Saúde",12437.14175257732,BRL,2024-2026,"compras registradas, n=4",conforme contrato,12437.14175257732,False,12437.14175257732,0.2119989079142254,5.096895074080145
+durvalumabe,frasco 500 mg,Brasil,"aquisição pública, demais compradores",11053.4,BRL,2024-2026,"compras registradas, n=70",conforme contrato,11053.4,False,11053.4,0.18841215894749294,4.529820527305856
+eculizumabe,frasco 300 mg,Brasil,"aquisição pública, Ministério da Saúde",15081.7,BRL,2024-2026,"compras registradas, n=1",conforme contrato,15081.7,False,15081.7,0.2570770674723076,6.180667871122798
+eculizumabe,frasco 300 mg,Brasil,"aquisição pública, demais compradores",17242.315000000002,BRL,2024-2026,"compras registradas, n=8",conforme contrato,17242.315000000002,False,17242.315000000002,0.2939061098307075,7.0661147181205495
+elexacaftor,"ano de tratamento, adulto",Brasil,"aquisição pública, Ministério da Saúde",460105.49783129676,BRL,2024-2026,"compras registradas, n=6",conforme contrato,460105.49783129676,False,460105.49783129676,7.842787756708855,188.5569443612362
+elexacaftor,"ano de tratamento, adulto",Brasil,"aquisição pública, demais compradores",1006356.5235,BRL,2024-2026,"compras registradas, n=15",conforme contrato,1006356.5235,False,1006356.5235,17.153980247121105,412.41739536599215
+galsulfase,frasco 5 mg,Brasil,"aquisição pública, Ministério da Saúde",5222.83,BRL,2024-2026,"compras registradas, n=1",conforme contrato,5222.83,False,5222.83,0.08902642409717684,2.14038056567471
+inebilizumabe,frasco 100 mg,Brasil,"aquisição pública, Ministério da Saúde",76451.9,BRL,2024-2026,"compras registradas, n=3",conforme contrato,76451.9,False,76451.9,1.3031707469772047,31.330937627475215
+inebilizumabe,frasco 100 mg,Brasil,"aquisição pública, demais compradores",89353.15,BRL,2024-2026,"compras registradas, n=4",conforme contrato,89353.15,False,89353.15,1.5230806720338699,36.6180300223858
+lumasirana,"frasco 94,5 mg",Brasil,"aquisição pública, Ministério da Saúde",294868.37198622274,BRL,2024-2026,"compras registradas, n=2",conforme contrato,294868.37198622274,False,294868.37198622274,5.026216962315367,120.84071907978095
+mepolizumabe,dose 100 mg,Brasil,"aquisição pública, Ministério da Saúde",6277.41,BRL,2024-2026,"compras registradas, n=1",conforme contrato,6277.41,False,6277.41,0.10700240384846126,2.5725605403147496
+mepolizumabe,dose 100 mg,Brasil,"aquisição pública, demais compradores",2028.87,BRL,2024-2026,"compras registradas, n=77",conforme contrato,2028.87,False,2028.87,0.034583365925760404,0.8314561106297639
+nivolumabe,frasco 100 mg,Brasil,"aquisição pública, Ministério da Saúde",6880.164846153846,BRL,2024-2026,"compras registradas, n=6",conforme contrato,6880.164846153846,False,6880.164846153846,0.11727673951711616,2.8195769583436614
+nivolumabe,frasco 100 mg,Brasil,"aquisição pública, demais compradores",8281.35,BRL,2024-2026,"compras registradas, n=79",conforme contrato,8281.35,False,8281.35,0.14116082223567597,3.3938000274851494
+nusinersena,frasco 12 mg,Brasil,"aquisição pública, Ministério da Saúde",159335.80048270314,BRL,2024-2026,"compras registradas, n=2",conforme contrato,159335.80048270314,False,159335.80048270314,2.7159789898649365,65.2977888940289
+nusinersena,frasco 12 mg,Brasil,"aquisição pública, demais compradores",338436.83,BRL,2024-2026,"compras registradas, n=21",conforme contrato,338436.83,False,338436.83,5.768868746959818,138.6956139948181
+olaparibe,comprimido 150 mg,Brasil,"aquisição pública, Ministério da Saúde",252.18077448747155,BRL,2024-2026,"compras registradas, n=10",conforme contrato,252.18077448747155,False,252.18077448747158,0.004298579999478473,0.10334681173803874
+olaparibe,comprimido 150 mg,Brasil,"aquisição pública, demais compradores",250.0,BRL,2024-2026,"compras registradas, n=93",conforme contrato,250.0,False,250.0,0.0042614073259696775,0.10245310328283279
+onasemnogeno,tratamento,Brasil,"aquisição pública, Ministério da Saúde",6228162.0366132725,BRL,2024-2026,"compras registradas, n=4",conforme contrato,6228162.0366132725,False,6228162.0366132725,106.16294132060011,2552.3781135974314
+patisirana,frasco 10 mg,Brasil,"aquisição pública, Ministério da Saúde",39757.1896731055,BRL,2024-2026,"compras registradas, n=3",conforme contrato,39757.1896731055,False,39757.1896731055,0.6776863173317512,16.292989839255405
+patisirana,frasco 10 mg,Brasil,"aquisição pública, demais compradores",48946.9,BRL,2024-2026,"compras registradas, n=5",conforme contrato,48946.9,False,48946.9,0.834330712974021,20.059047204297954
+pembrolizumabe,frasco 100 mg,Brasil,"aquisição pública, Ministério da Saúde",15481.153861374614,BRL,2024-2026,"compras registradas, n=23",conforme contrato,15481.153861374614,False,15481.153861374612,0.2638860099173022,6.344369021987356
+pembrolizumabe,frasco 100 mg,Brasil,"aquisição pública, demais compradores",16021.39,BRL,2024-2026,"compras registradas, n=137",conforme contrato,16021.39,False,16021.39,0.2730946748728693,6.5657644976181775
+ravulizumabe,frasco 300 mg,Brasil,"aquisição pública, Ministério da Saúde",18339.4,BRL,2024-2026,"compras registradas, n=1",conforme contrato,18339.4,False,18339.4,0.31260661405555323,7.515713769380735
+ravulizumabe,frasco 300 mg,Brasil,"aquisição pública, demais compradores",18922.5,BRL,2024-2026,"compras registradas, n=4",conforme contrato,18922.5,False,18922.5,0.3225459205026449,7.754675387477614
+risdiplam,frasco 60 mg,Brasil,"aquisição pública, Ministério da Saúde",21070.8,BRL,2024-2026,"compras registradas, n=1",conforme contrato,21070.8,False,21070.8,0.35916504593616755,8.635075394607652
+risdiplam,frasco 60 mg,Brasil,"aquisição pública, demais compradores",44240.85,BRL,2024-2026,"compras registradas, n=34",conforme contrato,44240.85,False,44240.85,0.7541131291885025,18.13044949748125
+tafamidis,cápsula 61 mg,Brasil,"aquisição pública, Ministério da Saúde",417.4633941588451,BRL,2024-2026,"compras registradas, n=3",conforme contrato,417.4633941588451,False,417.4633941588451,0.007115926264770679,0.17108168095423237
+vosoritida,frasco,Brasil,"aquisição pública, Ministério da Saúde",3045.0398305084746,BRL,2024-2026,"compras registradas, n=3",conforme contrato,3045.0398305084746,False,3045.039830508474,0.05190462016639312,1.2478951210216978
+vosoritida,frasco,Brasil,"aquisição pública, demais compradores",3148.63,BRL,2024-2026,"compras registradas, n=30",conforme contrato,3148.63,False,3148.63,0.053670379795071624,1.2903476583577032
+vutrisirana,seringa 25 mg,Brasil,"aquisição pública, Ministério da Saúde",438774.1811594203,BRL,2024-2026,"compras registradas, n=3",conforme contrato,438774.1811594203,False,438774.1811594203,7.479182040156401,179.81510600066588
+vutrisirana,seringa 25 mg,Brasil,"aquisição pública, demais compradores",639303.91,BRL,2024-2026,"compras registradas, n=1",conforme contrato,639303.91,False,639303.91,10.89733746238024,261.99467808139536
+nusinersena,frasco 12 mg,Brasil,regulado: Preço Fábrica (sem ICMS),455894.91,BRL,2026-12,CMED,sem ICMS,455894.91,True,455894.91,7.771015637385147,186.83139320139102
+nusinersena,frasco 12 mg,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",365673.31,BRL,2026-12,CMED,sem ICMS,365673.31,False,365673.31000000006,6.233131688582324,149.8574615888213
+risdiplam,frasco 60 mg,Brasil,regulado: Preço Fábrica (sem ICMS),58405.53,BRL,2026-12,CMED,sem ICMS,58405.53,True,58405.53,0.9955590136765672,23.935311189514355
+risdiplam,frasco 60 mg,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",46847.08,BRL,2026-12,CMED,sem ICMS,46847.08,False,46847.08000000001,0.7985379596491503,19.19851490295652
+onasemnogeno,tratamento,Brasil,regulado: Preço Fábrica (sem ICMS),8662003.48,BRL,2026-12,CMED,sem ICMS,8662003.48,True,8662003.48,147.6493003489874,3549.7965486907883
+onasemnogeno,tratamento,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",6947792.99,BRL,2026-12,CMED,sem ICMS,6947792.99,False,6947792.989999999,118.42950378762708,2847.291811168847
+vosoritida,frasco,Brasil,regulado: Preço Fábrica (sem ICMS),4601.928,BRL,2026-12,CMED,sem ICMS,4601.928,True,4601.928,0.07844275877113994,1.8859272187366407
+vosoritida,frasco,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",3691.2059999999997,BRL,2026-12,CMED,sem ICMS,3691.2059999999997,False,3691.2059999999997,0.06291892916025292,1.5127020382248484
+lumasirana,"frasco 94,5 mg",Brasil,regulado: Preço Fábrica (sem ICMS),427124.72,BRL,2026-12,CMED,sem ICMS,427124.72,True,427124.7199999999,7.28060964364299,175.04101221124415
+lumasirana,"frasco 94,5 mg",Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",342596.74,BRL,2026-12,CMED,sem ICMS,342596.74,False,342596.74,5.839777030757316,140.40039675032725
+patisirana,frasco 10 mg,Brasil,regulado: Preço Fábrica (sem ICMS),60095.55,BRL,2026-12,CMED,sem ICMS,60095.55,True,60095.55,1.0243664681127083,24.62790236395457
+patisirana,frasco 10 mg,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",48202.64,BRL,2026-12,CMED,sem ICMS,48202.64,False,48202.64,0.8216443329083161,19.754040217700826
+vutrisirana,seringa 25 mg,Brasil,regulado: Preço Fábrica (sem ICMS),672372.44,BRL,2026-12,CMED,sem ICMS,672372.44,True,672372.44,11.46101136638443,275.54657215940114
+vutrisirana,seringa 25 mg,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",539309.93,BRL,2026-12,CMED,sem ICMS,539309.93,False,539309.93,9.192877146680777,221.01590383898932
+eculizumabe,frasco 300 mg,Brasil,regulado: Preço Fábrica (sem ICMS),25145.39,BRL,2026-12,CMED,sem ICMS,25145.39,True,25145.39,0.42861899664145864,10.304892955028443
+eculizumabe,frasco 300 mg,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",20169.12,BRL,2026-12,CMED,sem ICMS,20169.12,False,20169.12,0.34379534290544617,8.265555737935394
+ravulizumabe,frasco 300 mg,Brasil,regulado: Preço Fábrica (sem ICMS),27159.81,BRL,2026-12,CMED,sem ICMS,27159.81,True,27159.81,0.46295605322377803,11.13042727628846
+ravulizumabe,frasco 300 mg,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",21784.88,BRL,2026-12,CMED,sem ICMS,21784.88,False,21784.88,0.37133698890948125,8.927714242576474
+inebilizumabe,frasco 100 mg,Brasil,regulado: Preço Fábrica (sem ICMS),119008.83666666667,BRL,2026-12,CMED,sem ICMS,119008.83666666667,True,119008.83666666667,2.028580513705849,48.771298538319115
+inebilizumabe,frasco 100 mg,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",95456.98666666668,BRL,2026-12,CMED,sem ICMS,95456.98666666668,False,95456.98666666666,1.6271244091852928,39.119458056111974
+burosumabe,frasco 20 mg,Brasil,regulado: Preço Fábrica (sem ICMS),40475.71,BRL,2026-12,CMED,sem ICMS,40475.71,True,40475.71,0.6899339484712965,16.58744838830395
+burosumabe,frasco 20 mg,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",32465.57,BRL,2026-12,CMED,sem ICMS,32465.57,False,32465.57,0.5533960713591256,13.30479358538415
+alfagalsidase,"frasco 3,5 mg",Brasil,regulado: Preço Fábrica (sem ICMS),6782.3,BRL,2026-12,CMED,sem ICMS,6782.3,True,6782.3,0.11560857162769658,2.7794707295806274
+alfagalsidase,"frasco 3,5 mg",Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",5440.08,BRL,2026-12,CMED,sem ICMS,5440.08,False,5440.079999999999,0.0927295870634445,2.229412312427492
+galsulfase,frasco 5 mg,Brasil,regulado: Preço Fábrica (sem ICMS),7762.23,BRL,2026-12,CMED,sem ICMS,7762.23,True,7762.23,0.13231209515144643,3.1810582075804126
+galsulfase,frasco 5 mg,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",6226.08,BRL,2026-12,CMED,sem ICMS,6226.08,False,6226.08,0.10612745169629316,2.5515248691487185
+elosulfase,frasco 5 mg,Brasil,regulado: Preço Fábrica (sem ICMS),4578.14,BRL,2026-12,CMED,sem ICMS,4578.14,True,4578.14,0.07803727734125929,1.8761786010530725
+elosulfase,frasco 5 mg,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",3672.13,BRL,2026-12,CMED,sem ICMS,3672.13,False,3672.13,0.06259376673565213,1.504884456631955
+alfacerliponase,kit 2 x 150 mg,Brasil,regulado: Preço Fábrica (sem ICMS),153158.67,BRL,2026-12,CMED,sem ICMS,153158.67,True,153158.67,2.6106859134950895,62.76632414468522
+alfacerliponase,kit 2 x 150 mg,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",122848.57,BRL,2026-12,CMED,sem ICMS,122848.57,False,122848.56999999999,2.094031184731595,50.34486892143326
+pembrolizumabe,frasco 100 mg,Brasil,regulado: Preço Fábrica (sem ICMS),16905.75,BRL,2026-12,CMED,sem ICMS,16905.75,True,16905.75,0.2881691476040475,6.9281862032950015
+pembrolizumabe,frasco 100 mg,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",13560.1,BRL,2026-12,CMED,sem ICMS,13560.1,False,13560.1,0.23114043792352573,5.5570973033021644
+nivolumabe,frasco 100 mg,Brasil,regulado: Preço Fábrica (sem ICMS),9392.06,BRL,2026-12,CMED,sem ICMS,9392.06,True,9392.06,0.1600935731597871,3.8489827728742503
+nivolumabe,frasco 100 mg,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",7533.37,BRL,2026-12,CMED,sem ICMS,7533.37,False,7533.37,0.12841103242896076,3.0872685387111765
+durvalumabe,frasco 500 mg,Brasil,regulado: Preço Fábrica (sem ICMS),14086.11,BRL,2026-12,CMED,sem ICMS,14086.11,True,14086.11,0.24010660939365894,5.772662730733375
+durvalumabe,frasco 500 mg,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",11298.47,BRL,2026-12,CMED,sem ICMS,11298.47,False,11298.47,0.1925895313209945,4.630253255391951
+blinatumomabe,"frasco 38,5 mcg",Brasil,regulado: Preço Fábrica (sem ICMS),12056.86,BRL,2026-12,CMED,sem ICMS,12056.86,True,12056.86,0.20551676612876307,4.941050891386622
+blinatumomabe,"frasco 38,5 mcg",Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",9670.81,BRL,2026-12,CMED,sem ICMS,9670.81,False,9670.81,0.16484504232824326,3.9632179830346086
+olaparibe,comprimido 150 mg,Brasil,regulado: Preço Fábrica (sem ICMS),275.56875,BRL,2026-12,CMED,sem ICMS,275.56875,True,275.56875,0.004697242760233227,0.11293149442108452
+olaparibe,comprimido 150 mg,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",221.03375,BRL,2026-12,CMED,sem ICMS,221.03375,False,221.03375,0.003767659366146201,0.09058237447096737
+mepolizumabe,dose 100 mg,Brasil,regulado: Preço Fábrica (sem ICMS),8374.55,BRL,2026-12,CMED,sem ICMS,8374.55,True,8374.55,0.14274947488679746,3.4319945443889894
+mepolizumabe,dose 100 mg,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",6717.23,BRL,2026-12,CMED,sem ICMS,6717.23,False,6717.23,0.11449941252889319,2.7528042358581715
+tafamidis,cápsula 61 mg,Brasil,regulado: Preço Fábrica (sem ICMS),1642.4333333333334,BRL,2026-12,CMED,sem ICMS,1642.4333333333334,True,1642.4333333333334,0.02799630975633386,0.6730895677406694
+tafamidis,cápsula 61 mg,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",1317.3956666666668,BRL,2026-12,CMED,sem ICMS,1317.3956666666668,False,1317.395666666667,0.022455838180536168,0.5398850972054255
+aflibercepte,frasco 40 mg/mL,Brasil,regulado: Preço Fábrica (sem ICMS),4546.83,BRL,2026-12,CMED,sem ICMS,4546.83,True,4546.83,0.07750357868775484,1.8633473743979305
+aflibercepte,frasco 40 mg/mL,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",3647.01,BRL,2026-12,CMED,sem ICMS,3647.01,False,3647.01,0.062165580527538705,1.4945899688140962
+atalureno,,Brasil,regulado: Preço Fábrica (sem ICMS),1427.369,BRL,2026-12,CMED,sem ICMS,1427.369,True,1427.369,0.024330402853848052,0.584953534318855
+atalureno,,Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",1144.8926666666666,BRL,2026-12,CMED,sem ICMS,1144.8926666666666,False,1144.8926666666666,0.019515415988729176,0.4691912265030314
+elexacaftor,"ano de tratamento, adulto",Brasil,regulado: Preço Fábrica (sem ICMS),1456495.4239285714,BRL,2026-12,"CMED, caixa de 28 dias",sem ICMS,1456495.4239285714,True,1456495.4239285714,24.826881079082103,596.8899043949091
+elexacaftor,"ano de tratamento, adulto",Brasil,"regulado: teto de venda ao governo (PMVG, sem ICMS)",1168254.9948214286,BRL,2026-12,"CMED, caixa de 28 dias",sem ICMS,1168254.9948214286,False,1168254.9948214286,19.913641574130814,478.76539858050046

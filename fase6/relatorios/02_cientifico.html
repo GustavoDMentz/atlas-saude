@@ -1,0 +1,995 @@
+<!DOCTYPE html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Atlas, Fase VI</title><style>body{font:16px/1.55 system-ui;max-width:980px;margin:2rem auto;padding:0 1rem;color:#222}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:14px}td,th{border-bottom:1px solid #ddd;padding:6px 9px;text-align:left}th[onclick]{cursor:pointer}td.n{text-align:right;font-variant-numeric:tabular-nums}img{max-width:100%}input{padding:7px;width:260px;font:inherit}</style><body><h1>Atlas, Fase VI: relatório científico</h1>
+<h2>1. Base</h2>
+<p>324 relatórios com razão por QALY, 251 de medicamentos: 168 com custo e QALY incrementais e 83 só com a razão. 8 são dominantes (mais eficazes e mais baratos), 2 dominados. As distribuições usam 231 com custo e benefício positivos, fora os de ganho próximo de zero ou implausível.</p>
+<h2>2. Distribuição, preço original</h2>
+<table>
+<thead>
+<tr>
+<th>Grupo</th>
+<th>n</th>
+<th>P10</th>
+<th>P25</th>
+<th>Mediana</th>
+<th>P75</th>
+<th>P90</th>
+<th>Média geom.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Todas</td>
+<td>231</td>
+<td>7 mil</td>
+<td>36 mil</td>
+<td>180 mil</td>
+<td>590 mil</td>
+<td>3,14 mi</td>
+<td>158 mil</td>
+</tr>
+<tr>
+<td>Só com custo e QALY</td>
+<td>148</td>
+<td>9 mil</td>
+<td>54 mil</td>
+<td>239 mil</td>
+<td>775 mil</td>
+<td>3,14 mi</td>
+<td>213 mil</td>
+</tr>
+<tr>
+<td>incorporado</td>
+<td>94</td>
+<td>6 mil</td>
+<td>22 mil</td>
+<td>96 mil</td>
+<td>273 mil</td>
+<td>1,52 mi</td>
+<td>84 mil</td>
+</tr>
+<tr>
+<td>não incorporado</td>
+<td>137</td>
+<td>11 mil</td>
+<td>69 mil</td>
+<td>338 mil</td>
+<td>908 mil</td>
+<td>4,28 mi</td>
+<td>245 mil</td>
+</tr>
+<tr>
+<td>até nov/2022</td>
+<td>101</td>
+<td>7 mil</td>
+<td>31 mil</td>
+<td>236 mil</td>
+<td>755 mil</td>
+<td>3,30 mi</td>
+<td>164 mil</td>
+</tr>
+<tr>
+<td>após nov/2022</td>
+<td>130</td>
+<td>8 mil</td>
+<td>46 mil</td>
+<td>177 mil</td>
+<td>576 mil</td>
+<td>3,11 mi</td>
+<td>154 mil</td>
+</tr>
+<tr>
+<td>demanda interna</td>
+<td>67</td>
+<td>4 mil</td>
+<td>9 mil</td>
+<td>114 mil</td>
+<td>336 mil</td>
+<td>616 mil</td>
+<td>60 mil</td>
+</tr>
+<tr>
+<td>demanda externa</td>
+<td>160</td>
+<td>14 mil</td>
+<td>69 mil</td>
+<td>262 mil</td>
+<td>907 mil</td>
+<td>3,94 mi</td>
+<td>237 mil</td>
+</tr>
+</tbody>
+</table>
+<p>P1 = R$ 271; P5 = R$ 4 mil; P95 = R$ 7,27 mi; P99 = R$ 49,61 mi. Média de R$ 2,14 mi e desvio-padrão de R$ 8,96 mi: a média é puxada por poucos extremos, quase todos doenças ultrarraras ou ganho de QALY muito pequeno. <strong>É distribuição de avaliações, não custo médio do SUS</strong>; não somei razões entre populações diferentes.</p>
+<p><img alt="Distribuição" src="../figuras/f6_01_distribuicao.png" /></p>
+<table>
+<thead>
+<tr>
+<th>Faixa por QALY</th>
+<th>Avaliações</th>
+<th>Decisão favorável</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>até 40 mil</td>
+<td>61</td>
+<td>51%</td>
+</tr>
+<tr>
+<td>40–120 mil</td>
+<td>34</td>
+<td>62%</td>
+</tr>
+<tr>
+<td>120–200 mil</td>
+<td>23</td>
+<td>52%</td>
+</tr>
+<tr>
+<td>200–500 mil</td>
+<td>41</td>
+<td>32%</td>
+</tr>
+<tr>
+<td>500 mil–1 mi</td>
+<td>27</td>
+<td>19%</td>
+</tr>
+<tr>
+<td>acima de 1 mi</td>
+<td>45</td>
+<td>27%</td>
+</tr>
+</tbody>
+</table>
+<p>Medianas por ano: 2017: 115 mil (n=6); 2018: 285 mil (n=12); 2019: 148 mil (n=11); 2020: 159 mil (n=16); 2021: 540 mil (n=21); 2022: 109 mil (n=34); 2023: 218 mil (n=22); 2024: 164 mil (n=26); 2025: 224 mil (n=48); 2026: 127 mil (n=28).</p>
+<h2>3. Razões recalculadas com preços observados (R$ por QALY)</h2>
+<table>
+<thead>
+<tr>
+<th>Medicamento</th>
+<th>Indicação do modelo</th>
+<th>Fid.</th>
+<th>QALY inc.</th>
+<th>Proposto</th>
+<th>Ministério</th>
+<th>Outros, adm.</th>
+<th>Outros, judicial</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Finerenona</td>
+<td>doença renal e diabetes tipo 2</td>
+<td>A1</td>
+<td>0,34</td>
+<td>8 mil</td>
+<td>–</td>
+<td>9 mil</td>
+<td>10 mil</td>
+</tr>
+<tr>
+<td>Edaravona</td>
+<td>ELA</td>
+<td>A1</td>
+<td>0,70</td>
+<td>56 mil</td>
+<td>–</td>
+<td>182 mil</td>
+<td>62 mil</td>
+</tr>
+<tr>
+<td>Olaparibe</td>
+<td>câncer de ovário, manutenção</td>
+<td>A1</td>
+<td>0,51</td>
+<td>115 mil</td>
+<td>182 mil</td>
+<td>189 mil</td>
+<td>152 mil</td>
+</tr>
+<tr>
+<td>Tafamidis 61 mg</td>
+<td>cardiomiopatia amiloide</td>
+<td>C</td>
+<td>2,43</td>
+<td>136 mil</td>
+<td>175 mil</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Durvalumabe</td>
+<td>câncer de pulmão estágio III</td>
+<td>A2</td>
+<td>1,58</td>
+<td>154 mil</td>
+<td>212 mil</td>
+<td>225 mil</td>
+<td>180 mil</td>
+</tr>
+<tr>
+<td>Blinatumomabe</td>
+<td>LLA pediátrica em recidiva</td>
+<td>A1</td>
+<td>2,38</td>
+<td>165 mil</td>
+<td>202 mil</td>
+<td>247 mil</td>
+<td>207 mil</td>
+</tr>
+<tr>
+<td>Alfagalsidase</td>
+<td>doença de Fabry clássica</td>
+<td>A2</td>
+<td>24,40</td>
+<td>207 mil</td>
+<td>258 mil</td>
+<td>398 mil</td>
+<td>399 mil</td>
+</tr>
+<tr>
+<td>Pembrolizumabe</td>
+<td>câncer de pulmão, PD-L1 50% ou mais</td>
+<td>C</td>
+<td>1,23</td>
+<td>230 mil</td>
+<td>422 mil</td>
+<td>426 mil</td>
+<td>426 mil</td>
+</tr>
+<tr>
+<td>Nivolumabe</td>
+<td>câncer de esôfago ou junção, adjuvante</td>
+<td>A1</td>
+<td>0,95</td>
+<td>238 mil</td>
+<td>352 mil</td>
+<td>427 mil</td>
+<td>342 mil</td>
+</tr>
+<tr>
+<td>Mepolizumabe</td>
+<td>asma eosinofílica, 6 a 17 anos</td>
+<td>A1</td>
+<td>0,49</td>
+<td>243 mil</td>
+<td>–</td>
+<td>506 mil</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Brentuximabe vedotina</td>
+<td>linfoma de Hodgkin</td>
+<td>C</td>
+<td>1,39</td>
+<td>554 mil</td>
+<td>600 mil</td>
+<td>494 mil</td>
+<td>496 mil</td>
+</tr>
+<tr>
+<td>Inebilizumabe</td>
+<td>neuromielite óptica</td>
+<td>A2</td>
+<td>5,13</td>
+<td>577 mil</td>
+<td>998 mil</td>
+<td>1,08 mi</td>
+<td>998 mil</td>
+</tr>
+<tr>
+<td>Elexacaftor/tezacaftor/ivacaftor</td>
+<td>fibrose cística, 6 anos ou mais</td>
+<td>A1</td>
+<td>7,15</td>
+<td>615 mil</td>
+<td>632 mil</td>
+<td>1,32 mi</td>
+<td>1,32 mi</td>
+</tr>
+<tr>
+<td>Patisirana</td>
+<td>amiloidose hATTR</td>
+<td>C</td>
+<td>10,24</td>
+<td>834 mil</td>
+<td>1,36 mi</td>
+<td>1,79 mi</td>
+<td>1,37 mi</td>
+</tr>
+<tr>
+<td>Riociguate</td>
+<td>hipertensão pulmonar tromboembólica</td>
+<td>C</td>
+<td>2,05</td>
+<td>872 mil</td>
+<td>845 mil</td>
+<td>879 mil</td>
+<td>850 mil</td>
+</tr>
+<tr>
+<td>Vosoritida</td>
+<td>acondroplasia, a partir de 6 meses</td>
+<td>C</td>
+<td>6,30</td>
+<td>1,07 mi</td>
+<td>1,34 mi</td>
+<td>1,43 mi</td>
+<td>1,40 mi</td>
+</tr>
+<tr>
+<td>Onasemnogeno (Zolgensma)</td>
+<td>AME, 0 a 6 meses, x risdiplam</td>
+<td>A2</td>
+<td>10,38</td>
+<td>1,15 mi</td>
+<td>1,17 mi</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Burosumabe</td>
+<td>hipofosfatemia ligada ao X, adultos</td>
+<td>C</td>
+<td>3,26</td>
+<td>2,01 mi</td>
+<td>2,10 mi</td>
+<td>2,44 mi</td>
+<td>2,21 mi</td>
+</tr>
+<tr>
+<td>Nusinersena</td>
+<td>AME tipo 3 deambulante</td>
+<td>C</td>
+<td>2,68</td>
+<td>2,92 mi</td>
+<td>3,74 mi</td>
+<td>7,56 mi</td>
+<td>7,52 mi</td>
+</tr>
+<tr>
+<td>Delandistrogeno (Elevidys)</td>
+<td>distrofia de Duchenne, 4 a 7 anos</td>
+<td>A2</td>
+<td>2,22</td>
+<td>5,56 mi</td>
+<td>6,98 mi</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Lumasirana</td>
+<td>hiperoxalúria primária tipo 1</td>
+<td>A1</td>
+<td>6,70</td>
+<td>6,20 mi</td>
+<td>6,79 mi</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Risdiplam</td>
+<td>AME tipo 1 (modelo 2021), x suporte</td>
+<td>C</td>
+<td>0,63</td>
+<td>6,23 mi</td>
+<td>4,74 mi</td>
+<td>9,42 mi</td>
+<td>9,53 mi</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fidelidade.</strong> A1: o relatório publica duas razões para dois preços, o que define a reta exata. A2: o relatório imprime o custo do medicamento, ou a dose é única. C: esse custo não é impresso; supus que ele é 90% a 105% do custo incremental, faixa vista nos modelos que o imprimem. <strong>O comparador não foi atualizado.</strong> Compras desde 2023.</p>
+<ul>
+<li><strong>Zolgensma:</strong> o custo incremental do modelo (R$ 11,5 mi) supera o preço (R$ 6,2 mi), porque há outros custos no modelo, comparado ao risdiplam. Não consegui explicar toda a diferença.</li>
+<li><strong>Elevidys:</strong> o preço observado vem de só 3 registros, dois deles sem empenho.</li>
+<li><strong>Risdiplam e nusinersena:</strong> o preço do modelo supunha isenção de impostos; parte da diferença é tributária.</li>
+<li><strong>Mepolizumabe 40 mg, tafamidis 61 mg e lumasirana:</strong> até 3 compras cada.</li>
+</ul>
+<p><strong>Só compras posteriores à decisão</strong> (razão recalculada ÷ original; grupos com menos de 3 compras não entram nas medianas dos demais entes):</p>
+<table>
+<thead>
+<tr>
+<th>Medicamento</th>
+<th>Decisão</th>
+<th>Ministério (compras)</th>
+<th>Outros, administrativo</th>
+<th>Outros, judicial</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Olaparibe</td>
+<td>favorável</td>
+<td>1,59 (9)</td>
+<td>1,63 (52)</td>
+<td>1,30 (18)</td>
+</tr>
+<tr>
+<td>Blinatumomabe</td>
+<td>favorável</td>
+<td>1,18 (1)</td>
+<td>1,24 (27)</td>
+<td>1,17 (3)</td>
+</tr>
+<tr>
+<td>Mepolizumabe</td>
+<td>favorável</td>
+<td>–</td>
+<td>2,08 (3)</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Finerenona</td>
+<td>desfavorável</td>
+<td>–</td>
+<td>1,19 (5)</td>
+<td>1,20 (8)</td>
+</tr>
+<tr>
+<td>Edaravona</td>
+<td>favorável</td>
+<td>–</td>
+<td>3,24 (1)</td>
+<td>1,09 (1)</td>
+</tr>
+<tr>
+<td>Nivolumabe</td>
+<td>desfavorável</td>
+<td>1,39 (2)</td>
+<td>1,77 (25)</td>
+<td>1,42 (5)</td>
+</tr>
+<tr>
+<td>Elexacaftor/tezacaftor/ivacaftor</td>
+<td>favorável</td>
+<td>1,01 (8)</td>
+<td>2,14 (8)</td>
+<td>2,15 (7)</td>
+</tr>
+<tr>
+<td>Lumasirana</td>
+<td>desfavorável</td>
+<td>1,08 (1)</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Delandistrogeno (Elevidys)</td>
+<td>desfavorável</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Onasemnogeno (Zolgensma)</td>
+<td>desfavorável</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Alfagalsidase</td>
+<td>favorável</td>
+<td>0,96 (1)</td>
+<td>1,94 (4)</td>
+<td>1,93 (36)</td>
+</tr>
+<tr>
+<td>Inebilizumabe</td>
+<td>desfavorável</td>
+<td>1,73 (3)</td>
+<td>1,86 (1)</td>
+<td>1,95 (3)</td>
+</tr>
+<tr>
+<td>Durvalumabe</td>
+<td>favorável</td>
+<td>1,37 (4)</td>
+<td>1,46 (32)</td>
+<td>1,16 (37)</td>
+</tr>
+<tr>
+<td>Vosoritida</td>
+<td>desfavorável</td>
+<td>1,24 (3)</td>
+<td>1,31 (5)</td>
+<td>1,32 (5)</td>
+</tr>
+<tr>
+<td>Tafamidis 61 mg</td>
+<td>favorável</td>
+<td>1,29 (3)</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Nusinersena</td>
+<td>desfavorável</td>
+<td>1,14 (1)</td>
+<td>2,59 (3)</td>
+<td>2,60 (2)</td>
+</tr>
+<tr>
+<td>Risdiplam</td>
+<td>favorável</td>
+<td>0,81 (4)</td>
+<td>1,51 (8)</td>
+<td>1,53 (28)</td>
+</tr>
+<tr>
+<td>Pembrolizumabe</td>
+<td>desfavorável</td>
+<td>1,83 (23)</td>
+<td>1,85 (92)</td>
+<td>1,85 (45)</td>
+</tr>
+<tr>
+<td>Brentuximabe vedotina</td>
+<td>favorável</td>
+<td>1,08 (32)</td>
+<td>0,90 (84)</td>
+<td>0,93 (53)</td>
+</tr>
+<tr>
+<td>Patisirana</td>
+<td>desfavorável</td>
+<td>1,57 (3)</td>
+<td>2,15 (2)</td>
+<td>1,64 (3)</td>
+</tr>
+<tr>
+<td>Burosumabe</td>
+<td>desfavorável</td>
+<td>–</td>
+<td>1,07 (2)</td>
+<td>1,10 (1)</td>
+</tr>
+<tr>
+<td>Riociguate</td>
+<td>desfavorável</td>
+<td>0,97 (18)</td>
+<td>1,01 (90)</td>
+<td>1,01 (70)</td>
+</tr>
+</tbody>
+</table>
+<h2>4. Preço compatível com cada limiar</h2>
+<table>
+<thead>
+<tr>
+<th>Medicamento</th>
+<th>Preço observado (R$)</th>
+<th>Unidade</th>
+<th>Máximo p/ 120 mil</th>
+<th>Desconto p/ 120 mil</th>
+<th>p/ 200 mil</th>
+<th>p/ 500 mil</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Finerenona</td>
+<td>4,69</td>
+<td>comprimido</td>
+<td>22,63</td>
+<td>já abaixo</td>
+<td>já abaixo</td>
+<td>já abaixo</td>
+</tr>
+<tr>
+<td>Edaravona</td>
+<td>119,69</td>
+<td>ampola 30 mg</td>
+<td>249,63</td>
+<td>já abaixo</td>
+<td>já abaixo</td>
+<td>já abaixo</td>
+</tr>
+<tr>
+<td>Olaparibe</td>
+<td>272,05</td>
+<td>comprimido 150 mg</td>
+<td>180,97</td>
+<td>33%</td>
+<td>já abaixo</td>
+<td>já abaixo</td>
+</tr>
+<tr>
+<td>Tafamidis 61 mg</td>
+<td>313,66</td>
+<td>cápsula 61 mg</td>
+<td>215,28</td>
+<td>31%</td>
+<td>já abaixo</td>
+<td>já abaixo</td>
+</tr>
+<tr>
+<td>Durvalumabe</td>
+<td>11.775,25</td>
+<td>frasco 500 mg</td>
+<td>7.889,71</td>
+<td>33%</td>
+<td>já abaixo</td>
+<td>já abaixo</td>
+</tr>
+<tr>
+<td>Blinatumomabe</td>
+<td>10.125,55</td>
+<td>frasco 38,5 mcg</td>
+<td>5.575,18</td>
+<td>45%</td>
+<td>8%</td>
+<td>já abaixo</td>
+</tr>
+<tr>
+<td>Alfagalsidase</td>
+<td>6.673,82</td>
+<td>frasco 3,5 mg</td>
+<td>2.009,80</td>
+<td>70%</td>
+<td>50%</td>
+<td>já abaixo</td>
+</tr>
+<tr>
+<td>Pembrolizumabe</td>
+<td>16.959,81</td>
+<td>frasco 100 mg</td>
+<td>4.779,83</td>
+<td>72%</td>
+<td>53%</td>
+<td>já abaixo</td>
+</tr>
+<tr>
+<td>Nivolumabe</td>
+<td>91,63</td>
+<td>mg</td>
+<td>26,83</td>
+<td>71%</td>
+<td>51%</td>
+<td>já abaixo</td>
+</tr>
+<tr>
+<td>Mepolizumabe</td>
+<td>2.075,86</td>
+<td>seringa 40 mg</td>
+<td>306,38</td>
+<td>85%</td>
+<td>68%</td>
+<td>1%</td>
+</tr>
+<tr>
+<td>Brentuximabe vedotina</td>
+<td>15.574,65</td>
+<td>frasco 50 mg</td>
+<td>3.767,69</td>
+<td>76%</td>
+<td>60%</td>
+<td>já abaixo</td>
+</tr>
+<tr>
+<td>Inebilizumabe</td>
+<td>84.036,01</td>
+<td>frasco 100 mg</td>
+<td>6.835,78</td>
+<td>92%</td>
+<td>84%</td>
+<td>52%</td>
+</tr>
+<tr>
+<td>Elexacaftor/tezacaftor/ivacaftor</td>
+<td>1.000,30</td>
+<td>comprimido</td>
+<td>65,35</td>
+<td>93%</td>
+<td>87%</td>
+<td>63%</td>
+</tr>
+<tr>
+<td>Patisirana</td>
+<td>45.009,96</td>
+<td>frasco 10 mg</td>
+<td>3.809,22</td>
+<td>92%</td>
+<td>86%</td>
+<td>65%</td>
+</tr>
+<tr>
+<td>Riociguate</td>
+<td>213,35</td>
+<td>comprimido</td>
+<td>29,67</td>
+<td>86%</td>
+<td>77%</td>
+<td>42%</td>
+</tr>
+<tr>
+<td>Vosoritida</td>
+<td>3.280,73</td>
+<td>frasco</td>
+<td>280,59</td>
+<td>91%</td>
+<td>86%</td>
+<td>64%</td>
+</tr>
+<tr>
+<td>Onasemnogeno (Zolgensma)</td>
+<td>6.608.590,86</td>
+<td>tratamento</td>
+<td>nenhum preço basta</td>
+<td>nenhum preço basta</td>
+<td>nenhum preço basta</td>
+<td>nenhum preço basta</td>
+</tr>
+<tr>
+<td>Burosumabe</td>
+<td>1.462,58</td>
+<td>mg</td>
+<td>79,35</td>
+<td>95%</td>
+<td>91%</td>
+<td>77%</td>
+</tr>
+<tr>
+<td>Nusinersena</td>
+<td>357.294,72</td>
+<td>frasco 12 mg</td>
+<td>5.695,79</td>
+<td>98%</td>
+<td>97%</td>
+<td>93%</td>
+</tr>
+<tr>
+<td>Delandistrogeno (Elevidys)</td>
+<td>15.554.870,47</td>
+<td>tratamento</td>
+<td>329.365,71</td>
+<td>98%</td>
+<td>97%</td>
+<td>92%</td>
+</tr>
+<tr>
+<td>Lumasirana</td>
+<td>300.607,43</td>
+<td>frasco 0,5 mL</td>
+<td>1.604,02</td>
+<td>99%</td>
+<td>98%</td>
+<td>94%</td>
+</tr>
+<tr>
+<td>Risdiplam</td>
+<td>46.986,64</td>
+<td>frasco 60 mg</td>
+<td>598,25</td>
+<td>99%</td>
+<td>98%</td>
+<td>95%</td>
+</tr>
+</tbody>
+</table>
+<p>"Nenhum preço basta" significa que os outros custos do modelo já ultrapassam o limiar com o medicamento de graça. Oficiais: R$ 40 mil (referência) e R$ 120 mil (até três vezes, para casos especiais), de novembro de 2022. As demais faixas são cenários meus; todas estão em <code>limiares_precos.csv</code>.</p>
+<h2>5. Exposição judicial por faixa</h2>
+<p>A indicação da compra é desconhecida. Por isso cada coluna traz dois valores: usando a menor e a maior razão encontrada para o fármaco.</p>
+<table>
+<thead>
+<tr>
+<th>Faixa</th>
+<th>contratos judiciais do MS, 2023-26</th>
+<th>compras judiciais, demais entes, 2020-26</th>
+<th>compras administrativas, demais entes, 2020-26</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>até 40 mil</td>
+<td>2% / 0%</td>
+<td>17% / 6%</td>
+<td>13% / 8%</td>
+</tr>
+<tr>
+<td>40–120 mil</td>
+<td>0% / 0%</td>
+<td>11% / 8%</td>
+<td>8% / 7%</td>
+</tr>
+<tr>
+<td>120–200 mil</td>
+<td>0% / 0%</td>
+<td>10% / 8%</td>
+<td>5% / 5%</td>
+</tr>
+<tr>
+<td>200–500 mil</td>
+<td>6% / 3%</td>
+<td>23% / 24%</td>
+<td>9% / 9%</td>
+</tr>
+<tr>
+<td>500 mil–1 mi</td>
+<td>6% / 10%</td>
+<td>10% / 18%</td>
+<td>3% / 7%</td>
+</tr>
+<tr>
+<td>acima de 1 mi</td>
+<td>44% / 45%</td>
+<td>5% / 12%</td>
+<td>2% / 3%</td>
+</tr>
+<tr>
+<td>sem RCEI/QALY localizada</td>
+<td>42% / 42%</td>
+<td>23% / 23%</td>
+<td>61% / 61%</td>
+</tr>
+<tr>
+<td>Total (R$ mi)</td>
+<td>3.646</td>
+<td>8.218</td>
+<td>55.658</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Exposição" src="../figuras/f6_03_exposicao.png" /></p>
+<p><strong>QALYs modelados, condicionais.</strong> Se tudo tivesse sido entregue, com a duração e a eficácia do modelo:</p>
+<table>
+<thead>
+<tr>
+<th>Medicamento</th>
+<th>Contratado (R$ mi)</th>
+<th>Fármaco por tratamento completo (R$ mi)</th>
+<th>Tratamentos equivalentes</th>
+<th>QALYs modelados</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nivolumabe</td>
+<td>33</td>
+<td>0,33</td>
+<td>97,8</td>
+<td>93</td>
+</tr>
+<tr>
+<td>Lumasirana</td>
+<td>54</td>
+<td>44,92</td>
+<td>1,2</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Delandistrogeno (Elevidys)</td>
+<td>103</td>
+<td>15,55</td>
+<td>6,6</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Onasemnogeno (Zolgensma)</td>
+<td>214</td>
+<td>6,61</td>
+<td>32,4</td>
+<td>336</td>
+</tr>
+<tr>
+<td>Alfagalsidase</td>
+<td>143</td>
+<td>6,28</td>
+<td>22,7</td>
+<td>555</td>
+</tr>
+<tr>
+<td>Vosoritida</td>
+<td>895</td>
+<td>8,42</td>
+<td>106,4</td>
+<td>670</td>
+</tr>
+<tr>
+<td>Pembrolizumabe</td>
+<td>10</td>
+<td>0,52</td>
+<td>19,2</td>
+<td>24</td>
+</tr>
+<tr>
+<td>Patisirana</td>
+<td>91</td>
+<td>13,97</td>
+<td>6,5</td>
+<td>67</td>
+</tr>
+</tbody>
+</table>
+<p>"Tratamentos equivalentes" <strong>não é número de pacientes</strong>: em uso contínuo, o mesmo valor atende muito mais gente por menos tempo. O custo do modelo tem desconto de 5% ao ano; a compra não.</p>
+<h2>6. Associações</h2>
+<table>
+<thead>
+<tr>
+<th>Modelo</th>
+<th>Razão de chances por RCEI 10× maior</th>
+<th>IC 95%</th>
+<th>n</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>decisão ~ RCEI</td>
+<td>0,66</td>
+<td>0,48 a 0,91</td>
+<td>231</td>
+</tr>
+<tr>
+<td>+ período e origem</td>
+<td>0,63</td>
+<td>0,46 a 0,88</td>
+<td>231</td>
+</tr>
+<tr>
+<td>antes</td>
+<td>0,97</td>
+<td>0,62 a 1,52</td>
+<td>101</td>
+</tr>
+<tr>
+<td>depois</td>
+<td>0,42</td>
+<td>0,23 a 0,80</td>
+<td>130</td>
+</tr>
+<tr>
+<td>+ impacto orçamentário</td>
+<td>0,67</td>
+<td>0,46 a 0,97</td>
+<td>190</td>
+</tr>
+<tr>
+<td>diferença depois/antes de nov/2022</td>
+<td>0,45</td>
+<td>0,21 a 0,94</td>
+<td>231</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Reversão após consulta pública:</strong> 54 de 181 recomendações iniciais desfavoráveis viraram favoráveis. A razão mediana foi R$ 135 mil nas revertidas e R$ 350 mil nas mantidas, mas a associação não é conclusiva (RC 0,88; 0,65 a 1,18).</li>
+<li><strong>Decisões judiciais, por menor razão do fármaco:</strong> até 40 mil: 69% (n=620); 40–120 mil: 74% (n=258); 120–200 mil: 68% (n=202); 200–500 mil: 68% (n=234); 500 mil–1 mi: 63% (n=158); acima de 1 mi: 78% (n=36).</li>
+</ul>
+<h3>A razão passou a pesar na Justiça depois de 2024?</h3>
+<table>
+<thead>
+<tr>
+<th>Decisões</th>
+<th>n</th>
+<th>Concedidas</th>
+<th>Razão de chances por RCEI 10× maior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>até set/2024</td>
+<td>776</td>
+<td>79%</td>
+<td>1,58 (1,17 a 2,13)</td>
+</tr>
+<tr>
+<td>desde out/2024</td>
+<td>732</td>
+<td>58%</td>
+<td>0,99</td>
+</tr>
+</tbody>
+</table>
+<p>A diferença entre os períodos é de 0,62 vez (0,46 a 0,84), ajustada por tribunal. Ela resiste ao controle por câncer e doença rara e à retirada de cada um dos 12 fármacos mais frequentes e de cada tribunal. <strong>Mas não é uma quebra em 2024:</strong></p>
+<ul>
+<li>com uma tendência gradual da associação no modelo, a diferença deixa de ser distinguível de zero (0,88; 0,43 a 1,77);</li>
+<li>uma data falsa, setembro de 2022, produz diferença ainda maior (0,51);</li>
+<li>ela aparece nos recursos dos tribunais, mas não nas turmas recursais nem na primeira instância, onde há poucos casos.</li>
+</ul>
+<p>A leitura mais segura é uma erosão gradual da vantagem dos medicamentos de razão alta, sem data nem causa identificadas. A razão é a do fármaco, porque a indicação do processo não é conhecida.</p>
+<h3>Concessão por tribunal</h3>
+<p>A base do CNJ não informa o medicamento. Por isso as taxas por tribunal <strong>não</strong> podem ser cruzadas com a razão de cada fármaco, e não estimei QALYs de obrigações judiciais por tribunal. Mudança ajustada da liminar entre jul/2023–ago/2024 e 2025: -12 pontos no tribunal estadual típico e -16 no federal. Variação semelhante já ocorria antes na Justiça Estadual.</p>
+<p>São associações. A Lei 14.313/2022 e a mudança no tipo de tecnologia avaliada são explicações concorrentes, e só entram relatórios que publicaram razão por QALY.</p>
+<h2>7. Incerteza</h2>
+<p>Há sensibilidade ao preço (P10 a P90) e ao ganho de QALY (±20%, em <code>limiares_precos.csv</code>). <strong>Não fiz simulação probabilística nem curva de aceitabilidade:</strong> os relatórios raramente publicam as distribuições, e inventá-las daria precisão falsa.</p></body></html>

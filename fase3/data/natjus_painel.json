@@ -1,0 +1,84 @@
+{
+ "url": "https://paineisanalytics.cnj.jus.br/single/?appid=3f147ceb-f1ff-42ba-8b21-a4081fc55a24&sheet=fe0058ed-743a-4fa8-b355-2e741728fc81",
+ "lido_em": "2026-12-23",
+ "carga": "23/12/2026",
+ "metodo": "leitura dos rótulos do painel público no navegador; sem CAPTCHA",
+ "total": {
+  "notas": 551883,
+  "favoraveis": 237668,
+  "nao_favoraveis": 314215,
+  "processos": 394648,
+  "estadual": 465815,
+  "federal": 86058
+ },
+ "por_ano": {
+  "2021": [
+   23476,
+   15016
+  ],
+  "2022": [
+   24498,
+   20095
+  ],
+  "2023": [
+   33025,
+   35886
+  ],
+  "2024": [
+   41641,
+   56989
+  ],
+  "2025": [
+   46962,
+   88840
+  ],
+  "2026": [
+   61331,
+   92395
+  ]
+ },
+ "totais_sem_parecer": {
+  "2018": 11,
+  "2019": 993,
+  "2020": 11450
+ },
+ "tratamentos": {
+  "pembrolizumabe": [
+   3541,
+   3366
+  ],
+  "aripiprazol": [
+   944,
+   5582
+  ],
+  "dupilumabe": [
+   2580,
+   3114
+  ],
+  "rivaroxabana": [
+   954,
+   4249
+  ],
+  "rituximabe": [
+   2883,
+   2113
+  ],
+  "aflibercepte": [
+   2904,
+   1456
+  ],
+  "dapagliflozina": [
+   988,
+   2729
+  ],
+  "nivolumabe": [
+   1822,
+   1888
+  ],
+  "bevacizumabe": [
+   1313,
+   2316
+  ]
+ },
+ "observacao": "todas as tecnologias, não só medicamentos; notas não são processos nem pacientes; total de processos aparece como 394.648 na tabela e 395.103 no indicador"
+}

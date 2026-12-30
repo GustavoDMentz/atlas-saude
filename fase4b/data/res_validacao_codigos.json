@@ -1,0 +1,30 @@
+{
+ "ligados": 1750,
+ "processos": 1567,
+ "por_trib": {
+  "tjes": 947,
+  "tjms": 279,
+  "tjpr": 183,
+  "tjsc": 102,
+  "tjac": 89,
+  "tjpa": 61,
+  "tjpi": 53,
+  "tjba": 21,
+  "tjrs": 11,
+  "tjam": 4
+ },
+ "comparacoes": {
+  "sentença: código x texto da sentença": [
+   471,
+   485
+  ],
+  "sentença: código x origem narrada no acórdão": [
+   588,
+   621
+  ],
+  "recurso: código x texto": [
+   756,
+   817
+  ]
+ }
+}

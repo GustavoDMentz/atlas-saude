@@ -1,0 +1,26 @@
+{
+ "atraso_lista_a_compra_anos": [
+  0.11498973305954825,
+  0.4271047227926078,
+  1.3333333333333333
+ ],
+ "n_atraso": 289,
+ "substancias_com_entrada": 589,
+ "nas_compras": 265,
+ "sem_compra_do_entrante": 0.09687500000000004,
+ "parcela_compras_pioneiro": {
+  "0": 0.576,
+  "1": 0.422,
+  "2": 0.342,
+  "3": 0.255,
+  "4": 0.202,
+  "5": 0.209
+ },
+ "preco_entrante_sobre_pioneiro": 0.8849096443766578,
+ "n_pares_ent_pion": 845,
+ "sem_reducao": {
+  "limiar": "queda menor que 5% entre o 2º e o 5º ano",
+  "n": 64,
+  "de": 199
+ }
+}

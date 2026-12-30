@@ -1,0 +1,255 @@
+{
+ "n_decisoes": 4380,
+ "cobertura": {
+  "preco": 0.956,
+  "labs": 0.669,
+  "rcei": 0.621
+ },
+ "n_medicamentos": 431,
+ "por_fx": {
+  "até R$ 2": [
+   0.708,
+   0.631,
+   0.785,
+   689
+  ],
+  "R$ 2–20": [
+   0.702,
+   0.611,
+   0.793,
+   474
+  ],
+  "R$ 20–200": [
+   0.769,
+   0.681,
+   0.857,
+   574
+  ],
+  "R$ 200–2.000": [
+   0.742,
+   0.661,
+   0.823,
+   1624
+  ],
+  "acima de R$ 2.000": [
+   0.772,
+   0.683,
+   0.86,
+   827
+  ]
+ },
+ "por_conitec_sit": {
+  "avaliado só depois": [
+   0.77,
+   0.674,
+   0.866,
+   388
+  ],
+  "mista (depende da indicação)": [
+   0.795,
+   0.714,
+   0.876,
+   967
+  ],
+  "nunca avaliado": [
+   0.704,
+   0.626,
+   0.781,
+   845
+  ],
+  "só desfavoráveis": [
+   0.7,
+   0.618,
+   0.782,
+   1537
+  ],
+  "só favoráveis": [
+   0.804,
+   0.713,
+   0.895,
+   643
+  ]
+ },
+ "por_generico": {
+  "False": [
+   0.778,
+   0.695,
+   0.862,
+   1673
+  ],
+  "True": [
+   0.721,
+   0.644,
+   0.798,
+   1257
+  ]
+ },
+ "por_patente": {
+  "encerrada na data": [
+   0.731,
+   0.639,
+   0.823,
+   271
+  ],
+  "não consultada": [
+   0.741,
+   0.663,
+   0.819,
+   3749
+  ],
+  "vigente na data": [
+   0.777,
+   0.684,
+   0.87,
+   360
+  ]
+ },
+ "m_preco": [
+  {
+   "oncologico": [
+    1.928,
+    1.389,
+    2.677
+   ],
+   "raro": [
+    1.267,
+    0.797,
+    2.014
+   ],
+   "lpreco": [
+    1.045,
+    0.966,
+    1.132
+   ]
+  },
+  4188,
+  393
+ ],
+ "m_preco_tudo": [
+  {
+   "C(conitec_sit, Treatment('nunca avaliado'))[T.avaliado só depois]": [
+    1.24,
+    0.731,
+    2.106
+   ],
+   "C(conitec_sit, Treatment('nunca avaliado'))[T.mista (depende da indicação)]": [
+    1.413,
+    0.919,
+    2.174
+   ],
+   "C(conitec_sit, Treatment('nunca avaliado'))[T.só desfavoráveis]": [
+    1.029,
+    0.7,
+    1.512
+   ],
+   "C(conitec_sit, Treatment('nunca avaliado'))[T.só favoráveis]": [
+    1.488,
+    0.92,
+    2.409
+   ],
+   "C(nat, Treatment('sem menção'))[T.desfavoravel]": [
+    0.215,
+    0.136,
+    0.338
+   ],
+   "C(nat, Treatment('sem menção'))[T.favoravel]": [
+    0.997,
+    0.657,
+    1.514
+   ],
+   "C(nat, Treatment('sem menção'))[T.indefinida]": [
+    0.624,
+    0.407,
+    0.956
+   ],
+   "oncologico": [
+    1.926,
+    1.33,
+    2.789
+   ],
+   "raro": [
+    2.267,
+    1.087,
+    4.725
+   ],
+   "lpreco": [
+    0.917,
+    0.802,
+    1.048
+   ],
+   "generico": [
+    0.626,
+    0.4,
+    0.982
+   ]
+  },
+  2930,
+  267
+ ],
+ "m_rcei": [
+  {
+   "oncologico": [
+    1.774,
+    1.208,
+    2.604
+   ],
+   "raro": [
+    0.931,
+    0.596,
+    1.454
+   ],
+   "lrcei": [
+    1.203,
+    1.026,
+    1.41
+   ]
+  },
+  2718,
+  131
+ ],
+ "m_preco_x_stf": [
+  {
+   "oncologico": [
+    1.928,
+    1.389,
+    2.676
+   ],
+   "raro": [
+    1.27,
+    0.796,
+    2.024
+   ],
+   "lpreco": [
+    1.073,
+    0.981,
+    1.174
+   ],
+   "dp": [
+    1.054,
+    0.66,
+    1.685
+   ],
+   "lpreco:dp": [
+    0.947,
+    0.832,
+    1.077
+   ]
+  },
+  4188,
+  393
+ ],
+ "contra_conitec": {
+  "0": [
+   0.785,
+   0.701,
+   0.868,
+   760
+  ],
+  "1": [
+   0.618,
+   0.527,
+   0.708,
+   777
+  ]
+ }
+}

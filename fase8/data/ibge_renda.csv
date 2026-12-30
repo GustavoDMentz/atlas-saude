@@ -1,0 +1,433 @@
+cod,nome,per,valor,Classes de percentual das pessoas em ordem crescente de rendimento domiciliar per capita
+11,Rondônia,2025,1970,Total
+12,Acre,2025,1372,Total
+13,Amazonas,2025,1450,Total
+14,Roraima,2025,1870,Total
+15,Pará,2025,1435,Total
+16,Amapá,2025,1675,Total
+17,Tocantins,2025,1979,Total
+21,Maranhão,2025,1231,Total
+22,Piauí,2025,1534,Total
+23,Ceará,2025,1379,Total
+24,Rio Grande do Norte,2025,1779,Total
+25,Paraíba,2025,1542,Total
+26,Pernambuco,2025,1568,Total
+27,Alagoas,2025,1401,Total
+28,Sergipe,2025,1688,Total
+29,Bahia,2025,1452,Total
+31,Minas Gerais,2025,2289,Total
+32,Espírito Santo,2025,2209,Total
+33,Rio de Janeiro,2025,2732,Total
+35,São Paulo,2025,2862,Total
+41,Paraná,2025,2687,Total
+42,Santa Catarina,2025,2752,Total
+43,Rio Grande do Sul,2025,2772,Total
+50,Mato Grosso do Sul,2025,2369,Total
+51,Mato Grosso,2025,2297,Total
+52,Goiás,2025,2378,Total
+53,Distrito Federal,2025,4401,Total
+11,Rondônia,2025,191,Até o P5
+12,Acre,2025,87,Até o P5
+13,Amazonas,2025,134,Até o P5
+14,Roraima,2025,134,Até o P5
+15,Pará,2025,159,Até o P5
+16,Amapá,2025,116,Até o P5
+17,Tocantins,2025,178,Até o P5
+21,Maranhão,2025,91,Até o P5
+22,Piauí,2025,169,Até o P5
+23,Ceará,2025,115,Até o P5
+24,Rio Grande do Norte,2025,138,Até o P5
+25,Paraíba,2025,149,Até o P5
+26,Pernambuco,2025,110,Até o P5
+27,Alagoas,2025,99,Até o P5
+28,Sergipe,2025,142,Até o P5
+29,Bahia,2025,133,Até o P5
+31,Minas Gerais,2025,242,Até o P5
+32,Espírito Santo,2025,188,Até o P5
+33,Rio de Janeiro,2025,169,Até o P5
+35,São Paulo,2025,242,Até o P5
+41,Paraná,2025,259,Até o P5
+42,Santa Catarina,2025,278,Até o P5
+43,Rio Grande do Sul,2025,287,Até o P5
+50,Mato Grosso do Sul,2025,260,Até o P5
+51,Mato Grosso,2025,291,Até o P5
+52,Goiás,2025,231,Até o P5
+53,Distrito Federal,2025,252,Até o P5
+11,Rondônia,2025,422,Maior que o P5 até o P10
+12,Acre,2025,213,Maior que o P5 até o P10
+13,Amazonas,2025,275,Maior que o P5 até o P10
+14,Roraima,2025,346,Maior que o P5 até o P10
+15,Pará,2025,285,Maior que o P5 até o P10
+16,Amapá,2025,297,Maior que o P5 até o P10
+17,Tocantins,2025,396,Maior que o P5 até o P10
+21,Maranhão,2025,209,Maior que o P5 até o P10
+22,Piauí,2025,279,Maior que o P5 até o P10
+23,Ceará,2025,246,Maior que o P5 até o P10
+24,Rio Grande do Norte,2025,275,Maior que o P5 até o P10
+25,Paraíba,2025,268,Maior que o P5 até o P10
+26,Pernambuco,2025,247,Maior que o P5 até o P10
+27,Alagoas,2025,236,Maior que o P5 até o P10
+28,Sergipe,2025,278,Maior que o P5 até o P10
+29,Bahia,2025,284,Maior que o P5 até o P10
+31,Minas Gerais,2025,486,Maior que o P5 até o P10
+32,Espírito Santo,2025,432,Maior que o P5 até o P10
+33,Rio de Janeiro,2025,440,Maior que o P5 até o P10
+35,São Paulo,2025,570,Maior que o P5 até o P10
+41,Paraná,2025,547,Maior que o P5 até o P10
+42,Santa Catarina,2025,699,Maior que o P5 até o P10
+43,Rio Grande do Sul,2025,595,Maior que o P5 até o P10
+50,Mato Grosso do Sul,2025,545,Maior que o P5 até o P10
+51,Mato Grosso,2025,574,Maior que o P5 até o P10
+52,Goiás,2025,497,Maior que o P5 até o P10
+53,Distrito Federal,2025,541,Maior que o P5 até o P10
+11,Rondônia,2025,305,Até o P10
+12,Acre,2025,151,Até o P10
+13,Amazonas,2025,205,Até o P10
+14,Roraima,2025,240,Até o P10
+15,Pará,2025,222,Até o P10
+16,Amapá,2025,207,Até o P10
+17,Tocantins,2025,290,Até o P10
+21,Maranhão,2025,151,Até o P10
+22,Piauí,2025,224,Até o P10
+23,Ceará,2025,180,Até o P10
+24,Rio Grande do Norte,2025,205,Até o P10
+25,Paraíba,2025,208,Até o P10
+26,Pernambuco,2025,180,Até o P10
+27,Alagoas,2025,168,Até o P10
+28,Sergipe,2025,210,Até o P10
+29,Bahia,2025,208,Até o P10
+31,Minas Gerais,2025,365,Até o P10
+32,Espírito Santo,2025,308,Até o P10
+33,Rio de Janeiro,2025,305,Até o P10
+35,São Paulo,2025,407,Até o P10
+41,Paraná,2025,403,Até o P10
+42,Santa Catarina,2025,489,Até o P10
+43,Rio Grande do Sul,2025,442,Até o P10
+50,Mato Grosso do Sul,2025,403,Até o P10
+51,Mato Grosso,2025,432,Até o P10
+52,Goiás,2025,364,Até o P10
+53,Distrito Federal,2025,398,Até o P10
+11,Rondônia,2025,586,Maior que o P10 até o P20
+12,Acre,2025,329,Maior que o P10 até o P20
+13,Amazonas,2025,401,Maior que o P10 até o P20
+14,Roraima,2025,486,Maior que o P10 até o P20
+15,Pará,2025,407,Maior que o P10 até o P20
+16,Amapá,2025,438,Maior que o P10 até o P20
+17,Tocantins,2025,592,Maior que o P10 até o P20
+21,Maranhão,2025,320,Maior que o P10 até o P20
+22,Piauí,2025,394,Maior que o P10 até o P20
+23,Ceará,2025,351,Maior que o P10 até o P20
+24,Rio Grande do Norte,2025,406,Maior que o P10 até o P20
+25,Paraíba,2025,398,Maior que o P10 até o P20
+26,Pernambuco,2025,374,Maior que o P10 até o P20
+27,Alagoas,2025,361,Maior que o P10 até o P20
+28,Sergipe,2025,399,Maior que o P10 até o P20
+29,Bahia,2025,418,Maior que o P10 até o P20
+31,Minas Gerais,2025,697,Maior que o P10 até o P20
+32,Espírito Santo,2025,633,Maior que o P10 até o P20
+33,Rio de Janeiro,2025,629,Maior que o P10 até o P20
+35,São Paulo,2025,818,Maior que o P10 até o P20
+41,Paraná,2025,796,Maior que o P10 até o P20
+42,Santa Catarina,2025,993,Maior que o P10 até o P20
+43,Rio Grande do Sul,2025,838,Maior que o P10 até o P20
+50,Mato Grosso do Sul,2025,749,Maior que o P10 até o P20
+51,Mato Grosso,2025,776,Maior que o P10 até o P20
+52,Goiás,2025,697,Maior que o P10 até o P20
+53,Distrito Federal,2025,772,Maior que o P10 até o P20
+11,Rondônia,2025,808,Maior que o P20 até o P30
+12,Acre,2025,469,Maior que o P20 até o P30
+13,Amazonas,2025,549,Maior que o P20 até o P30
+14,Roraima,2025,637,Maior que o P20 até o P30
+15,Pará,2025,543,Maior que o P20 até o P30
+16,Amapá,2025,598,Maior que o P20 até o P30
+17,Tocantins,2025,803,Maior que o P20 até o P30
+21,Maranhão,2025,473,Maior que o P20 até o P30
+22,Piauí,2025,556,Maior que o P20 até o P30
+23,Ceará,2025,502,Maior que o P20 até o P30
+24,Rio Grande do Norte,2025,575,Maior que o P20 até o P30
+25,Paraíba,2025,558,Maior que o P20 até o P30
+26,Pernambuco,2025,524,Maior que o P20 até o P30
+27,Alagoas,2025,513,Maior que o P20 até o P30
+28,Sergipe,2025,547,Maior que o P20 até o P30
+29,Bahia,2025,574,Maior que o P20 até o P30
+31,Minas Gerais,2025,937,Maior que o P20 até o P30
+32,Espírito Santo,2025,865,Maior que o P20 até o P30
+33,Rio de Janeiro,2025,855,Maior que o P20 até o P30
+35,São Paulo,2025,1106,Maior que o P20 até o P30
+41,Paraná,2025,1085,Maior que o P20 até o P30
+42,Santa Catarina,2025,1310,Maior que o P20 até o P30
+43,Rio Grande do Sul,2025,1137,Maior que o P20 até o P30
+50,Mato Grosso do Sul,2025,981,Maior que o P20 até o P30
+51,Mato Grosso,2025,1015,Maior que o P20 até o P30
+52,Goiás,2025,955,Maior que o P20 até o P30
+53,Distrito Federal,2025,1105,Maior que o P20 até o P30
+11,Rondônia,2025,1034,Maior que o P30 até o P40
+12,Acre,2025,613,Maior que o P30 até o P40
+13,Amazonas,2025,693,Maior que o P30 até o P40
+14,Roraima,2025,803,Maior que o P30 até o P40
+15,Pará,2025,688,Maior que o P30 até o P40
+16,Amapá,2025,756,Maior que o P30 até o P40
+17,Tocantins,2025,1007,Maior que o P30 até o P40
+21,Maranhão,2025,601,Maior que o P30 até o P40
+22,Piauí,2025,722,Maior que o P30 até o P40
+23,Ceará,2025,643,Maior que o P30 até o P40
+24,Rio Grande do Norte,2025,754,Maior que o P30 até o P40
+25,Paraíba,2025,716,Maior que o P30 até o P40
+26,Pernambuco,2025,681,Maior que o P30 até o P40
+27,Alagoas,2025,654,Maior que o P30 até o P40
+28,Sergipe,2025,718,Maior que o P30 até o P40
+29,Bahia,2025,740,Maior que o P30 até o P40
+31,Minas Gerais,2025,1174,Maior que o P30 até o P40
+32,Espírito Santo,2025,1111,Maior que o P30 até o P40
+33,Rio de Janeiro,2025,1109,Maior que o P30 até o P40
+35,São Paulo,2025,1403,Maior que o P30 até o P40
+41,Paraná,2025,1401,Maior que o P30 até o P40
+42,Santa Catarina,2025,1557,Maior que o P30 até o P40
+43,Rio Grande do Sul,2025,1449,Maior que o P30 até o P40
+50,Mato Grosso do Sul,2025,1253,Maior que o P30 até o P40
+51,Mato Grosso,2025,1260,Maior que o P30 até o P40
+52,Goiás,2025,1207,Maior que o P30 até o P40
+53,Distrito Federal,2025,1483,Maior que o P30 até o P40
+11,Rondônia,2025,1293,Maior que o P40 até o P50
+12,Acre,2025,760,Maior que o P40 até o P50
+13,Amazonas,2025,842,Maior que o P40 até o P50
+14,Roraima,2025,1023,Maior que o P40 até o P50
+15,Pará,2025,838,Maior que o P40 até o P50
+16,Amapá,2025,947,Maior que o P40 até o P50
+17,Tocantins,2025,1214,Maior que o P40 até o P50
+21,Maranhão,2025,742,Maior que o P40 até o P50
+22,Piauí,2025,883,Maior que o P40 até o P50
+23,Ceará,2025,782,Maior que o P40 até o P50
+24,Rio Grande do Norte,2025,927,Maior que o P40 até o P50
+25,Paraíba,2025,862,Maior que o P40 até o P50
+26,Pernambuco,2025,837,Maior que o P40 até o P50
+27,Alagoas,2025,784,Maior que o P40 até o P50
+28,Sergipe,2025,880,Maior que o P40 até o P50
+29,Bahia,2025,918,Maior que o P40 até o P50
+31,Minas Gerais,2025,1445,Maior que o P40 até o P50
+32,Espírito Santo,2025,1410,Maior que o P40 até o P50
+33,Rio de Janeiro,2025,1432,Maior que o P40 até o P50
+35,São Paulo,2025,1643,Maior que o P40 até o P50
+41,Paraná,2025,1622,Maior que o P40 até o P50
+42,Santa Catarina,2025,1823,Maior que o P40 até o P50
+43,Rio Grande do Sul,2025,1667,Maior que o P40 até o P50
+50,Mato Grosso do Sul,2025,1507,Maior que o P40 até o P50
+51,Mato Grosso,2025,1491,Maior que o P40 até o P50
+52,Goiás,2025,1468,Maior que o P40 até o P50
+53,Distrito Federal,2025,1891,Maior que o P40 até o P50
+11,Rondônia,2025,1512,Maior que o P50 até o P60
+12,Acre,2025,959,Maior que o P50 até o P60
+13,Amazonas,2025,1049,Maior que o P50 até o P60
+14,Roraima,2025,1294,Maior que o P50 até o P60
+15,Pará,2025,1018,Maior que o P50 até o P60
+16,Amapá,2025,1167,Maior que o P50 até o P60
+17,Tocantins,2025,1489,Maior que o P50 até o P60
+21,Maranhão,2025,896,Maior que o P50 até o P60
+22,Piauí,2025,1070,Maior que o P50 até o P60
+23,Ceará,2025,978,Maior que o P50 até o P60
+24,Rio Grande do Norte,2025,1172,Maior que o P50 até o P60
+25,Paraíba,2025,1072,Maior que o P50 até o P60
+26,Pernambuco,2025,1072,Maior que o P50 até o P60
+27,Alagoas,2025,966,Maior que o P50 até o P60
+28,Sergipe,2025,1087,Maior que o P50 até o P60
+29,Bahia,2025,1109,Maior que o P50 até o P60
+31,Minas Gerais,2025,1634,Maior que o P50 até o P60
+32,Espírito Santo,2025,1588,Maior que o P50 até o P60
+33,Rio de Janeiro,2025,1693,Maior que o P50 até o P60
+35,São Paulo,2025,1998,Maior que o P50 até o P60
+41,Paraná,2025,1964,Maior que o P50 até o P60
+42,Santa Catarina,2025,2146,Maior que o P50 até o P60
+43,Rio Grande do Sul,2025,2022,Maior que o P50 até o P60
+50,Mato Grosso do Sul,2025,1751,Maior que o P50 até o P60
+51,Mato Grosso,2025,1725,Maior que o P50 até o P60
+52,Goiás,2025,1687,Maior que o P50 até o P60
+53,Distrito Federal,2025,2537,Maior que o P50 até o P60
+11,Rondônia,2025,1757,Maior que o P60 até o P70
+12,Acre,2025,1247,Maior que o P60 até o P70
+13,Amazonas,2025,1329,Maior que o P60 até o P70
+14,Roraima,2025,1598,Maior que o P60 até o P70
+15,Pará,2025,1254,Maior que o P60 até o P70
+16,Amapá,2025,1485,Maior que o P60 até o P70
+17,Tocantins,2025,1720,Maior que o P60 até o P70
+21,Maranhão,2025,1102,Maior que o P60 até o P70
+22,Piauí,2025,1339,Maior que o P60 até o P70
+23,Ceará,2025,1224,Maior que o P60 até o P70
+24,Rio Grande do Norte,2025,1477,Maior que o P60 até o P70
+25,Paraíba,2025,1376,Maior que o P60 até o P70
+26,Pernambuco,2025,1410,Maior que o P60 até o P70
+27,Alagoas,2025,1196,Maior que o P60 até o P70
+28,Sergipe,2025,1413,Maior que o P60 até o P70
+29,Bahia,2025,1396,Maior que o P60 até o P70
+31,Minas Gerais,2025,1973,Maior que o P60 até o P70
+32,Espírito Santo,2025,1929,Maior que o P60 até o P70
+33,Rio de Janeiro,2025,2174,Maior que o P60 até o P70
+35,São Paulo,2025,2443,Maior que o P60 até o P70
+41,Paraná,2025,2389,Maior que o P60 até o P70
+42,Santa Catarina,2025,2577,Maior que o P60 até o P70
+43,Rio Grande do Sul,2025,2461,Maior que o P60 até o P70
+50,Mato Grosso do Sul,2025,2091,Maior que o P60 até o P70
+51,Mato Grosso,2025,2096,Maior que o P60 até o P70
+52,Goiás,2025,2053,Maior que o P60 até o P70
+53,Distrito Federal,2025,3518,Maior que o P60 até o P70
+11,Rondônia,2025,2265,Maior que o P70 até o P80
+12,Acre,2025,1592,Maior que o P70 até o P80
+13,Amazonas,2025,1612,Maior que o P70 até o P80
+14,Roraima,2025,2198,Maior que o P70 até o P80
+15,Pará,2025,1544,Maior que o P70 até o P80
+16,Amapá,2025,1923,Maior que o P70 até o P80
+17,Tocantins,2025,2226,Maior que o P70 até o P80
+21,Maranhão,2025,1419,Maior que o P70 até o P80
+22,Piauí,2025,1587,Maior que o P70 até o P80
+23,Ceará,2025,1517,Maior que o P70 até o P80
+24,Rio Grande do Norte,2025,1746,Maior que o P70 até o P80
+25,Paraíba,2025,1598,Maior que o P70 até o P80
+26,Pernambuco,2025,1698,Maior que o P70 até o P80
+27,Alagoas,2025,1509,Maior que o P70 até o P80
+28,Sergipe,2025,1726,Maior que o P70 até o P80
+29,Bahia,2025,1627,Maior que o P70 até o P80
+31,Minas Gerais,2025,2503,Maior que o P70 até o P80
+32,Espírito Santo,2025,2415,Maior que o P70 até o P80
+33,Rio de Janeiro,2025,2917,Maior que o P70 até o P80
+35,São Paulo,2025,3165,Maior que o P70 até o P80
+41,Paraná,2025,3040,Maior que o P70 até o P80
+42,Santa Catarina,2025,3172,Maior que o P70 até o P80
+43,Rio Grande do Sul,2025,3124,Maior que o P70 até o P80
+50,Mato Grosso do Sul,2025,2653,Maior que o P70 até o P80
+51,Mato Grosso,2025,2648,Maior que o P70 até o P80
+52,Goiás,2025,2585,Maior que o P70 até o P80
+53,Distrito Federal,2025,5405,Maior que o P70 até o P80
+11,Rondônia,2025,3123,Maior que o P80 até o P90
+12,Acre,2025,2233,Maior que o P80 até o P90
+13,Amazonas,2025,2214,Maior que o P80 até o P90
+14,Roraima,2025,3236,Maior que o P80 até o P90
+15,Pará,2025,2125,Maior que o P80 até o P90
+16,Amapá,2025,2908,Maior que o P80 até o P90
+17,Tocantins,2025,3080,Maior que o P80 até o P90
+21,Maranhão,2025,1835,Maior que o P80 até o P90
+22,Piauí,2025,2198,Maior que o P80 até o P90
+23,Ceará,2025,1983,Maior que o P80 até o P90
+24,Rio Grande do Norte,2025,2611,Maior que o P80 até o P90
+25,Paraíba,2025,2311,Maior que o P80 até o P90
+26,Pernambuco,2025,2525,Maior que o P80 até o P90
+27,Alagoas,2025,2018,Maior que o P80 até o P90
+28,Sergipe,2025,2703,Maior que o P80 até o P90
+29,Bahia,2025,2240,Maior que o P80 até o P90
+31,Minas Gerais,2025,3462,Maior que o P80 até o P90
+32,Espírito Santo,2025,3407,Maior que o P80 até o P90
+33,Rio de Janeiro,2025,4313,Maior que o P80 até o P90
+35,São Paulo,2025,4480,Maior que o P80 até o P90
+41,Paraná,2025,4282,Maior que o P80 até o P90
+42,Santa Catarina,2025,4260,Maior que o P80 até o P90
+43,Rio Grande do Sul,2025,4364,Maior que o P80 até o P90
+50,Mato Grosso do Sul,2025,3743,Maior que o P80 até o P90
+51,Mato Grosso,2025,3579,Maior que o P80 até o P90
+52,Goiás,2025,3613,Maior que o P80 até o P90
+53,Distrito Federal,2025,8269,Maior que o P80 até o P90
+11,Rondônia,2025,6940,Maior que o P90
+12,Acre,2025,5360,Maior que o P90
+13,Amazonas,2025,5592,Maior que o P90
+14,Roraima,2025,7141,Maior que o P90
+15,Pará,2025,5696,Maior que o P90
+16,Amapá,2025,6291,Maior que o P90
+17,Tocantins,2025,7361,Maior que o P90
+21,Maranhão,2025,4754,Maior que o P90
+22,Piauí,2025,6345,Maior que o P90
+23,Ceará,2025,5609,Maior que o P90
+24,Rio Grande do Norte,2025,7897,Maior que o P90
+25,Paraíba,2025,6322,Maior que o P90
+26,Pernambuco,2025,6372,Maior que o P90
+27,Alagoas,2025,5820,Maior que o P90
+28,Sergipe,2025,7170,Maior que o P90
+29,Bahia,2025,5272,Maior que o P90
+31,Minas Gerais,2025,8707,Maior que o P90
+32,Espírito Santo,2025,8423,Maior que o P90
+33,Rio de Janeiro,2025,11894,Maior que o P90
+35,São Paulo,2025,11134,Maior que o P90
+41,Paraná,2025,9864,Maior que o P90
+42,Santa Catarina,2025,9171,Maior que o P90
+43,Rio Grande do Sul,2025,10198,Maior que o P90
+50,Mato Grosso do Sul,2025,8494,Maior que o P90
+51,Mato Grosso,2025,7910,Maior que o P90
+52,Goiás,2025,9129,Maior que o P90
+53,Distrito Federal,2025,18575,Maior que o P90
+11,Rondônia,2025,4524,Maior que o P90 até o P95
+12,Acre,2025,3368,Maior que o P90 até o P95
+13,Amazonas,2025,3437,Maior que o P90 até o P95
+14,Roraima,2025,4932,Maior que o P90 até o P95
+15,Pará,2025,3323,Maior que o P90 até o P95
+16,Amapá,2025,4663,Maior que o P90 até o P95
+17,Tocantins,2025,4645,Maior que o P90 até o P95
+21,Maranhão,2025,2871,Maior que o P90 até o P95
+22,Piauí,2025,3342,Maior que o P90 até o P95
+23,Ceará,2025,3091,Maior que o P90 até o P95
+24,Rio Grande do Norte,2025,4390,Maior que o P90 até o P95
+25,Paraíba,2025,3811,Maior que o P90 até o P95
+26,Pernambuco,2025,4020,Maior que o P90 até o P95
+27,Alagoas,2025,3287,Maior que o P90 até o P95
+28,Sergipe,2025,4370,Maior que o P90 até o P95
+29,Bahia,2025,3393,Maior que o P90 até o P95
+31,Minas Gerais,2025,5171,Maior que o P90 até o P95
+32,Espírito Santo,2025,5289,Maior que o P90 até o P95
+33,Rio de Janeiro,2025,7131,Maior que o P90 até o P95
+35,São Paulo,2025,6691,Maior que o P90 até o P95
+41,Paraná,2025,6427,Maior que o P90 até o P95
+42,Santa Catarina,2025,6124,Maior que o P90 até o P95
+43,Rio Grande do Sul,2025,6416,Maior que o P90 até o P95
+50,Mato Grosso do Sul,2025,5749,Maior que o P90 até o P95
+51,Mato Grosso,2025,5342,Maior que o P90 até o P95
+52,Goiás,2025,5654,Maior que o P90 até o P95
+53,Distrito Federal,2025,12649,Maior que o P90 até o P95
+11,Rondônia,2025,7222,Maior que o P95 até o P99
+12,Acre,2025,5846,Maior que o P95 até o P99
+13,Amazonas,2025,6242,Maior que o P95 até o P99
+14,Roraima,2025,7394,Maior que o P95 até o P99
+15,Pará,2025,5927,Maior que o P95 até o P99
+16,Amapá,2025,6674,Maior que o P95 até o P99
+17,Tocantins,2025,7435,Maior que o P95 até o P99
+21,Maranhão,2025,4986,Maior que o P95 até o P99
+22,Piauí,2025,6583,Maior que o P95 até o P99
+23,Ceará,2025,5793,Maior que o P95 até o P99
+24,Rio Grande do Norte,2025,9167,Maior que o P95 até o P99
+25,Paraíba,2025,6821,Maior que o P95 até o P99
+26,Pernambuco,2025,6993,Maior que o P95 até o P99
+27,Alagoas,2025,6175,Maior que o P95 até o P99
+28,Sergipe,2025,7671,Maior que o P95 até o P99
+29,Bahia,2025,5865,Maior que o P95 até o P99
+31,Minas Gerais,2025,8882,Maior que o P95 até o P99
+32,Espírito Santo,2025,8837,Maior que o P95 até o P99
+33,Rio de Janeiro,2025,12891,Maior que o P95 até o P99
+35,São Paulo,2025,11701,Maior que o P95 até o P99
+41,Paraná,2025,10379,Maior que o P95 até o P99
+42,Santa Catarina,2025,9868,Maior que o P95 até o P99
+43,Rio Grande do Sul,2025,10997,Maior que o P95 até o P99
+50,Mato Grosso do Sul,2025,9335,Maior que o P95 até o P99
+51,Mato Grosso,2025,8379,Maior que o P95 até o P99
+52,Goiás,2025,9347,Maior que o P95 até o P99
+53,Distrito Federal,2025,19843,Maior que o P95 até o P99
+11,Rondônia,2025,18099,Maior que o P99
+12,Acre,2025,13334,Maior que o P99
+13,Amazonas,2025,13786,Maior que o P99
+14,Roraima,2025,17258,Maior que o P99
+15,Pará,2025,16620,Maior que o P99
+16,Amapá,2025,12599,Maior que o P99
+17,Tocantins,2025,18930,Maior que o P99
+21,Maranhão,2025,13062,Maior que o P99
+22,Piauí,2025,19920,Maior que o P99
+23,Ceará,2025,17307,Maior que o P99
+24,Rio Grande do Norte,2025,20047,Maior que o P99
+25,Paraíba,2025,16738,Maior que o P99
+26,Pernambuco,2025,15421,Maior que o P99
+27,Alagoas,2025,17007,Maior que o P99
+28,Sergipe,2025,18917,Maior que o P99
+29,Bahia,2025,12254,Maior que o P99
+31,Minas Gerais,2025,25259,Maior que o P99
+32,Espírito Santo,2025,22209,Maior que o P99
+33,Rio de Janeiro,2025,31248,Maior que o P99
+35,São Paulo,2025,31200,Maior que o P99
+41,Paraná,2025,24927,Maior que o P99
+42,Santa Catarina,2025,21614,Maior que o P99
+43,Rio Grande do Sul,2025,25703,Maior que o P99
+50,Mato Grosso do Sul,2025,18932,Maior que o P99
+51,Mato Grosso,2025,18697,Maior que o P99
+52,Goiás,2025,25188,Maior que o P99
+53,Distrito Federal,2025,43048,Maior que o P99

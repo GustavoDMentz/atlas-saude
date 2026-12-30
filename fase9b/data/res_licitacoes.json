@@ -1,0 +1,204 @@
+{
+ "itens": 508937,
+ "linhas": 555854,
+ "meses": 60,
+ "por_ano": {
+  "2022": 5741,
+  "2023": 49513,
+  "2024": 193052,
+  "2025": 190819,
+  "2026": 69812
+ },
+ "por_mes_min": null,
+ "situacao": {
+  "todas": {
+   "n": 467268,
+   "deserto": 0.11499610501896128,
+   "fracassado": 0.14586061960159907,
+   "homologado": 0.6974905193593398
+  },
+  "Dispensa": {
+   "n": 41472,
+   "deserto": 0.3165268132716049,
+   "fracassado": 0.007836612654320988,
+   "homologado": 0.6700183256172839
+  },
+  "Inexigibilidade": {
+   "n": 994,
+   "deserto": 0.0,
+   "fracassado": 0.0,
+   "homologado": 0.993963782696177
+  },
+  "Pregão": {
+   "n": 424784,
+   "deserto": 0.09558269614674753,
+   "fracassado": 0.15967173904855173,
+   "homologado": 0.6994896229613168
+  }
+ },
+ "situacao_ano": {
+  "2022": {
+   "n": 6,
+   "deserto": 0.0,
+   "fracassado": 0.0,
+   "homologado": 0.0
+  },
+  "2023": {
+   "n": 41351,
+   "deserto": 0.14110904210297212,
+   "fracassado": 0.16195497085922952,
+   "homologado": 0.6499963725181979
+  },
+  "2024": {
+   "n": 171607,
+   "deserto": 0.10831725978543999,
+   "fracassado": 0.15266277016671814,
+   "homologado": 0.6908459445127529
+  },
+  "2025": {
+   "n": 170051,
+   "deserto": 0.0642042681313253,
+   "fracassado": 0.16275117464760572,
+   "homologado": 0.7308866163680308
+  },
+  "2026": {
+   "n": 41769,
+   "deserto": 0.12595465536642006,
+   "fracassado": 0.17369340898752664,
+   "homologado": 0.6562761856879504
+  }
+ },
+ "falha_por_fabricantes": {
+  "1 fabricante": {
+   "n": 33040,
+   "deserto": 0.18407990314769976,
+   "fracassado": 0.24179782082324455,
+   "homologado": 0.5307203389830508
+  },
+  "2 a 3": {
+   "n": 48990,
+   "deserto": 0.16560522555623597,
+   "fracassado": 0.22263727291283936,
+   "homologado": 0.5748520106144112
+  },
+  "4 a 9": {
+   "n": 115962,
+   "deserto": 0.106681499111778,
+   "fracassado": 0.17566099239406013,
+   "homologado": 0.6754454045290699
+  },
+  "10 ou mais": {
+   "n": 208436,
+   "deserto": 0.05135869043735247,
+   "fracassado": 0.11975378533458711,
+   "homologado": 0.7798988658389145
+  }
+ },
+ "desconto_modalidade": {
+  "Dispensa": {
+   "n": 26776,
+   "desconto_mediano": 0.005319148936170137,
+   "q1": 0.0,
+   "q3": 0.2007000326228794,
+   "sem_desconto": 0.46945025395876905
+  },
+  "Inexigibilidade": {
+   "n": 983,
+   "desconto_mediano": 0.0,
+   "q1": 0.0,
+   "q3": 0.0,
+   "sem_desconto": 0.9928789420142421
+  },
+  "Pregão": {
+   "n": 305527,
+   "desconto_mediano": 0.2696629213483146,
+   "q1": 0.07803957154549657,
+   "q3": 0.49034749034749026,
+   "sem_desconto": 0.12378938686269954
+  }
+ },
+ "desconto_por_fabricantes": {
+  "1 fabricante": {
+   "n": 18011,
+   "desconto_mediano": 0.08835019407421019,
+   "q1": 0.0003215217105821955,
+   "q3": 0.2575678172566107,
+   "sem_desconto": 0.26522680584087505
+  },
+  "2 a 3": {
+   "n": 28774,
+   "desconto_mediano": 0.14693612433907743,
+   "q1": 0.008812201957574817,
+   "q3": 0.3589743589743589,
+   "sem_desconto": 0.210884826579551
+  },
+  "4 a 9": {
+   "n": 80295,
+   "desconto_mediano": 0.25,
+   "q1": 0.064039408866995,
+   "q3": 0.47080898720089037,
+   "sem_desconto": 0.13075533968491188
+  },
+  "10 ou mais": {
+   "n": 167665,
+   "desconto_mediano": 0.32499999999999996,
+   "q1": 0.1333333333333333,
+   "q3": 0.5267279536942459,
+   "sem_desconto": 0.08535472519607551
+  }
+ },
+ "desconto_ano": {
+  "2023": {
+   "n": 24615,
+   "desconto_mediano": 0.26249999999999996,
+   "q1": 0.06834581485352698,
+   "q3": 0.4719332015464903,
+   "sem_desconto": 0.13776152752386756
+  },
+  "2024": {
+   "n": 118448,
+   "desconto_mediano": 0.27381839206626835,
+   "q1": 0.07930778700389085,
+   "q3": 0.49319398784945956,
+   "sem_desconto": 0.12336215047953532
+  },
+  "2025": {
+   "n": 124984,
+   "desconto_mediano": 0.26978860894373224,
+   "q1": 0.08263671169333686,
+   "q3": 0.49295774647887325,
+   "sem_desconto": 0.11429462971260321
+  },
+  "2026": {
+   "n": 37480,
+   "desconto_mediano": 0.2600092764378479,
+   "q1": 0.06516108483213834,
+   "q3": 0.4827368329314702,
+   "sem_desconto": 0.14762540021344717
+  }
+ },
+ "recorrencia": {
+  "pares_3_ou_mais": 55444,
+  "sempre_falhou": 0.07313685881249549,
+  "falhou_2_ou_mais": 0.3547543467282303
+ },
+ "mais_falham": {
+  "POLIDOCANOL": 0.73,
+  "CLORANFENICOL": 0.74,
+  "VIGABATRINA": 0.75,
+  "EPIRRUBICINA CLORIDRATO": 0.75,
+  "ERITROMICINA": 0.77,
+  "PROXIMETACAÍNA CLORIDRATO": 0.82,
+  "FOSFATO DE POTÁSSIO": 0.82,
+  "FENOTEROL BROMIDRATO": 0.83,
+  "RIFAMPICINA": 0.84,
+  "PETIDINA CLORIDRATO": 0.84,
+  "TETRACAÍNA CLORIDRATO": 0.89,
+  "INTERFERONA": 0.93
+ },
+ "apos_falha": {
+  "n": 75141,
+  "falha_de_novo": 0.5156572310722508,
+  "depois_de_sucesso": 0.16934790617708462
+ }
+}

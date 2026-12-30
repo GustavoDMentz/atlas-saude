@@ -1,0 +1,16 @@
+processos 188469 -> 171261 sem execuções autônomas
+última atualização 2026-12-15 00:00:00
+Estadual 2022-10 todos n 16241 | liminar ou sentença favorável em 1 ano 65.7 | improcedente 4.7 | extinta s/ mérito 9.2 | incompetência 4.3 | nada 17.6
+Estadual 2022-10 atualizados após 365d n 15840 | liminar ou sentença favorável em 1 ano 67.1 | improcedente 4.7 | extinta s/ mérito 8.9 | incompetência 3.9 | nada 17.0
+Estadual 2023-10 todos n 17104 | liminar ou sentença favorável em 1 ano 63.0 | improcedente 6.4 | extinta s/ mérito 9.0 | incompetência 4.5 | nada 18.8
+Estadual 2023-10 atualizados após 365d n 15037 | liminar ou sentença favorável em 1 ano 65.1 | improcedente 6.4 | extinta s/ mérito 7.6 | incompetência 3.9 | nada 18.5
+Estadual 2024-10 todos n 17326 | liminar ou sentença favorável em 1 ano 42.1 | improcedente 12.3 | extinta s/ mérito 13.1 | incompetência 9.9 | nada 26.2
+Estadual 2024-10 atualizados após 365d n 13003 | liminar ou sentença favorável em 1 ano 45.7 | improcedente 12.4 | extinta s/ mérito 9.4 | incompetência 8.6 | nada 27.2
+Federal 2022-10 todos n 6516 | liminar ou sentença favorável em 1 ano 38.9 | improcedente 16.0 | extinta s/ mérito 14.1 | incompetência 12.2 | nada 20.6
+Federal 2022-10 atualizados após 365d n 6265 | liminar ou sentença favorável em 1 ano 40.9 | improcedente 16.2 | extinta s/ mérito 14.3 | incompetência 12.4 | nada 18.1
+Federal 2023-10 todos n 5904 | liminar ou sentença favorável em 1 ano 39.1 | improcedente 18.6 | extinta s/ mérito 16.9 | incompetência 9.4 | nada 17.7
+Federal 2023-10 atualizados após 365d n 4819 | liminar ou sentença favorável em 1 ano 45.3 | improcedente 16.4 | extinta s/ mérito 13.3 | incompetência 8.2 | nada 18.4
+Federal 2024-10 todos n 6078 | liminar ou sentença favorável em 1 ano 17.9 | improcedente 14.3 | extinta s/ mérito 21.0 | incompetência 22.2 | nada 27.9
+Federal 2024-10 atualizados após 365d n 4079 | liminar ou sentença favorável em 1 ano 23.3 | improcedente 13.4 | extinta s/ mérito 16.9 | incompetência 16.7 | nada 32.9
+dias desde a última atualização (mediana) {False: 152.0, True: 105.0}
+sem as que tiveram incompetência: favorável/ajuizada em 90d [53.6, 34.3]

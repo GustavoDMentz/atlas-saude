@@ -1,0 +1,252 @@
+Medicamento,Indicação,Ano,Decisão,QALY incremental,Custo incremental (R$),RCEI original (R$/QALY),RCEI Ministério,RCEI administrativa,RCEI judicial,Contratos judiciais do MS (R$ mi),Desconto p/ 40 mil (%),Desconto p/ 120 mil (%),Origem
+Vedolizumabe,Pacientes com Doença de Crohn ativa moderada-grave,2022.0,desfavorável,,,437082.1818284005,,,,,,,só RCEI (Fase I)
+Trastuzumabe entansina,Câncer de mama HER2-positivo operado em estádio III com doença residual na peça cirúrgica após tratamento neoa,2022.0,favorável,,,110294.04623288164,,,,76.29153851999999,,,só RCEI (Fase I)
+Denosumabe,Osteoporose e doença renal crônica em estágio 4 e 5,2022.0,desfavorável,,,127861.23706432327,,,,,,,só RCEI (Fase I)
+Cloridrato de erlotinibe,Câncer de pulmão de células não-pequenas avançado ou metastático mutação EGFR,2013.0,favorável,,,77610.01077852045,,,,,,,só RCEI (Fase I)
+"Terapia-alvo (vemurafenibe, dabrafenibe, cobimetinibe, trametinibe) e imunoterapia (ipilimumabe, nivolumabe, pembrolizumabe)",Primeira linha do melanoma avançado não-cirúrgico e metastático,2020.0,favorável,0.81892,273482.93921827734,333955.62352644623,,,,0.2562,,,extraído
+Lenalidomida,Mieloma múltiplo inelegíveis ao transplante de células-tronco hematopoiéticas,2022.0,desfavorável,1.66,980767.392372402,590823.7303448205,,,,0.64310064,,,extraído
+Vacinas pneumocócicas conjugadas,Imunização de crianças até 5 anos de idade contra doença pneumocócica,2026.0,favorável,,,5296.334071488384,,,,,,,só RCEI (Fase I)
+Acetato de icatibanto,"Crises de angioedema hereditário tipos I e II, condicionado ao uso restrito hospitalar",2023.0,favorável,,,3108734.486620237,,,,,,,só RCEI (Fase I)
+Inebilizumabe,Distúrbio do espectro da neuromielite óptica positivos para o anticorpo anti-aquaporina 4,2024.0,desfavorável,5.13,2961198.7598771853,577231.7270715762,998387.2303180078,1075441.695500659,998387.2303180078,,,91.86565365244356,extraído
+Cloridrato de Prasugrel,Redução de eventos aterotrombóticos em pacientes diabéticos com síndrome coronariana aguda que realizaram angi,2020.0,desfavorável,,,21685.988277905086,,,,,,,só RCEI (Fase I)
+Alentuzumabe,Esclerose múltipla remitente recorrente após falha terapêutica a duas ou mais terapias,2018.0,desfavorável,,,6641.61273108254,,,,,,,só RCEI (Fase I)
+Ivacaftor,"Pacientes acima de 6 anos que apresentem uma das seguintes mutações de gating (classe III), G55ID, G1244E, G13",2020.0,favorável,3.57,9858338.02680942,2761439.2231959165,,,,25.8830312372,,,extraído
+Estradiol adesivo transdérmico,Indução da puberdade em adolescentes do sexo feminino com hipogonadismo hipogonadotrófico orgânico,2026.0,favorável,11.8,5473.008528402439,463.81428206800325,,,,,,,extraído
+Fingolimode,"Primeira linha de pacientes com esclerose múltipla remitente recorrente, de baixa e moderada atividade, em tro",2025.0,desfavorável,,,69299.47534025731,,,,,,,só RCEI (Fase I)
+Iptacopana,adultos com hemoglobinúria paroxística noturna previamente tratados com inibidor de C5 e com hemoglobina <10 g,2026.0,favorável,2.0299999999999994,994189.0,489748.2758620691,,,,,,,reconstruído
+Ezetimiba combinada a estatinas,Pacientes com alto e muito alto risco cardiovascular.,2025.0,desfavorável,0.01,3816.347442428579,381634.7442428579,,,,,,,extraído
+Alentuzumabe,Tratamento da esclerose múltipla remitente recorrente após falha terapêutica com betainterferona ou glatirâmer,2017.0,desfavorável,,,106953.11390639628,,,,,,,só RCEI (Fase I)
+Ramucirumabe,Adultos diagnosticados com câncer de estômago ou junção gastroesofágica avançado ou metastático refratários à ,2025.0,desfavorável,,,1.9082868859831088,,,,,,,só RCEI (Fase I)
+Cilgavimabe + tixagevimabe,"Profilaxia pré-exposição à Covid-19, em indivíduos adultos e pediátricos (com 12 anos de idade ou mais, pesand",2022.0,desfavorável,0.09,438.4784165759079,4871.982406398977,,,,,,,extraído
+Blinatumomabe,"Pacientes adultos com leucemia linfoblástica aguda de células B, cromossomo Philadelphia negativo e com doença",2025.0,desfavorável,1.16,658971.9918360288,568079.3033069214,,,,,,,extraído
+Acetato de lanreotida,Sintomas associados a tumores endócrinos gastroenteropancreáticos funcionais,2024.0,favorável,0.18,117536.22596202085,652979.0331223381,,,,,,,extraído
+Riociguate,"Hipertensão pulmonar tromboembólica crônica (HPTEC) inoperável, persistente ou recorrente após tratamento cirú",2022.0,desfavorável,2.24,1000469.4871781722,446638.1639188269,,,,0.10596222,,,extraído
+Adalimumabe,"Uveítes não infecciosa intermediária, posterior e pan-uveítes inativa",2018.0,desfavorável,0.632,107577.67931450122,170217.84701661585,,,,,,,extraído
+Pamoato de pasireotida,Acromegalia,2024.0,favorável,1.065,184463.03955544066,173204.7319769396,,,,,,,extraído
+Empagliflozina,Tratamento da insuficiência cardíaca com fração de ejeção reduzida (ICFEr) e classe funcional NYHA II.,2022.0,desfavorável,,,47396.06385085639,,,,,,,só RCEI (Fase I)
+Tiotrópio,Asma Moderada e grave em pacientes adultos e crianças (com idade de 6 anos ou mais),2021.0,desfavorável,,,3819.2302007077033,,,,,,,só RCEI (Fase I)
+Deutetrabenazina,Deutetrabenazina no tratamento de adultos com coreia associada à doença de Huntington e discinesia tardia,2026.0,desfavorável,0.37,201293.14230567066,544035.5197450558,,,,1.5436074,,,extraído
+Ravulizumabe,Pacientes adultos e pediátricos com síndrome hemolítico-urêmica atípica,2025.0,desfavorável,8.46,7683137.252695343,908172.252091648,,,,17.153442379999998,,,extraído
+Empagliflozina,Adultos com Insuficiência Cardíaca com Fração de Ejeção Preservada e Levemente Reduzida (FEVE > 40%) e classes,2023.0,desfavorável,-0.073,3827.6315978161474,-52433.30955912531,,,,,,,extraído
+Vacina herpes-zóster,Prevenção do herpes-zóster em idosos com idade ≥ 80 anos e indivíduos imunocomprometidos com idade ≥ 18 anos.,2026.0,desfavorável,0.00327,830.4622501656085,253963.99087633286,,,,,,,extraído
+Emicizumabe,Hemofilia A e inibidores ao fator VIII refratários ao tratamento de imunotolerância,2019.0,favorável,3.7,2793891.063210386,755105.6927595637,,,,,,,extraído
+Bezafibrato,colangite biliar primária,2026.0,favorável,0.35222,1665.9,4729.714383056045,,,,,,,extraído
+Dupilumabe,Crianças com dermatite atópica grave,2024.0,favorável,0.679,283493.83410196437,417516.692344572,,,,4.333824,,,extraído
+Fumarato de dimetila,Esclerose múltipla remitente recorrente após falha com betainterferona ou glatirâmer,2017.0,favorável,,,45617.53503813114,,,,,,,só RCEI (Fase I)
+"Inibidores de ciclina (abemaciclibe, palbociclibe e succinato de ribociclibe)",Adultas com câncer de mama avançado ou metastático com HR+ e HER2-,2021.0,favorável,,,157398.5664608597,,,,2.2357512,,,só RCEI (Fase I)
+Alectinibe,Câncer de pulmão de células não pequenas localmente avançado ou metastático cujos tumores expressam rearranjo ,2023.0,desfavorável,1.58,923667.6997092643,584599.8099425724,,,,1.22398528,,,extraído
+Pertuzumabe em combinação com trastuzumabe e quimioterapia,Tratamento neoadjuvante de pacientes com câncer de mama HER2-positivo inicial,2026.0,desfavorável,0.15,4621.389784949999,30809.265232999995,,,,76.29153851999999,,,extraído
+Carfilzomibe,"Pacientes com mieloma múltiplo recidivado ou refratário, que receberam terapia prévia",2022.0,desfavorável,1.19,282633.1222934765,237506.82545670294,,,,1.1475,,,extraído
+Daratumumabe em monoterapia ou associado à terapia antineoplásica,Controle do mieloma múltiplo recidivado ou refratário,2022.0,desfavorável,0.77,757560.2107962314,983844.4296054953,,,,15.17766406,,,extraído
+Nusinersena,Atrofia Muscular Espinhal 5q,2019.0,favorável,,,1520055.920222012,,,,,,,só RCEI (Fase I)
+Voretigeno neparvoveque,Distrofia hereditária da retina mediada por mutação bialélica no gene RPE65,2021.0,desfavorável,4.0,4858528.826201092,1214632.206550273,,,,,,,extraído
+Rivastigmina,Doença de Parkinson e demência,2024.0,favorável,0.11,4113.1511748196635,37392.28340745148,,,,,,,extraído
+Ruxolitinibe,"Mielofibrose primária, mielofibrose pós policitemia vera ou mielofibrose pós trombocitemia essencial, de risco",2020.0,desfavorável,,,433907.7726824189,,,,,,,só RCEI (Fase I)
+Abrocitinibe,Dermatite atópica moderada a grave em adultos,2024.0,desfavorável,,,39889.63413238536,,,,,,,só RCEI (Fase I)
+Nusinersena,Atrofia Muscular Espinhal (AME) 5q tipo 3,2025.0,desfavorável,2.68,7833538.866275422,2922962.2635356053,3742449.9803567426,7560028.927125339,7523574.600675778,,99.46861842454734,98.40585527364202,extraído
+Deferiprona,Sobrecarga de ferro em pacientes com doença falciforme,2025.0,favorável,-0.06155,-126786.84630035367,2059900.021126786,,,,,,,extraído
+Betadinutuximabe,Neuroblastoma de alto risco (HRNB) na fase de manutenção,2025.0,favorável,1.8,591288.2012276066,328493.4451264481,,,,,,,extraído
+"Furoato de mometasona 0,1%",Dermatite atópica,2025.0,favorável,,,563.1142568659933,,,,,,,só RCEI (Fase I)
+Ibrutinibe,Leucemia linfocítica crônica recidivada/refratária inelegível a análogos de purina,2024.0,desfavorável,3.53,539015.4295881127,152695.58911844555,,,,,,,extraído
+Alfacerliponase,Lipofuscinose Ceroide Neuronal tipo 2 (CLN2),2022.0,favorável,9.25,57940808.03057781,6263871.138440844,,,,,,,extraído
+Canabidiol,Crianças e adolescentes com epilepsias refratárias aos tratamentos convencionais,2021.0,desfavorável,,,2144.708683094143,,,,1.099,,,só RCEI (Fase I)
+Vacina da Fiocruz [ChAdOx-1 (Vacina Covid-19 recombinante)] e da Pfizer/Wyeth [BNT162b2 (Vacina Covid-19)],Prevenção da Covid-19,2021.0,favorável,,,15602.889713802584,,,,,,,só RCEI (Fase I)
+Burosumabe,Hipofosfatemia ligada ao cromossomo X em crianças,2021.0,favorável,,,3303292.1686053323,,,,,,,só RCEI (Fase I)
+Adalimumabe,Tratamento da hidradenite supurativa ativa moderada a grave,2018.0,favorável,0.651,168464.23471855494,258777.62629578332,,,,,,,extraído
+Vacina pneumocócica 23-valente,Imunização de idosos com 60 anos ou mais,2022.0,desfavorável,,,26800.057860298442,,,,,,,só RCEI (Fase I)
+Eplerenona,"Insuficiência cardíaca com fração de ejeção reduzida, classes funcionais II a IV",2026.0,favorável,,,11327.32,,,,,,,só RCEI (Fase I)
+Romosozumabe e a teriparatida,Homens com osteoporose grave e falha terapêutica aos medicamentos disponíveis no SUS,2026.0,desfavorável,0.25,11285.636065027169,45142.544260108676,,,,0.38273312,,,extraído
+Blinatumomabe,"Pacientes adultos com leucemia linfoblástica aguda de células B, cromossomo Philadelphia negativo, com doença ",2025.0,favorável,2.38,444860.157007659,186916.03235615927,201780.04643426833,247480.10566794747,206810.36693448064,,82.3649081011459,44.93946573631506,extraído
+Selumetinibe,Pediátricos com neurofibromatose tipo 1 (NF1) e neurofibroma plexiforme inoperável sintomático,2025.0,desfavorável,,,325283.03710829484,,,,,,,só RCEI (Fase I)
+Pegcetacoplana,pacientes adultos com hemoglobinúria paroxística noturna previamente tratados com inibidores do complemento,2026.0,desfavorável,,,51936499.36,,,,8.11530891,,,só RCEI (Fase I)
+Brentuximabe vedotina,Adultos com linfoma de hodgkin cd30+ refratário ou recidivado após transplante autólogo de células-tronco,2019.0,favorável,1.39,770129.9030317907,554050.2899509287,600331.5784385061,494170.44975800946,496441.3678267661,,91.93626906810344,75.80880720431031,extraído
+Alfagalsidase,Tratamento da doença de Fabry clássica em pacientes a partir dos sete anos de idade,2023.0,favorável,24.4,5043072.825671709,206683.31252752908,257662.73451026308,397537.14897143305,398508.395246566,142.71020316,90.02371111448247,69.88523875348565,extraído
+Levetiracetam,Terapia adjuvante em pacientes com epilepsia mioclônica juvenil resistentes à monoterapia,2017.0,favorável,,,35250.85719030933,,,,,,,só RCEI (Fase I)
+Vacina pneumocócica conjugada 20-valente,Imunização de pacientes de alto risco a partir de 5 anos de idade contra doença pneumocócica,2026.0,favorável,,,5.89884977203422,,,,,,,só RCEI (Fase I)
+Larotrectinibe,Pacientes pediátricos com tumores sólidos localmente avançados ou metastáticos positivos para fusão do gene NT,2025.0,favorável,2.625,1983457.9335171825,755603.02229226,,,,,,,extraído
+Empagliflozina,"Diabetes Mellitus tipo 2 e doença cardiovascular estabelecida, com objetivo de prevenção de morte",2018.0,desfavorável,0.68,24771.09259702383,36428.07734856445,,,,,,,extraído
+Vacina Influenza trivalente de alta dose,Prevenção da gripe em idosos com idade maior ou igual a 80 anos,2025.0,desfavorável,0.0002300000000001745,595.555133927706,2589370.1475098007,,,,,,,reconstruído
+Micofenolato de mofetila,Vasculite associada aos ANCA,2026.0,desfavorável,,,180220.12021569838,,,,,,,só RCEI (Fase I)
+Dicloridrato de sapropterina,Fenilcetonúria a partir de cinco anos de idade,2021.0,desfavorável,,,1501673.1441239521,,,,,,,só RCEI (Fase I)
+Dapagliflozina,"Adultos com insuficiência cardíaca com fração de ejeção reduzida (FEVE£40%), NYHA II-IV e sintomáticos apesar ",2022.0,favorável,0.428,4804.446294596222,11225.341809804258,,,,,,,extraído
+Burosumabe,Hipofosfatemia ligada ao cromossomo X em adultos,2025.0,desfavorável,3.26,6561189.882313491,2012634.9332249973,2104436.074432862,2441191.0345746716,2211760.223784145,,98.19148569678302,94.57445709034909,extraído
+Dispositivo intrauterino liberador de levonorgestrel (DIU-LNG),"Idade reprodutiva com leiomioma de útero que apresentam sangramento uterino intenso, elegíveis à terapia hormo",2026.0,favorável,,,5419.861087985545,,,,,,,só RCEI (Fase I)
+Tafamidis meglumina,Cardiomiopatia amiloide associada à transtirretina (selvagem ou hereditária) acima de 60 anos de idade,2021.0,desfavorável,2.51,3184396.4484448973,1268683.8440019512,,,,,,,extraído
+Tafamidis meglumina,Polineuropatia amiloidótica familiar relacionada à proteína transtirretina,2018.0,favorável,2.54,3876740.501202409,1526275.7878749643,,,,,,,extraído
+Nivolumabe,"Adultos com diagnóstico confirmado de carcinoma de esôfago após tratamento trimodal (quimioterapia, radioterap",2025.0,desfavorável,0.95,287770.82932793646,302916.6624504595,351915.12440376374,427203.9857969718,341690.5707782255,32.6650856,90.31567953254256,70.71922045516224,extraído
+Donepezila,Pacientes com doença de Alzheimer grave,2025.0,favorável,0.74,4827.965821537266,6524.278137212521,,,,,,,extraído
+Metotrexato,Dermatite atópica moderada a grave,2025.0,favorável,0.00814,-3325.3913291079766,-408524.73330564826,,,,,,,extraído
+Baricitinibe,"Pacientes adultos com Covid-19 hospitalizados que necessitam de oxigênio por máscara ou cateter nasal, ou que ",2022.0,favorável,,,11055.833637363121,,,,,,,só RCEI (Fase I)
+Inibidor de C1 esterase derivado do plasma humano,"Crises de angioedema hereditário tipos I e II, condicionado ao uso restrito hospitalar",2023.0,favorável,,,10991286.749559384,,,,,,,só RCEI (Fase I)
+Ocrelizumabe,Recorrencia de Esclerose Múltipla,2019.0,desfavorável,,,352032.9320952605,,,,2.99837265,,,só RCEI (Fase I)
+Aflibercepte,Edema Macular Diabético,2019.0,favorável,0.87,-42925.93048275662,-49340.14998018003,,,,,,,extraído
+Mirabegrona,Disfunção de armazenamento em pacientes com bexiga neurogênica,2020.0,desfavorável,0.37,252.4845898969163,682.3907835051791,,,,,,,extraído
+Alfa-alglicosidase como terapia de reposição enzimática,Doença de Pompe de início tardio (DPIT),2021.0,desfavorável,1.48,10300609.544050403,6959871.31354757,,,,,,,extraído
+Liraglutida 3 mg,"Obesidade e IMC acima de 35 kg/m², pré-diabetes e alto risco de doença cardiovascular",2023.0,desfavorável,0.05,6861.801475349479,137236.02950698958,,,,,,,extraído
+Daratumumabe em combinação com bortezomibe e dexametasona,Mieloma múltiplo recidivado e/ou refratário que receberam uma única terapia prévia no Sistema Único de Saúde (,2023.0,desfavorável,1.9,592051.2123364815,311605.9012297272,,,,15.17766406,,,extraído
+Mepolizumabe,Asma eosinofílica grave refratária entre 6 e 17 anos de idade,2024.0,favorável,0.49,119918.81824966677,244732.28214217705,,506406.2762197098,,,,85.24060343188661,extraído
+Ruxolitinibe,"Pacientes com mielofibrose, risco intermediário-2 ou alto, com plaquetas acima de 100.000/mm3, inelegíveis ao ",2022.0,desfavorável,2.41,926512.6797202242,384445.0953195951,,,,,,,extraído
+Emicizumabe,"Até 12 anos de idade com hemofilia A, moderada ou grave, sem inibidores do Fator VIII",2023.0,desfavorável,0.882,4251277.087148503,4820042.048921206,,,,,,,extraído
+Dapagliflozina,Pacientes adultos com insuficiência cardíaca com fração de ejeção ligeiramente reduzida ou preservada (FEVE > ,2025.0,desfavorável,0.26,5549.593921441872,21344.592005545663,,,,,,,extraído
+Enzalutamida associada à TPA,Câncer de próstata resistente à castração metastático com uso prévio de docetaxel,2024.0,desfavorável,,,570432.2457402394,,,,,,,só RCEI (Fase I)
+Inibidores de tirosina quinase,"Câncer de pulmão não pequenas células com translocação de ALK, localmente avançado ou metastático, em segunda ",2025.0,desfavorável,0.37,46023.05596472857,124386.63774250966,,,,,,,extraído
+Regorafenibe,"Tumor do estroma gastrointestinal avançado ou metastático, após falha ao imatinibe e sunitinibe",2025.0,desfavorável,0.36,136593.3574202464,379425.99283401784,,,,,,,extraído
+Abirateron,Câncer de próstata metastático resistente à castração em pacientes com uso prévio de quimioterapia,2019.0,favorável,,,148048.130229291,,,,0.3312,,,só RCEI (Fase I)
+Semaglutida,"Obesidade graus II e III, sem diabetes, com idade a partir de 45 anos e com doença cardiovascular estabelecida",2025.0,desfavorável,0.62,18599.547432466763,29999.270052365748,,,,,,,extraído
+Bosutinibe,Segunda linha de pacientes com leucemia mieloide crônica com cromossomo Philadelphia positivo com resistência ,2025.0,desfavorável,0.52,10091.12706901679,19406.013594263055,,,,,,,extraído
+Satralizumabe,Distúrbio do espectro da neuromielite óptica,2025.0,desfavorável,2.47,5047226.924577343,2043411.7103551996,,,,2.54912,,,extraído
+Selexipague,Hipertensão arterial pulmonar (HAP – Grupo I) em classe funcional III que não alcançaram resposta satisfatória,2021.0,favorável,0.325,137193.1446437945,422132.7527501369,,,,,,,extraído
+Vacina dengue tetravalente (atenuada),Prevenção de infecção causada pelo vírus da dengue e suas complicações.,2023.0,favorável,0.0059,392.93658571233686,66599.42130717574,,,,,,,extraído
+Givosirana,Adultos com porfirias hepáticas agudas,2021.0,desfavorável,4.7,18068433.78321351,3844347.613449683,,,,83.56765056,,,extraído
+Nirmatrelvir/ritonavir,"Covid-19 nos seguintes grupos de pacientes com sintomas leves a moderados, que não requerem oxigênio suplement",2022.0,favorável,0.13,971.965773179836,7476.659793691046,,,,,,,extraído
+Emicizumabe,"Hemofilia A grave ou com nível de atividade de fator VIII inferior a 2%, sem anticorpos inibidores do fator VI",2025.0,favorável,3.85,6898860.268857187,1791911.758144724,,,,,,,extraído
+Rifapentina + isoniazida,Infecção Latente pelo Mycobacterium Tuberculosis (ILTB),2020.0,favorável,0.12,277.6416033353684,2313.680027794737,,,,,,,extraído
+"Dipropionato de beclometasona 100 µg fumarato de formoterol di-hidratado 6 µg e brometo de glicopirrônio 12,5 µg","Pulmonar obstrutiva crônica grave e muito grave com perfil exacerbador, (Tripla combinação fixa em um único di",2024.0,favorável,0.05,-354.60227434226493,-7092.045486845298,,,,,,,extraído
+Inotersena,Polineuropatia amiloidótica familiar relacionada à transtirretina em pacientes adultos no Estágio 2 no SUS,2024.0,desfavorável,6.4799999999999995,11307759.797068467,1745024.6600414303,,,,157.48687592000002,,,reconstruído
+Lumacaftor + Ivacaftor,Fibrose cística homozigótica para a mutação F508del,2020.0,desfavorável,1.64,5137426.344585436,3132577.039381364,,,,25.8830312372,,,extraído
+"Tacrolimo tópico 0,3mg/g e 1mg/g",Dermatite atópica,2025.0,favorável,0.009619999999999962,77.28561888231589,8033.848116664884,,,,,,,reconstruído
+Ofatumumabe em primeira linha de terapia modificadora do curso da doença,Esclerose múltipla recorrente,2022.0,desfavorável,,,74123.77666283377,,,,,,,só RCEI (Fase I)
+Dimesilato de lisdexanfetamina,Adultos com Transtorno do Déficit de Atenção com Hiperatividade,2021.0,desfavorável,0.77,4368.423072301766,5673.276717275022,,,,,,,extraído
+Ciclosporina oral,Dermatite atópica moderada a grave,2022.0,favorável,0.027980000000000005,415.82215611697177,14861.40658030635,,,,,,,reconstruído
+Hidroxiureia 100 mg,Doença falciforme a partir dos 9 meses de idade,2024.0,favorável,,,7345.029616086662,,,,,,,só RCEI (Fase I)
+Marstacimabe,"Adultos e adolescentes (≥ 12 anos de idade, acima de 35kg) com hemofilia B grave sem inibidores contra o fator",2026.0,desfavorável,4.63,14559217.397255376,3144539.3946555885,,,,,,,extraído
+Acetato de noretisterona (10 mg) e o dienogeste,Endometriose,2025.0,desfavorável,,,11873.911982870202,,,,,,,só RCEI (Fase I)
+Ixequizumabe,Adultos com espondiloartrite axial radiográfica e não radiográfica que não responderam à terapia convencional ,2024.0,desfavorável,0.64,50611.33041488603,79080.20377325943,,,,,,,extraído
+Larotrectinibe,Tumores sólidos localmente avançados ou metastáticos positivos para fusão do gene NTRK,2021.0,desfavorável,3.9699999999999998,2128759.9464329984,536211.5734088157,,,,,,,reconstruído
+Fumarato de dimetila,Esclerose múltipla remitente-recorrente após a 1ª falha terapêutica,2016.0,desfavorável,,,11826.705285709908,,,,,,,só RCEI (Fase I)
+Ponatinibe,Resgate de pacientes com leucemia mieloide crônica em que houve falha aos inibidores de tirosina quinase de se,2025.0,favorável,1.7,513051.7860340887,301795.1682553463,,,,3.37878,,,extraído
+Furoato de fluticasona/brometo de umeclidínio/trifenatato,Doença Pulmonar Obstrutiva Crônica (DPOC) grave a muito grave (GOLD 3 e 4) com perfil exacerbador e sintomátic,2024.0,favorável,0.47,-4410.951111716815,-9385.002365354927,,,,,,,extraído
+Ixequizumabe,"Adultos com psoríase em placas moderada a grave em segunda etapa após falha, toxicidade (intolerância, hiperse",2024.0,desfavorável,-0.03,-38231.735539128065,1274391.1846376022,,,,,,,extraído
+Sunitinibe,"Indivíduos com tumor do estroma gastrointestinal avançado ou metastático, após falha ao imatinibe e sunitinibe",2025.0,favorável,,,22051.05479147666,,,,,,,só RCEI (Fase I)
+Rosuvastatina,Pacientes com alto e muito alto risco cardiovascular.,2025.0,desfavorável,0.011900000000000688,491.0060592573247,41261.01338296608,,,,,,,reconstruído
+Lenalidomida em combinação com rituximabe,Linfoma folicular previamente tratados,2024.0,favorável,3.1,208566.77708937466,67279.6055127015,,,,0.64310064,,,extraído
+Pembrolizumabe em primeira linha,Câncer de cólon e reto metastático e alta instabilidade de microssatélite,2023.0,desfavorável,1.55,308018.61723399087,198721.6885380586,,,,9.953433,,,extraído
+Nirsevimabe,Prevenção de infecção do trato respiratório inferior associado ao vírus sincicial respiratório para os bebês p,2025.0,favorável,,,378.95764836168945,,,,,,,só RCEI (Fase I)
+Inibidor de C1 esterase derivado de plasma humano subcutâneo,Profilaxia de longo prazo em pacientes com angioedema hereditário tipos I e II,2025.0,desfavorável,,,5739302.264019091,,,,,,,só RCEI (Fase I)
+Maribavir,"Citomegalovírus refratário, com ou sem resistência, em pacientes adultos pós-transplantes",2024.0,favorável,0.82,108930.6330574487,132842.23543591305,,,,,,,extraído
+Migalastate,Doença de Fabry com mutações suscetíveis e idade igual ou superior a 16 anos,2021.0,desfavorável,0.78,13935336.81057845,17865816.42381853,,,,18.45114031,,,extraído
+Nivolumabe e pembrolizumabe,Primeira linha do carcinoma de esôfago avançado ou metastático em pacientes com maior expressão de PD-L1,2025.0,desfavorável,,,317642.8760468093,,,,32.6650856,,,só RCEI (Fase I)
+Certolizumabe pegol,Pacientes com psoríase em placas moderada a grave,2022.0,desfavorável,0.39000000000000057,12157.307334668061,31172.58290940524,,,,,,,reconstruído
+Lanadelumabe,Profilaxia de longo prazo em pacientes com angioedema hereditário tipo I e II,2025.0,desfavorável,,,477116.2481897835,,,,,,,só RCEI (Fase I)
+Sorafenibe,"Carcinoma diferenciado da tireoide localmente avançado e/ou metastático, refratário ao iodo, progressivo",2024.0,desfavorável,0.8900000000000001,182886.78031428,205490.76439806737,,,,,,,reconstruído
+Tezacaftor-ivacaftor,Fibrose cística com 12 anos de idade ou mais com mutação F508del do gene CFTR em homozigose ou com mutação F50,2022.0,desfavorável,2.55,4834428.29340274,1895854.2327069568,,,,25.8830312372,,,extraído
+Pegcetacoplana,Hemoglobinúria paroxística noturna para pacientes sem tratamento prévio com inibidores do complemento,2025.0,desfavorável,,,8764277.10177106,,,,8.11530891,,,só RCEI (Fase I)
+Certolizumabe pegol,Psoríase em placas moderada a grave,2021.0,desfavorável,0.00018999999999991246,72906.69876211375,383719467.1691965,,,,,,,reconstruído
+Elafibranor,colangite biliar primária com resposta inadequada ou intolerantes ao ácido ursodesoxicólico,2026.0,desfavorável,5.942,739760.08,124496.81588690676,,,,,,,extraído
+Golimumabe,"Adultos com retocolite ulcerativa moderada a grave, com resposta inadequada ou intolerantes às terapias conven",2022.0,desfavorável,-2.28,548632.973792062,-240628.4972772202,,,,,,,extraído
+Metotrexato,Uveítes não infecciosas e de não incorporar o micofenolato de mofetila para o tratamento de uveítes não infecc,2026.0,favorável,0.0024,-3819.005767178861,-1591252.4029911922,,,,,,,extraído
+Dapagliflozina,Pacientes adultos com doença renal crônica em uso de terapia padrão,2022.0,favorável,,,12141.17171745557,,,,,,,só RCEI (Fase I)
+Romosozumabe,"Mulheres com osteoporose na pós menopausa, a partir de 70 anos, que apresentam risco muito alto de fratura por",2022.0,favorável,,,78272.17441492503,,,,,,,só RCEI (Fase I)
+Ponatinibe,Leucemia mieloide crônica em que houve falha de inibidores de tirosinoquinase de segunda geração,2023.0,desfavorável,1.658,580972.3104967902,350405.4948714054,,,,3.37878,,,extraído
+Dapagliflozina,Diabetes Mellitus tipo 2,2020.0,favorável,0.5630000000000006,17662.545950431602,31372.1952938394,,,,,,,reconstruído
+Casirivimabe + imdevimabe,Pacientes de alto risco infectados por SARS-CoV-2,2021.0,desfavorável,0.41,-4067.585745514647,-9920.940842718652,,,,,,,extraído
+Vacina adsorvida meningocócica B recombinante,Prevenção de doença meningocócica do sorotipo B em crianças menores de 1 ano de idade,2026.0,desfavorável,,,337583.9895200711,,,,,,,só RCEI (Fase I)
+Dispositivo intrauterino liberador de levonorgestrel,Endometriose com contraindicação ou não adesão aos contraceptivos orais combinados (COCs),2025.0,favorável,,,225.23086051506192,,,,,,,só RCEI (Fase I)
+Adalimumabe,Uveítes não infecciosas em crianças e adolescentes não associadas à artrite idiopática juvenil,2026.0,favorável,0.28,36357.54736978272,129848.3834635097,,,,,,,extraído
+Ustequinumabe,Pacientes com Doença de Crohn ativa moderada a grave,2025.0,favorável,,,55499.65840327584,,,,,,,só RCEI (Fase I)
+Enzalutamida,Câncer de próstata sensível à castração e metastático.,2024.0,desfavorável,,,355001.7886952487,,,,,,,só RCEI (Fase I)
+Alfagalsidase e Beta-agalsidase,Doença de Fabry,2020.0,desfavorável,14.74,8012782.326382654,543608.0275700579,,,,142.71020316,,,extraído
+Rituximabe,Terapia de indução de remissão dos pacientes com diagnóstico recente em idade fértil e para os casos de recidi,2023.0,favorável,0.25,1227.1232505820024,4908.493002328009,,,,,,,extraído
+Testosterona injetável,Uso da testosterona injetável em homens e em adolescentes do sexo masculino com hipogonadismo hipogonadotrófic,2026.0,favorável,4.864,9634.902927151521,1980.859976799244,,,,,,,extraído
+Dapsona,"Púrpura trombocitopênica idiopática refratária, crônica ou dependente de corticosteroide em crianças e adolesc",2025.0,desfavorável,0.012,188.70836983610744,15725.697486342284,,,,,,,extraído
+Edaravona,"Adultos com esclerose lateral amiotrófica em estágios iniciais (graus 1 ou 2, e duração da doença menor ou igu",2026.0,favorável,0.701,41146.98488610359,58697.55333253009,,182143.41985295733,61637.87607949004,,40.73763645310701,-108.56562548849627,extraído
+Vutrisirana,Adultos com amiloidose hereditária mediada por transtirretina com polineuropatia em estágio II,2025.0,desfavorável,3.21,5398388.413459992,1681740.9387725831,,,,53.28788026,,,extraído
+"Cloridrato de Propranolol (solução oral 3,75 mg/mL)",Hemangiona Infantil,2018.0,desfavorável,,,1177.2031113353012,,,,,,,só RCEI (Fase I)
+Dexrazoxano,Prevenção de cardiotoxicidade causada por antraciclinas em crianças,2016.0,desfavorável,0.77,9310.040485020061,12090.961668857222,,,,,,,extraído
+Carfilzomibe,Mieloma múltiplo recidivado ou refratário que receberam uma terapia prévia,2023.0,favorável,1.08,144438.42530030027,133739.2826854632,,,,1.1475,,,extraído
+Trastuzumabe,Câncer de mama HER2-positivometastático em primeira linhade tratamento,2017.0,favorável,,,273295.74104332866,,,,76.29153851999999,,,só RCEI (Fase I)
+Betaína anidra,"Homocistinúria com deficiências ou defeitos da cistationina-betasintetase, não responsivos a piridoxina (B6)",2022.0,desfavorável,,,587922.2029961272,,,,,,,só RCEI (Fase I)
+Risanquizumabe,Adultos com psoríase em placas moderada a grave,2020.0,favorável,0.337,79615.43342465466,236247.57692775867,,,,,,,extraído
+Lumasirana,Hiperoxalúria primária tipo 1,2025.0,desfavorável,6.7,58043791.442806154,8663252.454150172,6789076.639000813,,,53.665276989999995,,99.46640574500609,extraído
+Elexacaftor + Tezacaftor + Ivacaftor (combinação),Fibrose cística com 6 anos de idade ou mais com ao menos uma mutação f508del no gene regulador de condução tra,2023.0,favorável,7.15,4758033.610689671,665459.2462503036,631807.9685807952,1315153.1010420623,1318913.5165430428,25.8830312372,99.87169448223081,93.46703950959338,extraído
+Pancreatina,Pacientes com insuficiência pancreática exócrina,2025.0,favorável,0.41,3557.8948829773963,8677.792397505846,,,,,,,extraído
+Micofenolato de sódio,Síndrome nefrótica primária em crianças e adolescentes,2025.0,favorável,-0.016,-8823.572067275161,551473.2542046976,,,,,,,extraído
+Asciminibe,Adultos com leucemia mieloide crônica cromossomo Philadelphia positivo,2026.0,favorável,0.16,17793.388332660328,111208.67707912704,,,,,,,extraído
+Delandistrogeno moxeparvoveque,Pacientes deambuladores de 4 a 7 anos de idade com diagnóstico de Distrofia Muscular de Duchenne,2025.0,desfavorável,2.22,12332575.10916375,5555214.013136824,6978335.477137122,,,102.70536822,99.02432030896443,97.88255573865486,extraído
+Durvalumabe,"Câncer de pulmão Não pequenas células (CPNPC) estágio III irressecável, cuja doença Não progrediu após a terap",2024.0,favorável,1.583,244349.41885080055,154358.44526266618,211808.54590799336,225448.62115038783,179567.1132675706,,74.44247050062205,32.99755657302092,extraído
+Finerenona,Doença renal crônica estágios 3 e 4 com albuminúria associada ao diabetes tipo 2,2025.0,desfavorável,0.343,3431.035297967449,10003.018361421133,,9432.363237892007,9687.460071308158,,-105.13006486599656,-382.45839603844684,extraído
+Vosoritida,Acondroplasia (ACH) a partir de 6 meses de idade e cujas epífises não estão fechadas,2026.0,desfavorável,6.3,6761521.440786783,1073257.3715534576,1336047.2620919037,1427571.9368771156,1402452.9056990999,895.286051,97.1490842149003,91.44725264470087,extraído
+Trióxido de arsênio em primeira linha,Leucemia promielocítica aguda de risco baixo a intermediário,2025.0,favorável,0.31,29670.376754580157,95710.89275671018,,,,,,,extraído
+Pertuzumabe e trastuzumabe em combinação,Combinação de dose fixa subcutânea no tratamento neoadjuvante de pacientes com câncer de mama HER2-positivo,2024.0,desfavorável,0.115,14490.449311824299,126003.90705934171,,,,76.29153851999999,,,extraído
+Ixequizumabe,"Adultos com psoríase moderada a grave, que tenham apresentado falha terapêutica, contraindicação ou intolerânc",2020.0,desfavorável,0.336,89486.54812178158,266329.0122672071,,,,,,,extraído
+Nivolumabe,"Adultos com câncer de estômago ou da junção esofagogástrica, avançado ou metastático não tratados anteriorment",2025.0,desfavorável,0.39,328615.35582221445,842603.4764672165,,,,32.6650856,,,extraído
+Pembrolizumabe + axitinibe,Primeira linha de câncer de células renais,2021.0,desfavorável,0.79,426276.3569816786,539590.325293264,,,,9.953433,,,extraído
+Liraglutida,Obesidade e Diabetes Mellitus tipo 2,2025.0,desfavorável,0.34,81927.18354980873,240962.30455826095,,,,,,,extraído
+Pegcetacoplana,Indivíduos com hemoglobinúria paroxística noturna previamente tratados com inibidor de C5 e com hemoglobina <1,2026.0,desfavorável,0.01,653953.648296,65395364.82960001,,,,8.11530891,,,extraído
+Lanadelumabe,Profilaxia de longo prazo em pacientes com angioedema hereditário com 12 anos ou mais,2021.0,desfavorável,3.048,20760651.53127828,6811237.379028307,,,,,,,extraído
+Abemaciclibe,"Câncer de mama precoce, receptor hormonal positivo, receptor do fator de crescimento epidérmico humano 2 (HER2",2025.0,favorável,,,96081.33582861442,,,,2.2357512,,,só RCEI (Fase I)
+Lenalidomida,Mieloma múltiplo recém-diagnosticados que foram submetidos ao transplante de células-tronco,2026.0,favorável,,,135651.92969808297,,,,0.64310064,,,só RCEI (Fase I)
+Sildenafila e bosentana em uso associado,Hipertensão arterial pulmonar,2022.0,favorável,0.51,38088.0936746335,74682.53661692842,,,,,,,extraído
+Blinatumomabe,Leucemia linfoblástica aguda (LLA) B derivada pediátrica em primeira recidiva medular de alto risco,2022.0,favorável,3.72,305015.08855612617,81993.30337530273,,,,,,,extraído
+Acetato de lanreotida,Tumores neuroendócrinos gastroenteropancreáticos,2018.0,desfavorável,,,88791.90572319429,,,,,,,só RCEI (Fase I)
+Riociguate,Hipertensão Pulmonar Tromboembólica Crônica Inoperável ou Persistente/Recorrente após Tratamento Cirúrgico,2020.0,desfavorável,,,582145.4763012511,,,,0.10596222,,,só RCEI (Fase I)
+Luspatercepte,Adultos com anemia dependente de transfusão,2026.0,desfavorável,0.465,265319.4782300683,570579.5230754158,,,,,,,extraído
+"Veruprevir, ritonavir, ombitasvir e dasabuvir",Hepatite C crônicacausada por infecção pelo genótipo 1 do HCV,2015.0,desfavorável,,,10948.589025920559,,,,,,,só RCEI (Fase I)
+Ciclossilicato de zircônio sódico,Hiperpotassemia em pacientes com doença renal crônica estágios 4 e 5,2025.0,favorável,0.7,29275.018516273063,41821.45502324723,,,,,,,extraído
+Cetuximabe,Carcinoma espinocelular de cabeça e pescoço recidivado ou metastático,2024.0,desfavorável,0.06,25754.809351924836,429246.8225320807,,,,,,,reconstruído
+Tetraidrocanabinol 27mg/ml + canabidiol 25mg/ml,Espasticidade moderada a grave relacionada à esclerose múltipla,2020.0,desfavorável,1.98,7667.002294062145,3872.2233808394667,,,,1.099,,,extraído
+Palivizumabe,Prevenção da infecção pelo vírus sincicial respiratório em crianças prematuras com idade gestacional de 29 a 3,2023.0,desfavorável,0.06,5733.879141263935,95564.65235439892,,,,,,,extraído
+Patisirana,Amiloidose hereditária relacionada à transtirretina (ATTRh) com polineuropatia em estágio 2 ou que apresentem ,2023.0,desfavorável,10.24,8543531.254422773,834329.2240647238,1364360.2512178055,1793290.7341199683,1368307.4878284298,90.92608206,97.17897774914172,91.53693324742517,extraído
+Rituximabe associado à quimioterapia com fludarabina e ciclofosfamida,Primeira linha da leucemia linfocítica crônica,2023.0,favorável,0.5,16760.14454018888,33520.28908037776,,,,,,,extraído
+Onasemnogeno abeparvoveque,Atrofia Muscular Espinhal (AME) 5q em pacientes menores de dois anos de idade com mutações bialélicas no gene ,2026.0,desfavorável,10.38,11962272.8814901,1152434.7670029,1166819.9494480416,,,213.86284146,,,extraído
+Riociguate,Hipertensão pulmonar tromboembólica crônica (HPTEC) inoperável ou persistente/recorrente,2018.0,desfavorável,2.05,1787501.6027154475,871952.0013246086,845257.6722338136,878887.3113246895,850086.5653444013,0.10596222,95.36469822929655,86.09409468788965,extraído
+Banlanivimabe + etesevimabe,Adultos de alto risco infectados por SARS-CoV-2,2021.0,desfavorável,,,179402.45903175444,,,,,,,só RCEI (Fase I)
+Evolocumabe,Hipercolesterolemia familiar homozigótica (HFHo),2018.0,desfavorável,,,712517.6726503139,,,,0.019176,,,só RCEI (Fase I)
+Vacina vírus sincicial respiratório A e B (recombinante),Prevenção da doença do trato respiratório inferior causada pelo vírus sincicial respiratório (VSR) em crianças,2025.0,favorável,0.001,158.8727100182879,158872.7100182879,,,,,,,extraído
+Romiplostim,Adultos com púrpura trombocitopênica idiopática primária refratária ou dependente de corticosteroide,2024.0,favorável,0.01,-880.1274784639694,-88012.74784639695,,,,,,,extraído
+Benazepril associado a anlodipino,Adultos com hipertensão arterial sistêmica com controle inadequado da pressão arterial,2023.0,desfavorável,0.14,1147.6865991214106,8197.761422295789,,,,,,,extraído
+Risdiplam,Atrofia muscular espinhal (AME) tipo II,2022.0,favorável,0.1841,17116613.50808706,92974543.77016328,,,,,,,extraído
+Dapagliflozina,Diabetes Mellitus tipo 2 (DM2) com necessidade de segunda intensificação de tratamento e alto risco para desen,2023.0,favorável,0.11,609.5715578035312,5541.559616395738,,,,,,,extraído
+"Ácido meso2,3-dimercaptossuccínico (DMSA, succimer)",Intoxicação aguda por mercúrio,2026.0,favorável,1.23,23452.92517767765,19067.418843640367,,,,,,,extraído
+Esilato de nintedanibe,Fibrose pulmonar idiopática,2018.0,desfavorável,0.37,335648.8505756508,907159.055609867,,,,0.6108096,,,extraído
+Nivolumabe,Adultos com carcinoma espinocelular de cabeça e pescoço recidivado ou metastático após quimioterapia à base de,2024.0,desfavorável,0.12,151143.14877056424,1259526.239754702,,,,32.6650856,,,extraído
+Aflibercepte e ranibizumabe,Degeneração Macular Relacionada à Idade (DMRI) neovascular em pacientes acima de 60 anos,2021.0,favorável,,,27533.786636075416,,,,,,,só RCEI (Fase I)
+Omalizumabe,Asma alérgica grave não controlada apesar do uso de corticoide inalatório associado a um beta-2 agonista de lo,2019.0,favorável,5.47,311455.94248010125,56938.92915541157,,,,,,,extraído
+TSH recombinante,Diagnóstico de carcinoma diferenciado de tireoide com indicação de iodo radioativo e contraindicação à indução,2024.0,favorável,0.0085,1979.2324897812323,232850.8811507332,,,,,,,extraído
+Insulinas análogas de ação rápida,Diabetes Mellitus tipo 1,2017.0,favorável,,,273445.392839992,,,,,,,só RCEI (Fase I)
+Natalizumabe 300mg,Esclerose múltipla,2013.0,desfavorável,,,280977.60911757144,,,,,,,só RCEI (Fase I)
+Vismodegibe,Carcinoma basocelular localmente avançado ou metastático sem indicação de cirurgia e radioterapia,2026.0,desfavorável,0.015,278001.13168407546,18533408.778938364,,,,0.63874174,,,extraído
+Ocrelizumabe,Esclerose Múltipla primariamente,2019.0,desfavorável,,,83343.55901418946,,,,2.99837265,,,só RCEI (Fase I)
+Omalizumabe,Asma alérgica grave,2016.0,desfavorável,,,35484.975452871906,,,,,,,só RCEI (Fase I)
+Aminoácidos + análogos associados à dieta muito restritiva em proteínas,Adultos com doença renal crônica em estágios 4 ou 5 pré-dialítico,2022.0,desfavorável,,,107856.74763841029,,,,,,,só RCEI (Fase I)
+Niraparibe,"Manutenção de pacientes adultas com carcinoma de ovário (incluindo trompa de Falópio ou peritoneal primário), ",2025.0,desfavorável,1.268,262586.5326610372,207087.17086832592,,,,0.5385923199999999,,,extraído
+Alectinibe,Câncer de pulmão não pequenas células com translocação em ALK em estágio localmente avançado ou metastático co,2025.0,desfavorável,0.55,258468.27772617174,469942.32313849404,,,,1.22398528,,,extraído
+Azacitidina,Síndrome mielodisplásica de alto risco,2024.0,desfavorável,,,104780.50434507338,,,,0.02079735,,,só RCEI (Fase I)
+Crizotinibe,"Tratamento, em primeira linha, de pacientes adultos com câncer de pulmão não pequenas células (CPNPC) avançado",2022.0,favorável,1.84,183954.90272444524,99975.49061111154,,,,1.291878,,,extraído
+Hidroxiureia,Doença falciforme com 2 anos ou mais,2024.0,favorável,0.016,224.99950457931283,14062.46903620705,,,,,,,extraído
+Tafamidis 61mg,"Cardiopatia amiloide associada à transtirretina (selvagem ou hereditária), classe NYHA II e III acima de 60 an",2024.0,favorável,2.43,329893.44973702997,135758.6212909588,174836.01048261285,,,,77.12141801360886,31.364254040826555,extraído
+Vareniclina,Cessação do tabagismo,2019.0,desfavorável,0.6099999999999994,1920.5691742125036,3148.4740560860746,,,,,,,reconstruído
+Olaparibe,"Câncer de ovário (incluindo trompas de Falópio ou peritoneal primário), seroso ou endometrioide, recém diagnos",2024.0,favorável,0.51,57943.891261404344,113615.47306157714,181949.40659345113,189409.04439468172,151638.80090997164,,76.09269908747463,33.477520118720136,extraído
+Tafamidis meglumina,"Cardiomiopatia amiloide associada à transtirretina (selvagem ou hereditária), classes NYHA II e III acima de 6",2022.0,desfavorável,2.55,1442697.2325748813,565763.6206176005,,,,,,,extraído
+Lenalidomida,Terapia de manutenção em pacientes com mieloma múltiplo submetidos ao transplante de células-tronco hematopoié,2022.0,desfavorável,3.29,1940272.911581198,589748.6053438291,,,,0.64310064,,,extraído
+Trastuzumabe entansina em monoterapia,"Pacientes com câncer de mama HER2-positivo metastático ou localmente avançado iressecável, com tratamento prév",2022.0,desfavorável,,,389329.73934647604,,,,76.29153851999999,,,só RCEI (Fase I)
+Natalizumabe,Esclerose múltipla remitente-recorrente com alta atividade de doença,2020.0,favorável,,,40881.1756729658,,,,,,,só RCEI (Fase I)
+Sacubitril + valsartana,Adultos com insuficiência cardíaca crônica sintomática (NYHA classe II-IV) com fração de ejeção reduzida,2019.0,favorável,,,36453.01074423741,,,,,,,só RCEI (Fase I)
+Dabigatrana,Prevenção do acidente cerebral vascular em pacientes acima de 60 anos com fibrilação atrial não valvar que não,2020.0,desfavorável,0.35,6371.146396378328,18203.275418223795,,,,,,,extraído
+Sotatercepte,em adição à terapia de base para adultos com hipertensão arterial pulmonar em classe funcional III ou IV,2026.0,desfavorável,,,702259.0,,,,,,,só RCEI (Fase I)
+Venetoclax em combinação com azacitidina,Adultos com leucemia mielóide aguda recém-diagnosticada e inelegível à quimioterapia intensiva,2026.0,favorável,,,94384.20767760971,,,,10.329898969999999,,,só RCEI (Fase I)
+Alfa-alglicosidase,Doença de Pompe de início tardio,2022.0,desfavorável,2.41,9451184.63879066,3921653.37709156,,,,,,,extraído
+Succinato de Ribociclibe em associação aos inibidores de aromatase não esteroidais,"Adjuvante de pacientes adultos com câncer de mama inicial, receptor hormonal positivo (RH+), receptor do fator",2026.0,favorável,0.344,25685.17,74666.19186046511,,,,,,,extraído
+Belimumabe intravenoso,Tratamento adjuvante de pacientes adultos com lúpus eritematoso sistêmico com alto grau de atividade apesar da,2023.0,desfavorável,0.58,97301.76083860217,167761.6566182796,,,,,,,extraído
+Cabozantinibe,Segunda linha para pacientes com carcinoma de células renais metastático,2021.0,desfavorável,0.1399999999999999,150431.39954843218,1074509.9967745163,,,,5.3470773,,,reconstruído
+Icatibanto,Crise aguda moderada ou grave do angioedema hereditário,2015.0,desfavorável,,,19616188.821893115,,,,,,,só RCEI (Fase I)
+Tocilizumabe,Pacientes adultos com Covid-19 hospitalizados,2022.0,favorável,0.06999999999999995,1513.8948426212528,21627.069180303628,,,,,,,reconstruído
+Trastuzumabe,"Adultos com câncer de estômago ou da junção esofagogástrica, avançado ou metastático, HER2+ e não tratados ant",2025.0,favorável,0.163,23380.161301564072,143436.57240223358,,,,76.29153851999999,,,extraído
+Pegvisomanto,Acromegalia,2024.0,desfavorável,0.856,237950.13867784146,277979.133969441,,,,0.0491508,,,extraído
+Molnupiravir,Pacientes infectados por SARS-CoV-2 não hospitalizados com alto risco de agravamento da doença,2022.0,desfavorável,0.08,751.3199882195856,9391.49985274482,,,,,,,extraído
+Rituximabe,Pênfigo vulgar moderado a grave em adultos,2026.0,favorável,0.2671,-1529.7483215352004,-5727.24942544066,,,,,,,extraído
+Alfaelosulfase,Mucopolissacaridose tipo IV a (Síndrome de Morquio A),2018.0,favorável,,,7581749.693016598,,,,,,,só RCEI (Fase I)
+Insulinas análogas de ação prolongada,Diabetes Mellitus tipo 2.,2024.0,favorável,0.002472,4185.000966472639,1692961.5560164398,,,,,,,extraído
+Secuquinumabe como primeira etapa de terapia biológica,Psoríase em pacientes adultos,2021.0,desfavorável,0.3139,83068.13720868928,264632.4855326196,,,,,,,extraído
+Toxina botulínica A,"Tratamento profilático de migrânea crônica em adultos que apresentaram resposta inadequada, intolerância ou sã",2026.0,desfavorável,0.13,927.0,7130.7692307692305,,,,,,,extraído
+Pembrolizumabe,Câncer de pulmão não pequenas células avançado ou metastático,2023.0,desfavorável,1.23,282846.7416841877,229956.7005562502,421599.71257170115,426296.06845823914,425784.7798420668,9.953433,90.60558246942577,71.81674740827732,extraído
+Ipilimumabe,Melanoma metastático com progressão após quimioterapia,2018.0,desfavorável,,,310664.2471882595,,,,4.1624554,,,só RCEI (Fase I)
+Adalimumabe,Retocolite ulcerativa moderada a grave,2019.0,desfavorável,,,58170.91378028708,,,,,,,só RCEI (Fase I)
+Fingolimode,Esclerose múltipla remitente recorrente após falha terapêutica com betainterferona ou glatirâmer,2017.0,favorável,,,123665.23598364805,,,,,,,só RCEI (Fase I)
+Nusinersena,Atrofia Muscular Espinhal 5q tipo II,2021.0,favorável,,,1088089.8010663479,,,,,,,só RCEI (Fase I)
+Migalastate,Adultos e adolescentes de 12 anos ou mais com diagnóstico de doença de Fabry e que possuam uma variante patogê,2025.0,desfavorável,,,11946797.174154846,,,,18.45114031,,,só RCEI (Fase I)
+Dabigatrana,Prevenção de acidente vascular cerebral e do idarucizumabe para reversão do efeito anticoagulante da dabigatra,2019.0,desfavorável,,,2328464.6291208784,,,,,,,só RCEI (Fase I)
+Inibidor da C1 esterase derivado de plasma de uso subcutâneo,Profilaxia de crises de angioedema hereditário,2023.0,desfavorável,0.83,36679958.44386687,44192721.01670708,,,,,,,extraído
+Inotersena,Polineuropatia amiloidótica familiar relacionada à transtirretina em pacientes adultos em estágio 2 ou pacient,2023.0,desfavorável,,,3496221.9211725546,,,,157.48687592000002,,,só RCEI (Fase I)
+Sirolimo,Indivíduos com linfangioleiomiomatose (ampliação de uso),2020.0,favorável,0.0985,8146.7122806786365,82707.73889013844,,,,,,,extraído
+Risdiplam,Atrofia muscular espinhal (AME) tipo I,2022.0,favorável,0.63,3925975.731705161,6231707.5106431125,4736477.598440823,9424869.006041477,9528127.747675117,,99.57559106588248,98.7267731976474,extraído

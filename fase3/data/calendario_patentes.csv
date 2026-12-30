@@ -1,0 +1,46 @@
+medicamento,estado,vencimento_chave,documento,tipo,primeira_a_vencer,base,confianca,antes_adi5529,nulidade_ou_acao,entrada_observada,concorrente,n_br,n_nao_lidas,regex,projetar
+vedolizumabe,livre nas famílias consultadas (há pedido em recurso),2017-08-06,BRPI9711079B8,molécula/composição,2017-08-06,INPI: 20 anos de 06/08/1997,alta,,,,,3.0,0.0,^vedolizumab,True
+trastuzumabe entansina,livre nas famílias consultadas,2020-06-23,BRPI0017590B8,molécula/composição,2020-06-23,INPI: 20 anos de 23/06/2000,alta,2030-02-04,,,,4.0,0.0,trastuzumab.*entansin,True
+pertuzumabe,livre nas famílias consultadas,2020-06-23,BRPI0012198B8,molécula/composição,2020-06-23,INPI: 20 anos de 23/06/2000,alta,2026-12-20,concorrente,,,3.0,0.0,^pertuzumab,True
+nintedanibe,livre nas famílias consultadas,2020-10-09,BRPI0014735B8,formulação/sólido,2020-10-09,estimado: 20 anos do depósito,média,2022-07-10,titular,2022-10,sun,1.0,0.0,^nintedanib,True
+tofacitinibe,livre nas famílias consultadas (há pedido em recurso),2020-11-23,BRPI0016263B8,formulação/sólido,2020-11-23,INPI: 20 anos de 23/11/2000,alta,2026-07-26,ambos,2026-10,teva,3.0,0.0,^tofacitinib,True
+eltrombopague,livre nas famílias consultadas,2021-05-24,BRPI0111116B8,molécula/composição,2021-05-24,INPI: 20 anos de 24/05/2001,alta,2023-10-08,,2026-04,natcofarma,2.0,0.0,eltrombopag,True
+ustequinumabe,livre nas famílias consultadas,2021-08-07,BRPI0113109B8,uso/método,2021-08-07,estimado: 20 anos do depósito,média,,titular,2024-10,amgen,2.0,0.0,^ustequinumab,True
+ivacaftor,livre nas famílias consultadas (há pedido em recurso),2025-06-24,BRPI0511321B8,formulação/sólido,2025-06-24,INPI: 20 anos de 24/06/2005,alta,2029-03-26,titular,,,3.0,0.0,^ivacaftor,True
+secuquinumabe,livre nas famílias consultadas,2025-08-04,BRPI0513078B8,molécula/composição,2025-08-04,INPI: 20 anos de 04/08/2005,alta,2029-02-19,titular,,,3.0,0.0,^secuquinumab,True
+daratumumabe,livre nas famílias consultadas,2026-03-23,BRPI0608927B1,uso/método,2026-03-23,INPI: 20 anos de 23/03/2006,alta,,,,,1.0,0.0,^daratumumab,True
+nivolumabe,livre nas famílias consultadas,2026-05-02,BRPI0610235B8,molécula/composição,2026-05-02,INPI: 20 anos de 02/05/2006,alta,2030-05-05,titular,,,1.0,0.0,^nivolumab,True
+ibrutinibe,protegido,2026-12-28,BRPI0622054B8,formulação/sólido,2026-12-28,INPI: 20 anos de 28/12/2006,alta,,,,,2.0,0.0,^ibrutinib,True
+eculizumabe,protegido,2027-03-15,BRPI0708909B8,uso/método,2027-03-15,INPI: 20 anos de 15/03/2007,alta,2031-02-09,ambos,2026-10,amgen/bionovis,3.0,0.0,^eculizumab,True
+pembrolizumabe,protegido,2028-06-13,BRPI0812913B8,uso/método,2028-06-13,INPI: 20 anos de 13/06/2008,alta,,,,,2.0,0.0,^pembrolizumab,True
+dupilumabe,protegido,2029-10-27,BRPI0919853B8,molécula/composição,2029-10-27,INPI: 20 anos de 27/10/2009,alta,2030-10-27,,,,1.0,0.0,^dupilumab,True
+upadacitinibe,protegido,2030-12-01,BR112012013349B1,molécula/composição,2030-12-01,INPI: 20 anos de 01/12/2010,alta,,titular,,,1.0,0.0,^upadacitinib,True
+inotersena,protegido,2031-04-29,BR112012027547B1,uso/método,2031-04-29,INPI: 20 anos de 29/04/2011,alta,,,,,1.0,0.0,^inotersen,True
+emicizumabe,sem patente concedida; pedido em recurso,2031-11-17,BR112013012213A2,uso/método,2031-11-17,estimado: 20 anos do depósito,baixa,,,,,1.0,0.0,^emicizumab,False
+trastuzumabe deruxtecana,protegido,2035-01-28,BR112016013482B1,molécula/composição,2033-10-10,INPI: 20 anos de 28/01/2015,alta,,,,,4.0,0.0,deruxtecan,True
+ravulizumabe,protegido,2035-03-06,BR112016020454B1,uso/método,2035-03-06,INPI: 20 anos de 06/03/2015,alta,,,,,1.0,0.0,^ravulizumab,True
+risdiplam,protegido,2035-05-11,BR112016026205B1,formulação/sólido,2033-02-08,INPI: 20 anos de 11/05/2015,alta,,,,,2.0,0.0,^risdipla,True
+delandistrogeno,protegido,2037-04-14,BR112018071182A2,uso/método,2037-04-14,INPI: 20 anos de 14/04/2017,alta,,,,,1.0,0.0,delandistrogen,False
+elexacaftor,protegido,2037-12-08,BR112019011626A2,formulação/sólido,2037-12-08,INPI: 20 anos de 08/12/2017,alta,,,,,1.0,0.0,^elexacafto,False
+onasemnogeno,sem patente concedida; pedido em recurso,2038-11-01,BR112019013268A2,processo/meio,2038-11-01,estimado: 20 anos do depósito,baixa,,titular,,,1.0,0.0,onasemnogen,False
+abemaciclibe,não lido,,,,,,,,,,,,,^abemaciclib,False
+aflibercepte,não lido,,,,,,,,,,,,,^aflibercept,False
+dapagliflozina,não lido,,,,,,,,,,,,,^dapagliflozin,False
+dolutegravir,não lido,,,,,,,,,,,,,^dolutegravi,False
+ocrelizumabe,não lido,,,,,,,,,,,,,^ocrelizumab,False
+olaparibe,não lido,,,,,,,,,,,,,^olaparib,False
+paliperidona palmitato,não lido,,,,,,,,,,,,,paliperidona,False
+risanquizumabe,não lido,,,,,,,,,,,,,^risanquizumab,False
+ruxolitinibe,não lido,,,,,,,,,,,,,^ruxolitinib,False
+selexipague,não lido,,,,,,,,,,,,,^selexipagu,False
+semaglutida,não lido,,,,,,,,,,,,,^semaglutid,False
+belimumabe,nenhum membro brasileiro nas famílias consultadas,,,,,,,,,,,,,^belimumab,False
+brentuximabe,nenhum membro brasileiro nas famílias consultadas,,,,,,,,,,,,,^brentuximab,False
+burosumabe,nenhum membro brasileiro nas famílias consultadas,,,,,,,,,,,,,burosumab,False
+mepolizumabe,nenhum membro brasileiro nas famílias consultadas,,,,,,,,,,,,,^mepolizumab,False
+natalizumabe,nenhum membro brasileiro nas famílias consultadas,,,,,,,,,,,,,^natalizumab,False
+nusinersena,nenhum membro brasileiro nas famílias consultadas,,,,,,,,,,,,,^nusinersen,False
+omalizumabe,nenhum membro brasileiro nas famílias consultadas,,,,,,,,,,,,,^omalizumab,False
+tafamidis,nenhum membro brasileiro nas famílias consultadas,,,,,,,,,,,,,^tafamidi,False
+tezacaftor,nenhum membro brasileiro nas famílias consultadas,,,,,,,,,,,,,^tezacafto,False
+vosoritida,nenhum membro brasileiro nas famílias consultadas,,,,,,,,,,,,,^vosoritid,False

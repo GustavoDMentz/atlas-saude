@@ -1,0 +1,106 @@
+{
+ "apresentação×ano": {
+  "pares": 1398,
+  "itens": 759,
+  "mediana": 0.8758166293320748,
+  "ic": [
+   0.8547723929372164,
+   0.9007589033138547
+  ],
+  "ms_mais_barato": 0.734620886981402,
+  "valor_ms_bi": 27.25846858585861,
+  "custo_a_preco_dos_outros_bi": 61.09700926275561,
+  "economia_aritmetica_bi": 32.865316677576445,
+  "economia_p25_bi": 28.92705903725293,
+  "se_outros_pagassem_ms_bi": 5.6001088370609295,
+  "valor_outros_bi": 20.48142030562197
+ },
+ "mesmo fabricante": {
+  "pares": 856,
+  "itens": 528,
+  "mediana": 0.9152696306225823,
+  "ic": [
+   0.8883995462184241,
+   0.9377506194379368
+  ],
+  "ms_mais_barato": 0.7102803738317757,
+  "valor_ms_bi": 20.9320334980749,
+  "custo_a_preco_dos_outros_bi": 48.14295815055785,
+  "economia_aritmetica_bi": 26.47779688943121,
+  "economia_p25_bi": 23.591476490748008,
+  "se_outros_pagassem_ms_bi": 2.7634321247447065,
+  "valor_outros_bi": 10.089160401120452
+ },
+ "≥3 compras dos outros": {
+  "pares": 1215,
+  "itens": 650,
+  "mediana": 0.8889777777777778,
+  "ic": [
+   0.8644137371451034,
+   0.912124288209051
+  ],
+  "ms_mais_barato": 0.7275720164609053,
+  "valor_ms_bi": 19.380475606473716,
+  "custo_a_preco_dos_outros_bi": 47.218446724164956,
+  "economia_aritmetica_bi": 26.872187964773055,
+  "economia_p25_bi": 23.06666799727029,
+  "se_outros_pagassem_ms_bi": 5.509669450811779,
+  "valor_outros_bi": 20.09163767350734
+ },
+ "1 fabricante": {
+  "pares": 530,
+  "itens": 272,
+  "mediana": 0.8313282571755197,
+  "ic": [
+   0.8134883120437176,
+   0.864568400719527
+  ],
+  "ms_mais_barato": 0.8622641509433963,
+  "valor_ms_bi": 18.375706450506602,
+  "custo_a_preco_dos_outros_bi": 41.531969299467136,
+  "economia_aritmetica_bi": 22.553442327522923,
+  "economia_p25_bi": 20.981398048089382,
+  "se_outros_pagassem_ms_bi": 3.348952368724521,
+  "valor_outros_bi": 12.699743570546795
+ },
+ "≥5 fabricantes": {
+  "pares": 402,
+  "itens": 281,
+  "mediana": 0.957644701706643,
+  "ic": [
+   0.929078513953203,
+   0.9927568192287414
+  ],
+  "ms_mais_barato": 0.5796019900497512,
+  "valor_ms_bi": 1.6025353656797947,
+  "custo_a_preco_dos_outros_bi": 2.342530720760535,
+  "economia_aritmetica_bi": 0.626638604102345,
+  "economia_p25_bi": 0.17784846169019797,
+  "se_outros_pagassem_ms_bi": 0.6786688993046435,
+  "valor_outros_bi": 2.735445028473549
+ },
+ "maiores_a_favor": {
+  "MICOFENOLATO": 920.0,
+  "INFLIXIMABE": 974.0,
+  "TRASTUZUMABE": 1042.0,
+  "NICOTINA": 1045.0,
+  "NUSINERSENA": 1060.0,
+  "RISANQUIZUMABE": 1136.0,
+  "ADALIMUMABE": 1215.0,
+  "ELEXACAFTOR": 1507.0,
+  "VEDOLIZUMABE": 1635.0,
+  "UPADACITINIBE": 2054.0,
+  "TOFACITINIBE": 2615.0,
+  "SECUQUINUMABE": 3726.0
+ },
+ "maiores_contra": {
+  "BEVACIZUMABE": -73.0,
+  "ALFAVESTRONIDASE": -26.0,
+  "ALFA-ALGLICOSIDASE": -21.0,
+  "RITUXIMABE": -12.0,
+  "SUNITINIBE": -5.0,
+  "BORTEZOMIBE": -3.0,
+  "VORETIGENO NEPARVOVEQUE": -3.0,
+  "BRENTUXIMABE VEDOTINA": -1.0
+ }
+}

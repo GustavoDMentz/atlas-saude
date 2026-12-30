@@ -1,0 +1,492 @@
+estrategia,recorte,chave,economia_ano_mi,gasto_ano_mi
+2. Preço do Ministério (aritmética),comprador,Estadual,455.52652684808714,7930.820605015073
+2. Preço do Ministério (aritmética),comprador,Federal,174.91729486246763,1538.0129975484153
+2. Preço do Ministério (aritmética),comprador,Municipal,47.9893569797218,2034.0606639970486
+2. Preço do Ministério (aritmética),uf,SP,269.77836067427177,3894.5058630386307
+2. Preço do Ministério (aritmética),uf,RJ,86.01418700796391,1063.2225226971436
+2. Preço do Ministério (aritmética),uf,PR,65.68516460168324,1358.3490447549168
+2. Preço do Ministério (aritmética),uf,DF,51.105198315725026,775.0930937367855
+2. Preço do Ministério (aritmética),uf,CE,36.60965048085732,632.4496423895129
+2. Preço do Ministério (aritmética),uf,PE,19.820273329525307,259.44355811429284
+2. Preço do Ministério (aritmética),uf,BA,17.99255220827465,442.31650790406803
+2. Preço do Ministério (aritmética),uf,RS,17.98012472211838,596.0167544064511
+2. Preço do Ministério (aritmética),uf,MG,16.478942557160906,205.16258520284282
+2. Preço do Ministério (aritmética),uf,ES,13.713029933580968,289.58134920927864
+2. Preço do Ministério (aritmética),uf,SC,11.570117901716447,479.1290729555146
+2. Preço do Ministério (aritmética),uf,PB,10.776816724737326,195.44456698870204
+2. Preço do Ministério (aritmética),uf,PA,9.783687815373797,195.8382974371685
+2. Preço do Ministério (aritmética),uf,SE,7.5098250999626135,139.43404125081136
+2. Preço do Ministério (aritmética),uf,RN,7.507764318611349,120.1831614251327
+2. Preço do Ministério (aritmética),uf,MS,6.899621068013693,89.51504438320329
+2. Preço do Ministério (aritmética),uf,AL,5.759341823593134,247.60089163779773
+2. Preço do Ministério (aritmética),uf,TO,5.527849661771588,107.88348025578203
+2. Preço do Ministério (aritmética),uf,RR,4.656114340062287,58.529201372775006
+2. Preço do Ministério (aritmética),uf,AM,3.252226806706774,32.274441154460675
+2. Preço do Ministério (aritmética),uf,RO,2.855014788643675,112.9189108793082
+2. Preço do Ministério (aritmética),uf,MA,1.9478790386957519,51.505749162397734
+2. Preço do Ministério (aritmética),uf,GO,1.307558973658224,89.91110923232631
+2. Preço do Ministério (aritmética),uf,AC,1.2829637207102274,21.015584608489988
+2. Preço do Ministério (aritmética),uf,AP,1.212256055688495,11.06895524248772
+2. Preço do Ministério (aritmética),uf,PI,0.8396826963682648,15.88834753440363
+2. Preço do Ministério (aritmética),uf,MT,0.5669740248014197,17.866919418320645
+2. Preço do Ministério (aritmética),nome_pdm,NUSINERSENA,109.3492888212072,340.1321112157491
+2. Preço do Ministério (aritmética),nome_pdm,ANFOTERICINA B,75.23561455433305,266.2725459692979
+2. Preço do Ministério (aritmética),nome_pdm,DUPILUMABE,41.850121719757254,238.29495426627489
+2. Preço do Ministério (aritmética),nome_pdm,BETA-AGALSIDASE,36.602857093124854,94.13768138118307
+2. Preço do Ministério (aritmética),nome_pdm,ENOXAPARINA,21.441661052258834,189.93127235180916
+2. Preço do Ministério (aritmética),nome_pdm,VEDOLIZUMABE,18.29950150078331,53.62118528574668
+2. Preço do Ministério (aritmética),nome_pdm,MICOFENOLATO,15.935274056244323,33.85384539719055
+2. Preço do Ministério (aritmética),nome_pdm,TRASTUZUMABE,15.886195637701583,261.7034546315559
+2. Preço do Ministério (aritmética),nome_pdm,NIVOLUMABE,14.787169502023705,210.82295358081643
+2. Preço do Ministério (aritmética),nome_pdm,SIROLIMO,14.076127860845165,22.546438565205808
+2. Preço do Ministério (aritmética),nome_pdm,LENALIDOMIDA,12.507733658394837,88.37752030267875
+2. Preço do Ministério (aritmética),nome_pdm,NINTEDANIBE,11.008213686976221,196.04942065195294
+2. Preço do Ministério (aritmética),nome_pdm,INFLIXIMABE,10.958020658064816,32.459225844585156
+2. Preço do Ministério (aritmética),nome_pdm,MIGLUSTATE,10.274838258206477,25.437685273770896
+2. Preço do Ministério (aritmética),nome_pdm,PEMBROLIZUMABE,10.156816679137826,442.8215168035801
+2. Preço do Ministério (aritmética),nome_pdm,UPADACITINIBE,9.735615453868682,15.051147569317594
+2. Preço do Ministério (aritmética),nome_pdm,ABEMACICLIBE,9.622935068894131,91.14262372672367
+2. Preço do Ministério (aritmética),nome_pdm,DASATINIBE,9.251188102781361,24.636107993790105
+2. Preço do Ministério (aritmética),nome_pdm,BELIMUMABE,9.036148124070635,103.05454432380736
+2. Preço do Ministério (aritmética),nome_pdm,RIBOCICLIBE,8.918944103229547,92.20952890020581
+2. Preço do Ministério (aritmética),nome_pdm,BEVACIZUMABE,8.301193376463681,53.39979834449867
+2. Preço do Ministério (aritmética),nome_pdm,VENETOCLAX,8.054961044613226,65.27167709192896
+2. Preço do Ministério (aritmética),nome_pdm,DARATUMUMABE,7.899276629304487,118.63087118710772
+2. Preço do Ministério (aritmética),nome_pdm,RUXOLITINIBE,7.7555791591022025,96.65475676482212
+2. Preço do Ministério (aritmética),nome_pdm,ETONOGESTREL,6.730251804662355,42.53182192811025
+2. Preço do Ministério (aritmética),nome_pdm,TERIPARATIDA,6.380401502628725,68.6010723458728
+2. Preço do Ministério (aritmética),nome_pdm,ALFA-ALGLICOSIDASE,6.156185696108967,40.34765774108675
+2. Preço do Ministério (aritmética),nome_pdm,SECUQUINUMABE,6.059769295273895,15.49420816618987
+2. Preço do Ministério (aritmética),nome_pdm,CLADRIBINA,4.951378537723595,11.789111218389388
+2. Preço do Ministério (aritmética),nome_pdm,IBRUTINIBE,4.882769809079514,130.39662635047583
+2. Preço do Ministério (aritmética),nome_pdm,OCRELIZUMABE,4.704866465621001,105.54431269845426
+2. Preço do Ministério (aritmética),nome_pdm,TOFACITINIBE,4.154398912254525,7.071818537896996
+2. Preço do Ministério (aritmética),nome_pdm,DENOSUMABE,4.139535512299966,36.72294041340238
+2. Preço do Ministério (aritmética),nome_pdm,RITUXIMABE,3.799252704435485,77.1196783611842
+2. Preço do Ministério (aritmética),nome_pdm,OMALIZUMABE,3.584401903552361,205.14113633784086
+2. Preço do Ministério (aritmética),nome_pdm,PAZOPANIBE,3.5640262824268634,69.01374846556382
+2. Preço do Ministério (aritmética),nome_pdm,PALBOCICLIBE,3.4981674426683953,30.358479230183466
+2. Preço do Ministério (aritmética),nome_pdm,CLOZAPINA,3.492288357981018,9.413794448267769
+2. Preço do Ministério (aritmética),nome_pdm,BECLOMETASONA DIPROPIONATO,3.487703853286185,70.55534232511718
+2. Preço do Ministério (aritmética),nome_pdm,BLINATUMOMABE,3.3455322723473233,47.450365653407076
+"2b. Preço do Ministério, mesmo fabricante (precedente)",comprador,Estadual,319.63206257943534,7930.820605015073
+"2b. Preço do Ministério, mesmo fabricante (precedente)",comprador,Federal,39.65910237424586,1538.0129975484153
+"2b. Preço do Ministério, mesmo fabricante (precedente)",comprador,Municipal,7.405825094307503,2034.0606639970486
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,SP,225.04041871868736,3894.5058630386307
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,PR,41.18429928727406,1358.3490447549168
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,RJ,22.88424617606375,1063.2225226971436
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,CE,16.203662160876846,632.4496423895129
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,DF,10.565029587816829,775.0930937367855
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,BA,10.530499475874889,442.31650790406803
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,RS,6.128139100769915,596.0167544064511
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,ES,4.624822741295123,289.58134920927864
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,PE,4.409252712433592,259.44355811429284
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,PB,4.357629961237908,195.44456698870204
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,SE,4.248578696444829,139.43404125081136
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,TO,2.816530617722627,107.88348025578203
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,PA,2.629573800144008,195.8382974371685
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,SC,2.0256576982030974,479.1290729555146
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,AL,1.8556044086395094,247.60089163779773
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,RO,1.2957321421058723,112.9189108793082
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,RN,1.1654839173558924,120.1831614251327
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,AM,1.138093878835208,32.274441154460675
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,GO,0.9777561009027892,89.91110923232631
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,MG,0.9735708510257032,205.16258520284282
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,MS,0.8231875186886115,89.51504438320329
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,RR,0.5146326597832871,58.529201372775006
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,MA,0.10955569558403157,51.505749162397734
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,MT,0.060979900153229356,17.866919418320645
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,PI,0.0583395780062043,15.88834753440363
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,AC,0.048808801933230186,21.015584608489988
+"2b. Preço do Ministério, mesmo fabricante (precedente)",uf,AP,0.02690386013031254,11.06895524248772
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,NUSINERSENA,109.3492888212072,340.1321112157491
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,DUPILUMABE,39.85989121291524,238.29495426627489
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,BETA-AGALSIDASE,35.98527734328134,94.13768138118307
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,NIVOLUMABE,14.787169502023705,210.82295358081643
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,ANFOTERICINA B,13.606588940206615,266.2725459692979
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,SIROLIMO,11.79611578286958,22.546438565205808
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,MIGLUSTATE,10.207037658835068,25.437685273770896
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,PEMBROLIZUMABE,10.156816679137826,442.8215168035801
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,VEDOLIZUMABE,8.956293058567189,53.62118528574668
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,UPADACITINIBE,7.722236219605794,15.051147569317594
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,ALFA-ALGLICOSIDASE,5.728899099017708,40.34765774108675
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,RIBOCICLIBE,5.500845066880317,92.20952890020581
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,ABEMACICLIBE,5.303463987789915,91.14262372672367
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,RUXOLITINIBE,5.184347949048045,96.65475676482212
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,BEVACIZUMABE,5.048583605276497,53.39979834449867
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,OCRELIZUMABE,4.405786721002029,105.54431269845426
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,SECUQUINUMABE,4.071522129774533,15.49420816618987
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,BLINATUMOMABE,3.3455322723473233,47.450365653407076
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,DENOSUMABE,3.1419579285113373,36.72294041340238
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,TRASTUZUMABE,2.924559610498423,261.7034546315559
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,DASATINIBE,2.886299732611847,24.636107993790105
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,TRAMETINIBE,2.4708437442781115,23.281947163756424
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,ALFAGALSIDASE,2.3268995796356657,13.444003882122399
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,TOFACITINIBE,2.3198218633199366,7.071818537896996
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,ENOXAPARINA,2.2674371656396968,189.93127235180916
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,NINTEDANIBE,2.136289795860502,196.04942065195294
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,CLADRIBINA,1.8946206982013227,11.789111218389388
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,OMALIZUMABE,1.777800640049342,205.14113633784086
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,RIOCIGUATE,1.7043135953560788,47.144293869729644
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,VENETOCLAX,1.6902145398261517,65.27167709192896
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,INOTERSENA,1.5355481372699331,24.558496210089938
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,ELEXACAFTOR,1.5323746915399772,3.26311544924383
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,INFLIXIMABE,1.457044964654917,32.459225844585156
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,VOSORITIDA,1.4165137593572776,16.42504743525995
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,MICOFENOLATO,1.4076480285781454,33.85384539719055
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,OLAPARIBE,1.3402570845854902,56.220082197606565
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,TIOTRÓPIO BROMETO,1.3175072261574514,185.11571918490128
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,ANIDULAFUNGINA,1.3095727793244147,18.954625729779554
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,PERTUZUMABE,1.2138105976444429,82.71333304758433
+"2b. Preço do Ministério, mesmo fabricante (precedente)",nome_pdm,DAROLUTAMIDA,1.1601310821128326,17.164341142345368
+3. Consórcio estadual (volume),comprador,Estadual,170.2344922569279,7930.820605015073
+3. Consórcio estadual (volume),comprador,Municipal,106.9002224311688,2034.0606639970486
+3. Consórcio estadual (volume),comprador,Federal,62.20226913694757,1538.0129975484153
+3. Consórcio estadual (volume),uf,SP,146.92035825169415,3894.5058630386307
+3. Consórcio estadual (volume),uf,RJ,43.60988865134199,1063.2225226971436
+3. Consórcio estadual (volume),uf,PR,30.127574711546995,1358.3490447549168
+3. Consórcio estadual (volume),uf,RS,25.49260400145992,596.0167544064511
+3. Consórcio estadual (volume),uf,DF,18.778477434715555,775.0930937367855
+3. Consórcio estadual (volume),uf,PE,11.312752568210401,259.44355811429284
+3. Consórcio estadual (volume),uf,CE,7.367576965255667,632.4496423895129
+3. Consórcio estadual (volume),uf,MG,7.326775339126519,205.16258520284282
+3. Consórcio estadual (volume),uf,RO,6.770578626661115,112.9189108793082
+3. Consórcio estadual (volume),uf,AL,5.962014720054762,247.60089163779773
+3. Consórcio estadual (volume),uf,PB,5.746127512785361,195.44456698870204
+3. Consórcio estadual (volume),uf,PA,5.192647043100038,195.8382974371685
+3. Consórcio estadual (volume),uf,ES,4.026193132106806,289.58134920927864
+3. Consórcio estadual (volume),uf,SE,3.922178350609255,139.43404125081136
+3. Consórcio estadual (volume),uf,BA,3.912012859840447,442.31650790406803
+3. Consórcio estadual (volume),uf,TO,2.7530409163368366,107.88348025578203
+3. Consórcio estadual (volume),uf,SC,2.4550148190497527,479.1290729555146
+3. Consórcio estadual (volume),uf,RN,2.2192501914898326,120.1831614251327
+3. Consórcio estadual (volume),uf,MS,1.8505361250672976,89.51504438320329
+3. Consórcio estadual (volume),uf,MA,0.8280797507691745,51.505749162397734
+3. Consórcio estadual (volume),uf,RR,0.7759307571362444,58.529201372775006
+3. Consórcio estadual (volume),uf,GO,0.66836415257807,89.91110923232631
+3. Consórcio estadual (volume),uf,AM,0.5029432316458418,32.274441154460675
+3. Consórcio estadual (volume),uf,PI,0.4234411308874222,15.88834753440363
+3. Consórcio estadual (volume),uf,MT,0.17244862948319417,17.866919418320645
+3. Consórcio estadual (volume),uf,AC,0.1492132471663201,21.015584608489988
+3. Consórcio estadual (volume),uf,AP,0.07096070492530845,11.06895524248772
+3. Consórcio estadual (volume),nome_pdm,ENOXAPARINA,18.312816974403407,189.93127235180916
+3. Consórcio estadual (volume),nome_pdm,NINTEDANIBE,13.417090695302784,196.04942065195294
+3. Consórcio estadual (volume),nome_pdm,TRASTUZUMABE,12.493734986755154,261.7034546315559
+3. Consórcio estadual (volume),nome_pdm,ANFOTERICINA B,11.735159378755734,266.2725459692979
+3. Consórcio estadual (volume),nome_pdm,NUSINERSENA,8.718336519338644,340.1321112157491
+3. Consórcio estadual (volume),nome_pdm,DUPILUMABE,8.38791444739893,238.29495426627489
+3. Consórcio estadual (volume),nome_pdm,PEMBROLIZUMABE,6.78625935902005,442.8215168035801
+3. Consórcio estadual (volume),nome_pdm,OMALIZUMABE,6.522243365981276,205.14113633784086
+3. Consórcio estadual (volume),nome_pdm,ALTEPLASE,5.763592295703354,114.64262643693532
+3. Consórcio estadual (volume),nome_pdm,CEFTRIAXONA SÓDICA,5.42938559075166,68.06587111647337
+3. Consórcio estadual (volume),nome_pdm,AZITROMICINA,5.417972851202138,82.14628423335145
+3. Consórcio estadual (volume),nome_pdm,GLICOSE,4.883041054994488,91.28649420018773
+3. Consórcio estadual (volume),nome_pdm,CANABIDIOL,4.788132857907523,112.5334190566638
+3. Consórcio estadual (volume),nome_pdm,VALSARTANA,4.472651320722247,164.5853813911012
+3. Consórcio estadual (volume),nome_pdm,RITUXIMABE,4.135599930181524,77.1196783611842
+3. Consórcio estadual (volume),nome_pdm,BRENTUXIMABE VEDOTINA,4.066938898883125,167.3930314964864
+3. Consórcio estadual (volume),nome_pdm,LENALIDOMIDA,4.008610145434495,88.37752030267875
+3. Consórcio estadual (volume),nome_pdm,HEPARINA SÓDICA,3.9459767679194666,61.609067683811446
+3. Consórcio estadual (volume),nome_pdm,AMOXICILINA,3.84953746318528,111.04007115638798
+3. Consórcio estadual (volume),nome_pdm,LEVOTIROXINA SÓDICA,3.735594841900506,46.42445018482889
+3. Consórcio estadual (volume),nome_pdm,MESALAZINA,3.731944512334912,156.2742425504039
+3. Consórcio estadual (volume),nome_pdm,LIDOCAÍNA CLORIDRATO,3.2976148995043197,52.76375979433811
+3. Consórcio estadual (volume),nome_pdm,DEXAMETASONA,3.160431352176679,48.25590354906996
+3. Consórcio estadual (volume),nome_pdm,NIVOLUMABE,3.0130397445618797,210.82295358081643
+3. Consórcio estadual (volume),nome_pdm,ATORVASTATINA CÁLCICA,2.9883921916148464,64.47124545673053
+3. Consórcio estadual (volume),nome_pdm,OCRELIZUMABE,2.96430534799204,105.54431269845426
+3. Consórcio estadual (volume),nome_pdm,USTEQUINUMABE,2.9636980727284556,190.04118012007729
+3. Consórcio estadual (volume),nome_pdm,SALBUTAMOL,2.8639167803225773,46.97426075231155
+3. Consórcio estadual (volume),nome_pdm,HIDROCORTISONA,2.808544344014407,43.571930053796294
+3. Consórcio estadual (volume),nome_pdm,TIOTRÓPIO BROMETO,2.7825306225531317,185.11571918490128
+3. Consórcio estadual (volume),nome_pdm,RIBOCICLIBE,2.654059207188106,92.20952890020581
+3. Consórcio estadual (volume),nome_pdm,PAZOPANIBE,2.639012810243964,69.01374846556382
+3. Consórcio estadual (volume),nome_pdm,LEUPRORRELINA ACETATO,2.592192497715898,128.7902068663282
+3. Consórcio estadual (volume),nome_pdm,CARBONATO DE LÍTIO,2.567792370983676,33.426712017215124
+3. Consórcio estadual (volume),nome_pdm,BETA-AGALSIDASE,2.5413290167596174,94.13768138118307
+3. Consórcio estadual (volume),nome_pdm,ELTROMBOPAG OLAMINA,2.3886378640360513,326.6814906703358
+3. Consórcio estadual (volume),nome_pdm,PERTUZUMABE,2.380891283681587,82.71333304758433
+3. Consórcio estadual (volume),nome_pdm,RUXOLITINIBE,2.3427137107104947,96.65475676482212
+3. Consórcio estadual (volume),nome_pdm,ABEMACICLIBE,2.2176463865004767,91.14262372672367
+3. Consórcio estadual (volume),nome_pdm,CLORETO DE SÓDIO,2.0914592898361235,78.37473137755725
+3b. Compra nacional conjunta (volume),comprador,Estadual,512.2186262113177,7930.820605015073
+3b. Compra nacional conjunta (volume),comprador,Municipal,241.43868801463927,2034.0606639970486
+3b. Compra nacional conjunta (volume),comprador,Federal,177.49549715213584,1538.0129975484153
+3b. Compra nacional conjunta (volume),uf,SP,224.80857332930685,3894.5058630386307
+3b. Compra nacional conjunta (volume),uf,RJ,99.29703603586307,1063.2225226971436
+3b. Compra nacional conjunta (volume),uf,PR,95.20298246298464,1358.3490447549168
+3b. Compra nacional conjunta (volume),uf,DF,64.86339268939739,775.0930937367855
+3b. Compra nacional conjunta (volume),uf,RS,63.52084557542728,596.0167544064511
+3b. Compra nacional conjunta (volume),uf,CE,45.49200982297633,632.4496423895129
+3b. Compra nacional conjunta (volume),uf,PE,35.39510758320965,259.44355811429284
+3b. Compra nacional conjunta (volume),uf,BA,33.39958192263995,442.31650790406803
+3b. Compra nacional conjunta (volume),uf,ES,32.18247205393442,289.58134920927864
+3b. Compra nacional conjunta (volume),uf,AL,27.64993792046701,247.60089163779773
+3b. Compra nacional conjunta (volume),uf,SC,26.852235332288743,479.1290729555146
+3b. Compra nacional conjunta (volume),uf,MG,25.540963677954657,205.16258520284282
+3b. Compra nacional conjunta (volume),uf,PA,24.237501619438493,195.8382974371685
+3b. Compra nacional conjunta (volume),uf,PB,23.070170549997194,195.44456698870204
+3b. Compra nacional conjunta (volume),uf,RO,20.53691935198314,112.9189108793082
+3b. Compra nacional conjunta (volume),uf,SE,17.59171507362183,139.43404125081136
+3b. Compra nacional conjunta (volume),uf,RN,15.173882778336733,120.1831614251327
+3b. Compra nacional conjunta (volume),uf,MS,12.070232532516775,89.51504438320329
+3b. Compra nacional conjunta (volume),uf,TO,11.425985642646665,107.88348025578203
+3b. Compra nacional conjunta (volume),uf,RR,6.452149849588537,58.529201372775006
+3b. Compra nacional conjunta (volume),uf,MA,5.791527426136954,51.505749162397734
+3b. Compra nacional conjunta (volume),uf,GO,5.398758369619888,89.91110923232631
+3b. Compra nacional conjunta (volume),uf,AM,4.794354319985766,32.274441154460675
+3b. Compra nacional conjunta (volume),uf,PI,3.4315255292516764,15.88834753440363
+3b. Compra nacional conjunta (volume),uf,MT,2.7010226174065646,17.866919418320645
+3b. Compra nacional conjunta (volume),uf,AC,2.6731216574407948,21.015584608489988
+3b. Compra nacional conjunta (volume),uf,AP,1.5988056536717892,11.06895524248772
+3b. Compra nacional conjunta (volume),nome_pdm,ENOXAPARINA,33.261390603369996,189.93127235180916
+3b. Compra nacional conjunta (volume),nome_pdm,PEMBROLIZUMABE,30.558934348365163,442.8215168035801
+3b. Compra nacional conjunta (volume),nome_pdm,TRASTUZUMABE,29.02693202930628,261.7034546315559
+3b. Compra nacional conjunta (volume),nome_pdm,ANFOTERICINA B,27.36549897158811,266.2725459692979
+3b. Compra nacional conjunta (volume),nome_pdm,NINTEDANIBE,24.785987973888222,196.04942065195294
+3b. Compra nacional conjunta (volume),nome_pdm,ELTROMBOPAG OLAMINA,23.617353513161998,326.6814906703358
+3b. Compra nacional conjunta (volume),nome_pdm,DUPILUMABE,18.24019904250141,238.29495426627489
+3b. Compra nacional conjunta (volume),nome_pdm,OMALIZUMABE,17.933319278273242,205.14113633784086
+3b. Compra nacional conjunta (volume),nome_pdm,NIVOLUMABE,15.679719911293768,210.82295358081643
+3b. Compra nacional conjunta (volume),nome_pdm,VALSARTANA,14.305129753822927,164.5853813911012
+3b. Compra nacional conjunta (volume),nome_pdm,AZITROMICINA,13.387012922202961,82.14628423335145
+3b. Compra nacional conjunta (volume),nome_pdm,GLICOSE,13.032745397976285,91.28649420018773
+3b. Compra nacional conjunta (volume),nome_pdm,NUSINERSENA,12.563010293415916,340.1321112157491
+3b. Compra nacional conjunta (volume),nome_pdm,BRENTUXIMABE VEDOTINA,11.69428058798693,167.3930314964864
+3b. Compra nacional conjunta (volume),nome_pdm,CEFTRIAXONA SÓDICA,11.425040183251964,68.06587111647337
+3b. Compra nacional conjunta (volume),nome_pdm,ALTEPLASE,11.331240327404792,114.64262643693532
+3b. Compra nacional conjunta (volume),nome_pdm,AMOXICILINA,10.475143345545273,111.04007115638798
+3b. Compra nacional conjunta (volume),nome_pdm,LEUPRORRELINA ACETATO,10.286040589938914,128.7902068663282
+3b. Compra nacional conjunta (volume),nome_pdm,LENALIDOMIDA,9.276314555739583,88.37752030267875
+3b. Compra nacional conjunta (volume),nome_pdm,HEPARINA SÓDICA,9.235525130494173,61.609067683811446
+3b. Compra nacional conjunta (volume),nome_pdm,RITUXIMABE,9.097666516331344,77.1196783611842
+3b. Compra nacional conjunta (volume),nome_pdm,USTEQUINUMABE,8.991174334315973,190.04118012007729
+3b. Compra nacional conjunta (volume),nome_pdm,MESALAZINA,8.90293032560585,156.2742425504039
+3b. Compra nacional conjunta (volume),nome_pdm,TIOTRÓPIO BROMETO,8.462611548035028,185.11571918490128
+3b. Compra nacional conjunta (volume),nome_pdm,IBRUTINIBE,8.434102011660807,130.39662635047583
+3b. Compra nacional conjunta (volume),nome_pdm,ABEMACICLIBE,7.9767696221622275,91.14262372672367
+3b. Compra nacional conjunta (volume),nome_pdm,DARATUMUMABE,7.9615005740737415,118.63087118710772
+3b. Compra nacional conjunta (volume),nome_pdm,LEVOTIROXINA SÓDICA,7.798545170901017,46.42445018482889
+3b. Compra nacional conjunta (volume),nome_pdm,CLORETO DE SÓDIO,7.346840862459733,78.37473137755725
+3b. Compra nacional conjunta (volume),nome_pdm,LIDOCAÍNA CLORIDRATO,7.320840231703846,52.76375979433811
+3b. Compra nacional conjunta (volume),nome_pdm,DEXAMETASONA,7.221047779243945,48.25590354906996
+3b. Compra nacional conjunta (volume),nome_pdm,OCRELIZUMABE,7.182174881278717,105.54431269845426
+3b. Compra nacional conjunta (volume),nome_pdm,RIBOCICLIBE,7.115946671750455,92.20952890020581
+3b. Compra nacional conjunta (volume),nome_pdm,RUXOLITINIBE,6.973539874177289,96.65475676482212
+3b. Compra nacional conjunta (volume),nome_pdm,PAZOPANIBE,6.951477767607387,69.01374846556382
+3b. Compra nacional conjunta (volume),nome_pdm,HIDROCORTISONA,6.808870854719786,43.571930053796294
+3b. Compra nacional conjunta (volume),nome_pdm,SALBUTAMOL,6.621509417335667,46.97426075231155
+3b. Compra nacional conjunta (volume),nome_pdm,OCTREOTIDA,6.432230484272654,82.25677135995902
+3b. Compra nacional conjunta (volume),nome_pdm,SELEXIPAGUE,6.177313727148386,120.94005836440998
+3b. Compra nacional conjunta (volume),nome_pdm,BEVACIZUMABE,6.165055830682256,53.39979834449867
+4. Centralização + volume (modelo),comprador,Estadual,1783.510659255819,7930.820605015073
+4. Centralização + volume (modelo),comprador,Municipal,439.03351257062326,2034.0606639970486
+4. Centralização + volume (modelo),comprador,Federal,414.77612626600666,1538.0129975484153
+4. Centralização + volume (modelo),uf,SP,854.8956763275854,3894.5058630386307
+4. Centralização + volume (modelo),uf,PR,305.0102430020037,1358.3490447549168
+4. Centralização + volume (modelo),uf,RJ,259.9587703010283,1063.2225226971436
+4. Centralização + volume (modelo),uf,DF,189.65181676817127,775.0930937367855
+4. Centralização + volume (modelo),uf,CE,148.98717418659461,632.4496423895129
+4. Centralização + volume (modelo),uf,RS,136.0213365086436,596.0167544064511
+4. Centralização + volume (modelo),uf,BA,101.09609372742197,442.31650790406803
+4. Centralização + volume (modelo),uf,ES,71.81103109394199,289.58134920927864
+4. Centralização + volume (modelo),uf,SC,71.79018451290925,479.1290729555146
+4. Centralização + volume (modelo),uf,PE,71.76618654803413,259.44355811429284
+4. Centralização + volume (modelo),uf,PA,52.67070683060017,195.8382974371685
+4. Centralização + volume (modelo),uf,MG,52.416713517844926,205.16258520284282
+4. Centralização + volume (modelo),uf,AL,50.19842342396662,247.60089163779773
+4. Centralização + volume (modelo),uf,PB,49.9347069009584,195.44456698870204
+4. Centralização + volume (modelo),uf,SE,33.71994149467372,139.43404125081136
+4. Centralização + volume (modelo),uf,RN,32.04406230605704,120.1831614251327
+4. Centralização + volume (modelo),uf,RO,31.26498601385733,112.9189108793082
+4. Centralização + volume (modelo),uf,MS,25.687566915674683,89.51504438320329
+4. Centralização + volume (modelo),uf,TO,23.703660345126078,107.88348025578203
+4. Centralização + volume (modelo),uf,GO,19.92623795625093,89.91110923232631
+4. Centralização + volume (modelo),uf,RR,14.392490177654427,58.529201372775006
+4. Centralização + volume (modelo),uf,MA,13.09718708945331,51.505749162397734
+4. Centralização + volume (modelo),uf,AM,9.466416349174992,32.274441154460675
+4. Centralização + volume (modelo),uf,AC,5.177639449741468,21.015584608489988
+4. Centralização + volume (modelo),uf,MT,5.044024287575839,17.866919418320645
+4. Centralização + volume (modelo),uf,PI,4.686418224538374,15.88834753440363
+4. Centralização + volume (modelo),uf,AP,2.7533890541051598,11.06895524248772
+4. Centralização + volume (modelo),uf,EX,0.14721477886134085,0.7455701675314286
+4. Centralização + volume (modelo),nome_pdm,PEMBROLIZUMABE,111.96125910861838,442.8215168035801
+4. Centralização + volume (modelo),nome_pdm,ELTROMBOPAG OLAMINA,80.04335599820044,326.6814906703358
+4. Centralização + volume (modelo),nome_pdm,NUSINERSENA,77.24238569513719,340.1321112157491
+4. Centralização + volume (modelo),nome_pdm,ANFOTERICINA B,70.29542193099972,266.2725459692979
+4. Centralização + volume (modelo),nome_pdm,TRASTUZUMABE,68.97467096479666,261.7034546315559
+4. Centralização + volume (modelo),nome_pdm,DUPILUMABE,60.372723963157675,238.29495426627489
+4. Centralização + volume (modelo),nome_pdm,NIVOLUMABE,54.21126159846132,210.82295358081643
+4. Centralização + volume (modelo),nome_pdm,NINTEDANIBE,52.63429628992776,196.04942065195294
+4. Centralização + volume (modelo),nome_pdm,OMALIZUMABE,50.936261059082376,205.14113633784086
+4. Centralização + volume (modelo),nome_pdm,TIOTRÓPIO BROMETO,42.94932320538755,185.11571918490128
+4. Centralização + volume (modelo),nome_pdm,BRENTUXIMABE VEDOTINA,42.4374060269692,167.3930314964864
+4. Centralização + volume (modelo),nome_pdm,USTEQUINUMABE,42.21137342274432,190.04118012007729
+4. Centralização + volume (modelo),nome_pdm,VALSARTANA,40.40969906663593,164.5853813911012
+4. Centralização + volume (modelo),nome_pdm,ENOXAPARINA,38.54193852870419,189.93127235180916
+4. Centralização + volume (modelo),nome_pdm,MESALAZINA,35.55477931750923,156.2742425504039
+4. Centralização + volume (modelo),nome_pdm,IBRUTINIBE,32.51592131158967,130.39662635047583
+4. Centralização + volume (modelo),nome_pdm,LEUPRORRELINA ACETATO,32.34507446647783,128.7902068663282
+4. Centralização + volume (modelo),nome_pdm,ALTEPLASE,30.61336953901158,114.64262643693532
+4. Centralização + volume (modelo),nome_pdm,DARATUMUMABE,29.813457145062465,118.63087118710772
+4. Centralização + volume (modelo),nome_pdm,SELEXIPAGUE,28.837517701287165,120.94005836440998
+4. Centralização + volume (modelo),nome_pdm,MEPOLIZUMABE,27.835393586522756,123.82258117732974
+4. Centralização + volume (modelo),nome_pdm,CANABIDIOL,26.030429586256098,112.5334190566638
+4. Centralização + volume (modelo),nome_pdm,OCRELIZUMABE,25.40968808375706,105.54431269845426
+4. Centralização + volume (modelo),nome_pdm,RUXOLITINIBE,24.681330619460418,96.65475676482212
+4. Centralização + volume (modelo),nome_pdm,RIBOCICLIBE,23.917896958680778,92.20952890020581
+4. Centralização + volume (modelo),nome_pdm,ABEMACICLIBE,23.816870160307083,91.14262372672367
+4. Centralização + volume (modelo),nome_pdm,LENALIDOMIDA,23.183975235225073,88.37752030267875
+4. Centralização + volume (modelo),nome_pdm,BETA-AGALSIDASE,22.69218213227958,94.13768138118307
+4. Centralização + volume (modelo),nome_pdm,BELIMUMABE,22.503317528222066,103.05454432380736
+4. Centralização + volume (modelo),nome_pdm,AFLIBERCEPTE,21.137114914900433,89.18380557681975
+4. Centralização + volume (modelo),nome_pdm,OCTREOTIDA,21.074760800783213,82.25677135995902
+4. Centralização + volume (modelo),nome_pdm,PERTUZUMABE,20.739081486973856,82.71333304758433
+4. Centralização + volume (modelo),nome_pdm,CANAQUINUMABE,18.193779908325293,72.16556073845247
+4. Centralização + volume (modelo),nome_pdm,RITUXIMABE,17.9478129344972,77.1196783611842
+4. Centralização + volume (modelo),nome_pdm,PAZOPANIBE,17.87901551767028,69.01374846556382
+4. Centralização + volume (modelo),nome_pdm,GLICOSE,17.5311724139575,91.28649420018773
+4. Centralização + volume (modelo),nome_pdm,FORMOTEROL FUMARATO,17.424376679943805,78.33046763126987
+4. Centralização + volume (modelo),nome_pdm,LEVONORGESTREL,17.15742477845395,75.30709999102945
+4. Centralização + volume (modelo),nome_pdm,BECLOMETASONA DIPROPIONATO,16.946896762697328,70.55534232511718
+4. Centralização + volume (modelo),nome_pdm,VENETOCLAX,16.464696081986958,65.27167709192896
+"5. Quartil inferior, compras de porte comparável",comprador,Estadual,484.80196898518193,7930.820605015073
+"5. Quartil inferior, compras de porte comparável",comprador,Municipal,238.79463120887246,2034.0606639970486
+"5. Quartil inferior, compras de porte comparável",comprador,Federal,187.25955119129375,1538.0129975484153
+"5. Quartil inferior, compras de porte comparável",uf,SP,243.09850383468788,3894.5058630386307
+"5. Quartil inferior, compras de porte comparável",uf,RJ,101.19128170845784,1063.2225226971436
+"5. Quartil inferior, compras de porte comparável",uf,PR,77.2661094987475,1358.3490447549168
+"5. Quartil inferior, compras de porte comparável",uf,SC,66.94239610797683,479.1290729555146
+"5. Quartil inferior, compras de porte comparável",uf,DF,58.87350387867455,775.0930937367855
+"5. Quartil inferior, compras de porte comparável",uf,RS,51.44032254514143,596.0167544064511
+"5. Quartil inferior, compras de porte comparável",uf,CE,44.421853989619066,632.4496423895129
+"5. Quartil inferior, compras de porte comparável",uf,PE,27.710214063931467,259.44355811429284
+"5. Quartil inferior, compras de porte comparável",uf,AL,26.983928303631778,247.60089163779773
+"5. Quartil inferior, compras de porte comparável",uf,PA,23.26559733119,195.8382974371685
+"5. Quartil inferior, compras de porte comparável",uf,MG,23.160256525652148,205.16258520284282
+"5. Quartil inferior, compras de porte comparável",uf,ES,20.306878975626592,289.58134920927864
+"5. Quartil inferior, compras de porte comparável",uf,PB,19.71963870350627,195.44456698870204
+"5. Quartil inferior, compras de porte comparável",uf,BA,19.11467389125506,442.31650790406803
+"5. Quartil inferior, compras de porte comparável",uf,RO,17.85126077020817,112.9189108793082
+"5. Quartil inferior, compras de porte comparável",uf,RN,15.811741286909834,120.1831614251327
+"5. Quartil inferior, compras de porte comparável",uf,SE,15.5156662144933,139.43404125081136
+"5. Quartil inferior, compras de porte comparável",uf,TO,10.860347847255595,107.88348025578203
+"5. Quartil inferior, compras de porte comparável",uf,MS,10.591011105106013,89.51504438320329
+"5. Quartil inferior, compras de porte comparável",uf,RR,8.10114400625441,58.529201372775006
+"5. Quartil inferior, compras de porte comparável",uf,MA,6.927436914834209,51.505749162397734
+"5. Quartil inferior, compras de porte comparável",uf,GO,6.339383973917066,89.91110923232631
+"5. Quartil inferior, compras de porte comparável",uf,AM,4.824046206908361,32.274441154460675
+"5. Quartil inferior, compras de porte comparável",uf,PI,4.083356798755752,15.88834753440363
+"5. Quartil inferior, compras de porte comparável",uf,AC,3.29805424634122,21.015584608489988
+"5. Quartil inferior, compras de porte comparável",uf,AP,1.822217898985358,11.06895524248772
+"5. Quartil inferior, compras de porte comparável",uf,MT,1.3353247572804496,17.866919418320645
+"5. Quartil inferior, compras de porte comparável",nome_pdm,ELTROMBOPAG OLAMINA,57.595257476244136,326.6814906703358
+"5. Quartil inferior, compras de porte comparável",nome_pdm,AMOXICILINA,34.84382252762372,111.04007115638798
+"5. Quartil inferior, compras de porte comparável",nome_pdm,NIVOLUMABE,24.32287329778358,210.82295358081643
+"5. Quartil inferior, compras de porte comparável",nome_pdm,MESALAZINA,21.244366189974844,156.2742425504039
+"5. Quartil inferior, compras de porte comparável",nome_pdm,ANFOTERICINA B,21.078040999135503,266.2725459692979
+"5. Quartil inferior, compras de porte comparável",nome_pdm,ATORVASTATINA CÁLCICA,20.36957115321024,64.47124545673053
+"5. Quartil inferior, compras de porte comparável",nome_pdm,LENALIDOMIDA,17.219392491595094,88.37752030267875
+"5. Quartil inferior, compras de porte comparável",nome_pdm,NINTEDANIBE,17.195771117209286,196.04942065195294
+"5. Quartil inferior, compras de porte comparável",nome_pdm,ENOXAPARINA,15.530494372819794,189.93127235180916
+"5. Quartil inferior, compras de porte comparável",nome_pdm,TRASTUZUMABE,15.408528677989574,261.7034546315559
+"5. Quartil inferior, compras de porte comparável",nome_pdm,LEUPRORRELINA ACETATO,15.089545303076994,128.7902068663282
+"5. Quartil inferior, compras de porte comparável",nome_pdm,DUPILUMABE,14.973124529668855,238.29495426627489
+"5. Quartil inferior, compras de porte comparável",nome_pdm,OMALIZUMABE,14.761987747177262,205.14113633784086
+"5. Quartil inferior, compras de porte comparável",nome_pdm,BEVACIZUMABE,11.841530968175134,53.39979834449867
+"5. Quartil inferior, compras de porte comparável",nome_pdm,RIBOCICLIBE,11.468595271586786,92.20952890020581
+"5. Quartil inferior, compras de porte comparável",nome_pdm,PEMBROLIZUMABE,11.1827350914432,442.8215168035801
+"5. Quartil inferior, compras de porte comparável",nome_pdm,INFLIXIMABE,10.702048728438502,32.459225844585156
+"5. Quartil inferior, compras de porte comparável",nome_pdm,TERIPARATIDA,10.255048689452297,68.6010723458728
+"5. Quartil inferior, compras de porte comparável",nome_pdm,CANABIDIOL,9.808582494250595,112.5334190566638
+"5. Quartil inferior, compras de porte comparável",nome_pdm,RUXOLITINIBE,9.647426528052948,96.65475676482212
+"5. Quartil inferior, compras de porte comparável",nome_pdm,CEFTRIAXONA SÓDICA,9.597238064694855,68.06587111647337
+"5. Quartil inferior, compras de porte comparável",nome_pdm,BELIMUMABE,9.550593470775608,103.05454432380736
+"5. Quartil inferior, compras de porte comparável",nome_pdm,TIOTRÓPIO BROMETO,8.797215971807516,185.11571918490128
+"5. Quartil inferior, compras de porte comparável",nome_pdm,AFLIBERCEPTE,8.714839782059329,89.18380557681975
+"5. Quartil inferior, compras de porte comparável",nome_pdm,DARATUMUMABE,8.645960027731544,118.63087118710772
+"5. Quartil inferior, compras de porte comparável",nome_pdm,ABEMACICLIBE,8.002679902141079,91.14262372672367
+"5. Quartil inferior, compras de porte comparável",nome_pdm,PALBOCICLIBE,7.909749123504096,30.358479230183466
+"5. Quartil inferior, compras de porte comparável",nome_pdm,GLICOSE,7.907066122305714,91.28649420018773
+"5. Quartil inferior, compras de porte comparável",nome_pdm,LEVOTIROXINA SÓDICA,7.037145624026557,46.42445018482889
+"5. Quartil inferior, compras de porte comparável",nome_pdm,LIDOCAÍNA CLORIDRATO,6.978556467836401,52.76375979433811
+"5. Quartil inferior, compras de porte comparável",nome_pdm,BECLOMETASONA DIPROPIONATO,6.7865292144925,70.55534232511718
+"5. Quartil inferior, compras de porte comparável",nome_pdm,SELEXIPAGUE,6.715935307371551,120.94005836440998
+"5. Quartil inferior, compras de porte comparável",nome_pdm,HEPARINA SÓDICA,6.5220065729420105,61.609067683811446
+"5. Quartil inferior, compras de porte comparável",nome_pdm,RITUXIMABE,6.454552766782275,77.1196783611842
+"5. Quartil inferior, compras de porte comparável",nome_pdm,VENETOCLAX,6.066916115573321,65.27167709192896
+"5. Quartil inferior, compras de porte comparável",nome_pdm,AZITROMICINA,5.985681891830096,82.14628423335145
+"5. Quartil inferior, compras de porte comparável",nome_pdm,USTEQUINUMABE,5.8263904545059475,190.04118012007729
+"5. Quartil inferior, compras de porte comparável",nome_pdm,CARBONATO DE CÁLCIO,5.610251895665198,8.634567188530813
+"5. Quartil inferior, compras de porte comparável",nome_pdm,DEXAMETASONA,5.444423263314984,48.25590354906996
+"5. Quartil inferior, compras de porte comparável",nome_pdm,DASATINIBE,5.40282003723727,24.636107993790105
+"5b. Decil inferior, compras de porte comparável",comprador,Estadual,511.9954233056219,7930.820605015073
+"5b. Decil inferior, compras de porte comparável",comprador,Municipal,258.9800966957521,2034.0606639970486
+"5b. Decil inferior, compras de porte comparável",comprador,Federal,182.7975748998698,1538.0129975484153
+"5b. Decil inferior, compras de porte comparável",uf,SP,250.32937250653046,3894.5058630386307
+"5b. Decil inferior, compras de porte comparável",uf,RJ,97.11379097899432,1063.2225226971436
+"5b. Decil inferior, compras de porte comparável",uf,PR,84.39901572735491,1358.3490447549168
+"5b. Decil inferior, compras de porte comparável",uf,DF,61.78168874108301,775.0930937367855
+"5b. Decil inferior, compras de porte comparável",uf,SC,58.56412978829476,479.1290729555146
+"5b. Decil inferior, compras de porte comparável",uf,RS,58.3830457346599,596.0167544064511
+"5b. Decil inferior, compras de porte comparável",uf,CE,46.939908858054494,632.4496423895129
+"5b. Decil inferior, compras de porte comparável",uf,AL,35.455649847413895,247.60089163779773
+"5b. Decil inferior, compras de porte comparável",uf,PE,32.673849576490475,259.44355811429284
+"5b. Decil inferior, compras de porte comparável",uf,MG,26.0519565916031,205.16258520284282
+"5b. Decil inferior, compras de porte comparável",uf,PA,24.692870285614767,195.8382974371685
+"5b. Decil inferior, compras de porte comparável",uf,ES,23.518968921285712,289.58134920927864
+"5b. Decil inferior, compras de porte comparável",uf,BA,21.624123708702168,442.31650790406803
+"5b. Decil inferior, compras de porte comparável",uf,PB,20.30096958752828,195.44456698870204
+"5b. Decil inferior, compras de porte comparável",uf,RO,19.077707610938106,112.9189108793082
+"5b. Decil inferior, compras de porte comparável",uf,RN,18.30365325668262,120.1831614251327
+"5b. Decil inferior, compras de porte comparável",uf,SE,15.065508990152349,139.43404125081136
+"5b. Decil inferior, compras de porte comparável",uf,TO,12.447459492680457,107.88348025578203
+"5b. Decil inferior, compras de porte comparável",uf,MS,9.818058972500326,89.51504438320329
+"5b. Decil inferior, compras de porte comparável",uf,RR,9.413374781913806,58.529201372775006
+"5b. Decil inferior, compras de porte comparável",uf,MA,6.782862545848871,51.505749162397734
+"5b. Decil inferior, compras de porte comparável",uf,AM,5.06339005970346,32.274441154460675
+"5b. Decil inferior, compras de porte comparável",uf,PI,4.349979199838707,15.88834753440363
+"5b. Decil inferior, compras de porte comparável",uf,GO,4.177187070697525,89.91110923232631
+"5b. Decil inferior, compras de porte comparável",uf,AC,3.6001411086976773,21.015584608489988
+"5b. Decil inferior, compras de porte comparável",uf,AP,2.175929783184688,11.06895524248772
+"5b. Decil inferior, compras de porte comparável",uf,MT,1.6685011747949772,17.866919418320645
+"5b. Decil inferior, compras de porte comparável",nome_pdm,ELTROMBOPAG OLAMINA,76.77559913875976,326.6814906703358
+"5b. Decil inferior, compras de porte comparável",nome_pdm,ANFOTERICINA B,34.415243775081024,266.2725459692979
+"5b. Decil inferior, compras de porte comparável",nome_pdm,NIVOLUMABE,28.262659870115485,210.82295358081643
+"5b. Decil inferior, compras de porte comparável",nome_pdm,NINTEDANIBE,26.826763267091184,196.04942065195294
+"5b. Decil inferior, compras de porte comparável",nome_pdm,LENALIDOMIDA,26.47180931302984,88.37752030267875
+"5b. Decil inferior, compras de porte comparável",nome_pdm,ENOXAPARINA,26.38040102464685,189.93127235180916
+"5b. Decil inferior, compras de porte comparável",nome_pdm,AMOXICILINA,24.71313138183882,111.04007115638798
+"5b. Decil inferior, compras de porte comparável",nome_pdm,OMALIZUMABE,16.658941008660996,205.14113633784086
+"5b. Decil inferior, compras de porte comparável",nome_pdm,LEUPRORRELINA ACETATO,16.575010684311664,128.7902068663282
+"5b. Decil inferior, compras de porte comparável",nome_pdm,TRASTUZUMABE,15.34804129846718,261.7034546315559
+"5b. Decil inferior, compras de porte comparável",nome_pdm,DUPILUMABE,15.09022192093497,238.29495426627489
+"5b. Decil inferior, compras de porte comparável",nome_pdm,CEFTRIAXONA SÓDICA,13.812146751896922,68.06587111647337
+"5b. Decil inferior, compras de porte comparável",nome_pdm,BECLOMETASONA DIPROPIONATO,13.563591263097257,70.55534232511718
+"5b. Decil inferior, compras de porte comparável",nome_pdm,PEMBROLIZUMABE,13.19298464623444,442.8215168035801
+"5b. Decil inferior, compras de porte comparável",nome_pdm,INFLIXIMABE,13.027086501997868,32.459225844585156
+"5b. Decil inferior, compras de porte comparável",nome_pdm,RIBOCICLIBE,12.32013202478682,92.20952890020581
+"5b. Decil inferior, compras de porte comparável",nome_pdm,GLICOSE,11.786518988710641,91.28649420018773
+"5b. Decil inferior, compras de porte comparável",nome_pdm,VALSARTANA,11.110418402159718,164.5853813911012
+"5b. Decil inferior, compras de porte comparável",nome_pdm,AFLIBERCEPTE,10.61435993569357,89.18380557681975
+"5b. Decil inferior, compras de porte comparável",nome_pdm,HEPARINA SÓDICA,10.32074856977636,61.609067683811446
+"5b. Decil inferior, compras de porte comparável",nome_pdm,BEVACIZUMABE,10.145609795224978,53.39979834449867
+"5b. Decil inferior, compras de porte comparável",nome_pdm,CICLOSPORINA,10.138713363795688,56.60873845746394
+"5b. Decil inferior, compras de porte comparável",nome_pdm,LEVOTIROXINA SÓDICA,10.06925736891421,46.42445018482889
+"5b. Decil inferior, compras de porte comparável",nome_pdm,CANABIDIOL,9.753290630261704,112.5334190566638
+"5b. Decil inferior, compras de porte comparável",nome_pdm,PALBOCICLIBE,9.551985733029174,30.358479230183466
+"5b. Decil inferior, compras de porte comparável",nome_pdm,AZITROMICINA,9.089574538654647,82.14628423335145
+"5b. Decil inferior, compras de porte comparável",nome_pdm,RITUXIMABE,9.06701516863381,77.1196783611842
+"5b. Decil inferior, compras de porte comparável",nome_pdm,LIDOCAÍNA CLORIDRATO,8.570985320030054,52.76375979433811
+"5b. Decil inferior, compras de porte comparável",nome_pdm,RUXOLITINIBE,7.60638962175223,96.65475676482212
+"5b. Decil inferior, compras de porte comparável",nome_pdm,TERIPARATIDA,7.44434196372928,68.6010723458728
+"5b. Decil inferior, compras de porte comparável",nome_pdm,DEXAMETASONA,7.097959749765927,48.25590354906996
+"5b. Decil inferior, compras de porte comparável",nome_pdm,METILFENIDATO CLORIDRATO,7.031970946779547,35.062062239090835
+"5b. Decil inferior, compras de porte comparável",nome_pdm,SORAFENIBE TOSILATO,6.7113320109777845,22.228415338788075
+"5b. Decil inferior, compras de porte comparável",nome_pdm,RANIBIZUMABE,6.682932201616715,28.896023371835103
+"5b. Decil inferior, compras de porte comparável",nome_pdm,SUNITINIBE,6.606063188587181,17.225327920151692
+"5b. Decil inferior, compras de porte comparável",nome_pdm,SALBUTAMOL,6.514978168352134,46.97426075231155
+"5b. Decil inferior, compras de porte comparável",nome_pdm,ABEMACICLIBE,6.28831790315574,91.14262372672367
+"5b. Decil inferior, compras de porte comparável",nome_pdm,DASATINIBE,6.234024727511585,24.636107993790105
+"5b. Decil inferior, compras de porte comparável",nome_pdm,CLORETO DE SÓDIO,6.205081575947342,78.37473137755725
+"5b. Decil inferior, compras de porte comparável",nome_pdm,TRAMADOL CLORIDRATO,6.029995607826037,27.95478091179993

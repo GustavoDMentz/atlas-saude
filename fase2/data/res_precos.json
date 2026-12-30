@@ -1,0 +1,599 @@
+{
+ "n": 993396,
+ "por_fonte_ano": {
+  "2009": {
+   "BPS": 10052,
+   "COMPRAS": 0
+  },
+  "2010": {
+   "BPS": 14759,
+   "COMPRAS": 0
+  },
+  "2011": {
+   "BPS": 10329,
+   "COMPRAS": 0
+  },
+  "2012": {
+   "BPS": 3645,
+   "COMPRAS": 0
+  },
+  "2013": {
+   "BPS": 2728,
+   "COMPRAS": 0
+  },
+  "2014": {
+   "BPS": 18568,
+   "COMPRAS": 0
+  },
+  "2015": {
+   "BPS": 81219,
+   "COMPRAS": 0
+  },
+  "2016": {
+   "BPS": 72742,
+   "COMPRAS": 0
+  },
+  "2017": {
+   "BPS": 75391,
+   "COMPRAS": 0
+  },
+  "2018": {
+   "BPS": 118597,
+   "COMPRAS": 0
+  },
+  "2019": {
+   "BPS": 103943,
+   "COMPRAS": 0
+  },
+  "2020": {
+   "BPS": 70672,
+   "COMPRAS": 0
+  },
+  "2021": {
+   "BPS": 70160,
+   "COMPRAS": 1956
+  },
+  "2022": {
+   "BPS": 72613,
+   "COMPRAS": 24819
+  },
+  "2023": {
+   "BPS": 29933,
+   "COMPRAS": 25554
+  },
+  "2024": {
+   "BPS": 34892,
+   "COMPRAS": 26691
+  },
+  "2025": {
+   "BPS": 40638,
+   "COMPRAS": 33633
+  },
+  "2026": {
+   "BPS": 20304,
+   "COMPRAS": 29558
+  }
+ },
+ "suspeitos": 0.02980080451300388,
+ "valor_suspeitos_share": 0.5718321911772363,
+ "dispersao": {
+  "celulas": 10330,
+  "registros": 759121,
+  "mediana_p90p10": 2.2644702273583412,
+  "q1": 1.7719176601692723,
+  "q3": 3.011741308202555
+ },
+ "dispersao_faixa": {
+  "<R$1": {
+   "size": 3657,
+   "median": 2.6
+  },
+  "R$1–10": {
+   "size": 4665,
+   "median": 2.19
+  },
+  "R$10–100": {
+   "size": 1471,
+   "median": 2.01
+  },
+  ">R$100": {
+   "size": 537,
+   "median": 1.5
+  }
+ },
+ "fe_volume": {
+  "lq": {
+   "coef": -0.0705,
+   "ep": 0.0011,
+   "efeito_pct": -6.8079,
+   "inf": -7.0121,
+   "sup": -6.6033,
+   "n": 901894
+  }
+ },
+ "fe_volume_2009_2014": {
+  "lq": {
+   "coef": -0.0503,
+   "ep": 0.0016,
+   "efeito_pct": -4.9012,
+   "inf": -5.1971,
+   "sup": -4.6044,
+   "n": 47351
+  }
+ },
+ "fe_volume_2015_2019": {
+  "lq": {
+   "coef": -0.0714,
+   "ep": 0.0014,
+   "efeito_pct": -6.8944,
+   "inf": -7.1429,
+   "sup": -6.6452,
+   "n": 416760
+  }
+ },
+ "fe_volume_2020_2022": {
+  "lq": {
+   "coef": -0.0728,
+   "ep": 0.0012,
+   "efeito_pct": -7.0195,
+   "inf": -7.2455,
+   "sup": -6.7929,
+   "n": 222252
+  }
+ },
+ "fe_volume_2023_2026": {
+  "lq": {
+   "coef": -0.0732,
+   "ep": 0.0016,
+   "efeito_pct": -7.0541,
+   "inf": -7.35,
+   "sup": -6.7572,
+   "n": 215531
+  }
+ },
+ "fe_regiao": {
+  "Norte": {
+   "coef": 0.1377,
+   "ep": 0.004,
+   "efeito_pct": 14.7685,
+   "inf": 13.8741,
+   "sup": 15.6698,
+   "n": 900287
+  },
+  "Nordeste": {
+   "coef": 0.1893,
+   "ep": 0.0046,
+   "efeito_pct": 20.8418,
+   "inf": 19.7516,
+   "sup": 21.9419,
+   "n": 900287
+  },
+  "Centro-Oeste": {
+   "coef": 0.0377,
+   "ep": 0.003,
+   "efeito_pct": 3.8392,
+   "inf": 3.2235,
+   "sup": 4.4585,
+   "n": 900287
+  },
+  "Sul": {
+   "coef": -0.0531,
+   "ep": 0.0024,
+   "efeito_pct": -5.1706,
+   "inf": -5.6151,
+   "sup": -4.724,
+   "n": 900287
+  },
+  "lq": {
+   "coef": -0.0677,
+   "ep": 0.0011,
+   "efeito_pct": -6.5471,
+   "inf": -6.7396,
+   "sup": -6.3542,
+   "n": 900287
+  }
+ },
+ "fe_esfera": {
+  "ms_centralizada": {
+   "coef": -0.147,
+   "ep": 0.0292,
+   "efeito_pct": -13.6682,
+   "inf": -18.4769,
+   "sup": -8.5759,
+   "n": 125472
+  },
+  "outras_federais": {
+   "coef": 0.1342,
+   "ep": 0.0101,
+   "efeito_pct": 14.3646,
+   "inf": 12.1316,
+   "sup": 16.6422,
+   "n": 125472
+  },
+  "estadual": {
+   "coef": 0.0152,
+   "ep": 0.0102,
+   "efeito_pct": 1.5303,
+   "inf": -0.4706,
+   "sup": 3.5714,
+   "n": 125472
+  }
+ },
+ "fe_esfera_vol": {
+  "ms_centralizada": {
+   "coef": -0.0899,
+   "ep": 0.0209,
+   "efeito_pct": -8.5992,
+   "inf": -12.2757,
+   "sup": -4.7685,
+   "n": 125472
+  },
+  "outras_federais": {
+   "coef": 0.0641,
+   "ep": 0.0065,
+   "efeito_pct": 6.6191,
+   "inf": 5.2661,
+   "sup": 7.9894,
+   "n": 125472
+  },
+  "estadual": {
+   "coef": 0.0533,
+   "ep": 0.0075,
+   "efeito_pct": 5.4759,
+   "inf": 3.945,
+   "sup": 7.0292,
+   "n": 125472
+  },
+  "lq": {
+   "coef": -0.0837,
+   "ep": 0.0028,
+   "efeito_pct": -8.0276,
+   "inf": -8.5221,
+   "sup": -7.5304,
+   "n": 125472
+  }
+ },
+ "fe_judicial": {
+  "judicial": {
+   "coef": 0.2551,
+   "ep": 0.0119,
+   "efeito_pct": 29.0562,
+   "inf": 26.0796,
+   "sup": 32.1031,
+   "n": 702369
+  }
+ },
+ "fe_judicial_vol": {
+  "judicial": {
+   "coef": 0.1557,
+   "ep": 0.0101,
+   "efeito_pct": 16.8483,
+   "inf": 14.5609,
+   "sup": 19.1813,
+   "n": 702369
+  },
+  "lq": {
+   "coef": -0.0663,
+   "ep": 0.0011,
+   "efeito_pct": -6.4184,
+   "inf": -6.6116,
+   "sup": -6.2248,
+   "n": 702369
+  }
+ },
+ "fe_modalidade": {
+  "dispensa": {
+   "coef": 0.1295,
+   "ep": 0.0072,
+   "efeito_pct": 13.8266,
+   "inf": 12.2305,
+   "sup": 15.4454,
+   "n": 776422
+  },
+  "inexigibilidade": {
+   "coef": 0.1662,
+   "ep": 0.0256,
+   "efeito_pct": 18.0812,
+   "inf": 12.2988,
+   "sup": 24.1613,
+   "n": 776422
+  },
+  "registro_precos": {
+   "coef": -0.0013,
+   "ep": 0.0033,
+   "efeito_pct": -0.1311,
+   "inf": -0.7663,
+   "sup": 0.5082,
+   "n": 776422
+  },
+  "outras": {
+   "coef": -0.0096,
+   "ep": 0.0066,
+   "efeito_pct": -0.9517,
+   "inf": -2.2328,
+   "sup": 0.3463,
+   "n": 776422
+  },
+  "lq": {
+   "coef": -0.0656,
+   "ep": 0.001,
+   "efeito_pct": -6.3528,
+   "inf": -6.5448,
+   "sup": -6.1604,
+   "n": 776422
+  }
+ },
+ "teto_geral": {
+  "dentro do teto (±5%)": 0.8709,
+  "acima do teto (1,05–3×)": 0.1023,
+  "provável preço da embalagem": 0.0151,
+  "acima de 3× (não explicado)": 0.0116,
+  "não comparável": 0.0
+ },
+ "teto_n": 369090,
+ "teto_valor": {
+  "acima de 3× (não explicado)": 0.0088,
+  "acima do teto (1,05–3×)": 0.0593,
+  "dentro do teto (±5%)": 0.9312,
+  "provável preço da embalagem": 0.0008
+ },
+ "razao_mediana": 0.39028944911297847,
+ "teto_ano": {
+  "2011": {
+   "n": 1304,
+   "acima": 0.071,
+   "razao": 0.369
+  },
+  "2012": {
+   "n": 1748,
+   "acima": 0.076,
+   "razao": 0.414
+  },
+  "2013": {
+   "n": 1351,
+   "acima": 0.067,
+   "razao": 0.436
+  },
+  "2014": {
+   "n": 1853,
+   "acima": 0.079,
+   "razao": 0.525
+  },
+  "2015": {
+   "n": 1768,
+   "acima": 0.062,
+   "razao": 0.519
+  },
+  "2016": {
+   "n": 1634,
+   "acima": 0.128,
+   "razao": 0.613
+  },
+  "2017": {
+   "n": 23818,
+   "acima": 0.151,
+   "razao": 0.413
+  },
+  "2018": {
+   "n": 75921,
+   "acima": 0.134,
+   "razao": 0.406
+  },
+  "2019": {
+   "n": 67847,
+   "acima": 0.12,
+   "razao": 0.399
+  },
+  "2020": {
+   "n": 34229,
+   "acima": 0.109,
+   "razao": 0.43
+  },
+  "2021": {
+   "n": 36965,
+   "acima": 0.101,
+   "razao": 0.399
+  },
+  "2022": {
+   "n": 37150,
+   "acima": 0.086,
+   "razao": 0.379
+  },
+  "2023": {
+   "n": 16763,
+   "acima": 0.086,
+   "razao": 0.38
+  },
+  "2024": {
+   "n": 17837,
+   "acima": 0.059,
+   "razao": 0.342
+  },
+  "2025": {
+   "n": 25923,
+   "acima": 0.058,
+   "razao": 0.319
+  },
+  "2026": {
+   "n": 13098,
+   "acima": 0.033,
+   "razao": 0.284
+  }
+ },
+ "teto_tipo_compra": [
+  {
+   "tipo_compra": "ADMINISTRATIVA",
+   "teto_tipo": "PF",
+   "n": 290572,
+   "acima": 0.095,
+   "razao": 0.362
+  },
+  {
+   "tipo_compra": "ADMINISTRATIVA",
+   "teto_tipo": "PMVG",
+   "n": 10809,
+   "acima": 0.187,
+   "razao": 0.511
+  },
+  {
+   "tipo_compra": "JUDICIAL",
+   "teto_tipo": "PMVG",
+   "n": 24111,
+   "acima": 0.208,
+   "razao": 0.942
+  }
+ ],
+ "teto_qtd": {
+  "≤100": {
+   "n": 34247,
+   "acima": 0.253
+  },
+  "101–1.000": {
+   "n": 93579,
+   "acima": 0.158
+  },
+  "1.001–10.000": {
+   "n": 113717,
+   "acima": 0.09
+  },
+  ">10.000": {
+   "n": 117666,
+   "acima": 0.034
+  }
+ },
+ "teto_pf_comum": {
+  "ADMINISTRATIVA": {
+   "n": 301381,
+   "acima": 0.095,
+   "razao": 0.363
+  },
+  "JUDICIAL": {
+   "n": 24111,
+   "acima": 0.128,
+   "razao": 0.743
+  }
+ },
+ "excedente_real": 894114678.6818285,
+ "excedente_share_comparavel": 0.0115262530636891,
+ "indice": {
+  "2010": {
+   "r": -0.11,
+   "rn": -0.06,
+   "itens": 503,
+   "indice_real": 90.01,
+   "indice_nominal": 94.34
+  },
+  "2011": {
+   "r": -0.05,
+   "rn": 0.01,
+   "itens": 553,
+   "indice_real": 85.68,
+   "indice_nominal": 95.23
+  },
+  "2012": {
+   "r": 0.05,
+   "rn": 0.11,
+   "itens": 224,
+   "indice_real": 90.26,
+   "indice_nominal": 106.1
+  },
+  "2013": {
+   "r": 0.1,
+   "rn": 0.16,
+   "itens": 110,
+   "indice_real": 99.76,
+   "indice_nominal": 123.97
+  },
+  "2014": {
+   "r": 0.13,
+   "rn": 0.19,
+   "itens": 70,
+   "indice_real": 113.28,
+   "indice_nominal": 149.72
+  },
+  "2015": {
+   "r": -0.01,
+   "rn": 0.07,
+   "itens": 455,
+   "indice_real": 111.68,
+   "indice_nominal": 160.26
+  },
+  "2016": {
+   "r": 0.0,
+   "rn": 0.08,
+   "itens": 1518,
+   "indice_real": 111.85,
+   "indice_nominal": 174.06
+  },
+  "2017": {
+   "r": -0.03,
+   "rn": 0.01,
+   "itens": 1414,
+   "indice_real": 108.68,
+   "indice_nominal": 175.59
+  },
+  "2018": {
+   "r": -0.0,
+   "rn": 0.03,
+   "itens": 1484,
+   "indice_real": 108.35,
+   "indice_nominal": 181.44
+  },
+  "2019": {
+   "r": -0.02,
+   "rn": 0.02,
+   "itens": 1751,
+   "indice_real": 106.55,
+   "indice_nominal": 185.41
+  },
+  "2020": {
+   "r": 0.03,
+   "rn": 0.06,
+   "itens": 1496,
+   "indice_real": 109.8,
+   "indice_nominal": 197.05
+  },
+  "2021": {
+   "r": -0.03,
+   "rn": 0.05,
+   "itens": 1455,
+   "indice_real": 106.16,
+   "indice_nominal": 206.24
+  },
+  "2022": {
+   "r": -0.05,
+   "rn": 0.04,
+   "itens": 1612,
+   "indice_real": 101.19,
+   "indice_nominal": 214.9
+  },
+  "2023": {
+   "r": -0.02,
+   "rn": 0.02,
+   "itens": 1568,
+   "indice_real": 99.22,
+   "indice_nominal": 219.35
+  },
+  "2024": {
+   "r": -0.13,
+   "rn": -0.09,
+   "itens": 1474,
+   "indice_real": 86.71,
+   "indice_nominal": 201.06
+  },
+  "2025": {
+   "r": -0.1,
+   "rn": -0.05,
+   "itens": 1598,
+   "indice_real": 78.51,
+   "indice_nominal": 190.99
+  },
+  "2026": {
+   "r": -0.09,
+   "rn": -0.05,
+   "itens": 1494,
+   "indice_real": 72.05,
+   "indice_nominal": 182.44
+  }
+ }
+}

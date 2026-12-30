@@ -1,0 +1,9 @@
+n,trio_correto,caso_base_correto,erro
+2,1,0,linha de outro fármaco (MMF em vez de MTX)
+4,0,0,ΔQALY de frase sem prova de mesmo cenário
+6,0,1,custo total no lugar do incremental (0.3%)
+9,0,0,razão média lida como incremental
+20,0,0,coincidência aritmética com outra coluna
+22,1,0,linha de outra estratégia
+23,1,0,estudo estrangeiro citado
+25,1,0,linha de outro fármaco

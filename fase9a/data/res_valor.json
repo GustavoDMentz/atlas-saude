@@ -1,0 +1,144 @@
+{
+ "internacional": {
+  "pf_sobre_min": {
+   "n": 24,
+   "mediana": 1.4666106460480959,
+   "minimo": 0.7382946312571284,
+   "maximo": 2.5054354612088683,
+   "abaixo_de_1": 3
+  },
+  "pf_sobre_mediana": {
+   "n": 24,
+   "mediana": 1.14108140773384,
+   "minimo": 0.7026563287401648,
+   "maximo": 1.6737519303796045,
+   "abaixo_de_1": 8
+  },
+  "pmvg_sobre_mediana": {
+   "n": 24,
+   "mediana": 0.9152612230869115,
+   "minimo": 0.563600641176382,
+   "maximo": 1.3425164130915144,
+   "abaixo_de_1": 17
+  },
+  "ms_sobre_min": {
+   "n": 21,
+   "mediana": 0.9062834667261571,
+   "minimo": 0.3353969765728104,
+   "maximo": 2.2590135212186433,
+   "abaixo_de_1": 12
+  },
+  "ms_sobre_mediana": {
+   "n": 21,
+   "mediana": 0.7090944978051712,
+   "minimo": 0.21514489494008807,
+   "maximo": 1.1246293350190648,
+   "abaixo_de_1": 17
+  },
+  "outros_sobre_mediana": {
+   "n": 18,
+   "mediana": 0.8541815754458641,
+   "minimo": 0.3503296066347994,
+   "maximo": 1.5914336903245603,
+   "abaixo_de_1": 13
+  },
+  "ms_sobre_asp": {
+   "n": 13,
+   "mediana": 0.4567222844870225
+  }
+ },
+ "teto": {
+  "n": 351114,
+  "acima_do_teto_na_regra_da_fase2": 36415,
+  "valor_acima_mi": 2462.255551729641,
+  "ainda_acima_do_preco_fabrica_com_imposto": 30976,
+  "valor_excedente_mi": 189.89430779319255,
+  "parcela": 0.0882220589324265
+ },
+ "estrutura": {
+  "n": 6369,
+  "substancias": 1166,
+  "elasticidade_n_fabricantes": -0.48858264735367923,
+  "ic": [
+   -0.5332677043063898,
+   -0.44389759040096866
+  ],
+  "efeito_dobrar": -0.2872750408156701,
+  "dentro_da_substancia": -0.2552260596571776,
+  "ic_dentro": [
+   -0.3229332255949864,
+   -0.1875188937193688
+  ],
+  "r2_so_fabricantes": 0.3699645495150191,
+  "r2_sem": 0.18638680350075576,
+  "r2_com": 0.42510440416804496
+ },
+ "valor": {
+  "n": 158,
+  "elasticidade_custo_qaly": 0.850840347892756,
+  "ic": [
+   0.5756581947394878,
+   1.126022501046024
+  ],
+  "r2": 0.624949056767342,
+  "r2_so_qaly": 0.4574669156815365,
+  "raras": 35.59029829600354,
+  "ic_raras": [
+   15.47962972950715,
+   81.82814155974269
+  ],
+  "n_raras": 30,
+  "rcei_mediana_raras": 1651376.6644620812,
+  "rcei_mediana_outras": 124852.25368813422
+ },
+ "agrupamento_limiar": {
+  "40000": {
+   "logo_abaixo": 4,
+   "logo_acima": 1
+  },
+  "120000": {
+   "logo_abaixo": 6,
+   "logo_acima": 7
+  },
+  "n": 96,
+  "abaixo_120": 0.3958333333333333
+ },
+ "proposto_x_maximo": {
+  "40k": {
+   "n": 18,
+   "mediana_razao": 9.924157928671317,
+   "cabem": 1,
+   "sem_preco_possivel": 4
+  },
+  "120k": {
+   "n": 21,
+   "mediana_razao": 4.617085749591072,
+   "cabem": 3,
+   "sem_preco_possivel": 1
+  },
+  "500k": {
+   "n": 21,
+   "mediana_razao": 1.1081005799018573,
+   "cabem": 10,
+   "sem_preco_possivel": 1
+  },
+  "1000k": {
+   "n": 22,
+   "mediana_razao": 0.5563985361292065,
+   "cabem": 15,
+   "sem_preco_possivel": 0
+  }
+ },
+ "prioritarios": {
+  "dq": {
+   "n": 16,
+   "rho": 0.4852941176470588,
+   "p": 0.056717714281911955
+  },
+  "jud": {
+   "n": 14,
+   "rho": -0.5604395604395604,
+   "p": 0.0371044770040744
+  }
+ }
+}

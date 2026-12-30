@@ -1,0 +1,21 @@
+med,tipo,ano,evento,valor,unidade,fonte,qualidade
+eculizumabe/ravulizumabe,aquisição,2021,AstraZeneca compra a Alexion,41058.0,"USD mi, valor justo pago","AstraZeneca, relatório anual à SEC 2022",A
+onasemnogeno,aquisição,2018,Novartis compra a AveXis,8700.0,USD mi,"Novartis, relatório anual à SEC 2019",A
+inebilizumabe,aquisição,2023,Amgen compra a Horizon (dona do Uplizna),27000.0,"USD mi, caixa líquido","Amgen, relatório anual à SEC 2025",A
+alfagalsidase,aquisição,2005,Shire compra a Transkaryotic Therapies (Replagal); a Shire passou à Takeda em 2019,1600.0,USD mi,"documento da operação na SEC, 2005",A; a etapa Takeda vem de conhecimento geral
+nusinersena,licença,2016,"Biogen exerce a opção sobre o Spinraza, da Ionis",75.0,USD mi,"Biogen, relatório anual à SEC 2016",A
+nusinersena,royalty,2025,Biogen paga à Ionis de 11% a 15% das vendas,212.3,USD mi em 2025,"Biogen/Ionis, relatório anual à SEC 2025",A
+elexacaftor,royalty,2014,Fundação de Fibrose Cística vende à Royalty Pharma os royalties dos CFTR,3300.0,USD mi,"CFF, comunicado de 2014",A
+elexacaftor,financiamento filantrópico,2014,Fundação de Fibrose Cística aportou à Vertex ao longo do programa,150.0,USD mi,imprensa especializada sobre a venda de 2014,B
+risdiplam,licença,2011,PTC e Fundação SMA licenciam o programa à Roche,,,"PTC, relatório anual à SEC 2025",A
+risdiplam,royalty,2025,"PTC vende o restante dos royalties do Evrysdi à Royalty Pharma, mais marcos",240.0,USD mi à vista,"PTC, relatório anual à SEC 2025",A
+delandistrogeno,licença,2018,Sarepta licencia a micro-distrofina do Nationwide Children's Hospital,,,"Sarepta, relatório anual à SEC 2022",A
+delandistrogeno,licença,2019,Roche obtém os direitos fora dos EUA; paga royalty atrelado ao custo médio de fabricação,,,"Sarepta, relatório anual à SEC 2025",A
+delandistrogeno,regulatório,2026,"Anvisa cancela o registro do Elevidys a pedido da Roche (24/08/2026, RE 3.332/2026)",,,"CFF, imprensa e documento do Senado",B
+patisirana/vutrisirana,royalty,2025,Alnylam paga à Sanofi até 25% das vendas de Onpattro fora de territórios definidos,,,"Alnylam, relatório anual à SEC 2025",A
+lumasirana e outros,financiamento,2020,Blackstone compra parte de royalties futuros da Alnylam,1000.0,USD mi,"Alnylam, relatório anual à SEC 2025",A
+nivolumabe,licença,2011,"BMS e Ono compartilham a patente; Ono recebe royalties fora do Japão, Coreia e Taiwan",,,"BMS, relatório anual à SEC 2016",A
+pembrolizumabe,royalty,2024,"Merck paga 6,5% das vendas até 2023 e 2,5% de 2024 a 2026 a um licenciante, mais 2% a outro",,,"Merck & Co., relatório anual à SEC 2019",A
+galsulfase,royalty,2011,BioMarin compra da SA Pathology (Austrália) o royalty de 5% do Naglazyme,,,"BioMarin, relatório anual à SEC 2013",A
+burosumabe,licença,2025,Kyowa Kirin e Ultragenyx dividem o Crysvita; a Ultragenyx vendeu parte dos royalties,,,"Ultragenyx, relatório anual à SEC 2025",A
+aflibercepte,licença,2025,Regeneron vende nos EUA; Bayer vende no resto do mundo e divide o lucro,,,"Regeneron, relatório anual à SEC 2025",A

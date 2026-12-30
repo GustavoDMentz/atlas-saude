@@ -1,0 +1,93 @@
+<meta charset=utf-8><meta name=viewport content='width=device-width'><style>body{font:16px/1.55 system-ui;max-width:900px;margin:2rem auto;padding:0 1rem;color:#191919;background:#fff}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:14px}td,th{border:1px solid #ddd;padding:.35rem .6rem;text-align:left}img{max-width:100%}</style><h1>Método, validação e limites</h1>
+<h2>O que foi feito</h2>
+<ul>
+<li><strong>Grupos econômicos:</strong> regras por nome, corrigidas por raiz de CNPJ. Conferi os 60 maiores fornecedores na Receita Federal, o que corrigiu cinco grupos (Bergamo, Biohosp, Dupatri, Prodiet e Inovamed). Uma amostra de 45 atribuições, sorteada com peso pelo valor, não mostrou erro; a leitura foi minha, então não é independente.</li>
+<li><strong>Fabricante:</strong> 90% do valor tem fabricante identificado, por declaração, marca, fornecedor ou tecnologia.</li>
+<li><strong>Patentes:</strong> leitura das famílias no Google Patents com os despachos do INPI. Descartei quatro documentos de partida que tratavam de outro produto.</li>
+<li><strong>Preços:</strong> cada valor tem fonte, tipo e data. O preço dos Estados Unidos é o limite do Medicare dividido por 1,06.</li>
+<li><strong>Testes:</strong> <code>testes/testes.py</code>, 23 verificações.</li>
+</ul>
+<h2>Erros que encontrei e corrigi</h2>
+<ol>
+<li>A marca de compra judicial estava invertida: o texto "False" era lido como verdadeiro. Afetava só os recortes judiciais.</li>
+<li>Elevidys e outra ata estavam lançados em dobro (R$ 2,4 bi).</li>
+<li>Unidades trocadas em risdiplam, Zolgensma e Brineura na lista da CMED.</li>
+<li>Margens de Sarepta, Ionis e Johnson &amp; Johnson vinham de rubricas parciais; foram retiradas.</li>
+</ol>
+<h2>Divergências com fases anteriores</h2>
+<ul>
+<li><strong>Fase III:</strong> dizia não haver membro brasileiro para mepolizumabe e vosoritida. Há: a do mepolizumabe venceu em 2015 e a da vosoritida vale até 2030. A fase congelada não foi alterada.</li>
+<li><strong>Fase II:</strong> a soma bruta de compras não mede gasto; aqui restam R$ 185 bi de R$ 582 bi.</li>
+</ul>
+<h2>Qualidade da evidência</h2>
+<table>
+<thead>
+<tr>
+<th>Resultado</th>
+<th>Qualidade</th>
+<th>Pode citar?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vendas e margens das empresas</td>
+<td>alta</td>
+<td>sim</td>
+</tr>
+<tr>
+<td>Concentração por princípio ativo</td>
+<td>alta</td>
+<td>sim, com a definição de mercado</td>
+</tr>
+<tr>
+<td>Preço pago ÷ teto por número de fabricantes</td>
+<td>alta como associação</td>
+<td>sim</td>
+</tr>
+<tr>
+<td>Pagamentos por grupo</td>
+<td>alta; inclui vacinas</td>
+<td>sim, com a ressalva</td>
+</tr>
+<tr>
+<td>Ranking por compras registradas</td>
+<td>média</td>
+<td>só com a ressalva do Zolgensma</td>
+</tr>
+<tr>
+<td>Comparação com listas estrangeiras</td>
+<td>média</td>
+<td>sim, dizendo que é lista</td>
+</tr>
+<tr>
+<td>"Sem patente localizada"</td>
+<td>média</td>
+<td>não sem busca completa no INPI</td>
+</tr>
+<tr>
+<td>Custo de fabricação</td>
+<td>baixa fora do Trikafta e do Naglazyme</td>
+<td>só esses dois</td>
+</tr>
+<tr>
+<td>Compras acima do teto</td>
+<td>baixa</td>
+<td>não</td>
+</tr>
+<tr>
+<td>Efeito de doença rara (cerca de 36 vezes)</td>
+<td>média; 30 avaliações</td>
+<td>com o intervalo</td>
+</tr>
+</tbody>
+</table>
+<h2>O que ficou de fora</h2>
+<ul>
+<li><strong>Pagamentos antes de 2014:</strong> não coletados. A comparação entre pago e registrado usa só 2021 a 2026, porque as compras registradas têm lacunas de 2017 a 2019.</li>
+<li><strong>Empenhado e liquidado por medicamento</strong>, e pagamentos de estados e municípios por empresa.</li>
+<li><strong>Fabricante do princípio ativo:</strong> não verificado em documento.</li>
+<li><strong>CADE e CVM:</strong> a busca só trouxe o caso do sofosbuvir, sem decisão confirmada. Não consultei a CVM.</li>
+<li><strong>CORDIS, USPTO e Espacenet</strong> não foram consultados. A busca no NIH é por nome do remédio e mede pesquisa posterior, não o financiamento da descoberta; por isso não a usei como tal.</li>
+<li><strong>Vendas mundiais</strong> de Evrysdi, Imfinzi, Lynparza, Replagal e Crysvita são parciais.</li>
+<li><strong>Notícia usada como fonte:</strong> cancelamento do Elevidys, aporte da Fundação de Fibrose Cística e valor do NIH para AME.</li>
+</ul>

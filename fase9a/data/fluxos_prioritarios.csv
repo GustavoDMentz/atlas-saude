@@ -1,0 +1,680 @@
+med,g_fab,g_forn,comprador,judicial,tipo_valor,regiao,compras,valor_real_mi
+aflibercepte,Amgen,Amgen,Estadual,False,compra registrada,Sudeste,1,17.531624873802365
+aflibercepte,Bayer,Bayer,Estadual,False,ata de registro de preços (teto),Centro-Oeste,8,23.90002541993337
+aflibercepte,Bayer,Bayer,Estadual,False,ata de registro de preços (teto),Nordeste,9,141.9861148413868
+aflibercepte,Bayer,Bayer,Estadual,False,ata de registro de preços (teto),Sudeste,15,29.41426044096828
+aflibercepte,Bayer,Bayer,Estadual,False,compra homologada,Sudeste,2,1.669737341806481
+aflibercepte,Bayer,Bayer,Estadual,False,compra homologada,Sul,1,0.08809226667503883
+aflibercepte,Bayer,Bayer,Estadual,False,compra registrada,Centro-Oeste,2,7.833440730622256
+aflibercepte,Bayer,Bayer,Estadual,False,compra registrada,Sudeste,2,24.001737647817645
+aflibercepte,Bayer,Bayer,Estadual,True,ata de registro de preços (teto),Centro-Oeste,1,0.11233488132908868
+aflibercepte,Bayer,Bayer,Estadual,True,ata de registro de preços (teto),Nordeste,3,3.3142919175518752
+aflibercepte,Bayer,Bayer,Estadual,True,compra registrada,Sul,2,33.34423030245303
+aflibercepte,Bayer,Bayer,Federal,False,ata de registro de preços (teto),Centro-Oeste,14,7.4719355057374655
+aflibercepte,Bayer,Bayer,Federal,False,ata de registro de preços (teto),Nordeste,5,9.68290850934094
+aflibercepte,Bayer,Bayer,Federal,False,ata de registro de preços (teto),Norte,2,0.706262796458131
+aflibercepte,Bayer,Bayer,Federal,False,ata de registro de preços (teto),Sudeste,8,20.1743632516692
+aflibercepte,Bayer,Bayer,Federal,False,ata de registro de preços (teto),Sul,12,6.153745273376009
+aflibercepte,Bayer,Bayer,Federal,True,ata de registro de preços (teto),Centro-Oeste,1,2.490688241766084
+aflibercepte,Bayer,Bayer,Ministério da Saúde,False,ata de registro de preços (teto),Centro-Oeste,1,16.61229957474193
+aflibercepte,Bayer,Bayer,Ministério da Saúde,False,compra homologada,Centro-Oeste,15,0.3551057712997522
+aflibercepte,Bayer,Bayer,Não informado,False,compra registrada,Nordeste,1,1.3591019633478487
+aflibercepte,Bayer,Bayer,Não informado,True,compra registrada,Nordeste,2,0.8680427168431779
+aflibercepte,Bayer,Bayer,Não informado,True,compra registrada,Sul,1,1.1345373401875967
+aflibercepte,Bayer,Ciamed,Federal,False,ata de registro de preços (teto),Sul,1,0.12087935956468378
+aflibercepte,Bayer,Ciamed,Municipal,False,ata de registro de preços (teto),Sul,2,0.20165463609380965
+aflibercepte,Bayer,Ciamed,Municipal,False,compra registrada,Sul,1,0.056653707073450875
+aflibercepte,Bayer,Ciamed,Não informado,False,compra registrada,Sul,1,0.05572384240863675
+aflibercepte,Bayer,Ciamed,Não informado,True,compra registrada,Sul,1,0.205327938515688
+aflibercepte,Bayer,D-Hosp,Estadual,True,compra registrada,Sudeste,1,0.0696596413006085
+aflibercepte,Bayer,Elfa,Estadual,True,compra registrada,Sudeste,2,0.04065720893631005
+aflibercepte,Bayer,Elfa,Federal,False,ata de registro de preços (teto),Nordeste,2,0.052415730200689035
+aflibercepte,Bayer,Elfa,Federal,False,ata de registro de preços (teto),Norte,1,0.17200521534674426
+aflibercepte,Bayer,Elfa,Municipal,False,compra registrada,Sudeste,1,0.04191519512821216
+aflibercepte,Bayer,Elfa,Municipal,True,compra registrada,Sudeste,3,0.8498505806560752
+aflibercepte,Bayer,Elfa,Não informado,False,compra registrada,Sudeste,2,1.0817035328242257
+aflibercepte,Bayer,Elfa,Não informado,True,compra registrada,Nordeste,4,0.6904966424052078
+aflibercepte,Bayer,Medcomerce,Estadual,False,compra registrada,Centro-Oeste,1,52.05845686664982
+aflibercepte,Bayer,Oncoprod,Estadual,False,ata de registro de preços (teto),Sudeste,1,0.608904192
+aflibercepte,Bayer,Oncoprod,Estadual,False,compra homologada,Sudeste,2,2.729922
+aflibercepte,Bayer,Oncoprod,Estadual,True,ata de registro de preços (teto),Sul,1,1.9472173651008002
+aflibercepte,Bayer,Oncoprod,Estadual,True,compra homologada,Sudeste,1,0.18186562078974206
+aflibercepte,Bayer,Oncoprod,Estadual,True,compra registrada,Sudeste,3,0.16305268848976354
+aflibercepte,Bayer,Oncoprod,Federal,False,ata de registro de preços (teto),Centro-Oeste,1,0.06953187808190706
+aflibercepte,Bayer,Oncoprod,Federal,False,ata de registro de preços (teto),Nordeste,13,9.77995239004043
+aflibercepte,Bayer,Oncoprod,Federal,False,ata de registro de preços (teto),Norte,6,1.0033748109376457
+aflibercepte,Bayer,Oncoprod,Federal,False,ata de registro de preços (teto),Sudeste,7,4.3319607029012275
+aflibercepte,Bayer,Oncoprod,Federal,False,ata de registro de preços (teto),Sul,1,0.01119941509959473
+aflibercepte,Bayer,Oncoprod,Municipal,False,compra registrada,Sudeste,2,0.15784192409535922
+aflibercepte,Bayer,Oncoprod,Municipal,True,ata de registro de preços (teto),Sudeste,2,0.7398973813176416
+aflibercepte,Bayer,Oncoprod,Municipal,True,compra registrada,Sudeste,1,0.2169327175756594
+aflibercepte,Bayer,Oncoprod,Não informado,True,compra registrada,Sudeste,1,0.06661055499341377
+aflibercepte,Bayer,Oncovit,Estadual,False,ata de registro de preços (teto),Nordeste,1,2.835
+aflibercepte,Bayer,Oncovit,Estadual,True,compra registrada,Sudeste,1,0.4716415191053607
+aflibercepte,Bayer,Oncovit,Municipal,False,ata de registro de preços (teto),Sudeste,1,0.9110950502110049
+aflibercepte,Bayer,Promefarma,Federal,False,ata de registro de preços (teto),Nordeste,1,0.17962075651825296
+aflibercepte,Bayer,Promefarma,Federal,False,ata de registro de preços (teto),Sul,2,0.6126916666057204
+aflibercepte,Bayer,Promefarma,Municipal,False,compra registrada,Sul,1,0.15625304569630588
+aflibercepte,Bayer,Promefarma,Municipal,True,ata de registro de preços (teto),Sudeste,2,0.43202696741694585
+aflibercepte,Bayer,Promefarma,Municipal,True,compra registrada,Sul,2,0.021382871190605522
+aflibercepte,Bayer,Promefarma,Não informado,False,compra registrada,Sudeste,1,0.011694282502392732
+aflibercepte,Bayer,Promefarma,Não informado,False,compra registrada,Sul,2,0.08513917489735982
+aflibercepte,Bayer,Promefarma,Não informado,True,compra registrada,Sul,1,0.31072537950870055
+aflibercepte,Bayer,Sanofi,Estadual,True,ata de registro de preços (teto),Sul,2,0.5181380552821336
+aflibercepte,Bayer,Sanofi,Federal,False,ata de registro de preços (teto),Sudeste,1,0.6999742518010321
+aflibercepte,Bayer,Uni Hospitalar,Estadual,True,ata de registro de preços (teto),Nordeste,1,2.814440486538892
+aflibercepte,Bayer,Uni Hospitalar,Federal,False,ata de registro de preços (teto),Nordeste,9,10.58777212848946
+aflibercepte,Bayer,Uni Hospitalar,Não informado,False,compra registrada,Nordeste,1,0.42026003466606765
+aflibercepte,Bayer,Viveo (CM Hospitalar),Estadual,True,compra registrada,Sudeste,4,0.18545484536008994
+aflibercepte,Bayer,Viveo (CM Hospitalar),Federal,False,ata de registro de preços (teto),Centro-Oeste,3,1.2803497739823886
+aflibercepte,Bayer,Viveo (CM Hospitalar),Federal,False,ata de registro de preços (teto),Norte,3,0.5222935666058115
+aflibercepte,Bayer,Viveo (CM Hospitalar),Federal,False,ata de registro de preços (teto),Sudeste,2,0.4814141845543359
+aflibercepte,Bayer,Viveo (CM Hospitalar),Federal,False,ata de registro de preços (teto),Sul,1,0.3562808088042151
+aflibercepte,Bayer,Viveo (CM Hospitalar),Municipal,False,compra registrada,Sudeste,1,0.009015529122365416
+aflibercepte,Bayer,Viveo (CM Hospitalar),Municipal,True,ata de registro de preços (teto),Norte,1,0.04525275976455898
+aflibercepte,Bayer,Viveo (CM Hospitalar),Municipal,True,ata de registro de preços (teto),Sudeste,3,0.3180408984183857
+aflibercepte,Bayer,Viveo (CM Hospitalar),Municipal,True,compra homologada,Sudeste,1,0.041461059840335185
+aflibercepte,Bayer,Viveo (CM Hospitalar),Municipal,True,compra registrada,Norte,2,0.06721603522943273
+aflibercepte,Bayer,Viveo (CM Hospitalar),Municipal,True,compra registrada,Sudeste,4,0.22943823740809394
+aflibercepte,Bayer,Viveo (CM Hospitalar),Não informado,False,compra registrada,Sudeste,2,0.2824979453984883
+aflibercepte,Bayer,Viveo (CM Hospitalar),Não informado,True,compra registrada,Sudeste,9,0.4580657373828463
+aflibercepte,Bayer,raiz 03948933,Não informado,True,compra registrada,Sudeste,1,0.2719759797757179
+aflibercepte,Bayer,raiz 04071245,Federal,False,ata de registro de preços (teto),Sul,1,0.009090033244809753
+aflibercepte,Bayer,raiz 04071245,Municipal,True,compra registrada,Sul,1,0.019550360432007204
+aflibercepte,Bayer,raiz 05005873,Não informado,True,compra registrada,Sudeste,1,0.11090983306944127
+aflibercepte,Bayer,raiz 05049432,Estadual,False,ata de registro de preços (teto),Norte,1,0.045481981340405604
+aflibercepte,Bayer,raiz 05049432,Federal,False,ata de registro de preços (teto),Norte,1,0.12147934002813399
+aflibercepte,Bayer,raiz 05106015,Municipal,False,compra registrada,Nordeste,1,0.8214578062064243
+aflibercepte,Bayer,raiz 05503409,Não informado,False,compra registrada,Sul,1,0.07177931283618433
+aflibercepte,Bayer,raiz 07700245,Não informado,False,compra registrada,Sudeste,1,0.09593197111822482
+aflibercepte,Bayer,raiz 08041822,Estadual,True,compra registrada,Sudeste,1,0.027116589696957426
+aflibercepte,Bayer,raiz 08958628,Federal,False,ata de registro de preços (teto),Nordeste,1,0.287255264056488
+aflibercepte,Bayer,raiz 10495121,Municipal,False,compra registrada,Nordeste,1,0.12034636688676897
+aflibercepte,Bayer,raiz 10789886,Municipal,False,ata de registro de preços (teto),Sudeste,1,0.042449849251045224
+aflibercepte,Bayer,raiz 12499494,Federal,False,ata de registro de preços (teto),Norte,1,0.08984672728150804
+aflibercepte,Bayer,raiz 12499494,Municipal,False,ata de registro de preços (teto),Sudeste,2,1.1629254610020194
+aflibercepte,Bayer,raiz 12499494,Municipal,True,compra registrada,Sudeste,1,0.1665338433106112
+aflibercepte,Bayer,raiz 13378002,Municipal,False,ata de registro de preços (teto),Sudeste,2,1.1161088307592764
+aflibercepte,Bayer,raiz 13485130,Estadual,True,compra registrada,Sul,2,0.05439953054527053
+aflibercepte,Bayer,raiz 13809001,Não informado,True,compra registrada,Sudeste,1,1.6518905961530665
+aflibercepte,Bayer,raiz 14271474,Municipal,False,compra registrada,Sudeste,1,0.11213410107561357
+aflibercepte,Bayer,raiz 15145035,Federal,False,ata de registro de preços (teto),Nordeste,1,0.3469075544222525
+aflibercepte,Bayer,raiz 16586871,Municipal,True,ata de registro de preços (teto),Sudeste,1,0.15184774687285787
+aflibercepte,Bayer,raiz 17217364,Municipal,True,compra registrada,Norte,1,0.013497167891429542
+aflibercepte,Bayer,raiz 17700763,Federal,False,ata de registro de preços (teto),Sudeste,2,1.4939049550454788
+aflibercepte,Bayer,raiz 17700763,Municipal,False,ata de registro de preços (teto),Sudeste,2,6.811857607569966
+aflibercepte,Bayer,raiz 19079667,Municipal,False,compra registrada,Nordeste,1,0.06751248036936437
+aflibercepte,Bayer,raiz 20319809,Federal,False,ata de registro de preços (teto),Sudeste,2,0.4232088280477483
+aflibercepte,Bayer,raiz 21608296,Municipal,True,compra registrada,Sudeste,2,0.323472362488861
+aflibercepte,Bayer,raiz 21940274,Municipal,False,compra registrada,Sudeste,1,0.04478136575036334
+aflibercepte,Bayer,raiz 21940274,Municipal,True,compra registrada,Sudeste,1,0.016584423936134074
+aflibercepte,Bayer,raiz 26401571,Federal,False,ata de registro de preços (teto),Sudeste,1,0.29039430041644215
+aflibercepte,Bayer,raiz 26436406,Não informado,False,compra registrada,Nordeste,1,0.07905770154244142
+aflibercepte,Bayer,raiz 32350180,Municipal,False,ata de registro de preços (teto),Sudeste,1,0.15067609039172203
+aflibercepte,Bayer,raiz 32350180,Municipal,False,compra registrada,Sudeste,1,0.162555875266301
+aflibercepte,Bayer,raiz 34788645,Federal,False,ata de registro de preços (teto),Nordeste,1,0.04158117146779962
+aflibercepte,Bayer,raiz 35186943,Estadual,False,ata de registro de preços (teto),Norte,1,0.01837472046152386
+aflibercepte,Bayer,raiz 35186943,Federal,False,ata de registro de preços (teto),Nordeste,1,0.06586099528632
+aflibercepte,Bayer,raiz 35473492,Federal,False,ata de registro de preços (teto),Nordeste,1,0.016887261761468784
+aflibercepte,Bayer,raiz 35580435,Federal,False,ata de registro de preços (teto),Sul,1,0.0665702675432496
+aflibercepte,Bayer,raiz 35580435,Municipal,False,ata de registro de preços (teto),Sudeste,1,0.05691370814944773
+aflibercepte,Bayer,raiz 35580435,Municipal,True,ata de registro de preços (teto),Sudeste,2,0.06167467410711138
+aflibercepte,Bayer,raiz 43232006,Federal,False,ata de registro de preços (teto),Nordeste,1,0.08138098080176011
+aflibercepte,Bayer,raiz 43232006,Federal,False,ata de registro de preços (teto),Norte,1,0.048759057929167224
+aflibercepte,Bayer,raiz 43232006,Federal,False,ata de registro de preços (teto),Sudeste,3,0.42562147859108235
+aflibercepte,Bayer,raiz 43232006,Federal,True,ata de registro de preços (teto),Centro-Oeste,1,0.08961576629421579
+aflibercepte,Bayer,raiz 43232006,Municipal,False,ata de registro de preços (teto),Sudeste,1,0.150439099838411
+aflibercepte,Bayer,raiz 43232006,Municipal,True,compra registrada,Sudeste,1,0.07275005369083318
+aflibercepte,Bayer,raiz 44152616,Federal,False,ata de registro de preços (teto),Sudeste,2,2.7109466043372175
+aflibercepte,Bayer,raiz 47848127,Estadual,True,compra homologada,Sudeste,1,0.05947359080278515
+aflibercepte,Bayer,raiz 47848127,Federal,False,ata de registro de preços (teto),Nordeste,1,0.48172639423999997
+aflibercepte,Bayer,raiz 47848127,Federal,False,ata de registro de preços (teto),Norte,1,0.10028066069520776
+aflibercepte,Bayer,raiz 47848127,Federal,False,ata de registro de preços (teto),Sul,2,0.13944752413691192
+aflibercepte,Bayer,raiz 47848127,Municipal,False,compra homologada,Sudeste,1,0.1488720258817609
+aflibercepte,Bayer,raiz 47848127,Municipal,True,ata de registro de preços (teto),Sudeste,1,0.009664662300035768
+aflibercepte,Bayer,raiz 49851154,Estadual,True,ata de registro de preços (teto),Nordeste,2,14.927826256033942
+aflibercepte,Bayer,raiz 49851154,Estadual,True,compra homologada,Sudeste,1,0.04243525923280577
+aflibercepte,Bayer,raiz 49851154,Federal,False,ata de registro de preços (teto),Centro-Oeste,2,0.06592513468326057
+aflibercepte,Bayer,raiz 49851154,Federal,False,ata de registro de preços (teto),Nordeste,1,0.0306253628081388
+aflibercepte,Bayer,raiz 49851154,Federal,False,ata de registro de preços (teto),Norte,1,0.05364831353992468
+aflibercepte,Bayer,raiz 49851154,Federal,False,ata de registro de preços (teto),Sul,1,0.032429198602705725
+aflibercepte,Bayer,raiz 49851154,Municipal,False,compra registrada,Sudeste,1,0.2580140245322423
+aflibercepte,Bayer,raiz 49851154,Municipal,True,ata de registro de preços (teto),Sudeste,1,0.04840388908261443
+aflibercepte,Bayer,raiz 52967925,Estadual,False,ata de registro de preços (teto),Nordeste,1,0.08006147500599073
+aflibercepte,Bayer,raiz 52967925,Estadual,True,ata de registro de preços (teto),Norte,1,0.6413660712294184
+aflibercepte,Bayer,raiz 52967925,Estadual,True,ata de registro de preços (teto),Sudeste,1,0.45063267298026594
+aflibercepte,Bayer,raiz 52967925,Estadual,True,compra homologada,Sudeste,6,0.3733812505915642
+aflibercepte,Bayer,raiz 52967925,Federal,False,ata de registro de preços (teto),Centro-Oeste,1,0.8983951769492352
+aflibercepte,Bayer,raiz 52967925,Federal,False,ata de registro de preços (teto),Nordeste,6,1.5137800538125141
+aflibercepte,Bayer,raiz 52967925,Federal,False,ata de registro de preços (teto),Norte,4,0.3789644642072478
+aflibercepte,Bayer,raiz 52967925,Federal,False,ata de registro de preços (teto),Sudeste,2,0.5353323515494158
+aflibercepte,Bayer,raiz 52967925,Federal,False,ata de registro de preços (teto),Sul,1,0.03438320015259435
+aflibercepte,Bayer,raiz 52967925,Municipal,False,ata de registro de preços (teto),Sudeste,1,0.7171266439236602
+aflibercepte,Bayer,raiz 53204333,Estadual,True,ata de registro de preços (teto),Sudeste,1,0.20747095330728793
+aflibercepte,Bayer,raiz 53204333,Federal,False,ata de registro de preços (teto),Nordeste,1,0.30142485895979865
+aflibercepte,Bayer,raiz 53204333,Municipal,False,ata de registro de preços (teto),Sudeste,3,0.6499418543911724
+aflibercepte,Bayer,raiz 53204333,Municipal,True,ata de registro de preços (teto),Sudeste,1,0.10302036473280464
+aflibercepte,Bayer,raiz 58348779,Estadual,False,ata de registro de preços (teto),Nordeste,1,0.07415304
+aflibercepte,Bayer,raiz 58348779,Estadual,True,compra homologada,Sudeste,2,0.033978665469542126
+aflibercepte,Bayer,raiz 58348779,Federal,False,ata de registro de preços (teto),Sul,1,0.25519615804327006
+aflibercepte,Bayer,raiz 58348779,Municipal,True,ata de registro de preços (teto),Sudeste,1,0.04569495
+aflibercepte,Bayer,raiz 61518314,Federal,False,ata de registro de preços (teto),Norte,1,0.02891208292669589
+aflibercepte,Bayer,raiz 65817900,Estadual,False,ata de registro de preços (teto),Sudeste,1,0.4155357640366654
+aflibercepte,Bayer,raiz 65817900,Federal,False,ata de registro de preços (teto),Sudeste,1,0.192
+aflibercepte,Bayer,raiz 65817900,Municipal,False,compra registrada,Sudeste,1,0.087692438654206
+aflibercepte,Bayer,raiz 65817900,Municipal,True,ata de registro de preços (teto),Sudeste,3,0.36939583345783705
+aflibercepte,Bayer,raiz 65817900,Municipal,True,compra homologada,Sudeste,1,0.01376464792245347
+aflibercepte,Bayer,raiz 65817900,Municipal,True,compra registrada,Sudeste,1,0.05804548377646926
+aflibercepte,Bayer,raiz 71336101,Municipal,False,compra registrada,Sudeste,1,0.33274141728920187
+aflibercepte,Bayer,raiz 79250676,Não informado,True,compra registrada,Sul,1,0.2196497005551947
+aflibercepte,Bayer,raiz 82873068,Federal,False,ata de registro de preços (teto),Sul,3,0.43613406196849897
+aflibercepte,Bayer,raiz 82873068,Municipal,True,ata de registro de preços (teto),Sul,2,0.08708279472257464
+aflibercepte,Bayer,raiz 82873068,Municipal,True,compra registrada,Sul,1,0.08708279472257464
+aflibercepte,Celltrion,Oncoprod,Estadual,True,compra registrada,Sul,1,1.93752
+aflibercepte,Sanofi,Sanofi,Estadual,True,compra registrada,Sul,2,0.6954663705861056
+aflibercepte,Sanofi,raiz 27840072,Municipal,False,compra registrada,Nordeste,1,0.0004500301177757042
+aflibercepte,Sanofi,raiz 79250676,Municipal,True,compra registrada,Sul,1,0.012143551387112183
+alfagalsidase,Takeda,Elfa,Estadual,False,ata de registro de preços (teto),Nordeste,2,29.405676793585403
+alfagalsidase,Takeda,Elfa,Estadual,False,compra registrada,Norte,1,0.4456236746667907
+alfagalsidase,Takeda,Elfa,Estadual,False,compra registrada,Sul,1,1.5648736275048891
+alfagalsidase,Takeda,Interlab,Estadual,False,compra homologada,Sudeste,1,0.26497298329566615
+alfagalsidase,Takeda,Interlab,Estadual,True,compra homologada,Sudeste,25,4.532894563660086
+alfagalsidase,Takeda,Interlab,Estadual,True,compra registrada,Sudeste,3,0.6978160293256094
+alfagalsidase,Takeda,Oncoprod,Estadual,True,compra registrada,Sudeste,2,0.5658575153302159
+alfagalsidase,Takeda,Oncoprod,Não informado,True,compra registrada,Sudeste,6,1.2316692776842941
+alfagalsidase,Takeda,Oncoprod,Não informado,True,compra registrada,Sul,1,3.7374138257905276
+alfagalsidase,Takeda,Oncovit,Estadual,True,ata de registro de preços (teto),Sudeste,2,4.01822529639889
+alfagalsidase,Takeda,Oncovit,Estadual,True,compra registrada,Sudeste,1,2.194799245615256
+alfagalsidase,Takeda,Takeda,Ministério da Saúde,False,compra homologada,Centro-Oeste,3,407.68001775864866
+alfagalsidase,Takeda,Viveo (CM Hospitalar),Estadual,False,ata de registro de preços (teto),Nordeste,1,19.15361403206254
+alfagalsidase,Takeda,Viveo (CM Hospitalar),Estadual,False,compra registrada,Nordeste,1,2.870626704729862
+alfagalsidase,Takeda,Viveo (CM Hospitalar),Estadual,True,ata de registro de preços (teto),Norte,1,2.7085395529653518
+alfagalsidase,Takeda,Viveo (CM Hospitalar),Estadual,True,compra homologada,Sudeste,7,1.782871694083876
+alfagalsidase,Takeda,Viveo (CM Hospitalar),Estadual,True,compra registrada,Sul,1,1.9622611827318561
+alfagalsidase,Takeda,raiz 36325157,Não informado,False,compra registrada,Sudeste,1,0.3340030000260808
+atalureno,PTC,PTC,Estadual,False,compra registrada,Nordeste,4,35.334200448918004
+atalureno,PTC,PTC,Estadual,False,compra registrada,Sudeste,2,2.9758665885054194
+atalureno,PTC,PTC,Estadual,True,compra registrada,Centro-Oeste,3,12.953606104009594
+atalureno,PTC,PTC,Estadual,True,compra registrada,Sudeste,2,1.8811510796879292
+atalureno,PTC,PTC,Municipal,True,compra registrada,Centro-Oeste,2,1.5132048441871786
+blinatumomabe,Amgen,Amgen,Estadual,False,ata de registro de preços (teto),Sudeste,2,1.553181701619012
+blinatumomabe,Amgen,Amgen,Estadual,True,ata de registro de preços (teto),Sul,1,3.6632108402335284
+blinatumomabe,Amgen,Amgen,Estadual,True,compra homologada,Sudeste,3,1.485566867262816
+blinatumomabe,Amgen,Amgen,Estadual,True,compra registrada,Centro-Oeste,2,0.4457931079315695
+blinatumomabe,Amgen,Amgen,Estadual,True,compra registrada,Sudeste,1,0.1690712695492398
+blinatumomabe,Amgen,Amgen,Estadual,True,compra registrada,Sul,1,1.398849411014742
+blinatumomabe,Amgen,Amgen,Federal,False,ata de registro de preços (teto),Sudeste,1,0.2518060409255566
+blinatumomabe,Amgen,Amgen,Ministério da Saúde,False,ata de registro de preços (teto),Centro-Oeste,1,10.743506864693927
+blinatumomabe,Amgen,Amgen,Ministério da Saúde,False,compra homologada,Centro-Oeste,2,1.4155220238317798
+blinatumomabe,Amgen,Amgen,Ministério da Saúde,True,ata de registro de preços (teto),Centro-Oeste,1,0.4277324332932557
+blinatumomabe,Amgen,Amgen,Não informado,True,compra registrada,Sudeste,1,13.746410169661965
+blinatumomabe,Amgen,Elfa,Estadual,False,compra registrada,Nordeste,1,33.30585879305832
+blinatumomabe,Amgen,Oncovit,Estadual,False,ata de registro de preços (teto),Nordeste,5,31.33189666374085
+blinatumomabe,Amgen,Oncovit,Estadual,False,ata de registro de preços (teto),Sudeste,1,3.5536068640281346
+blinatumomabe,Amgen,Oncovit,Estadual,False,compra homologada,Nordeste,1,2.6808765360000004
+blinatumomabe,Amgen,Oncovit,Estadual,False,compra homologada,Sudeste,2,0.20083321006583157
+blinatumomabe,Amgen,Oncovit,Estadual,False,compra registrada,Nordeste,2,13.440149278083542
+blinatumomabe,Amgen,Oncovit,Estadual,True,ata de registro de preços (teto),Centro-Oeste,2,45.61068564801054
+blinatumomabe,Amgen,Oncovit,Estadual,True,ata de registro de preços (teto),Nordeste,2,6.984144337049937
+blinatumomabe,Amgen,Oncovit,Estadual,True,compra registrada,Centro-Oeste,1,0.20554997381129128
+blinatumomabe,Amgen,Oncovit,Estadual,True,compra registrada,Nordeste,2,0.37870473785388725
+blinatumomabe,Amgen,Oncovit,Federal,False,ata de registro de preços (teto),Centro-Oeste,2,7.688215738848247
+blinatumomabe,Amgen,Oncovit,Federal,False,ata de registro de preços (teto),Nordeste,5,2.45866188876667
+blinatumomabe,Amgen,Oncovit,Federal,False,ata de registro de preços (teto),Norte,1,0.08107366549421884
+blinatumomabe,Amgen,Oncovit,Federal,False,ata de registro de preços (teto),Sudeste,16,27.858229234922312
+blinatumomabe,Amgen,Oncovit,Federal,False,compra homologada,Sudeste,1,0.8286202609466793
+blinatumomabe,Amgen,Oncovit,Municipal,False,ata de registro de preços (teto),Sudeste,1,0.43064624354568193
+blinatumomabe,Amgen,Viveo (CM Hospitalar),Estadual,False,compra homologada,Sudeste,2,0.55607368551773
+blinatumomabe,Amgen,raiz 00358519,Estadual,False,ata de registro de preços (teto),Nordeste,2,0.7479528000000001
+blinatumomabe,Amgen,raiz 04071245,Federal,False,ata de registro de preços (teto),Sul,3,2.433732652780812
+blinatumomabe,Amgen,raiz 04071245,Municipal,True,ata de registro de preços (teto),Sul,2,3.4146208895038637
+blinatumomabe,Amgen,raiz 05049432,Estadual,False,compra homologada,Norte,2,1.0426687107251797
+blinatumomabe,Amgen,raiz 05049432,Federal,False,ata de registro de preços (teto),Norte,1,1.1383655150659135
+blinatumomabe,Amgen,raiz 08002459,Estadual,False,ata de registro de preços (teto),Nordeste,1,13.537274456431103
+blinatumomabe,Amgen,raiz 08002459,Estadual,True,ata de registro de preços (teto),Nordeste,4,24.76738476198522
+blinatumomabe,Amgen,raiz 12499494,Federal,False,ata de registro de preços (teto),Norte,1,1.1360272864276633
+blinatumomabe,Amgen,raiz 12499494,Federal,False,ata de registro de preços (teto),Sudeste,3,8.664725293973815
+blinatumomabe,Amgen,raiz 12499494,Federal,False,ata de registro de preços (teto),Sul,1,0.28636257074929483
+blinatumomabe,Amgen,raiz 13485130,Federal,False,ata de registro de preços (teto),Sul,3,1.9160857042705253
+blinatumomabe,Amgen,raiz 13485130,Federal,False,compra homologada,Sul,1,0.08774535091440205
+blinatumomabe,Amgen,raiz 25211499,Estadual,True,ata de registro de preços (teto),Centro-Oeste,1,5.0176840536301945
+blinatumomabe,Amgen,raiz 34788645,Estadual,False,ata de registro de preços (teto),Nordeste,1,0.07391431205041239
+burosumabe,Ultragenyx,Ultragenyx,Estadual,False,compra homologada,Sudeste,2,0.43607537695310555
+burosumabe,Ultragenyx,Ultragenyx,Ministério da Saúde,False,compra homologada,Centro-Oeste,15,999.6503206111661
+burosumabe,Ultragenyx,Uno Healthcare,Estadual,True,compra registrada,Sudeste,1,0.6788953949040112
+burosumabe,Ultragenyx,raiz 46374500,Estadual,False,compra homologada,Sudeste,6,2.675074688813593
+burosumabe,Ultragenyx,raiz 46374500,Estadual,True,compra homologada,Sudeste,1,0.35101901630972865
+delandistrogeno,Roche,Roche,Ministério da Saúde,False,ata de registro de preços (teto),Centro-Oeste,1,2115.462384110503
+delandistrogeno,Roche,raiz 0IE98.57,Ministério da Saúde,False,compra homologada,Centro-Oeste,1,56.90004640019842
+durvalumabe,AstraZeneca,AstraZeneca,Estadual,False,ata de registro de preços (teto),Nordeste,3,5.889590547206726
+durvalumabe,AstraZeneca,AstraZeneca,Estadual,False,ata de registro de preços (teto),Sudeste,2,1.5512979119082548
+durvalumabe,AstraZeneca,AstraZeneca,Estadual,False,compra homologada,Sudeste,1,0.40878177999984006
+durvalumabe,AstraZeneca,AstraZeneca,Estadual,False,compra registrada,Nordeste,1,1.71254161306904
+durvalumabe,AstraZeneca,AstraZeneca,Estadual,True,ata de registro de preços (teto),Centro-Oeste,1,2.389962669432303
+durvalumabe,AstraZeneca,AstraZeneca,Estadual,True,ata de registro de preços (teto),Nordeste,1,1.251213753113227
+durvalumabe,AstraZeneca,AstraZeneca,Estadual,True,ata de registro de preços (teto),Sul,5,7.43456163710683
+durvalumabe,AstraZeneca,AstraZeneca,Estadual,True,compra homologada,Sudeste,28,4.81227911989885
+durvalumabe,AstraZeneca,AstraZeneca,Estadual,True,compra registrada,Centro-Oeste,1,0.2085730850363134
+durvalumabe,AstraZeneca,AstraZeneca,Estadual,True,compra registrada,Sudeste,3,1.7025053881528336
+durvalumabe,AstraZeneca,AstraZeneca,Estadual,True,compra registrada,Sul,2,4.857583101513391
+durvalumabe,AstraZeneca,AstraZeneca,Federal,False,ata de registro de preços (teto),Centro-Oeste,15,11.252696006675668
+durvalumabe,AstraZeneca,AstraZeneca,Federal,False,ata de registro de preços (teto),Nordeste,14,5.520315892825498
+durvalumabe,AstraZeneca,AstraZeneca,Federal,False,ata de registro de preços (teto),Norte,1,7.299542123360888
+durvalumabe,AstraZeneca,AstraZeneca,Federal,False,ata de registro de preços (teto),Sudeste,13,18.729391344634234
+durvalumabe,AstraZeneca,AstraZeneca,Federal,False,ata de registro de preços (teto),Sul,16,17.040053356032317
+durvalumabe,AstraZeneca,AstraZeneca,Ministério da Saúde,False,compra homologada,Centro-Oeste,5,0.9788654662482597
+durvalumabe,AstraZeneca,AstraZeneca,Ministério da Saúde,True,compra homologada,Centro-Oeste,2,0.7901384393963731
+durvalumabe,AstraZeneca,Elfa,Federal,False,ata de registro de preços (teto),Norte,1,0.0685764401602401
+durvalumabe,AstraZeneca,Oncoprod,Estadual,True,compra homologada,Sudeste,2,0.361552
+durvalumabe,AstraZeneca,Oncoprod,Federal,False,ata de registro de preços (teto),Centro-Oeste,2,3.0149506545719724
+durvalumabe,AstraZeneca,Oncoprod,Federal,False,ata de registro de preços (teto),Norte,2,0.14613421358224385
+durvalumabe,AstraZeneca,Oncoprod,Federal,False,ata de registro de preços (teto),Sudeste,2,0.7572019267458248
+durvalumabe,AstraZeneca,Oncoprod,Ministério da Saúde,False,ata de registro de preços (teto),Centro-Oeste,1,0.19477113507239205
+durvalumabe,AstraZeneca,Oncoprod,Ministério da Saúde,True,compra homologada,Centro-Oeste,3,2.002809337340682
+durvalumabe,AstraZeneca,Viveo (CM Hospitalar),Estadual,True,compra homologada,Sudeste,1,0.21288716462527613
+durvalumabe,AstraZeneca,Viveo (CM Hospitalar),Federal,False,ata de registro de preços (teto),Nordeste,2,2.596827103667823
+durvalumabe,AstraZeneca,Viveo (CM Hospitalar),Federal,False,ata de registro de preços (teto),Sudeste,1,0.09810654179451841
+durvalumabe,AstraZeneca,raiz 02424344,Federal,False,ata de registro de preços (teto),Sudeste,6,12.85736449629784
+durvalumabe,AstraZeneca,raiz 49851154,Estadual,True,compra homologada,Sudeste,1,0.03940361172632034
+eculizumabe,AstraZeneca,AstraZeneca,Não informado,True,compra registrada,Norte,1,0.4262174629999866
+eculizumabe,AstraZeneca,AstraZeneca,Não informado,True,compra registrada,Sul,1,2.026371753899473
+eculizumabe,AstraZeneca,Multicare,Estadual,False,compra homologada,Sudeste,2,32.599068091098545
+eculizumabe,AstraZeneca,Multicare,Estadual,False,compra registrada,Centro-Oeste,1,0.8642135856921319
+eculizumabe,AstraZeneca,Multicare,Estadual,True,compra registrada,Centro-Oeste,4,13.096533501080694
+eculizumabe,AstraZeneca,Multicare,Federal,False,compra homologada,Sudeste,1,2.2120118422559067
+eculizumabe,AstraZeneca,Multicare,Ministério da Saúde,False,compra homologada,Centro-Oeste,4,3194.459765673999
+eculizumabe,AstraZeneca,raiz 37914841,Estadual,True,compra homologada,Sudeste,1,1.390079556845927
+eculizumabe,AstraZeneca,raiz 46374500,Estadual,True,compra homologada,Sudeste,2,20.133646069917038
+elexacaftor,Vertex,Multicare,Estadual,False,compra homologada,Sudeste,2,1.2214090042050179
+elexacaftor,Vertex,Multicare,Estadual,True,compra homologada,Sudeste,4,2.067337692433858
+elexacaftor,Vertex,Multicare,Ministério da Saúde,False,compra homologada,Centro-Oeste,12,3159.2145852871026
+elexacaftor,Vertex,raiz 46374500,Estadual,False,compra homologada,Sudeste,6,6.753463724433053
+elexacaftor,Vertex,raiz 46374500,Estadual,True,compra homologada,Sudeste,3,2.7492021399638844
+elosulfase,BioMarin,Multicare,Estadual,True,compra registrada,Centro-Oeste,1,0.4887896566772304
+galsulfase,BioMarin,BioMarin,Ministério da Saúde,False,compra homologada,Centro-Oeste,3,988.255756065563
+galsulfase,BioMarin,raiz 11195057,Não informado,False,compra registrada,Sudeste,1,0.02931579651037818
+inebilizumabe,Amgen,Amgen,Estadual,True,compra homologada,Sudeste,1,0.2838689956526898
+inebilizumabe,Amgen,Oncovit,Estadual,True,ata de registro de preços (teto),Nordeste,1,1.3561296808550403
+inebilizumabe,Amgen,Specialty Pharma,Estadual,True,compra registrada,Centro-Oeste,1,0.49965891362547
+inebilizumabe,Amgen,Specialty Pharma,Ministério da Saúde,False,compra homologada,Centro-Oeste,1,0.7563241120895429
+inebilizumabe,Amgen,Specialty Pharma,Ministério da Saúde,True,compra homologada,Centro-Oeste,2,0.7520867935367624
+inebilizumabe,Amgen,raiz 46374500,Estadual,False,compra homologada,Sudeste,1,0.5427186986604821
+lumasirana,Alnylam,Specialty Pharma,Ministério da Saúde,False,ata de registro de preços (teto),Centro-Oeste,1,222.731457
+lumasirana,Alnylam,Specialty Pharma,Ministério da Saúde,False,compra homologada,Centro-Oeste,1,36.81299051247648
+mepolizumabe,GSK,Ciamed,Municipal,False,ata de registro de preços (teto),Sul,2,0.16520957227817637
+mepolizumabe,GSK,Costa Camargo,Estadual,False,ata de registro de preços (teto),Sudeste,1,0.2501485170074498
+mepolizumabe,GSK,Costa Camargo,Estadual,False,compra registrada,Sudeste,2,15.367861984057559
+mepolizumabe,GSK,Costa Camargo,Estadual,True,ata de registro de preços (teto),Sudeste,1,0.3925823695730803
+mepolizumabe,GSK,Costa Camargo,Estadual,True,compra registrada,Sudeste,1,2.9636291599286295
+mepolizumabe,GSK,Costa Camargo,Federal,False,ata de registro de preços (teto),Sudeste,1,0.1743720309860172
+mepolizumabe,GSK,Elfa,Estadual,False,ata de registro de preços (teto),Nordeste,4,4.367160424881535
+mepolizumabe,GSK,Elfa,Não informado,True,compra registrada,Sudeste,1,0.020595552783904573
+mepolizumabe,GSK,GSK,Estadual,False,ata de registro de preços (teto),Sudeste,1,86.9957663022879
+mepolizumabe,GSK,GSK,Estadual,False,compra homologada,Sul,1,6.517863183618442
+mepolizumabe,GSK,GSK,Estadual,False,compra registrada,Sudeste,4,249.20109405505465
+mepolizumabe,GSK,GSK,Estadual,False,compra registrada,Sul,6,74.63299181262681
+mepolizumabe,GSK,GSK,Estadual,True,compra registrada,Sudeste,1,0.15771514902057607
+mepolizumabe,GSK,GSK,Estadual,True,compra registrada,Sul,2,22.463049517282407
+mepolizumabe,GSK,GSK,Não informado,True,compra registrada,Sudeste,1,0.08238221113561829
+mepolizumabe,GSK,Oncoprod,Estadual,False,ata de registro de preços (teto),Centro-Oeste,1,18.00853542568938
+mepolizumabe,GSK,Oncoprod,Estadual,False,compra homologada,Norte,1,8.449553001705604
+mepolizumabe,GSK,Oncoprod,Estadual,False,compra homologada,Sudeste,3,0.04649239891196161
+mepolizumabe,GSK,Oncoprod,Estadual,False,compra registrada,Nordeste,1,5.930201765193402
+mepolizumabe,GSK,Oncoprod,Estadual,False,compra registrada,Norte,1,8.547122511459426
+mepolizumabe,GSK,Oncoprod,Estadual,True,compra homologada,Sudeste,6,1.0815274480231476
+mepolizumabe,GSK,Oncoprod,Estadual,True,compra registrada,Sudeste,1,0.013454209480272275
+mepolizumabe,GSK,Oncoprod,Ministério da Saúde,True,compra homologada,Centro-Oeste,1,0.1657299093639625
+mepolizumabe,GSK,Oncoprod,Municipal,True,compra homologada,Sudeste,1,0.9791856020027876
+mepolizumabe,GSK,Roche,Estadual,False,compra registrada,Sudeste,1,11.98072088421947
+mepolizumabe,GSK,Uni Hospitalar,Estadual,False,compra registrada,Nordeste,1,1.0043920315739894
+mepolizumabe,GSK,Viveo (CM Hospitalar),Estadual,False,ata de registro de preços (teto),Centro-Oeste,2,0.3178050285834096
+mepolizumabe,GSK,Viveo (CM Hospitalar),Estadual,False,compra homologada,Norte,1,0.029148079558598206
+mepolizumabe,GSK,Viveo (CM Hospitalar),Estadual,True,ata de registro de preços (teto),Centro-Oeste,3,1.361589982079409
+mepolizumabe,GSK,Viveo (CM Hospitalar),Federal,False,ata de registro de preços (teto),Centro-Oeste,2,0.9393111597499612
+mepolizumabe,GSK,Viveo (CM Hospitalar),Ministério da Saúde,False,compra homologada,Centro-Oeste,3,0.15820798773048206
+mepolizumabe,GSK,Viveo (CM Hospitalar),Municipal,False,compra registrada,Sudeste,2,0.17172850493995023
+mepolizumabe,GSK,Viveo (CM Hospitalar),Municipal,True,ata de registro de preços (teto),Sudeste,1,0.10675527275751123
+mepolizumabe,GSK,Viveo (CM Hospitalar),Municipal,True,compra registrada,Sudeste,4,0.36041038165104256
+mepolizumabe,GSK,Viveo (CM Hospitalar),Não informado,False,compra registrada,Sudeste,1,0.08941696544817397
+mepolizumabe,GSK,raiz 00809672,Estadual,False,ata de registro de preços (teto),Sudeste,4,10.969270930542434
+mepolizumabe,GSK,raiz 00809672,Estadual,False,compra registrada,Sudeste,3,8.112413453630538
+mepolizumabe,GSK,raiz 00809672,Estadual,True,compra homologada,Sudeste,1,0.018981790610199757
+mepolizumabe,GSK,raiz 04071245,Estadual,False,compra registrada,Sul,1,4.240210685065998
+mepolizumabe,GSK,raiz 04071245,Estadual,True,compra registrada,Sul,1,16.658698793681975
+mepolizumabe,GSK,raiz 04071245,Federal,False,ata de registro de preços (teto),Sul,1,0.22734880213792005
+mepolizumabe,GSK,raiz 04355394,Municipal,False,compra registrada,Sul,1,0.1881747137107542
+mepolizumabe,GSK,raiz 04355394,Não informado,True,compra registrada,Sul,1,0.05131119161670056
+mepolizumabe,GSK,raiz 05049432,Estadual,False,ata de registro de preços (teto),Norte,1,9.083131129896138
+mepolizumabe,GSK,raiz 06670152,Estadual,False,ata de registro de preços (teto),Nordeste,3,1.6466463416706403
+mepolizumabe,GSK,raiz 08077211,Estadual,False,ata de registro de preços (teto),Nordeste,7,15.117913281577302
+mepolizumabe,GSK,raiz 08958628,Estadual,False,ata de registro de preços (teto),Nordeste,10,21.09727698918563
+mepolizumabe,GSK,raiz 08958628,Estadual,False,compra homologada,Nordeste,1,0.1582489231092909
+mepolizumabe,GSK,raiz 08958628,Estadual,False,compra registrada,Nordeste,1,12.51603204963764
+mepolizumabe,GSK,raiz 08958628,Estadual,True,ata de registro de preços (teto),Nordeste,3,4.601535011315751
+mepolizumabe,GSK,raiz 08958628,Estadual,True,compra registrada,Nordeste,1,0.15469863441359347
+mepolizumabe,GSK,raiz 08958628,Federal,False,ata de registro de preços (teto),Nordeste,3,0.2928817720168318
+mepolizumabe,GSK,raiz 12499494,Federal,False,ata de registro de preços (teto),Sudeste,3,1.1895682440287092
+mepolizumabe,GSK,raiz 12499494,Municipal,True,ata de registro de preços (teto),Sudeste,2,0.40676189700535054
+mepolizumabe,GSK,raiz 13378002,Municipal,False,ata de registro de preços (teto),Sudeste,1,0.10132343294792168
+mepolizumabe,GSK,raiz 16699864,Estadual,False,ata de registro de preços (teto),Centro-Oeste,1,1.7705012533708653
+mepolizumabe,GSK,raiz 16699864,Estadual,False,ata de registro de preços (teto),Norte,3,0.5901331597464705
+mepolizumabe,GSK,raiz 16699864,Estadual,False,compra registrada,Norte,1,0.18076731242911287
+mepolizumabe,GSK,raiz 20202872,Estadual,True,compra homologada,Sudeste,1,0.21821629826910563
+mepolizumabe,GSK,raiz 20202872,Estadual,True,compra registrada,Sudeste,1,0.04039434544784943
+mepolizumabe,GSK,raiz 20202872,Municipal,True,ata de registro de preços (teto),Sudeste,1,0.10646109686521103
+mepolizumabe,GSK,raiz 20653373,Municipal,False,compra registrada,Nordeste,1,0.20301304014987476
+mepolizumabe,GSK,raiz 21608296,Municipal,False,compra registrada,Sudeste,1,0.13336226395876
+mepolizumabe,GSK,raiz 25211499,Estadual,False,compra registrada,Centro-Oeste,2,33.50035749908055
+mepolizumabe,GSK,raiz 26674988,Estadual,False,ata de registro de preços (teto),Norte,1,3.893454859704933
+mepolizumabe,GSK,raiz 34729047,Estadual,True,ata de registro de preços (teto),Sudeste,1,0.187092324809847
+mepolizumabe,GSK,raiz 40420219,Estadual,True,ata de registro de preços (teto),Norte,1,0.9480112041816001
+mepolizumabe,GSK,raiz 49851154,Municipal,True,ata de registro de preços (teto),Sudeste,1,0.17494391160817496
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,False,ata de registro de preços (teto),Nordeste,6,55.69687862093867
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,False,ata de registro de preços (teto),Norte,6,6.7611968349491125
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,False,ata de registro de preços (teto),Sudeste,8,120.91404016561376
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,False,compra homologada,Nordeste,2,0.7994200219192973
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,False,compra homologada,Norte,2,0.32259933413029296
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,False,compra registrada,Centro-Oeste,6,0.7389351110079931
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,False,compra registrada,Nordeste,4,24.076972755294836
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,False,compra registrada,Sudeste,5,459.4816844027226
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,False,compra registrada,Sul,2,73.39001946574706
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,True,ata de registro de preços (teto),Centro-Oeste,6,60.59533558392168
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,True,ata de registro de preços (teto),Nordeste,6,13.965914105442813
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,True,ata de registro de preços (teto),Norte,2,15.162857449800065
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,True,ata de registro de preços (teto),Sudeste,4,13.275470286988117
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,True,ata de registro de preços (teto),Sul,5,79.34861198637222
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,True,compra homologada,Norte,5,6.482485634580811
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,True,compra homologada,Sudeste,9,4.205015278523847
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,True,compra registrada,Centro-Oeste,6,1.0103243861926943
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,True,compra registrada,Nordeste,6,7.688952501653326
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,True,compra registrada,Sudeste,2,4.224149934929615
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Estadual,True,compra registrada,Sul,3,72.68913761582495
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Federal,False,ata de registro de preços (teto),Centro-Oeste,17,33.56132237110707
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Federal,False,ata de registro de preços (teto),Nordeste,22,18.663200714580906
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Federal,False,ata de registro de preços (teto),Norte,12,9.010211982341627
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Federal,False,ata de registro de preços (teto),Sudeste,35,109.53947664371833
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Federal,False,ata de registro de preços (teto),Sul,18,33.77046885464142
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Federal,False,compra homologada,Nordeste,2,0.27811830617862326
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Fiocruz,False,compra homologada,Sudeste,1,0.04671840672378869
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Ministério da Saúde,False,ata de registro de preços (teto),Centro-Oeste,4,354.0057530615888
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Ministério da Saúde,False,compra homologada,Centro-Oeste,56,10.157612082722611
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Ministério da Saúde,True,ata de registro de preços (teto),Centro-Oeste,2,41.08050887943105
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Ministério da Saúde,True,compra homologada,Centro-Oeste,2,0.4503617743931114
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Municipal,False,ata de registro de preços (teto),Sul,2,0.4444980441588771
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Municipal,False,compra registrada,Centro-Oeste,2,0.09133298209191408
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Municipal,False,compra registrada,Sudeste,4,25.09356595543832
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Municipal,True,ata de registro de preços (teto),Centro-Oeste,3,0.7177369972655151
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Municipal,True,ata de registro de preços (teto),Sul,5,6.280631589165966
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Municipal,True,compra homologada,Nordeste,2,0.22485670968383517
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Municipal,True,compra registrada,Centro-Oeste,2,0.2742686433313573
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Municipal,True,compra registrada,Sudeste,3,0.5003759103510146
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Municipal,True,compra registrada,Sul,2,1.0099569115886449
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Não informado,False,compra registrada,Sudeste,5,61.24548313478706
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Não informado,True,compra registrada,Nordeste,7,1.940537184060846
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Não informado,True,compra registrada,Sudeste,30,6.687660798351695
+nivolumabe,Bristol Myers Squibb,Bristol Myers Squibb,Não informado,True,compra registrada,Sul,1,5.422631821337763
+nivolumabe,Bristol Myers Squibb,Viveo (CM Hospitalar),Federal,False,ata de registro de preços (teto),Sul,1,0.5121856612094611
+nivolumabe,Bristol Myers Squibb,raiz 11229270,Estadual,True,compra homologada,Nordeste,2,0.13446575704308242
+nivolumabe,Bristol Myers Squibb,raiz 19053301,Federal,False,ata de registro de preços (teto),Sudeste,2,2.9889620249150317
+nivolumabe,Bristol Myers Squibb,raiz 40195122,Federal,False,ata de registro de preços (teto),Norte,1,1.8667164613968001
+nivolumabe,Bristol Myers Squibb,raiz 40420219,Estadual,True,ata de registro de preços (teto),Centro-Oeste,2,5.594288194797121
+nivolumabe,Bristol Myers Squibb,raiz 43573889,Estadual,False,ata de registro de preços (teto),Nordeste,1,1.034690476869504
+nivolumabe,Bristol Myers Squibb,raiz 43573889,Estadual,False,ata de registro de preços (teto),Sudeste,1,0.0747775608020064
+nivolumabe,Bristol Myers Squibb,raiz 43573889,Federal,False,ata de registro de preços (teto),Centro-Oeste,1,0.37388780401003197
+nivolumabe,Bristol Myers Squibb,raiz 43575877,Estadual,False,compra registrada,Sudeste,1,30.32929738126679
+nivolumabe,Bristol Myers Squibb,raiz 47292400,Municipal,False,compra registrada,Sudeste,2,2.8015249747527387
+nivolumabe,Bristol Myers Squibb,raiz 49460023,Estadual,False,compra homologada,Nordeste,1,2.6923974873047616
+nivolumabe,Bristol Myers Squibb,raiz 52511096,Municipal,False,compra homologada,Sudeste,1,1.1561669848664022
+nivolumabe,Bristol Myers Squibb,raiz 52991377,Estadual,False,ata de registro de preços (teto),Nordeste,1,0.25507027915200003
+nivolumabe,Bristol Myers Squibb,raiz 52991377,Federal,False,ata de registro de preços (teto),Sudeste,1,0.035456577811200006
+nivolumabe,Bristol Myers Squibb,raiz 63872493,Estadual,False,ata de registro de preços (teto),Norte,2,4.718654051057156
+nusinersena,Biogen,Biogen,Ministério da Saúde,False,ata de registro de preços (teto),Centro-Oeste,1,326.9376
+nusinersena,Biogen,Biogen,Ministério da Saúde,False,compra homologada,Centro-Oeste,3,1253.545701287347
+nusinersena,Biogen,Oncoprod,Estadual,False,ata de registro de preços (teto),Centro-Oeste,1,9.506344371138404
+nusinersena,Biogen,Oncoprod,Estadual,False,ata de registro de preços (teto),Nordeste,6,52.431441089600796
+nusinersena,Biogen,Oncoprod,Estadual,False,ata de registro de preços (teto),Sudeste,1,229.0259162822826
+nusinersena,Biogen,Oncoprod,Estadual,False,compra registrada,Sudeste,2,229.37338748888217
+nusinersena,Biogen,Oncoprod,Estadual,True,ata de registro de preços (teto),Centro-Oeste,2,11.360880610237118
+nusinersena,Biogen,Oncoprod,Estadual,True,ata de registro de preços (teto),Nordeste,4,21.916179696865836
+nusinersena,Biogen,Oncoprod,Estadual,True,ata de registro de preços (teto),Norte,1,8.255747456128002
+nusinersena,Biogen,Oncoprod,Estadual,True,ata de registro de preços (teto),Sudeste,2,6.169489197093756
+nusinersena,Biogen,Oncoprod,Estadual,True,ata de registro de preços (teto),Sul,2,19.49337519187288
+nusinersena,Biogen,Oncoprod,Estadual,True,compra homologada,Nordeste,1,2.0814871462452227
+nusinersena,Biogen,Oncoprod,Estadual,True,compra registrada,Sudeste,5,25.543084049013057
+nusinersena,Biogen,Oncoprod,Estadual,True,compra registrada,Sul,2,19.324251587576903
+nusinersena,Biogen,Oncoprod,Federal,False,ata de registro de preços (teto),Sudeste,3,17.58722133337907
+nusinersena,Biogen,Oncoprod,Municipal,True,ata de registro de preços (teto),Sudeste,2,8.442902648128953
+nusinersena,Biogen,Oncoprod,Não informado,True,compra registrada,Sudeste,12,69.44976687805224
+nusinersena,Biogen,Viveo (CM Hospitalar),Estadual,False,ata de registro de preços (teto),Sudeste,1,359.5541281249895
+nusinersena,Biogen,Viveo (CM Hospitalar),Estadual,False,compra registrada,Sudeste,1,359.55419072672794
+nusinersena,Biogen,Viveo (CM Hospitalar),Municipal,True,ata de registro de preços (teto),Sudeste,1,4.335836777375315
+olaparibe,AbbVie,AstraZeneca,Estadual,True,compra registrada,Sudeste,1,3.431124870195905
+olaparibe,AstraZeneca,AstraZeneca,Estadual,False,ata de registro de preços (teto),Centro-Oeste,1,1.7965783829884603
+olaparibe,AstraZeneca,AstraZeneca,Estadual,False,ata de registro de preços (teto),Nordeste,5,16.171779002820944
+olaparibe,AstraZeneca,AstraZeneca,Estadual,False,ata de registro de preços (teto),Sudeste,3,20.11395443774003
+olaparibe,AstraZeneca,AstraZeneca,Estadual,False,compra homologada,Nordeste,2,0.950725316105459
+olaparibe,AstraZeneca,AstraZeneca,Estadual,False,compra homologada,Sudeste,1,0.11258410914607164
+olaparibe,AstraZeneca,AstraZeneca,Estadual,False,compra registrada,Nordeste,1,4.164419053476333
+olaparibe,AstraZeneca,AstraZeneca,Estadual,False,compra registrada,Sudeste,5,64.91326934480074
+olaparibe,AstraZeneca,AstraZeneca,Estadual,False,compra registrada,Sul,1,3.4421799658849612
+olaparibe,AstraZeneca,AstraZeneca,Estadual,True,ata de registro de preços (teto),Centro-Oeste,2,6.164350848218958
+olaparibe,AstraZeneca,AstraZeneca,Estadual,True,ata de registro de preços (teto),Nordeste,1,2.9855113880417288
+olaparibe,AstraZeneca,AstraZeneca,Estadual,True,ata de registro de preços (teto),Sudeste,1,1.578024346092178
+olaparibe,AstraZeneca,AstraZeneca,Estadual,True,compra homologada,Sudeste,13,2.3967795501024662
+olaparibe,AstraZeneca,AstraZeneca,Estadual,True,compra registrada,Centro-Oeste,1,0.3335310289664698
+olaparibe,AstraZeneca,AstraZeneca,Estadual,True,compra registrada,Sudeste,4,2.886286508775492
+olaparibe,AstraZeneca,AstraZeneca,Estadual,True,compra registrada,Sul,8,47.70155014703398
+olaparibe,AstraZeneca,AstraZeneca,Federal,False,ata de registro de preços (teto),Centro-Oeste,10,7.5558400026575665
+olaparibe,AstraZeneca,AstraZeneca,Federal,False,ata de registro de preços (teto),Nordeste,25,8.124326282186829
+olaparibe,AstraZeneca,AstraZeneca,Federal,False,ata de registro de preços (teto),Norte,10,3.599823241746643
+olaparibe,AstraZeneca,AstraZeneca,Federal,False,ata de registro de preços (teto),Sudeste,17,11.769702472597483
+olaparibe,AstraZeneca,AstraZeneca,Federal,False,ata de registro de preços (teto),Sul,17,13.31955336001905
+olaparibe,AstraZeneca,AstraZeneca,Ministério da Saúde,False,compra homologada,Centro-Oeste,9,1.8477340706587706
+olaparibe,AstraZeneca,AstraZeneca,Ministério da Saúde,True,compra homologada,Centro-Oeste,1,0.38160682879733077
+olaparibe,AstraZeneca,AstraZeneca,Não informado,True,compra registrada,Sudeste,3,1.3056338923568223
+olaparibe,AstraZeneca,Elfa,Estadual,False,ata de registro de preços (teto),Norte,1,0.6915766186552375
+olaparibe,AstraZeneca,Elfa,Federal,False,ata de registro de preços (teto),Nordeste,3,0.9650612090348442
+olaparibe,AstraZeneca,Elfa,Federal,False,ata de registro de preços (teto),Norte,2,0.3912930072397644
+olaparibe,AstraZeneca,Elfa,Federal,False,compra homologada,Nordeste,1,0.18851548668251975
+olaparibe,AstraZeneca,Elfa,Não informado,False,compra registrada,Sudeste,1,1.645228066697579
+olaparibe,AstraZeneca,Oncoprod,Estadual,False,ata de registro de preços (teto),Nordeste,2,8.86885440114618
+olaparibe,AstraZeneca,Oncoprod,Estadual,False,compra homologada,Norte,1,0.31838219206755786
+olaparibe,AstraZeneca,Oncoprod,Estadual,False,compra registrada,Sudeste,1,0.07477772707861852
+olaparibe,AstraZeneca,Oncoprod,Estadual,True,ata de registro de preços (teto),Nordeste,1,0.955451166371002
+olaparibe,AstraZeneca,Oncoprod,Estadual,True,compra homologada,Sudeste,1,0.11978588232000001
+olaparibe,AstraZeneca,Oncoprod,Estadual,True,compra registrada,Sudeste,1,0.056069539535519825
+olaparibe,AstraZeneca,Oncoprod,Federal,False,ata de registro de preços (teto),Nordeste,1,0.37849890245260487
+olaparibe,AstraZeneca,Oncoprod,Federal,False,ata de registro de preços (teto),Norte,2,1.0321565867788443
+olaparibe,AstraZeneca,Oncoprod,Federal,False,ata de registro de preços (teto),Sudeste,1,0.6251990799440348
+olaparibe,AstraZeneca,Oncoprod,Ministério da Saúde,False,compra homologada,Centro-Oeste,2,0.5869740088755373
+olaparibe,AstraZeneca,Oncoprod,Ministério da Saúde,True,compra homologada,Centro-Oeste,3,0.9809129587024691
+olaparibe,AstraZeneca,Oncoprod,Não informado,False,compra registrada,Sudeste,1,1.5242332534070353
+olaparibe,AstraZeneca,Oncoprod,Não informado,True,compra registrada,Sudeste,2,0.1454049122147198
+olaparibe,AstraZeneca,Oncoprod,Não informado,True,compra registrada,Sul,1,0.4284841002507717
+olaparibe,AstraZeneca,Viveo (CM Hospitalar),Federal,False,ata de registro de preços (teto),Nordeste,1,0.18553881339911682
+olaparibe,AstraZeneca,Viveo (CM Hospitalar),Federal,False,ata de registro de preços (teto),Sudeste,4,3.5298390410204252
+olaparibe,AstraZeneca,Viveo (CM Hospitalar),Ministério da Saúde,True,compra homologada,Centro-Oeste,1,0.1697014549007953
+olaparibe,AstraZeneca,Viveo (CM Hospitalar),Municipal,False,ata de registro de preços (teto),Sul,2,1.7290958752447287
+olaparibe,AstraZeneca,Viveo (CM Hospitalar),Municipal,False,compra registrada,Sul,1,0.46698591457533395
+olaparibe,AstraZeneca,Viveo (CM Hospitalar),Municipal,True,ata de registro de preços (teto),Sudeste,3,1.251940330466508
+olaparibe,AstraZeneca,Viveo (CM Hospitalar),Municipal,True,compra homologada,Sul,1,0.33680718254919606
+olaparibe,AstraZeneca,raiz 00088317,Municipal,True,compra registrada,Sul,1,0.32836626595930296
+olaparibe,AstraZeneca,raiz 01611294,Federal,False,ata de registro de preços (teto),Sul,1,0.9295957197292067
+olaparibe,AstraZeneca,raiz 02424344,Estadual,True,ata de registro de preços (teto),Sudeste,1,1.6318119707547336
+olaparibe,AstraZeneca,raiz 02424344,Federal,False,ata de registro de preços (teto),Sudeste,10,10.761303213320145
+olaparibe,AstraZeneca,raiz 04355394,Municipal,False,compra registrada,Sul,2,2.1922155113458373
+olaparibe,AstraZeneca,raiz 09017578,Federal,False,ata de registro de preços (teto),Sudeste,1,0.06597880209988545
+olaparibe,AstraZeneca,raiz 38000918,Federal,False,ata de registro de preços (teto),Sudeste,1,0.06482658776699493
+olaparibe,AstraZeneca,raiz 38823439,Federal,False,ata de registro de preços (teto),Centro-Oeste,1,1.0536704406315693
+olaparibe,AstraZeneca,raiz 40420219,Estadual,False,compra homologada,Nordeste,1,0.18238429463904
+olaparibe,AstraZeneca,raiz 47848127,Federal,False,ata de registro de preços (teto),Centro-Oeste,1,0.5404608238972604
+olaparibe,AstraZeneca,raiz 47848127,Federal,False,ata de registro de preços (teto),Norte,1,0.871366359459718
+olaparibe,AstraZeneca,raiz 49460023,Federal,False,ata de registro de preços (teto),Nordeste,1,0.88152409075536
+olaparibe,AstraZeneca,raiz 52991377,Federal,False,ata de registro de preços (teto),Norte,2,0.7778739009600001
+olaparibe,AstraZeneca,raiz 52991377,Federal,False,ata de registro de preços (teto),Sudeste,4,0.5475028023718301
+olaparibe,AstraZeneca,raiz 60411380,Federal,False,ata de registro de preços (teto),Centro-Oeste,1,1.1408298404412835
+olaparibe,AstraZeneca,raiz 60411380,Federal,False,ata de registro de preços (teto),Sudeste,1,0.12762877132541195
+onasemnogeno,Novartis,Novartis,Federal,False,compra homologada,Sudeste,1,7.153744823829603
+onasemnogeno,Novartis,Novartis,Ministério da Saúde,False,ata de registro de preços (teto),Centro-Oeste,1,274.51864142300144
+onasemnogeno,Novartis,Novartis,Ministério da Saúde,False,compra homologada,Centro-Oeste,10,2807.9434376646777
+patisirana,Alnylam,Oncoprod,Estadual,False,ata de registro de preços (teto),Nordeste,1,1.4411580024897648
+patisirana,Alnylam,Oncoprod,Estadual,True,compra homologada,Sudeste,1,6.348708366
+patisirana,Alnylam,Specialty Pharma,Ministério da Saúde,False,ata de registro de preços (teto),Centro-Oeste,1,230.981590944
+patisirana,Alnylam,Specialty Pharma,Ministério da Saúde,False,compra homologada,Centro-Oeste,6,144.23234808043279
+patisirana,Alnylam,raiz 46374500,Estadual,False,compra homologada,Sudeste,1,1.452667128561971
+patisirana,Alnylam,raiz 46374500,Estadual,True,compra homologada,Sudeste,2,4.8185640122153055
+pembrolizumabe,MSD,Elfa,Estadual,False,ata de registro de preços (teto),Nordeste,1,2.9622938860588395
+pembrolizumabe,MSD,Elfa,Estadual,True,compra registrada,Sudeste,1,6.516803301492878
+pembrolizumabe,MSD,Elfa,Não informado,True,compra registrada,Nordeste,1,0.21390870743760051
+pembrolizumabe,MSD,MSD,Estadual,False,ata de registro de preços (teto),Sudeste,2,296.74334249727724
+pembrolizumabe,MSD,MSD,Estadual,False,compra registrada,Sudeste,2,312.1433595521748
+pembrolizumabe,MSD,Oncoprod,Estadual,False,ata de registro de preços (teto),Nordeste,3,15.275990117638583
+pembrolizumabe,MSD,Oncoprod,Estadual,False,ata de registro de preços (teto),Norte,2,5.182196552575918
+pembrolizumabe,MSD,Oncoprod,Estadual,False,ata de registro de preços (teto),Sudeste,3,74.93526516024019
+pembrolizumabe,MSD,Oncoprod,Estadual,False,compra homologada,Nordeste,1,13.245821541556339
+pembrolizumabe,MSD,Oncoprod,Estadual,False,compra homologada,Norte,1,0.30386817678611044
+pembrolizumabe,MSD,Oncoprod,Estadual,True,ata de registro de preços (teto),Nordeste,5,37.157973102592344
+pembrolizumabe,MSD,Oncoprod,Estadual,True,ata de registro de preços (teto),Sudeste,2,32.18440539900727
+pembrolizumabe,MSD,Oncoprod,Estadual,True,ata de registro de preços (teto),Sul,1,128.2128251675765
+pembrolizumabe,MSD,Oncoprod,Estadual,True,compra registrada,Nordeste,2,4.351693910957769
+pembrolizumabe,MSD,Oncoprod,Estadual,True,compra registrada,Sudeste,2,3.0299766322970045
+pembrolizumabe,MSD,Oncoprod,Estadual,True,compra registrada,Sul,2,152.3271371104059
+pembrolizumabe,MSD,Oncoprod,Federal,False,ata de registro de preços (teto),Nordeste,5,10.62080392307175
+pembrolizumabe,MSD,Oncoprod,Federal,False,ata de registro de preços (teto),Norte,4,8.201269528230915
+pembrolizumabe,MSD,Oncoprod,Federal,False,ata de registro de preços (teto),Sudeste,19,200.05928069924153
+pembrolizumabe,MSD,Oncoprod,Federal,False,ata de registro de preços (teto),Sul,3,20.523762863427873
+pembrolizumabe,MSD,Oncoprod,Ministério da Saúde,False,compra homologada,Centro-Oeste,4,1.396796627226193
+pembrolizumabe,MSD,Oncoprod,Ministério da Saúde,True,ata de registro de preços (teto),Centro-Oeste,1,224.50291407033782
+pembrolizumabe,MSD,Oncoprod,Ministério da Saúde,True,compra homologada,Centro-Oeste,1,0.610551689071605
+pembrolizumabe,MSD,Oncoprod,Municipal,False,compra homologada,Sudeste,1,0.17709360624503365
+pembrolizumabe,MSD,Oncoprod,Municipal,False,compra registrada,Sudeste,2,1.4579667686155584
+pembrolizumabe,MSD,Oncoprod,Municipal,True,ata de registro de preços (teto),Sul,1,3.811563072631673
+pembrolizumabe,MSD,Oncoprod,Municipal,True,compra registrada,Centro-Oeste,1,0.1318252507295769
+pembrolizumabe,MSD,Oncoprod,Municipal,True,compra registrada,Sul,1,3.8115727227081266
+pembrolizumabe,MSD,Oncoprod,Não informado,True,compra registrada,Sudeste,3,0.5290543146136785
+pembrolizumabe,MSD,Oncoprod,Não informado,True,compra registrada,Sul,1,4.363307090374627
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Estadual,False,ata de registro de preços (teto),Centro-Oeste,1,13.886202929053024
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Estadual,False,ata de registro de preços (teto),Nordeste,3,26.845477357633833
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Estadual,False,ata de registro de preços (teto),Norte,3,25.729615120872797
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Estadual,False,ata de registro de preços (teto),Sudeste,3,7.46521017174987
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Estadual,False,compra homologada,Norte,2,0.8852605428270539
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Estadual,False,compra homologada,Sudeste,4,0.9405107408237273
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Estadual,False,compra registrada,Centro-Oeste,3,1.4128272007171638
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Estadual,False,compra registrada,Nordeste,1,39.636778605137145
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Estadual,False,compra registrada,Sudeste,2,0.9821910052827073
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Estadual,True,ata de registro de preços (teto),Centro-Oeste,2,28.23846068445322
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Estadual,True,ata de registro de preços (teto),Sul,1,108.2360229663341
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Estadual,True,compra homologada,Norte,1,2.0943871686958344
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Estadual,True,compra registrada,Centro-Oeste,17,10.809882363163666
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Estadual,True,compra registrada,Sudeste,1,0.14419411639711438
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Estadual,True,compra registrada,Sul,1,108.43093046762742
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Federal,False,ata de registro de preços (teto),Centro-Oeste,11,91.83468581011064
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Federal,False,ata de registro de preços (teto),Nordeste,7,25.693731355345232
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Federal,False,ata de registro de preços (teto),Norte,4,12.671101149505335
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Federal,False,ata de registro de preços (teto),Sudeste,3,22.13106443194048
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Federal,False,ata de registro de preços (teto),Sul,5,35.414346070461065
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Ministério da Saúde,False,ata de registro de preços (teto),Centro-Oeste,1,10.57966115507721
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Ministério da Saúde,False,compra homologada,Centro-Oeste,40,41.36531983570632
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Ministério da Saúde,True,compra homologada,Centro-Oeste,6,5.10152846511595
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Municipal,False,compra homologada,Sudeste,1,3.5350436218885024
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Municipal,False,compra registrada,Sudeste,5,3.2507975868117605
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Municipal,False,compra registrada,Sul,1,0.03319097465907134
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Municipal,True,ata de registro de preços (teto),Sudeste,6,4.981821751952584
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Municipal,True,compra homologada,Sudeste,4,1.4389231485094134
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Municipal,True,compra registrada,Centro-Oeste,2,3.056472432349113
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Municipal,True,compra registrada,Sudeste,2,0.9092256083042368
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Municipal,True,compra registrada,Sul,1,1.7732331864501947
+pembrolizumabe,MSD,Viveo (CM Hospitalar),Não informado,True,compra registrada,Sudeste,1,0.409991689255401
+pembrolizumabe,MSD,raiz 11697594,Ministério da Saúde,False,compra homologada,Centro-Oeste,3,0.9376797586071788
+pembrolizumabe,MSD,raiz 12499494,Estadual,True,compra homologada,Sudeste,1,0.14112463875740747
+pembrolizumabe,MSD,raiz 12499494,Estadual,True,compra registrada,Sudeste,2,10.78714089374517
+pembrolizumabe,MSD,raiz 12499494,Federal,False,ata de registro de preços (teto),Centro-Oeste,1,13.862760306757364
+pembrolizumabe,MSD,raiz 12499494,Não informado,True,compra registrada,Sudeste,1,1.2616235650054963
+pembrolizumabe,MSD,raiz 18390626,Estadual,False,ata de registro de preços (teto),Sudeste,1,1.5584374021161729
+pembrolizumabe,MSD,raiz 33296918,Municipal,True,ata de registro de preços (teto),Sudeste,1,0.2259475269563314
+pembrolizumabe,MSD,raiz 38823439,Federal,False,ata de registro de preços (teto),Nordeste,1,0.192530624
+pembrolizumabe,MSD,raiz 40195122,Estadual,False,ata de registro de preços (teto),Centro-Oeste,2,13.678822097928
+pembrolizumabe,MSD,raiz 43573889,Estadual,False,compra homologada,Nordeste,1,4.33318334365812
+pembrolizumabe,MSD,raiz 43573889,Federal,False,ata de registro de preços (teto),Norte,1,0.19801132424585838
+pembrolizumabe,MSD,raiz 43573889,Municipal,True,ata de registro de preços (teto),Sudeste,3,0.450949957138304
+pembrolizumabe,MSD,raiz 43573889,Municipal,True,ata de registro de preços (teto),Sul,1,2.857952811337735
+pembrolizumabe,MSD,raiz 44194940,Estadual,False,ata de registro de preços (teto),Norte,1,2.523529895390637
+pembrolizumabe,MSD,raiz 47063080,Estadual,False,compra homologada,Sudeste,1,0.28954600695705734
+pembrolizumabe,MSD,raiz 47271160,Municipal,True,compra homologada,Sudeste,1,0.20580834081848354
+pembrolizumabe,MSD,raiz 47271160,Municipal,True,compra registrada,Sudeste,1,0.30156037056892326
+pembrolizumabe,MSD,raiz 47292400,Municipal,False,compra registrada,Sudeste,2,0.49638861763174885
+pembrolizumabe,MSD,raiz 48036003,Municipal,True,compra registrada,Sudeste,1,0.2887188821637526
+pembrolizumabe,MSD,raiz 49598054,Estadual,False,ata de registro de preços (teto),Nordeste,2,6.436952156723813
+pembrolizumabe,MSD,raiz 60891382,Estadual,False,compra homologada,Nordeste,1,3.166699476092554
+pembrolizumabe,MSD,raiz 60891382,Estadual,True,ata de registro de preços (teto),Nordeste,1,2.7028292872981385
+pembrolizumabe,MSD,raiz 60891382,Federal,False,ata de registro de preços (teto),Sudeste,1,2.8046862846541094
+pembrolizumabe,MSD,raiz 60891382,Federal,False,ata de registro de preços (teto),Sul,1,8.018319763144502
+pembrolizumabe,MSD,raiz 60891382,Municipal,False,ata de registro de preços (teto),Sudeste,1,0.40104556698589733
+pembrolizumabe,MSD,raiz 79250676,Não informado,True,compra registrada,Sul,1,4.9572460621393875
+pembrolizumabe,MSD,raiz 82873068,Federal,False,ata de registro de preços (teto),Sul,1,7.364162370539521
+ravulizumabe,AstraZeneca,Multicare,Estadual,False,compra registrada,Nordeste,1,0.9449606235834449
+ravulizumabe,AstraZeneca,Multicare,Ministério da Saúde,False,compra homologada,Centro-Oeste,2,14.593936337195967
+ravulizumabe,AstraZeneca,Multicare,Municipal,True,compra homologada,Sudeste,3,1.930167397692476
+risdiplam,Roche,Oncoprod,Estadual,True,ata de registro de preços (teto),Nordeste,1,5.091906107079132
+risdiplam,Roche,Roche,Estadual,False,ata de registro de preços (teto),Nordeste,2,7.324888507577491
+risdiplam,Roche,Roche,Estadual,False,ata de registro de preços (teto),Sul,1,6.766071489092989
+risdiplam,Roche,Roche,Estadual,False,compra homologada,Sudeste,2,3.928238391614652
+risdiplam,Roche,Roche,Estadual,False,compra registrada,Sudeste,2,12.649842780871824
+risdiplam,Roche,Roche,Estadual,True,compra homologada,Sudeste,23,17.648315291112144
+risdiplam,Roche,Roche,Estadual,True,compra registrada,Sudeste,1,1.0217920339165278
+risdiplam,Roche,Roche,Estadual,True,compra registrada,Sul,2,10.160742957365105
+risdiplam,Roche,Roche,Ministério da Saúde,False,compra homologada,Centro-Oeste,5,545.4289441532832
+risdiplam,Roche,raiz 07724173,Estadual,True,ata de registro de preços (teto),Nordeste,1,2.229018168198111
+risdiplam,Roche,raiz 53204333,Federal,False,ata de registro de preços (teto),Sudeste,1,5.206114476142731
+risdiplam,Roche,raiz 65817900,Estadual,True,compra homologada,Sudeste,1,0.5638392907577491
+tafamidis,Pfizer,Elfa,Estadual,False,ata de registro de preços (teto),Nordeste,1,0.8997368277211334
+tafamidis,Pfizer,Interlab,Estadual,True,compra homologada,Sudeste,2,0.6471394097548107
+tafamidis,Pfizer,Interlab,Estadual,True,compra registrada,Sudeste,2,1.1172326130534105
+tafamidis,Pfizer,Interlab,Municipal,True,compra homologada,Sudeste,1,2.4507036411093237
+tafamidis,Pfizer,Medilar,Estadual,True,compra registrada,Sul,1,2.1162240972231006
+tafamidis,Pfizer,Oncoprod,Estadual,False,compra homologada,Sudeste,2,1.0919651525928673
+tafamidis,Pfizer,Oncoprod,Estadual,False,compra registrada,Sudeste,2,0.6537921789484189
+tafamidis,Pfizer,Oncoprod,Estadual,True,compra homologada,Sudeste,7,3.635041172571894
+tafamidis,Pfizer,Oncoprod,Estadual,True,compra registrada,Centro-Oeste,1,0.6200517495878991
+tafamidis,Pfizer,Oncoprod,Estadual,True,compra registrada,Sudeste,1,0.9523008437503953
+tafamidis,Pfizer,Oncoprod,Não informado,False,compra registrada,Sul,1,0.16195764470021917
+tafamidis,Pfizer,Oncoprod,Não informado,True,compra registrada,Sudeste,2,1.1250590533262415
+tafamidis,Pfizer,Pfizer,Estadual,False,ata de registro de preços (teto),Centro-Oeste,1,4.811854770810054
+tafamidis,Pfizer,Pfizer,Estadual,False,ata de registro de preços (teto),Nordeste,1,3.588485009358014
+tafamidis,Pfizer,Pfizer,Estadual,False,compra homologada,Centro-Oeste,1,1.0758708052738772
+tafamidis,Pfizer,Pfizer,Estadual,False,compra homologada,Sudeste,4,3.2677209003949375
+tafamidis,Pfizer,Pfizer,Estadual,True,compra homologada,Sudeste,43,19.195625428423917
+tafamidis,Pfizer,Pfizer,Estadual,True,compra registrada,Sudeste,2,7.301795036320305
+tafamidis,Pfizer,Pfizer,Estadual,True,compra registrada,Sul,3,83.97949278877657
+tafamidis,Pfizer,Pfizer,Federal,False,ata de registro de preços (teto),Sul,1,1.290509570652731
+tafamidis,Pfizer,Pfizer,Ministério da Saúde,False,compra homologada,Centro-Oeste,5,427.18794534408056
+tafamidis,Pfizer,raiz 02424344,Estadual,False,compra registrada,Sudeste,1,3.710631745483588
+tafamidis,Pfizer,raiz 02424344,Estadual,True,compra registrada,Centro-Oeste,1,1.2144032416494746
+tafamidis,Pfizer,raiz 02424344,Estadual,True,compra registrada,Sudeste,1,25.79589851921039
+tafamidis,Pfizer,raiz 02424344,Estadual,True,compra registrada,Sul,1,15.28586995146853
+tafamidis,Pfizer,raiz 02424344,Federal,False,ata de registro de preços (teto),Sudeste,1,0.5245749570658053
+tafamidis,Pfizer,raiz 02424344,Federal,False,ata de registro de preços (teto),Sul,2,2.4899818457163274
+tafamidis,Pfizer,raiz 08958628,Estadual,True,ata de registro de preços (teto),Nordeste,1,1.2998588196598382
+tafamidis,Pfizer,raiz 08958628,Estadual,True,compra registrada,Nordeste,1,1.2671482911780476
+tafamidis,Pfizer,raiz 11563145,Federal,False,compra homologada,Nordeste,1,0.2983014480873725
+tafamidis,Pfizer,raiz 27817504,Estadual,True,compra registrada,Sul,1,5.058598303057239
+tafamidis,Pfizer,raiz 31474414,Estadual,False,compra registrada,Sudeste,1,3.080346626821663
+tafamidis,Pfizer,raiz 31474414,Estadual,True,ata de registro de preços (teto),Sudeste,1,1.5678039176454714
+tafamidis,Pfizer,raiz 31474414,Estadual,True,compra registrada,Sudeste,2,6.352028754019981
+tafamidis,Pfizer,raiz 35753111,Estadual,True,ata de registro de preços (teto),Norte,1,3.7460071357951032
+tafamidis,Pfizer,raiz 47292400,Estadual,True,compra homologada,Sudeste,1,0.0943614197314875
+tafamidis,Pfizer,raiz 49851154,Estadual,True,ata de registro de preços (teto),Norte,1,0.08315360105671395
+vosoritida,BioMarin,BioMarin,Estadual,False,compra homologada,Sudeste,1,1.7998894400001948
+vosoritida,BioMarin,BioMarin,Ministério da Saúde,False,ata de registro de preços (teto),Centro-Oeste,3,1141.1966739074555
+vosoritida,BioMarin,BioMarin,Ministério da Saúde,False,compra homologada,Centro-Oeste,13,1052.4378437594723
+vosoritida,BioMarin,Multicare,Estadual,False,compra homologada,Sudeste,13,11.326458927970736
+vosoritida,BioMarin,Multicare,Estadual,True,compra homologada,Nordeste,1,0.18882185229214932
+vosoritida,BioMarin,Multicare,Estadual,True,compra homologada,Norte,1,3.5423397716573715
+vosoritida,BioMarin,Multicare,Estadual,True,compra homologada,Sudeste,5,5.32917667551182
+vosoritida,BioMarin,Multicare,Estadual,True,compra registrada,Centro-Oeste,2,2.284907315483016
+vosoritida,BioMarin,raiz 27080605,Estadual,True,compra homologada,Sudeste,1,0.571188078714674
+vosoritida,BioMarin,raiz 46374500,Estadual,False,compra homologada,Sudeste,12,17.969466568721504
+vosoritida,BioMarin,raiz 46374500,Estadual,True,compra homologada,Sudeste,16,21.37393731586753
+vutrisirana,Alnylam,Oncoprod,Estadual,False,compra registrada,Nordeste,1,13.438107753150758
+vutrisirana,Alnylam,Specialty Pharma,Ministério da Saúde,False,ata de registro de preços (teto),Centro-Oeste,1,318.069101376
+vutrisirana,Alnylam,Specialty Pharma,Ministério da Saúde,False,compra homologada,Centro-Oeste,2,49.864507696016815

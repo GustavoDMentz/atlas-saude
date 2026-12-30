@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Atlas, Fase VI</title><style>body{font:16px/1.55 system-ui;max-width:980px;margin:2rem auto;padding:0 1rem;color:#222}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:14px}td,th{border-bottom:1px solid #ddd;padding:6px 9px;text-align:left}th[onclick]{cursor:pointer}td.n{text-align:right;font-variant-numeric:tabular-nums}img{max-width:100%}input{padding:7px;width:260px;font:inherit}</style><body><h1>Atlas, Fase VI: dicionário</h1>
+<table>
+<thead>
+<tr>
+<th>Arquivo em <code>data/</code></th>
+<th>Conteúdo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>avaliacoes.csv</td>
+<td>Base principal: dc e dq (incrementais), rcei (impressa), rcei_calc, rcei_real, quadrante, origem (extraído, reconstruído, só RCEI), revisao, alerta, pagina</td>
+</tr>
+<tr>
+<td>cenarios.csv</td>
+<td>Todos os trios coerentes, com cenários alternativos; não revisados</td>
+</tr>
+<tr>
+<td>rcei_recalculadas.csv</td>
+<td>Uma linha por medicamento e tipo de preço; rcei_min e rcei_max só diferem na fidelidade C</td>
+</tr>
+<tr>
+<td>limiares_precos.csv</td>
+<td>preco_max_Xk, desconto_Xk e bmli_Xk (benefício monetário líquido) para 8 limiares; rcei_dq_80/120 = QALY ±20%</td>
+</tr>
+<tr>
+<td>exposicao_contratos_judiciais.csv</td>
+<td>Contratos por fármaco com menor e maior razão</td>
+</tr>
+<tr>
+<td>qaly_condicional_judicial.csv</td>
+<td>QALYs modelados, condicionais à entrega</td>
+</tr>
+<tr>
+<td>componente_farmaceutico.csv</td>
+<td>Custo do medicamento impresso no modelo</td>
+</tr>
+<tr>
+<td>validacao_cega_1.csv, validacao_cega_2.csv</td>
+<td>Erros encontrados; casos não listados estavam corretos</td>
+</tr>
+<tr>
+<td>excluidos_revisao.csv</td>
+<td>Exclusões e motivos</td>
+</tr>
+<tr>
+<td>resultados.json</td>
+<td>Estatísticas dos relatórios</td>
+</tr>
+</tbody>
+</table></body></html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="pt-BR"><meta charset="utf-8"><title>Atlas, Fase V</title><style>body{font:16px/1.55 system-ui;max-width:900px;margin:2rem auto;padding:0 1rem;color:#222}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:14px}td,th{border-bottom:1px solid #ddd;padding:6px 9px;text-align:left}img{max-width:100%}</style><body><h1>Atlas, Fase V: dicionário</h1>
+<table>
+<thead>
+<tr>
+<th>Arquivo em <code>data/</code></th>
+<th>Conteúdo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>contratos_judiciais_ms.csv</td>
+<td>Contratos do setor de judicialização do MS; valorGlobal = contratado</td>
+</tr>
+<tr>
+<td>contratos_judiciais_itens.csv</td>
+<td>Itens: fármaco, quantidade, preço, situação na CONITEC (<code>sit</code>)</td>
+</tr>
+<tr>
+<td>contratos_judiciais_farmaco.csv</td>
+<td>R$ mi por fármaco e ano</td>
+</tr>
+<tr>
+<td>execucao_federal.csv, serie_plano_judicial.csv</td>
+<td>Empenhado, liquidado, pago e restos a pagar pagos</td>
+</tr>
+<tr>
+<td>sentencas_estados.csv</td>
+<td>Elemento 91 na Saúde: sentencas_custeio (pago), pc (por habitante), confere_dca</td>
+</tr>
+<tr>
+<td>siconfi_estados.csv</td>
+<td>Saúde e subfunção 303 por estado e estágio</td>
+</tr>
+<tr>
+<td>custos_tratamento.csv</td>
+<td>Custo por indicação; <code>conferida</code> = posologia lida em documento; <code>fonte</code> = relatório e página</td>
+</tr>
+<tr>
+<td>posologia_trechos.csv</td>
+<td>Trechos localizados automaticamente</td>
+</tr>
+<tr>
+<td>decisoes_custo.parquet</td>
+<td>Decisões da Fase IV com faixa de custo; pid é pseudônimo</td>
+</tr>
+<tr>
+<td>premio_preco.csv, contrafactual_preco.json</td>
+<td>Prêmio de preço e cenários</td>
+</tr>
+<tr>
+<td>res_modelos.json</td>
+<td>Modelos 1 a 5: [p5, mediana, p95]</td>
+</tr>
+<tr>
+<td>projecao.csv</td>
+<td>Cenários por ano, R$ bi de 2026</td>
+</tr>
+<tr>
+<td>acoes_novas_ano.csv</td>
+<td>Ações novas por ano e tribunal, estimativa DataJud</td>
+</tr>
+<tr>
+<td>errata_fase2*.{json,csv}, candidatos_duplicidade_grandes.csv</td>
+<td>Correções da Fase II</td>
+</tr>
+<tr>
+<td>manifesto_fase5.csv, manifesto_msc.csv</td>
+<td>URL, SHA-256 e data</td>
+</tr>
+</tbody>
+</table></body></html>

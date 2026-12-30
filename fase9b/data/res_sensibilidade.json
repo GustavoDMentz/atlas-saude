@@ -1,0 +1,32 @@
+{
+ "central (corte 20x)": {
+  "ministerio_pct": -13.876092057502387,
+  "judicial_pct": 12.16741493485416,
+  "dobrar_volume_pct": -4.475742915386405,
+  "n": 912124
+ },
+ "corte 5x": {
+  "ministerio_pct": -12.746695882837422,
+  "judicial_pct": 8.217511487643957,
+  "dobrar_volume_pct": -3.8911547520187773,
+  "n": 900141
+ },
+ "corte 2x": {
+  "ministerio_pct": -7.55118957974833,
+  "judicial_pct": 0.2527944184703923,
+  "dobrar_volume_pct": -2.341928541265914,
+  "n": 818640
+ },
+ "sem atas de registro": {
+  "ministerio_pct": -4.4641093215821765,
+  "judicial_pct": 15.326482040049004,
+  "dobrar_volume_pct": -4.381092149831867,
+  "n": 800324
+ },
+ "≥10 compras no item-ano": {
+  "ministerio_pct": -12.38791467912903,
+  "judicial_pct": 14.464799612642153,
+  "dobrar_volume_pct": -4.480782229624348,
+  "n": 801784
+ }
+}

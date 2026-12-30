@@ -1,0 +1,80 @@
+<meta charset=utf-8><meta name=viewport content='width=device-width'><style>body{font:16px/1.55 system-ui;max-width:900px;margin:2rem auto;padding:0 1rem;color:#191919;background:#fff}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:14px}td,th{border:1px solid #ddd;padding:.35rem .6rem;text-align:left}img{max-width:100%}</style><h1>Dicionário de dados</h1>
+<p>Arquivos em <code>data/</code>.</p>
+<h3><code>base_ix_b_medicamentos.csv</code></h3>
+<p>Uma linha por medicamento, para a IX-B.</p>
+<p>Colunas: med, plataforma, desenvolvedor_original, controlador_tecnologia, grupo_no_brasil, titulares_registro_cmed, n_titulares, primeira_lista_cmed, fornecedores, n_fornecedores, parcela_intermediarios, primeira_compra, ifa_e_fabrica, aprovacao_eua, aprovacao_ue, patente_br, vencimento_br, exclusividade_orfa_eua, patente_eua_ultima, concorrente_mesmo_ativo, biossimilares_ue, sem_concorrente, min, median, max, size, pais_min, pf, pmvg, asp_eua, pf_sobre_min, pf_sobre_mediana, pmvg_sobre_min, pmvg_sobre_mediana, ms_sobre_min, ms_sobre_mediana, outros_sobre_min, outros_sobre_mediana, ms_sobre_asp, custo_ano, dq, jud, preco_ms, preco_outros, n_ms, n_outros, unidades_ms, unidades_outros, compras_2010_2026_mi, parcela_ministerio, ensaios, industria, com_governo, receita_acumulada_lida_usd_mi, ultimo_ano, cobertura.</p>
+<h3><code>compras_limpa.parquet</code></h3>
+<p>Compras de 2010 a 2026, com fornecedor, fabricante e grupo.</p>
+<p>Colunas: nome_pdm, descricao, catmat, substancia, fabricante, laboratorio, marca, fornecedor, cnpj_fornecedor, esfera, uf, regiao, ano, data, qtd, preco, preco_real, valor_nominal, valor_real, fonte, modalidade, modalidade_cod, forma, tipo_compra, n_ref, mediana_ref, unidade, un_norm, n_unid, instituicao, cnpj_inst, orgao_cod, uasg, id_compra, id_item, judicial_texto, razao_teto, teto_un, comparavel_cmed, fator_ipca, classe_teto, comprador, extremo, med, g_forn, nat_forn, raiz, g_fab, base_fab, judicial, tipo_valor.</p>
+<h3><code>cadeia_medicamentos.csv</code></h3>
+<p>Desenvolvedor, controlador, titular, fornecedores.</p>
+<p>Colunas: med, plataforma, desenvolvedor_original, controlador_tecnologia, grupo_no_brasil, titulares_registro_cmed, n_titulares, primeira_lista_cmed, fornecedores, n_fornecedores, parcela_intermediarios, primeira_compra, ifa_e_fabrica.</p>
+<h3><code>fluxos_prioritarios.csv</code></h3>
+<p>Valor por medicamento, fornecedor, comprador e região.</p>
+<p>Colunas: med, g_fab, g_forn, comprador, judicial, tipo_valor, regiao, compras, valor_real_mi.</p>
+<h3><code>matriz_fluxos.csv</code></h3>
+<p>Comprador, fornecedor e fabricante, em R$ mi.</p>
+<p>Colunas: comprador, g_forn, g_fab, valor_mi.</p>
+<h3><code>ranking_beneficiarios.csv</code></h3>
+<p>50 maiores por período e papel.</p>
+<p>Colunas: periodo, papel, posicao, grupo, valor_mi, parcela, acumulado, nome.</p>
+<h3><code>pagos_ms_grupo_ano.csv</code></h3>
+<p>Pago pelo Ministério por grupo e ano.</p>
+<p>Colunas: ano, grupo, natureza, v, real.</p>
+<h3><code>registrado_x_pago_ms.csv</code></h3>
+<p>Conferência entre as duas fontes.</p>
+<p>Colunas: grupo, registrado_mi, pago_mi, pago_sobre_registrado.</p>
+<h3><code>concentracao_mercados.csv</code></h3>
+<p>HHI, CR1 e CR3 por mercado e definição.</p>
+<p>Colunas: mercado, valor, n, hhi, cr1, cr3, n_forn, hhi_forn, cr1_forn, definicao, periodo.</p>
+<h3><code>concentracao_recortes.csv</code></h3>
+<p>Concentração por região, comprador e modalidade.</p>
+<p>Colunas: dimensao, valor, total_bi, cr5_grupos, hhi_grupos, hhi_dentro_pdm, parcela_1_fabricante.</p>
+<h3><code>cronologia.csv</code></h3>
+<p>Aprovações, patente, exclusividade e concorrentes.</p>
+<p>Colunas: med, plataforma, aprovacao_eua, aprovacao_ue, primeira_lista_cmed, primeira_compra, patente_br, vencimento_br, exclusividade_orfa_eua, patente_eua_ultima, concorrente_mesmo_ativo, biossimilares_ue, sem_concorrente.</p>
+<h3><code>patentes_br_novas.csv</code></h3>
+<p>Patentes brasileiras lidas nesta fase.</p>
+<p>Colunas: medicamento, semente, titulo_semente, br, documento, titulo, titular, deposito, concessao, situacao, vencimento, base_vencimento, confianca, ultimos_despachos, acao_judicial, vencimento_antes_adi, semente_adequada.</p>
+<h3><code>desenvolvimento.csv</code></h3>
+<p>Custos de desenvolvimento e sua natureza.</p>
+<p>Colunas: med, item, valor, unidade, fonte, natureza.</p>
+<h3><code>eventos_societarios.csv</code></h3>
+<p>Aquisições, licenças e royalties.</p>
+<p>Colunas: med, tipo, ano, evento, valor, unidade, fonte, qualidade.</p>
+<h3><code>ensaios_nih.csv</code></h3>
+<p>Ensaios clínicos e projetos do NIH.</p>
+<p>Colunas: med, ensaios, industria, com_governo, participantes, primeiro, n, nih_total, nih_mi, nih_ini, nih_nuc.</p>
+<h3><code>custos_industriais.csv</code></h3>
+<p>Custos de fabricação e classe A a F.</p>
+<p>Colunas: med, plataforma, medida, valor_texto, valor, unidade, fonte, classe, nota.</p>
+<h3><code>financas.csv</code></h3>
+<p>Indicadores anuais por empresa.</p>
+<p>Colunas: empresa, ano, moeda, aquisicoes, caixa_operacional, custo_vendas, dividendos, investimento_fixo, lucro_liquido, lucro_operacional, p_d, receita, recompras, vendas_adm, margem_bruta, margem_operacional, margem_liquida, pd_receita, vendas_adm_receita, fluxo_livre, devolvido_acionistas, tipo.</p>
+<h3><code>receitas_produto.csv</code></h3>
+<p>Vendas mundiais por produto e ano.</p>
+<p>Colunas: med, ano, valor_mi, moeda, fonte, cobertura.</p>
+<h3><code>precos_internacionais.csv</code></h3>
+<p>Preços por país, tipo e unidade.</p>
+<p>Colunas: med, unidade, pais, tipo, valor, moeda, data, fonte, imposto, brl, comparavel_lista, brl_ppc, pct_pib_pc, x_gasto_publico_saude_pc.</p>
+<h3><code>precos_brasil.csv</code></h3>
+<p>Preço pago pelo Ministério e pelos demais.</p>
+<p>Colunas: med, quem, n, preco, minimo, p25, p75, ultimo_ano, unidades, valor_mi.</p>
+<h3><code>posicao_brasil.csv</code></h3>
+<p>Brasil sobre o menor e o mediano estrangeiro.</p>
+<p>Colunas: med, min, median, max, size, pais_min, ms, outros, pf, pmvg, asp_eua, pf_sobre_min, pf_sobre_mediana, pmvg_sobre_min, pmvg_sobre_mediana, ms_sobre_min, ms_sobre_mediana, outros_sobre_min, outros_sobre_mediana, ms_sobre_asp.</p>
+<h3><code>desconto_x_fabricantes.csv</code></h3>
+<p>Pago sobre teto por número de fabricantes.</p>
+<p>Colunas: faixa, n, substancias, mediana, p25, p75, valor, mediana_por_substancia.</p>
+<h3><code>acima_do_limite_para_revisao.csv</code></h3>
+<p>Casos a revisar; não são irregularidades.</p>
+<p>Colunas: ano, catmat, substancia, preco, qtd, valor_real, comparavel_cmed, razao_teto, pmvg0_un, pf18_un, pf0_un, cap, judicial_texto, tipo_compra, esfera, uf, modalidade, forma, fonte, laboratorio, data, mediana_ref, classe, razao_pf18.</p>
+<h3><code>excluidos_quantidade.csv</code></h3>
+<p>Compras retiradas por quantidade implausível.</p>
+<p>Colunas: ano, fonte, nome_pdm, fornecedor, instituicao, qtd, q90, preco, valor_real.</p>
+<h3><code>fornecedores_receita.csv</code></h3>
+<p>60 maiores fornecedores na Receita Federal.</p>
+<p>Colunas: raiz, grupo_atribuido, valor_mi, razao, cnae, uf, situacao, socios_pj.</p>
+<h3><code>manifesto_fase9a.csv</code></h3>
+<p>URL, hash e data de cada arquivo baixado.</p>
+<p>Colunas: fonte, url, arquivo, sha256, bytes, coletado_em.</p>

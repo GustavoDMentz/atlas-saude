@@ -1,0 +1,119 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Atlas III – 03_validacao_limitacoes</title><style>body{max-width:900px;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#191919}table{border-collapse:collapse;font-size:.86rem;display:block;overflow-x:auto}td,th{border:1px solid #ddd;padding:.35rem .6rem;text-align:left}img{max-width:100%}h2{margin-top:2.2rem}code{background:#f3f3f3;padding:0 .25em}</style><h1>Validação, qualidade e inventário de limitações, Fase III</h1>
+<h2>1. Validação</h2>
+<table>
+<thead>
+<tr>
+<th>Extração</th>
+<th>Amostra</th>
+<th>Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TJDFT: pedido concedido ou negado</td>
+<td>40 acórdãos do lote de teste, lidos antes de ver a classificação</td>
+<td>30/30 corretos; 7 de 37 sem classificação</td>
+</tr>
+<tr>
+<td>TJDFT: conclusão do NatJus</td>
+<td>idem</td>
+<td>17/18 corretos; 6 de 24 sem classificação</td>
+</tr>
+<tr>
+<td>Situação e prazo de patentes</td>
+<td>14 patentes sorteadas; 9 com página lida</td>
+<td>9/9 coerentes com os despachos do INPI. É releitura da mesma fonte, não fonte independente</td>
+</tr>
+<tr>
+<td>STJ: menções a temas e órgãos</td>
+<td>até 5 trechos por termo, lote de teste</td>
+<td>35 de 35 trechos confirmam a menção; vários são citação padronizada das teses, não análise do caso</td>
+</tr>
+<tr>
+<td>Famílias de patentes</td>
+<td>59 publicações-semente, título e titular lidos</td>
+<td>duas trocadas após a leitura</td>
+</tr>
+</tbody>
+</table>
+<p>Desenvolvimento e teste foram separados por hash, e as regras, congeladas antes da leitura. Houve um só leitor. Acerto de 30 em 30 é compatível com precisão real a partir de cerca de 88%. A leitura dos despachos do INPI <strong>não</strong> teve validação independente: a Revista da Propriedade Industrial recusou o download.</p>
+<h2>2. Fontes</h2>
+<table>
+<thead>
+<tr>
+<th>Fonte</th>
+<th>Situação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DataJud (CNJ)</td>
+<td>33 de 33 tribunais, só contagens agregadas; chave pública do CNJ</td>
+</tr>
+<tr>
+<td>STJ, dados abertos</td>
+<td>109 dias sorteados</td>
+</tr>
+<tr>
+<td>TJDFT, API de jurisprudência</td>
+<td>6.531 acórdãos; nomes mascarados</td>
+</tr>
+<tr>
+<td>Painel do e-NatJus</td>
+<td>Totais lidos em 23/12/2026</td>
+</tr>
+<tr>
+<td>e-NatJus, notas individuais</td>
+<td><strong>Não obtidas</strong>: reCAPTCHA</td>
+</tr>
+<tr>
+<td>STF, portal</td>
+<td><strong>Recusou acesso</strong> (403); usados documentos de TJSC, TRF3, TJMG, TJES e CNJ</td>
+</tr>
+<tr>
+<td>INPI, busca e RPI</td>
+<td><strong>Não obtidas</strong> (403)</td>
+</tr>
+<tr>
+<td>Google Patents</td>
+<td>Lido com pausas; houve limite de requisições</td>
+</tr>
+<tr>
+<td>Orange e Purple Book</td>
+<td>Consultados para seleção; datas dos EUA não usadas</td>
+</tr>
+<tr>
+<td>AGU, TCU, secretarias</td>
+<td>Não coletados</td>
+</tr>
+</tbody>
+</table>
+<h2>3. Resultados negativos ou inconclusivos</h2>
+<ul>
+<li>Judicialização prévia não se associou a decisão favorável da CONITEC.</li>
+<li>O efeito dos Temas 6 e 1234 no <strong>volume</strong> de ações não foi identificado: o teste com data falsa varia tanto quanto o real.</li>
+<li>O degrau nas concessões do TJDFT em setembro de 2024 não é estatisticamente claro, porque já havia queda.</li>
+<li>O STJ quase não discute mérito clínico.</li>
+<li>Não foi possível separar inovação de extensão comercial com dados públicos.</li>
+</ul>
+<h2>4. Problemas de dados</h2>
+<ul>
+<li>Parte dos tribunais grava a data de ajuizamento em formato que vira "ano 2608"; os dois formatos foram somados.</li>
+<li>Desde 2022, tribunais usam subcódigos de assunto sozinhos. A primeira coleta os omitia e foi refeita.</li>
+<li>A base da Anvisa não traz a data do primeiro registro de forma confiável.</li>
+<li>Dois registros idênticos de 136 unidades de delandistrogeno, com 5 dias de diferença (R$ 2,0 bi cada), provavelmente são duplicata. Só um entrou nas projeções. <strong>Isso também afeta a Fase II</strong>, que somou os dois.</li>
+<li>O mascaramento de nomes é automático e pode falhar. Os 213 arquivos do TJDFT foram regravados após reforço do filtro; no manifesto, vale o último hash de cada arquivo. Os originais com nomes não foram guardados, por privacidade.</li>
+</ul>
+<h2>5. Questões em aberto</h2>
+<ul>
+<li>Quanto da queda nas concessões vem de pedidos diferentes, e não de critérios diferentes?</li>
+<li>Quem deixou de obter o medicamento e com que consequência clínica?</li>
+<li>Por que demoram anos entre o fim da patente e o primeiro concorrente: registro, preço, processo judicial ou escala?</li>
+<li>Há outras patentes brasileiras que bloqueiem nivolumabe, daratumumabe ou secuquinumabe?</li>
+</ul>
+<h2>6. Próximos passos</h2>
+<ol>
+<li>Pedir ao CNJ, pela Lei de Acesso à Informação, as notas do e-NatJus sem dados pessoais.</li>
+<li>Repetir a leitura de acórdãos em outros tribunais com API aberta, com dois leitores.</li>
+<li>Conferir no INPI as patentes dos dez maiores itens da projeção.</li>
+</ol></html>

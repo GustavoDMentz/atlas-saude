@@ -1,0 +1,28 @@
+empresa,ano_fiscal,moeda,receita_total,receita_produto_prioritario,produto,p_d,lucro_liquido,fonte_url,observacao
+Roche,2025,CHF mi,61516,1757,Evrysdi (risdiplam),12200,13799,https://www.roche.com/media/releases/med-cor-2026-01-29,P&D do grupo dado como 12.2 bi; Elevidys fora dos EUA não informado no comunicado
+Roche,2025,CHF mi,61516,4754,Hemlibra,12200,13799,https://www.roche.com/media/releases/med-cor-2026-01-29,
+AstraZeneca,2025,USD mi,58739,1837,Soliris (eculizumabe),14232,10233,https://www.lse.co.uk/rns/final-results-yioyg37wzzdrexs.html,receita de produto (inclui receita de aliança); lucro = lucro após impostos
+AstraZeneca,2025,USD mi,58739,4718,Ultomiris (ravulizumabe),14232,10233,https://www.lse.co.uk/rns/final-results-yioyg37wzzdrexs.html,
+AstraZeneca,2025,USD mi,58739,6063,Imfinzi (durvalumabe),14232,10233,https://www.lse.co.uk/rns/final-results-yioyg37wzzdrexs.html,
+AstraZeneca,2025,USD mi,58739,3279,Lynparza (olaparibe),14232,10233,https://www.lse.co.uk/rns/final-results-yioyg37wzzdrexs.html,crescimento divergente no próprio documento (6% na tabela; -12% no comentário)
+Novartis,2025,USD mi,,1232,Zolgensma (onasemnogeno),,,https://www.novartis.com/Investors/financial-data/product-sales,receita total não lida
+Sarepta,2025,USD mi,2198.2,898.7,Elevidys (delandistrogeno),1522.1,-713.4,https://www.businesswire.com/news/home/20260225315000/en/,Sarepta vende nos EUA; fora dos EUA a Roche comercializa
+Vertex,2025,USD mi,11970.6,10312.7,Trikafta/Kaftrio (elexacaftor),3909.5,3953.2,https://www.businesswire.com/news/home/20260212596146/en/,mais Alyftrek 837.8; receita fora dos EUA 4450
+Biogen,2025,USD mi,9890.6,1546.8,Spinraza (nusinersena),1778.6,1292.9,https://investors.biogen.com/static-files/cfad0ddd-0fdc-40d1-8da6-8c3dcaedd05b,Spinraza EUA 625.5; resto do mundo 921.3
+Ionis,2025,USD mi,944,212,royalties de Spinraza,916,-381,https://businesswire.com/news/home/20260225250070/en/,criador do nusinersena; recebe royalties da Biogen
+BioMarin,2025,USD mi,3221,927,Voxzogo (vosoritida),922,349,https://www.biomarin.com/news/press-releases/biomarin-reports-fourth-quarter-and-full-year-2025-financial-and-operating-results/,
+BioMarin,2025,USD mi,3221,792,Vimizim (elosulfase),922,349,https://www.biomarin.com/news/press-releases/biomarin-reports-fourth-quarter-and-full-year-2025-financial-and-operating-results/,
+BioMarin,2025,USD mi,3221,485,Naglazyme (galsulfase),922,349,https://www.biomarin.com/news/press-releases/biomarin-reports-fourth-quarter-and-full-year-2025-financial-and-operating-results/,
+BioMarin,2025,USD mi,3221,186,Brineura (alfacerliponase),922,349,https://www.biomarin.com/news/press-releases/biomarin-reports-fourth-quarter-and-full-year-2025-financial-and-operating-results/,
+Alnylam,2025,USD mi,3713.9,172.8,Onpattro (patisirana),1319.8,313.7,https://www.businesswire.com/news/home/20260212811388/en/,Amvuttra 2313.8
+Alnylam,2025,USD mi,3713.9,191.4,Oxlumo (lumasirana),1319.8,313.7,https://www.businesswire.com/news/home/20260212811388/en/,
+MSD (Merck & Co.),2025,USD mi,65011,31680,Keytruda (pembrolizumabe),15789,18254,https://www.msd.com/news/merck-co-inc-rahway-n-j-usa-announces-fourth-quarter-and-full-year-2025-financial-results-highlights-progress-advancing-broad-diverse-pipeline/,valores em bilhões no texto (65.0 e 31.7)
+Bristol Myers Squibb,2025,USD mi,48194,10049,Opdivo (nivolumabe),9951,7054,https://www.boardroomalpha.com/sec/bmy-8-k-2026-02-05-0000014272-26-000002/a2025q4ex991.htm,cópia do anexo 99.1 do 8-K; mais Opdualag 1185
+Pfizer,2025,USD mi,62600,6380,família Vyndaqel (tafamidis),10437,7771,https://s206.q4cdn.com/795948973/files/doc_financials/2025/q4/Q4-2025-PFE-Earnings-Release-FINAL2.pdf,internacional 2546 (+30% operacional)
+Amgen,2025,USD mi,36751,1559,Blincyto (blinatumomabe),7272,,https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results,lucro líquido não lido
+Amgen,2025,USD mi,36751,655,Uplizna (inebilizumabe),7272,,https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results,
+Ultragenyx,2025,USD mi,673,481,Crysvita (burosumabe),750,-575,https://biospace.com/press-releases/ultragenyx-reports-fourth-quarter-and-full-year-2025-financial-results-and-corporate-update,177 vendas América Latina/Turquia; 304 royalties
+PTC,2025,USD mi,1730.7,235.3,Translarna (atalureno),455.2,682.6,https://www.sec.gov/Archives/edgar/data/1070081/000110465926017546/tmb-20260219xex99d1.htm,royalties de Evrysdi recebidos da Roche 244.2
+Bayer,2025,EUR mi,45575,,Eylia (aflibercepte),,-3620,https://www.bayer.com/media/en-us/bayer-delivers-upgraded-2025-ambition-projects-solid-2026-focused-on-strategic-priorities/,venda de Eylia não informada; queda de 3.7% ajustada
+Takeda,2025 (abr/25-mar/26),JPY bi,4505.7,,Replagal (alfagalsidase),,191.8,https://www.businesswire.com/news/home/20260510786927/en/,Replagal não informado
+GSK,2025,GBP mi,32667,,Nucala (mepolizumabe),,,https://www.gsk.com/en-gb/media/press-releases/gsk-delivers-strong-2025-performance-and-re-affirms-long-term-outlooks/,Nucala não informado na página

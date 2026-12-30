@@ -1,0 +1,7 @@
+id,caso,decisao,preco_1,rcei_1,preco_2,rcei_2,reais_por_qaly_por_real,limiar,preco_no_limiar,n_central,preco_central,rcei_central,n_outras,preco_outras,rcei_outras
+df7fd53fce,Olaparibe 150 mg (comprimido; caixa com 56),Incorporar,182.48,121481.0,157.66,104353.88,690.14,120000,180.33,9,257.61,173333.65,70,250.0,168081.67
+3751821ce2,"Blinatumomabe, modelo do NATS, até 4 ciclos (frasco)",Incorporar,8280.9,177000.0,7287.19,156022.0,21.11,120000,5580.86,1,8904.2,190158.35,30,9355.3,199681.43
+589668da4f,Mepolizumabe 40 mg (seringa),Incorporar,2860.08,671899.62,776.6,228881.89,212.63,120000,264.54,0,,,17,2028.87,495156.49
+a7dfaecee7,Finerenona (comprimido),Não incorporar,4.54,9586.9,4.21,7561.57,6137.36,40000,9.5,0,,,14,4.56,9709.65
+99df1c573d,Edaravona (ampola),Incorporar,223.19,58122.0,212.03,55624.0,223.84,120000,499.63,0,,,2,253.43,64891.33
+49cce0003c,Nivolumabe 40 mg (frasco 4 mL),Não incorporar,2574.63,287197.32,2548.88,284329.71,111.36,120000,1073.26,2,2725.32,303978.69,27,3714.86,414177.32

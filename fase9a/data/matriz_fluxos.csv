@@ -1,0 +1,1744 @@
+comprador,g_forn,g_fab,valor_mi
+Estadual,AbbVie,AbbVie,596.2179850993411
+Estadual,AbbVie,Abbott,51.60558234518087
+Estadual,AbbVie,Boehringer Ingelheim,26.385928900227864
+Estadual,AbbVie,Outros,3.411848702364601
+Estadual,AbbVie,Sanofi,0.08425723081855284
+Estadual,AbbVie,Takeda,7.586593268883221
+Estadual,Amgen,Amgen,553.4307898477388
+Estadual,Amgen,Johnson & Johnson,4.695309739770192
+Estadual,Amgen,Outros,3.729244180590929
+Estadual,AstraZeneca,AbbVie,3.431124870195905
+Estadual,AstraZeneca,AstraZeneca,1546.2552457939025
+Estadual,AstraZeneca,Boehringer Ingelheim,4.642860114076506
+Estadual,AstraZeneca,EMS (NC),0.7992849509272844
+Estadual,AstraZeneca,Outros,0.6856635000294903
+Estadual,AstraZeneca,Sanofi,0.32002919987185113
+Estadual,AstraZeneca,Sun Pharma,0.25032111985142974
+Estadual,Bayer,Bayer,904.2380838252011
+Estadual,Bayer,Merck KGaA,0.06752903061545412
+Estadual,Bayer,Novo Nordisk,0.039567294189333975
+Estadual,Bayer,Outros,0.2848527894280797
+Estadual,Bayer,Teuto,1.3742699139939742
+Estadual,BioMarin,BioMarin,1.7998894400001948
+Estadual,Blau,Blau,1502.276159901017
+Estadual,Blau,EMS (NC),2.0791710502870275
+Estadual,Blau,Eurofarma,3.417978562991473
+Estadual,Blau,GSK,0.6932273686961152
+Estadual,Blau,Novartis,0.5566764316864924
+Estadual,Blau,Outros,3.3489242048249546
+Estadual,Blau,Sandoz,13.487404702367852
+Estadual,Blau,Sanofi,0.04755565837567576
+Estadual,Blau,Teuto,0.2950989022188636
+Estadual,Blau,União Química,1.5627055121948519
+Estadual,Bristol Myers Squibb,AstraZeneca,0.13746528040108022
+Estadual,Bristol Myers Squibb,Bristol Myers Squibb,1288.3273922557175
+Estadual,Bristol Myers Squibb,Eurofarma,0.29518917256060523
+Estadual,Bristol Myers Squibb,Outros,9.759237517941486
+Estadual,Bristol Myers Squibb,Prati-Donaduzzi,0.3434411498533166
+Estadual,Ciamed,Abbott,95.1615767729381
+Estadual,Ciamed,Aché,0.3432208069941996
+Estadual,Ciamed,Bayer,8.418291027930083
+Estadual,Ciamed,Blau,0.7738183339061119
+Estadual,Ciamed,Cristália,0.051425636079220134
+Estadual,Ciamed,EMS (NC),0.06445374688364765
+Estadual,Ciamed,Eurofarma,0.12240001169965055
+Estadual,Ciamed,GSK,33.03461939411469
+Estadual,Ciamed,Merck KGaA,0.00835034016392866
+Estadual,Ciamed,Novartis,20.136746204952818
+Estadual,Ciamed,Novo Nordisk,9.93821096463146
+Estadual,Ciamed,Não identificado,30.392949186992826
+Estadual,Ciamed,Outros,50.740786301741984
+Estadual,Ciamed,Prati-Donaduzzi,0.12166973451713838
+Estadual,Ciamed,Roche,38.041846265212534
+Estadual,Ciamed,Sandoz,3.8740736989528695
+Estadual,Ciamed,Sanofi,0.6984714451167876
+Estadual,Ciamed,Sun Pharma,1.4515146563096437
+Estadual,Ciamed,Teuto,0.1958126703311131
+Estadual,Ciamed,União Química,1.7912523016586515
+Estadual,Cristália,Abbott,6.146460836836127
+Estadual,Cristália,Aché,0.5051026337198626
+Estadual,Cristália,Cristália,1396.4198457339187
+Estadual,Cristália,EMS (NC),4.5521270309005075
+Estadual,Cristália,Eurofarma,1.0893269057611878
+Estadual,Cristália,Fresenius,1.8520478823956221
+Estadual,Cristália,GSK,18.349718009415692
+Estadual,Cristália,Hipolabor,0.016153252773813215
+Estadual,Cristália,Lafepe,4.1378296527336795
+Estadual,Cristália,Novartis,3.9368201940886154
+Estadual,Cristália,Novo Nordisk,1.5664086253826521
+Estadual,Cristália,Outros,30.709988520951164
+Estadual,Cristália,Prati-Donaduzzi,9.308996149648715
+Estadual,Cristália,Roche,54.30344156753624
+Estadual,Cristália,Sun Pharma,0.09562990512364918
+Estadual,Cristália,União Química,0.13127958690951666
+Estadual,EMS (NC),Blau,0.3091761553795058
+Estadual,EMS (NC),Cristália,1.9915891984902256
+Estadual,EMS (NC),EMS (NC),605.132460533313
+Estadual,EMS (NC),Eurofarma,0.15945113076191336
+Estadual,EMS (NC),Novartis,11.773433646071885
+Estadual,EMS (NC),Novo Nordisk,310.64385767161684
+Estadual,EMS (NC),Outros,1.078086377290402
+Estadual,EMS (NC),Sanofi,2.730328477957659
+Estadual,EMS (NC),Takeda,1.2374918881554273
+Estadual,Elfa,AbbVie,0.2893989344196595
+Estadual,Elfa,Accord (Intas),16.894867334628586
+Estadual,Elfa,Aché,189.3028691034825
+Estadual,Elfa,Amgen,37.914496098076214
+Estadual,Elfa,AstraZeneca,99.80222274289824
+Estadual,Elfa,Bayer,1.3054325378424405
+Estadual,Elfa,Blau,2.6585251007513895
+Estadual,Elfa,Boehringer Ingelheim,4.217492108552443
+Estadual,Elfa,Bristol Myers Squibb,4.0663382925747475
+Estadual,Elfa,Cristália,0.04613504676630913
+Estadual,Elfa,EMS (NC),10.045719966760881
+Estadual,Elfa,Eli Lilly,45.45763822383116
+Estadual,Elfa,Eurofarma,0.5429894383056266
+Estadual,Elfa,Fresenius,0.005032331134834166
+Estadual,Elfa,GSK,14.875868017822489
+Estadual,Elfa,Hipolabor,0.0017943520903592036
+Estadual,Elfa,Ipsen,2.188240702694131
+Estadual,Elfa,Johnson & Johnson,15.069365835127778
+Estadual,Elfa,MSD,23.198243477621936
+Estadual,Elfa,Merck KGaA,9.356176041823664
+Estadual,Elfa,Novartis,130.09079701655003
+Estadual,Elfa,Novo Nordisk,22.163447458536353
+Estadual,Elfa,Não identificado,327.40651528639216
+Estadual,Elfa,Outros,413.6441319845261
+Estadual,Elfa,Pfizer,5.32127910689804
+Estadual,Elfa,Prati-Donaduzzi,0.9925764144742523
+Estadual,Elfa,Roche,0.04188827947914107
+Estadual,Elfa,Sandoz,32.93854591437245
+Estadual,Elfa,Sanofi,152.8025532281339
+Estadual,Elfa,Sun Pharma,9.50615249016269
+Estadual,Elfa,Takeda,145.3691203587661
+Estadual,Elfa,Teuto,0.00986417490863938
+Estadual,Elfa,União Química,0.06742951534607423
+Estadual,Eli Lilly,EMS (NC),2.829024143523278
+Estadual,Eli Lilly,Eli Lilly,794.1567301721595
+Estadual,Eli Lilly,Novo Nordisk,0.06272743708141508
+Estadual,Eli Lilly,Outros,0.43961857494171
+Estadual,Eli Lilly,Prati-Donaduzzi,0.5006905920015362
+Estadual,GSK,Accord (Intas),0.20737132762500093
+Estadual,GSK,GSK,936.5039620312898
+Estadual,GSK,Outros,3.7151875612469034
+Estadual,GSK,Sanofi,20.342326776559624
+Estadual,GSK,União Química,0.6236239348081181
+Estadual,Hospfar,AbbVie,2.427453810474435
+Estadual,Hospfar,Abbott,2.1464747018763544
+Estadual,Hospfar,Aché,18.242247912187306
+Estadual,Hospfar,AstraZeneca,0.01326541248692494
+Estadual,Hospfar,Boehringer Ingelheim,22.517040815217598
+Estadual,Hospfar,Celltrion,0.24916218885650074
+Estadual,Hospfar,EMS (NC),1.3077288087949892
+Estadual,Hospfar,Eurofarma,19.077260489966413
+Estadual,Hospfar,GSK,4.591808983242764
+Estadual,Hospfar,Ipsen,55.25408903327515
+Estadual,Hospfar,MSD,2.186586177604288
+Estadual,Hospfar,Novartis,15.2158153864557
+Estadual,Hospfar,Não identificado,426.789772533064
+Estadual,Hospfar,Outros,191.00498131431752
+Estadual,Hospfar,Pfizer,236.15518698628424
+Estadual,Hospfar,Prati-Donaduzzi,1.1224520295063132
+Estadual,Hospfar,Sandoz,0.029208581281917948
+Estadual,Hospfar,Sanofi,30.04023597227143
+Estadual,Hospfar,Sun Pharma,0.026983863688072485
+Estadual,Hospfar,Takeda,18.304922833792745
+Estadual,Interlab,AbbVie,2.1636828047966175
+Estadual,Interlab,Aché,35.417080461242996
+Estadual,Interlab,Bayer,0.008660550766279503
+Estadual,Interlab,Blau,0.24445268018154837
+Estadual,Interlab,Bristol Myers Squibb,0.0013783537706016497
+Estadual,Interlab,EMS (NC),0.0005606827989206666
+Estadual,Interlab,Eli Lilly,19.380221510148992
+Estadual,Interlab,Eurofarma,0.0024373882411630045
+Estadual,Interlab,Ipsen,44.26305232528083
+Estadual,Interlab,MSD,0.0032526115509464173
+Estadual,Interlab,Merck KGaA,0.014799849479643246
+Estadual,Interlab,Novartis,75.23534417303406
+Estadual,Interlab,Não identificado,159.91257979047654
+Estadual,Interlab,Outros,40.082855543746746
+Estadual,Interlab,Pfizer,50.473482826626466
+Estadual,Interlab,Prati-Donaduzzi,0.00019385541515964052
+Estadual,Interlab,Sandoz,0.7613716913742411
+Estadual,Interlab,Sanofi,0.001581413267413348
+Estadual,Interlab,Sun Pharma,0.6150372523441162
+Estadual,Interlab,Takeda,344.9785611605708
+Estadual,Interlab,Teuto,0.003246536866517417
+Estadual,Interlab,União Química,0.0009495171513733948
+Estadual,Johnson & Johnson,Johnson & Johnson,3121.871873096917
+Estadual,Johnson & Johnson,Outros,3.557410311812097
+Estadual,Johnson & Johnson,Prati-Donaduzzi,0.37284365255515517
+Estadual,Johnson & Johnson,Roche,0.938514727267983
+Estadual,Merck KGaA,Aché,0.3092712548040694
+Estadual,Merck KGaA,Boehringer Ingelheim,47.4019511803516
+Estadual,Merck KGaA,MSD,2.8336831463121723
+Estadual,Merck KGaA,Merck KGaA,596.8348040123291
+Estadual,Merck KGaA,Outros,0.8899271970228437
+Estadual,Multicare,AstraZeneca,48.6918355246131
+Estadual,Multicare,BioMarin,130.36482165142368
+Estadual,Multicare,MSD,0.4712506339830909
+Estadual,Multicare,Não identificado,78.83520935624455
+Estadual,Multicare,Outros,3.3284304842247967
+Estadual,Multicare,Vertex,3.2887466966388756
+Estadual,Novartis,Aché,0.19356256047147274
+Estadual,Novartis,Bristol Myers Squibb,2.8018717322024997
+Estadual,Novartis,GSK,50.35687005176199
+Estadual,Novartis,Merck KGaA,0.2535458409533332
+Estadual,Novartis,Novartis,5647.656722756491
+Estadual,Novartis,Novo Nordisk,6.946122852505702
+Estadual,Novartis,Outros,0.2289431065881348
+Estadual,Novartis,Roche,2.231342694713746
+Estadual,Novartis,Sandoz,14.942818148336142
+Estadual,Novartis,Sun Pharma,0.40947126211853985
+Estadual,Novartis,Takeda,53.142975530708355
+Estadual,Oncoprod,AbbVie,26.703159490894873
+Estadual,Oncoprod,Aché,0.01917265412105558
+Estadual,Oncoprod,Alnylam,23.975762983463724
+Estadual,Oncoprod,Amgen,15.701974651675217
+Estadual,Oncoprod,AstraZeneca,19.776903603367504
+Estadual,Oncoprod,Bayer,172.1423723402381
+Estadual,Oncoprod,Biogen,763.2158971965889
+Estadual,Oncoprod,Blau,23.965404767521523
+Estadual,Oncoprod,Boehringer Ingelheim,171.59056141428397
+Estadual,Oncoprod,Bristol Myers Squibb,29.72969808727877
+Estadual,Oncoprod,Celltrion,169.7645136426676
+Estadual,Oncoprod,EMS (NC),0.5243138115850664
+Estadual,Oncoprod,Eli Lilly,101.49618460085853
+Estadual,Oncoprod,Eurofarma,0.011049602495430355
+Estadual,Oncoprod,GSK,136.15406272983816
+Estadual,Oncoprod,Ipsen,54.72764804279412
+Estadual,Oncoprod,Johnson & Johnson,26.310095822189272
+Estadual,Oncoprod,MSD,865.1672254394692
+Estadual,Oncoprod,Merck KGaA,16.387044824588994
+Estadual,Oncoprod,Novartis,492.19221811897927
+Estadual,Oncoprod,Novo Nordisk,30.617811941718795
+Estadual,Oncoprod,Não identificado,1680.7487819388239
+Estadual,Oncoprod,Outros,554.0266547554243
+Estadual,Oncoprod,Pfizer,454.6768322469955
+Estadual,Oncoprod,Roche,31.32519870358447
+Estadual,Oncoprod,Sanofi,7.3046846307302955
+Estadual,Oncoprod,Takeda,7.779688111182358
+Estadual,Oncoprod,União Química,0.030953989983279927
+Estadual,Oncovit,Abbott,0.7048288119035987
+Estadual,Oncovit,Accord (Intas),0.08467416781003904
+Estadual,Oncovit,Aché,24.92777580547048
+Estadual,Oncovit,Amgen,247.79878100830834
+Estadual,Oncovit,AstraZeneca,0.04414941895849684
+Estadual,Oncovit,Bayer,5.108525189357948
+Estadual,Oncovit,Blau,3.04796463892467
+Estadual,Oncovit,Boehringer Ingelheim,0.4541915895545304
+Estadual,Oncovit,Celltrion,2.7851621461417935
+Estadual,Oncovit,Cristália,0.10524108326585596
+Estadual,Oncovit,EMS (NC),1.9698678703169983
+Estadual,Oncovit,Eli Lilly,0.013190413180741408
+Estadual,Oncovit,Eurofarma,0.921867702393807
+Estadual,Oncovit,GSK,9.488241498190954
+Estadual,Oncovit,Ipsen,4.588804214461917
+Estadual,Oncovit,Johnson & Johnson,0.38450735557867927
+Estadual,Oncovit,MSD,1.9906064667736059
+Estadual,Oncovit,Novartis,125.55243759734672
+Estadual,Oncovit,Não identificado,152.85191714240767
+Estadual,Oncovit,Outros,108.91492451482402
+Estadual,Oncovit,Roche,0.02442818182239305
+Estadual,Oncovit,Sandoz,26.522408676476807
+Estadual,Oncovit,Sanofi,0.022513489367256948
+Estadual,Oncovit,Sun Pharma,25.236752245398776
+Estadual,Oncovit,Takeda,194.78042940378478
+Estadual,Outros,AbbVie,55.428398682913546
+Estadual,Outros,Abbott,661.7913063733325
+Estadual,Outros,Accord (Intas),425.7989888933837
+Estadual,Outros,Aché,187.210390904379
+Estadual,Outros,Alnylam,6.271231140777277
+Estadual,Outros,Amgen,126.5482621451183
+Estadual,Outros,AstraZeneca,191.40478821390923
+Estadual,Outros,Bayer,161.50643594457716
+Estadual,Outros,BioMarin,39.91459196330371
+Estadual,Outros,Bionovis,0.38032401347895217
+Estadual,Outros,Blau,521.9596120428332
+Estadual,Outros,Boehringer Ingelheim,1200.1035109597378
+Estadual,Outros,Bristol Myers Squibb,69.60085931748812
+Estadual,Outros,Celltrion,17.546635392982733
+Estadual,Outros,Cristália,153.04057418054893
+Estadual,Outros,EMS (NC),899.5411435851249
+Estadual,Outros,Eli Lilly,38.189473255339614
+Estadual,Outros,Eurofarma,566.8223030524932
+Estadual,Outros,Fresenius,398.1822182273588
+Estadual,Outros,GSK,322.208540861207
+Estadual,Outros,Hipolabor,389.3837924339102
+Estadual,Outros,Ipsen,76.8001942947537
+Estadual,Outros,Johnson & Johnson,63.29290044105729
+Estadual,Outros,Lafepe,0.0123356930386551
+Estadual,Outros,MSD,919.3312115397464
+Estadual,Outros,Merck KGaA,34.35014541153691
+Estadual,Outros,Novartis,269.1248586467813
+Estadual,Outros,Novo Nordisk,243.12828264692058
+Estadual,Outros,Não identificado,3094.6308074493472
+Estadual,Outros,Outros,6176.877890396239
+Estadual,Outros,Pfizer,605.2353786003151
+Estadual,Outros,Prati-Donaduzzi,257.8913891524128
+Estadual,Outros,Roche,115.50292548683794
+Estadual,Outros,Sandoz,608.0533656922044
+Estadual,Outros,Sanofi,285.454308208766
+Estadual,Outros,Sun Pharma,719.5218753522234
+Estadual,Outros,Takeda,153.75036742444811
+Estadual,Outros,Teuto,479.3642261100231
+Estadual,Outros,Ultragenyx,3.7049891000273325
+Estadual,Outros,União Química,160.03003104687969
+Estadual,Outros,Vertex,9.502665864396938
+Estadual,Pfizer,Cristália,3.4190604256861246
+Estadual,Pfizer,Outros,9.504251418427891
+Estadual,Pfizer,Pfizer,642.242536652942
+Estadual,Pfizer,Roche,0.18982424118488492
+Estadual,Prati-Donaduzzi,Aché,0.37792119627338433
+Estadual,Prati-Donaduzzi,Blau,1.2466843067006703
+Estadual,Prati-Donaduzzi,Cristália,2.4745679042090387
+Estadual,Prati-Donaduzzi,EMS (NC),44.28294318984763
+Estadual,Prati-Donaduzzi,Novartis,6.27071878064451
+Estadual,Prati-Donaduzzi,Outros,0.4217652513993521
+Estadual,Prati-Donaduzzi,Prati-Donaduzzi,748.0871485742294
+Estadual,Prati-Donaduzzi,Sanofi,0.6322625924702997
+Estadual,Prati-Donaduzzi,Sun Pharma,0.5598309910296224
+Estadual,Prati-Donaduzzi,Teuto,0.4237263651900927
+Estadual,Promefarma,AbbVie,0.04264271504469679
+Estadual,Promefarma,Accord (Intas),0.09074552524390267
+Estadual,Promefarma,Aché,3.4486636437658036
+Estadual,Promefarma,Amgen,0.739375760173988
+Estadual,Promefarma,Bayer,6.558228301668129
+Estadual,Promefarma,Blau,4.827989512998391
+Estadual,Promefarma,Cristália,0.47045993898007
+Estadual,Promefarma,EMS (NC),0.19580723123970759
+Estadual,Promefarma,Eurofarma,1.5660041689898097
+Estadual,Promefarma,Fresenius,0.22158113767253307
+Estadual,Promefarma,Hipolabor,1.2608964405665437
+Estadual,Promefarma,Lafepe,0.010556917877599124
+Estadual,Promefarma,MSD,0.011635242553356484
+Estadual,Promefarma,Merck KGaA,1.469466170871767
+Estadual,Promefarma,Novartis,2.972099870512608
+Estadual,Promefarma,Novo Nordisk,0.16061079202522138
+Estadual,Promefarma,Não identificado,54.532448419689295
+Estadual,Promefarma,Outros,100.08319420655911
+Estadual,Promefarma,Pfizer,0.10284134728525017
+Estadual,Promefarma,Prati-Donaduzzi,0.9414152758331594
+Estadual,Promefarma,Roche,46.401776676332595
+Estadual,Promefarma,Sandoz,45.444474642096374
+Estadual,Promefarma,Sanofi,3.6410949346637973
+Estadual,Promefarma,Sun Pharma,13.197685173138016
+Estadual,Promefarma,Takeda,0.05765578501307101
+Estadual,Promefarma,Teuto,0.02025452284758354
+Estadual,Promefarma,União Química,10.978757143530258
+Estadual,Rioclarense,Abbott,21.548390412730758
+Estadual,Rioclarense,Accord (Intas),2.6310084001516048
+Estadual,Rioclarense,Aché,87.83138547649337
+Estadual,Rioclarense,AstraZeneca,6.437282350798025
+Estadual,Rioclarense,Blau,0.4166196332170826
+Estadual,Rioclarense,Cristália,18.872306086464096
+Estadual,Rioclarense,EMS (NC),6.684317682336113
+Estadual,Rioclarense,Eurofarma,0.7523680970331463
+Estadual,Rioclarense,Hipolabor,101.35313089748324
+Estadual,Rioclarense,Merck KGaA,7.546471677674438
+Estadual,Rioclarense,Novartis,4.132549978046896
+Estadual,Rioclarense,Novo Nordisk,8.385910458727535
+Estadual,Rioclarense,Não identificado,117.9974706126528
+Estadual,Rioclarense,Outros,161.3863753803504
+Estadual,Rioclarense,Prati-Donaduzzi,5.873168002753109
+Estadual,Rioclarense,Sandoz,0.6658432002883483
+Estadual,Rioclarense,Teuto,47.52308594044663
+Estadual,Rioclarense,União Química,0.1951059076316338
+Estadual,Roche,AstraZeneca,0.022255584332344928
+Estadual,Roche,Blau,2.9152413083058253
+Estadual,Roche,EMS (NC),0.37870186890052837
+Estadual,Roche,GSK,11.98072088421947
+Estadual,Roche,Outros,0.09215496348079526
+Estadual,Roche,Pfizer,4.29247796263249
+Estadual,Roche,Prati-Donaduzzi,1.1393512375491897
+Estadual,Roche,Roche,3806.507249318858
+Estadual,Roche,Sun Pharma,3.4595506059543224
+Estadual,Roche,Takeda,2.8029674764702532
+Estadual,Sanofi,Aché,0.06619951662171122
+Estadual,Sanofi,Amgen,0.18259805363163686
+Estadual,Sanofi,Bayer,0.5181380552821336
+Estadual,Sanofi,Blau,2.254541737978172
+Estadual,Sanofi,Boehringer Ingelheim,13.078714571350519
+Estadual,Sanofi,Cristália,6.5738681621355415
+Estadual,Sanofi,Eli Lilly,4.169564944321018
+Estadual,Sanofi,Novartis,0.0035405076677309704
+Estadual,Sanofi,Novo Nordisk,3.851438392819789
+Estadual,Sanofi,Outros,9.71959717829062
+Estadual,Sanofi,Sanofi,2489.4113281381815
+Estadual,Sanofi,Sun Pharma,0.015667095269174282
+Estadual,Specialty Pharma,Amgen,0.49965891362547
+Estadual,Ultragenyx,Ultragenyx,0.43607537695310555
+Estadual,Uni Hospitalar,Abbott,23.619891656158618
+Estadual,Uni Hospitalar,Accord (Intas),2.3979478645527568
+Estadual,Uni Hospitalar,Aché,11.835417253892766
+Estadual,Uni Hospitalar,Bayer,7.9475063579973355
+Estadual,Uni Hospitalar,Boehringer Ingelheim,33.133170956104365
+Estadual,Uni Hospitalar,EMS (NC),24.551833850475465
+Estadual,Uni Hospitalar,Eurofarma,66.418622729127
+Estadual,Uni Hospitalar,GSK,1.4442897752535384
+Estadual,Uni Hospitalar,Ipsen,15.218747599942038
+Estadual,Uni Hospitalar,Merck KGaA,6.419832906505001
+Estadual,Uni Hospitalar,Novo Nordisk,1.2370668474661504
+Estadual,Uni Hospitalar,Não identificado,345.95659555761625
+Estadual,Uni Hospitalar,Outros,75.13823590915003
+Estadual,Uni Hospitalar,Pfizer,0.1855729009074042
+Estadual,Uni Hospitalar,Roche,2.206061014970264
+Estadual,Uni Hospitalar,Sandoz,8.044156474193375
+Estadual,Uni Hospitalar,Takeda,0.015681288838933376
+Estadual,Uni Hospitalar,Teuto,2.0247546211453185
+Estadual,Uni Hospitalar,União Química,1.2997076602744813
+Estadual,União Química,Aché,2.224826977930448
+Estadual,União Química,Cristália,0.011288893931151248
+Estadual,União Química,EMS (NC),0.07748606057881453
+Estadual,União Química,Eurofarma,9.523934114817278
+Estadual,União Química,Hipolabor,0.4605307312606048
+Estadual,União Química,Johnson & Johnson,1.4086794609546167
+Estadual,União Química,Novartis,56.623447611850835
+Estadual,União Química,Outros,4.89004197554393
+Estadual,União Química,Roche,15.307807089699088
+Estadual,União Química,Sandoz,0.055313984808634045
+Estadual,União Química,Sanofi,0.0002882587933044289
+Estadual,União Química,Takeda,3.2756424559470547
+Estadual,União Química,Teuto,13.485919170800814
+Estadual,União Química,União Química,407.4105840314268
+Estadual,Viveo (CM Hospitalar),AbbVie,6.657017295616701
+Estadual,Viveo (CM Hospitalar),Abbott,40.481281909425284
+Estadual,Viveo (CM Hospitalar),Accord (Intas),0.3589490532712447
+Estadual,Viveo (CM Hospitalar),Aché,139.12932137761513
+Estadual,Viveo (CM Hospitalar),Amgen,0.5666879020098441
+Estadual,Viveo (CM Hospitalar),AstraZeneca,12.33631765491809
+Estadual,Viveo (CM Hospitalar),Bayer,1.2828089560609717
+Estadual,Viveo (CM Hospitalar),Biogen,720.0964220029147
+Estadual,Viveo (CM Hospitalar),Blau,0.2795729628919096
+Estadual,Viveo (CM Hospitalar),Boehringer Ingelheim,60.95712024769269
+Estadual,Viveo (CM Hospitalar),Bristol Myers Squibb,38.12834717141627
+Estadual,Viveo (CM Hospitalar),Celltrion,78.9458481944228
+Estadual,Viveo (CM Hospitalar),Cristália,0.00023868255869658099
+Estadual,Viveo (CM Hospitalar),EMS (NC),0.07267957750232014
+Estadual,Viveo (CM Hospitalar),Eli Lilly,80.68381560889627
+Estadual,Viveo (CM Hospitalar),Eurofarma,4.196740649796944
+Estadual,Viveo (CM Hospitalar),Fresenius,0.15180728136728028
+Estadual,Viveo (CM Hospitalar),GSK,79.3981686779443
+Estadual,Viveo (CM Hospitalar),Hipolabor,0.08383348994036265
+Estadual,Viveo (CM Hospitalar),Ipsen,42.483991795043984
+Estadual,Viveo (CM Hospitalar),Johnson & Johnson,138.22617084170872
+Estadual,Viveo (CM Hospitalar),MSD,470.2125718847344
+Estadual,Viveo (CM Hospitalar),Merck KGaA,0.9520485083068704
+Estadual,Viveo (CM Hospitalar),Novartis,137.52598176913648
+Estadual,Viveo (CM Hospitalar),Novo Nordisk,0.7608032883602274
+Estadual,Viveo (CM Hospitalar),Não identificado,1364.467616239806
+Estadual,Viveo (CM Hospitalar),Outros,606.9748569592487
+Estadual,Viveo (CM Hospitalar),Pfizer,175.62219180411907
+Estadual,Viveo (CM Hospitalar),Prati-Donaduzzi,1.4412499571166555
+Estadual,Viveo (CM Hospitalar),Roche,24.646153165642747
+Estadual,Viveo (CM Hospitalar),Sandoz,0.22703250195302577
+Estadual,Viveo (CM Hospitalar),Sanofi,88.3021577049068
+Estadual,Viveo (CM Hospitalar),Sun Pharma,0.8694257136345219
+Estadual,Viveo (CM Hospitalar),Takeda,412.5043171825084
+Estadual,Viveo (CM Hospitalar),Teuto,0.20506485962182167
+Estadual,Viveo (CM Hospitalar),União Química,0.05975785581148993
+Estadual,raiz 08958628,AstraZeneca,5.008779131395454
+Estadual,raiz 08958628,Boehringer Ingelheim,4.40770656304406
+Estadual,raiz 08958628,Celltrion,12.681376507472137
+Estadual,raiz 08958628,EMS (NC),1.6439280142203798
+Estadual,raiz 08958628,Eli Lilly,41.73581033995009
+Estadual,raiz 08958628,GSK,47.857779701391635
+Estadual,raiz 08958628,Novartis,34.89352432715755
+Estadual,raiz 08958628,Não identificado,491.14425414698593
+Estadual,raiz 08958628,Outros,67.90321072833912
+Estadual,raiz 08958628,Pfizer,7.522005461057763
+Estadual,raiz 08958628,Prati-Donaduzzi,0.010079621325217761
+Estadual,raiz 08958628,Roche,17.074229986947035
+Estadual,raiz 08958628,Sandoz,1.1060758752145838
+Estadual,raiz 08958628,Sanofi,4.144228844554019
+Estadual,raiz 09944371,Aché,442.1329287271733
+Estadual,raiz 09944371,Blau,2.5312473291391413
+Estadual,raiz 09944371,EMS (NC),548.0799249580579
+Estadual,raiz 09944371,Eli Lilly,0.32548233177879893
+Estadual,raiz 09944371,Eurofarma,0.16465085729267706
+Estadual,raiz 09944371,Fresenius,0.002431119405520226
+Estadual,raiz 09944371,Novo Nordisk,0.16295065033153489
+Estadual,raiz 09944371,Não identificado,132.0076991569238
+Estadual,raiz 09944371,Outros,14.604965581196646
+Estadual,raiz 09944371,Roche,0.6087081466922355
+Estadual,raiz 09944371,Sandoz,9.124255015438278
+Estadual,raiz 09944371,Teuto,0.664487922750568
+Estadual,raiz 09944371,União Química,0.03987444624924302
+Estadual,raiz 12499494,AbbVie,0.029328594439175532
+Estadual,raiz 12499494,Bayer,3.1631794337782746
+Estadual,raiz 12499494,EMS (NC),1.246144342044483
+Estadual,raiz 12499494,Eli Lilly,0.25675285858996805
+Estadual,raiz 12499494,GSK,6.170717816688545
+Estadual,raiz 12499494,Johnson & Johnson,6.51351720672217
+Estadual,raiz 12499494,MSD,12.348835732933754
+Estadual,raiz 12499494,Merck KGaA,4.4141791403618855
+Estadual,raiz 12499494,Novartis,33.067690394124064
+Estadual,raiz 12499494,Novo Nordisk,22.43253148811232
+Estadual,raiz 12499494,Não identificado,46.81106266618431
+Estadual,raiz 12499494,Outros,37.968529629671394
+Estadual,raiz 12499494,Pfizer,15.449893732364592
+Estadual,raiz 12499494,Roche,3.628485110826008
+Estadual,raiz 12499494,Sanofi,61.95733283577755
+Federal,AbbVie,AbbVie,24.897606491963487
+Federal,AbbVie,Boehringer Ingelheim,0.12821140746741602
+Federal,Amgen,Amgen,20.320495096756463
+Federal,AstraZeneca,AstraZeneca,111.20909671548246
+Federal,AstraZeneca,Boehringer Ingelheim,0.04492089302364969
+Federal,Bayer,Bayer,117.29671567832823
+Federal,Biogen,Outros,0.0030484077156674822
+Federal,Blau,Blau,60.513936990619264
+Federal,Bristol Myers Squibb,AstraZeneca,1.0743082860617257
+Federal,Bristol Myers Squibb,Bristol Myers Squibb,328.5973902638951
+Federal,Ciamed,Abbott,0.009114501087945336
+Federal,Ciamed,Bayer,3.9739215686457205
+Federal,Ciamed,GSK,3.040657390192618
+Federal,Ciamed,Novartis,23.45139323198943
+Federal,Ciamed,Não identificado,20.230230874503945
+Federal,Ciamed,Outros,0.280497649637674
+Federal,Ciamed,Roche,12.303874961532747
+Federal,Ciamed,Sandoz,2.3945818906733574
+Federal,Cristália,Cristália,245.59868044211086
+Federal,EMS (NC),EMS (NC),113.29726684257388
+Federal,Elfa,Accord (Intas),0.06871903192079849
+Federal,Elfa,Aché,0.010574995479182064
+Federal,Elfa,AstraZeneca,1.7634421468369876
+Federal,Elfa,Bayer,0.25310642418381746
+Federal,Elfa,Blau,0.04861988369858387
+Federal,Elfa,Boehringer Ingelheim,0.44968221272446646
+Federal,Elfa,Eli Lilly,2.9313408416505062
+Federal,Elfa,GSK,0.05672411838191226
+Federal,Elfa,Ipsen,2.2813866896922583
+Federal,Elfa,Johnson & Johnson,1.53319077120715
+Federal,Elfa,MSD,0.0823116750495878
+Federal,Elfa,Novartis,1.7303214929907806
+Federal,Elfa,Não identificado,190.4784898661641
+Federal,Elfa,Outros,2.0743083538150464
+Federal,Elfa,Pfizer,2.06716650889805
+Federal,Elfa,Prati-Donaduzzi,0.0005351930384274258
+Federal,Elfa,Roche,0.04696469334177667
+Federal,Elfa,Sandoz,0.08652563882011695
+Federal,Elfa,Sanofi,13.581482259743764
+Federal,Elfa,Sun Pharma,0.2652026828028562
+Federal,Elfa,Takeda,0.05268350917764906
+Federal,Elfa,Teuto,0.003575032862511244
+Federal,Elfa,União Química,0.002404874861900952
+Federal,Eli Lilly,Eli Lilly,17.950857423098572
+Federal,Hospfar,AbbVie,0.003817005242078583
+Federal,Hospfar,Aché,0.00016052995481052963
+Federal,Hospfar,Boehringer Ingelheim,0.24026721652370786
+Federal,Hospfar,Celltrion,0.09533390983823786
+Federal,Hospfar,Eurofarma,0.12958242984929688
+Federal,Hospfar,Fresenius,0.06565827211963562
+Federal,Hospfar,Novartis,0.0035141273578254504
+Federal,Hospfar,Não identificado,15.58432769057894
+Federal,Hospfar,Outros,4.240032413997324
+Federal,Hospfar,Pfizer,1.202029964464784
+Federal,Hospfar,Prati-Donaduzzi,0.0015780236591241288
+Federal,Hospfar,Roche,0.00011401676469389795
+Federal,Hospfar,Sandoz,7.847037106598198e-05
+Federal,Hospfar,Sanofi,0.17954046072133534
+Federal,Hospfar,Takeda,0.07930261366068835
+Federal,Interlab,Aché,0.03305549338209193
+Federal,Interlab,AstraZeneca,0.0043642987644249304
+Federal,Interlab,Novartis,1.598810177473517
+Federal,Interlab,Não identificado,4.489210501596295
+Federal,Interlab,Pfizer,0.019317920148951843
+Federal,Interlab,Takeda,0.46222593801696005
+Federal,Johnson & Johnson,Johnson & Johnson,23.905688353481903
+Federal,Merck KGaA,Merck KGaA,21.063820987696563
+Federal,Multicare,AstraZeneca,2.2120118422559067
+Federal,Novartis,Novartis,33.21848658416219
+Federal,Oncoprod,AbbVie,0.5505214681200001
+Federal,Oncoprod,AstraZeneca,6.010802055668473
+Federal,Oncoprod,Bayer,15.841626214153036
+Federal,Oncoprod,Biogen,17.58722133337907
+Federal,Oncoprod,Boehringer Ingelheim,0.14599598858806
+Federal,Oncoprod,Bristol Myers Squibb,0.12311669517695134
+Federal,Oncoprod,Celltrion,2.8984939218540973
+Federal,Oncoprod,EMS (NC),0.024030739947428548
+Federal,Oncoprod,Eli Lilly,4.850324606254575
+Federal,Oncoprod,GSK,0.818019269394549
+Federal,Oncoprod,Ipsen,2.329658285674168
+Federal,Oncoprod,Johnson & Johnson,13.655439675405983
+Federal,Oncoprod,MSD,239.60772744610006
+Federal,Oncoprod,Novartis,0.545585478381007
+Federal,Oncoprod,Novo Nordisk,0.012298818302411878
+Federal,Oncoprod,Não identificado,1123.7271413203725
+Federal,Oncoprod,Outros,8.74731749845167
+Federal,Oncoprod,Takeda,0.15506081710104638
+Federal,Oncovit,Aché,0.5827615153872764
+Federal,Oncovit,Amgen,67.1011285976949
+Federal,Oncovit,AstraZeneca,0.0033994211656729074
+Federal,Oncovit,Bayer,0.2594277814596883
+Federal,Oncovit,Blau,0.05191985383834718
+Federal,Oncovit,Celltrion,0.0046889421487810315
+Federal,Oncovit,Cristália,0.008670507205440001
+Federal,Oncovit,Ipsen,0.18135672751358028
+Federal,Oncovit,Novartis,1.4586772429593742
+Federal,Oncovit,Não identificado,229.98234821642657
+Federal,Oncovit,Outros,17.390837205584496
+Federal,Oncovit,Sandoz,0.26482764435296907
+Federal,Oncovit,Sun Pharma,11.580575600638317
+Federal,Oncovit,Takeda,28.323587612446104
+Federal,Outros,AbbVie,11.621450731086014
+Federal,Outros,Abbott,2.712693961986295
+Federal,Outros,Accord (Intas),26.08724871615756
+Federal,Outros,Aché,1.1301359083573554
+Federal,Outros,Amgen,9.284706867618686
+Federal,Outros,AstraZeneca,31.787249206623702
+Federal,Outros,Bayer,16.3030157212698
+Federal,Outros,Bionovis,0.054715288391712
+Federal,Outros,Blau,45.59657965469876
+Federal,Outros,Boehringer Ingelheim,23.320875156991473
+Federal,Outros,Bristol Myers Squibb,5.268322918262119
+Federal,Outros,Celltrion,0.7275872609243912
+Federal,Outros,Cristália,8.896364750323515
+Federal,Outros,EMS (NC),12.005636205262691
+Federal,Outros,Eli Lilly,0.6052213566414503
+Federal,Outros,Eurofarma,20.506580864966807
+Federal,Outros,Fresenius,98.18069304478361
+Federal,Outros,GSK,3.957565076895832
+Federal,Outros,Hipolabor,28.261805745765944
+Federal,Outros,Ipsen,0.5507809714076167
+Federal,Outros,Johnson & Johnson,6.23216055680946
+Federal,Outros,MSD,18.65982464692436
+Federal,Outros,Merck KGaA,1.4744979869289252
+Federal,Outros,Novartis,5.238402395376769
+Federal,Outros,Novo Nordisk,3.211332258432953
+Federal,Outros,Não identificado,1533.350594105954
+Federal,Outros,Outros,414.4322301374384
+Federal,Outros,Pfizer,24.952696226861725
+Federal,Outros,Prati-Donaduzzi,4.582961532126887
+Federal,Outros,Roche,6.56160658472408
+Federal,Outros,Sandoz,26.44293266759024
+Federal,Outros,Sanofi,6.969832847532976
+Federal,Outros,Sun Pharma,10.235197502719403
+Federal,Outros,Takeda,0.17847402756106984
+Federal,Outros,Teuto,17.25405978907508
+Federal,Outros,União Química,11.09840006992631
+Federal,Pfizer,Pfizer,4.636909237382564
+Federal,Prati-Donaduzzi,Prati-Donaduzzi,2.5837083279932873
+Federal,Promefarma,Accord (Intas),0.22374789007334403
+Federal,Promefarma,Bayer,2.247679369601821
+Federal,Promefarma,Blau,1.964117248530391
+Federal,Promefarma,Cristália,0.7476812827815923
+Federal,Promefarma,Eurofarma,0.014865978376423285
+Federal,Promefarma,Fresenius,0.006505886660503838
+Federal,Promefarma,Hipolabor,0.04670119109590911
+Federal,Promefarma,Não identificado,20.830599607144606
+Federal,Promefarma,Outros,1.6747109507917024
+Federal,Promefarma,Prati-Donaduzzi,0.002026343051685365
+Federal,Promefarma,Sandoz,0.33764922161709554
+Federal,Rioclarense,Aché,1.1831766065299485
+Federal,Rioclarense,Blau,0.03684040488572854
+Federal,Rioclarense,Cristália,0.02254130162411264
+Federal,Rioclarense,EMS (NC),0.0016431085571254158
+Federal,Rioclarense,Fresenius,0.06331531752000001
+Federal,Rioclarense,Hipolabor,0.426021733223612
+Federal,Rioclarense,Não identificado,19.50429307394337
+Federal,Rioclarense,Outros,0.6516308479769726
+Federal,Rioclarense,Prati-Donaduzzi,4.868038394075015e-05
+Federal,Rioclarense,Teuto,0.0006668961384710785
+Federal,Rioclarense,União Química,0.0005257112320358118
+Federal,Roche,Roche,381.0059311948728
+Federal,Sanofi,Bayer,0.6999742518010321
+Federal,Sanofi,Sanofi,53.52655888217077
+Federal,Uni Hospitalar,Abbott,0.06202970010762269
+Federal,Uni Hospitalar,Aché,0.14998480440591175
+Federal,Uni Hospitalar,Bayer,10.599860301004476
+Federal,Uni Hospitalar,Boehringer Ingelheim,1.5090647670591884
+Federal,Uni Hospitalar,Eurofarma,1.5323372233819836
+Federal,Uni Hospitalar,Ipsen,0.46805433520129036
+Federal,Uni Hospitalar,Não identificado,76.37970000657717
+Federal,Uni Hospitalar,Outros,0.31356001674844036
+Federal,Uni Hospitalar,Pfizer,0.363028821877175
+Federal,Uni Hospitalar,Sandoz,0.0523570541154024
+Federal,União Química,Outros,1.6539099535286426
+Federal,União Química,União Química,24.610886985594686
+Federal,Viveo (CM Hospitalar),AstraZeneca,6.527045193737883
+Federal,Viveo (CM Hospitalar),Bayer,2.6562666981856626
+Federal,Viveo (CM Hospitalar),Bristol Myers Squibb,0.5810818889881991
+Federal,Viveo (CM Hospitalar),Celltrion,0.6049315080711553
+Federal,Viveo (CM Hospitalar),Cristália,0.0034811917435706233
+Federal,Viveo (CM Hospitalar),Eli Lilly,0.6366655958382976
+Federal,Viveo (CM Hospitalar),GSK,0.9398687958244027
+Federal,Viveo (CM Hospitalar),Hipolabor,0.0047298800863731305
+Federal,Viveo (CM Hospitalar),Ipsen,6.240608046127214
+Federal,Viveo (CM Hospitalar),Johnson & Johnson,0.916736529217932
+Federal,Viveo (CM Hospitalar),MSD,187.8349501841445
+Federal,Viveo (CM Hospitalar),Novartis,6.1871549932987175
+Federal,Viveo (CM Hospitalar),Não identificado,512.2124890477122
+Federal,Viveo (CM Hospitalar),Outros,31.32752128037636
+Federal,Viveo (CM Hospitalar),Pfizer,0.09344512029112559
+Federal,Viveo (CM Hospitalar),Prati-Donaduzzi,0.0024963834449705444
+Federal,Viveo (CM Hospitalar),Sanofi,1.2684224962083086
+Federal,Viveo (CM Hospitalar),Takeda,3.47110092613853
+Federal,Viveo (CM Hospitalar),Teuto,0.0006769133726676495
+Federal,Viveo (CM Hospitalar),União Química,0.010161808300917986
+Federal,raiz 08958628,Bayer,0.287255264056488
+Federal,raiz 08958628,Boehringer Ingelheim,0.06381161157979776
+Federal,raiz 08958628,Celltrion,0.2223398858895805
+Federal,raiz 08958628,GSK,0.3711755854009662
+Federal,raiz 08958628,Novartis,0.9257544935805588
+Federal,raiz 08958628,Não identificado,171.96611119000906
+Federal,raiz 08958628,Outros,7.553384419345359
+Federal,raiz 08958628,Pfizer,1.4356244250966856
+Federal,raiz 08958628,Sanofi,0.23451000768
+Federal,raiz 09944371,Aché,3.5348324945590828
+Federal,raiz 09944371,EMS (NC),0.23888379570220009
+Federal,raiz 09944371,Não identificado,5.1322908146174955
+Federal,raiz 12499494,AbbVie,0.10110359662512335
+Federal,raiz 12499494,Amgen,10.087115151150774
+Federal,raiz 12499494,Bayer,0.8656893522548619
+Federal,raiz 12499494,Eli Lilly,4.994109636961537
+Federal,raiz 12499494,GSK,1.771438424049605
+Federal,raiz 12499494,Johnson & Johnson,2.9929879169933318
+Federal,raiz 12499494,MSD,13.877471423962948
+Federal,raiz 12499494,Novartis,17.385539006085864
+Federal,raiz 12499494,Não identificado,472.1670803008597
+Federal,raiz 12499494,Outros,0.37588165454322003
+Federal,raiz 12499494,Sanofi,0.09545221709562071
+Fiocruz,Bionovis,Bionovis,2596.7560878005875
+Fiocruz,Bionovis,Fresenius,1682.440893831572
+Fiocruz,Bionovis,Johnson & Johnson,2499.2622085282596
+Fiocruz,Bionovis,Outros,929.3437609734428
+Fiocruz,Bionovis,Sandoz,47.92750857581685
+Fiocruz,Bristol Myers Squibb,Bristol Myers Squibb,0.0712907234082919
+Fiocruz,Cristália,Cristália,1765.2750566092143
+Fiocruz,EMS (NC),EMS (NC),66.14600158841652
+Fiocruz,GSK,GSK,3361.060388170151
+Fiocruz,Merck KGaA,Merck KGaA,0.004145371602421106
+Fiocruz,Outros,Blau,0.00032107905601481116
+Fiocruz,Outros,EMS (NC),0.00016268022571754593
+Fiocruz,Outros,Eurofarma,0.002713153184063755
+Fiocruz,Outros,Fresenius,0.0006497933853914913
+Fiocruz,Outros,Hipolabor,0.001615264892012447
+Fiocruz,Outros,Não identificado,165.71175279326846
+Fiocruz,Outros,Outros,777.4010862671227
+Fiocruz,Outros,Pfizer,65.73911345546063
+Fiocruz,Outros,Teuto,0.0003189614654901747
+Fiocruz,Pfizer,Pfizer,196.76514465027333
+Ministério da Saúde,AbbVie,AbbVie,1985.5027986851328
+Ministério da Saúde,Amgen,Amgen,247.8627645807607
+Ministério da Saúde,AstraZeneca,AstraZeneca,591.8712483374045
+Ministério da Saúde,Bayer,Bayer,83.56597867323157
+Ministério da Saúde,BioMarin,BioMarin,3181.890273732491
+Ministério da Saúde,Biogen,Biogen,2006.255387618634
+Ministério da Saúde,Blau,Blau,1271.8639763634735
+Ministério da Saúde,Bristol Myers Squibb,Bristol Myers Squibb,579.9253334678456
+Ministério da Saúde,Celltrion,Celltrion,1023.9356557709945
+Ministério da Saúde,Ciamed,GSK,0.12175733538141496
+Ministério da Saúde,Ciamed,Outros,0.008466485202807036
+Ministério da Saúde,Ciamed,Roche,1.9777031555762952
+Ministério da Saúde,Cristália,Cristália,373.630372830628
+Ministério da Saúde,EMS (NC),EMS (NC),107.6805847582133
+Ministério da Saúde,Elfa,Merck KGaA,0.2256745742308574
+Ministério da Saúde,Elfa,Não identificado,17.823485838900666
+Ministério da Saúde,Elfa,Outros,0.20538458153724387
+Ministério da Saúde,Elfa,Sanofi,0.7852385380059654
+Ministério da Saúde,Eli Lilly,Eli Lilly,439.67691673442727
+Ministério da Saúde,GSK,GSK,71.88240315366494
+Ministério da Saúde,Hospfar,Aché,0.1458771484985218
+Ministério da Saúde,Hospfar,Não identificado,11.731296704409003
+Ministério da Saúde,Hospfar,Outros,22.922098781195874
+Ministério da Saúde,Hospfar,Pfizer,0.6657272577850613
+Ministério da Saúde,Johnson & Johnson,Johnson & Johnson,808.9943256098579
+Ministério da Saúde,Lafepe,Lafepe,2884.6673882779914
+Ministério da Saúde,Merck KGaA,Merck KGaA,297.32010790516824
+Ministério da Saúde,Multicare,AstraZeneca,3209.053702011195
+Ministério da Saúde,Multicare,Não identificado,263.0013174135576
+Ministério da Saúde,Multicare,Vertex,3159.2145852871026
+Ministério da Saúde,Novartis,Novartis,4059.8131986169583
+Ministério da Saúde,Oncoprod,AstraZeneca,3.7654674399910806
+Ministério da Saúde,Oncoprod,Celltrion,201.8992513546008
+Ministério da Saúde,Oncoprod,GSK,0.1657299093639625
+Ministério da Saúde,Oncoprod,MSD,226.51026238663565
+Ministério da Saúde,Oncoprod,Não identificado,325.64098772647355
+Ministério da Saúde,Oncoprod,Outros,8.432917713158401
+Ministério da Saúde,Oncoprod,Pfizer,5.019866153818047
+Ministério da Saúde,Oncovit,Aché,0.20236744548724966
+Ministério da Saúde,Oncovit,Não identificado,6.760182479858695
+Ministério da Saúde,Outros,Abbott,0.0873960965938179
+Ministério da Saúde,Outros,Accord (Intas),238.408376613334
+Ministério da Saúde,Outros,Aché,0.023567698553256744
+Ministério da Saúde,Outros,AstraZeneca,0.34793349689607184
+Ministério da Saúde,Outros,Blau,104.57627690805838
+Ministério da Saúde,Outros,Boehringer Ingelheim,18.355381212066618
+Ministério da Saúde,Outros,Celltrion,17.250982631035114
+Ministério da Saúde,Outros,Cristália,0.058589237184501305
+Ministério da Saúde,Outros,EMS (NC),52.357755790864815
+Ministério da Saúde,Outros,Eurofarma,113.17685412081103
+Ministério da Saúde,Outros,Fresenius,2.3219356710815373
+Ministério da Saúde,Outros,Hipolabor,0.33750683145121074
+Ministério da Saúde,Outros,Ipsen,628.6718007568517
+Ministério da Saúde,Outros,MSD,23.15038310639434
+Ministério da Saúde,Outros,Merck KGaA,0.0018922896715826841
+Ministério da Saúde,Outros,Não identificado,1493.304507750172
+Ministério da Saúde,Outros,Outros,3907.7558119156615
+Ministério da Saúde,Outros,Pfizer,191.9342034286691
+Ministério da Saúde,Outros,Prati-Donaduzzi,0.3143473979697822
+Ministério da Saúde,Outros,Roche,56.90004640019842
+Ministério da Saúde,Outros,Sandoz,14.230913618779395
+Ministério da Saúde,Outros,Sun Pharma,12.82420947818713
+Ministério da Saúde,Outros,Teuto,3.123664993792753
+Ministério da Saúde,Outros,União Química,0.3878743493042914
+Ministério da Saúde,Pfizer,Pfizer,1892.9024246176155
+Ministério da Saúde,Prati-Donaduzzi,Prati-Donaduzzi,10.728980823779542
+Ministério da Saúde,Promefarma,Não identificado,0.7648324727335717
+Ministério da Saúde,Rioclarense,Hipolabor,0.3664432587726422
+Ministério da Saúde,Rioclarense,Não identificado,5.3824068596245
+Ministério da Saúde,Rioclarense,Outros,0.39724735854057863
+Ministério da Saúde,Roche,Roche,5595.435414447352
+Ministério da Saúde,Sanofi,Sanofi,1850.9781224413478
+Ministério da Saúde,Specialty Pharma,Alnylam,1002.691995608926
+Ministério da Saúde,Specialty Pharma,Amgen,1.5084109056263053
+Ministério da Saúde,Specialty Pharma,Não identificado,35.706129799208384
+Ministério da Saúde,Takeda,Takeda,1296.3397060867565
+Ministério da Saúde,Ultragenyx,Ultragenyx,1028.3358166648686
+Ministério da Saúde,Uni Hospitalar,Eurofarma,3.2117230278705313
+Ministério da Saúde,Uni Hospitalar,Não identificado,43.94640550882773
+Ministério da Saúde,Uni Hospitalar,Outros,0.2668282230569155
+Ministério da Saúde,União Química,União Química,164.91622940508063
+Ministério da Saúde,Viveo (CM Hospitalar),AstraZeneca,0.1697014549007953
+Ministério da Saúde,Viveo (CM Hospitalar),GSK,0.4335958620297292
+Ministério da Saúde,Viveo (CM Hospitalar),Johnson & Johnson,0.07063888165672536
+Ministério da Saúde,Viveo (CM Hospitalar),MSD,57.04650945589948
+Ministério da Saúde,Viveo (CM Hospitalar),Não identificado,40.13640012076888
+Ministério da Saúde,Viveo (CM Hospitalar),Outros,4.603925444280316
+Ministério da Saúde,Viveo (CM Hospitalar),Pfizer,7.888182054197618
+Ministério da Saúde,raiz 12499494,Não identificado,15.252111214986547
+Municipal,AbbVie,AbbVie,9.822902015099377
+Municipal,AbbVie,Abbott,0.30084995945514853
+Municipal,AbbVie,Bayer,0.081526835713442
+Municipal,AbbVie,Boehringer Ingelheim,0.2235580840446958
+Municipal,AbbVie,Sandoz,0.18537023002540376
+Municipal,AstraZeneca,AstraZeneca,1.0161169816553268
+Municipal,Bayer,Bayer,194.90963305414044
+Municipal,Bayer,MSD,0.008338261629471246
+Municipal,Biogen,AbbVie,0.004408367999802304
+Municipal,Biogen,Abbott,0.016227476301341776
+Municipal,Biogen,Aché,0.03220225895864959
+Municipal,Biogen,Bayer,0.013285006852352295
+Municipal,Biogen,Biogen,0.07688068273581741
+Municipal,Biogen,Blau,0.03149719549409706
+Municipal,Biogen,Boehringer Ingelheim,0.007095389650599414
+Municipal,Biogen,Cristália,0.17103882542452908
+Municipal,Biogen,EMS (NC),0.04640543195356126
+Municipal,Biogen,Eurofarma,0.0998587443984894
+Municipal,Biogen,GSK,0.01399454581741224
+Municipal,Biogen,Hipolabor,0.07364608219583828
+Municipal,Biogen,Johnson & Johnson,0.0061761907002306415
+Municipal,Biogen,MSD,0.06166620014530171
+Municipal,Biogen,Merck KGaA,0.026999788639007146
+Municipal,Biogen,Novartis,0.019154453633190214
+Municipal,Biogen,Outros,0.6513072317792077
+Municipal,Biogen,Pfizer,0.0052027693398682025
+Municipal,Biogen,Prati-Donaduzzi,0.042660686974630664
+Municipal,Biogen,Sandoz,0.05293778740715246
+Municipal,Biogen,Sanofi,0.10812320133733136
+Municipal,Biogen,Takeda,0.020855832364546946
+Municipal,Biogen,Teuto,0.004907558441013812
+Municipal,Biogen,União Química,0.17491189090400855
+Municipal,Blau,Blau,24.120630198434373
+Municipal,Bristol Myers Squibb,Bristol Myers Squibb,35.83269934003298
+Municipal,Ciamed,Abbott,81.28283081306958
+Municipal,Ciamed,Accord (Intas),0.0026639955591729455
+Municipal,Ciamed,Aché,0.24977406986482176
+Municipal,Ciamed,Bayer,5.561052371635579
+Municipal,Ciamed,Blau,0.27111228856443165
+Municipal,Ciamed,Boehringer Ingelheim,0.024305976196810956
+Municipal,Ciamed,Cristália,0.150168463318718
+Municipal,Ciamed,EMS (NC),0.059535543841993714
+Municipal,Ciamed,Eurofarma,0.07815975117127189
+Municipal,Ciamed,GSK,146.1192701783316
+Municipal,Ciamed,Novartis,110.70188428676605
+Municipal,Ciamed,Novo Nordisk,1.635347928413523
+Municipal,Ciamed,Não identificado,33.25948233336998
+Municipal,Ciamed,Outros,49.96895339768126
+Municipal,Ciamed,Prati-Donaduzzi,0.005009853187347041
+Municipal,Ciamed,Roche,52.10210904582717
+Municipal,Ciamed,Sandoz,14.090522320884528
+Municipal,Ciamed,Sanofi,0.7887971325325889
+Municipal,Ciamed,Sun Pharma,0.1921582854406226
+Municipal,Ciamed,Teuto,0.003810792030946223
+Municipal,Ciamed,União Química,5.412756785944948
+Municipal,Cristália,Abbott,0.09551092173603426
+Municipal,Cristália,Accord (Intas),0.0012154972707675716
+Municipal,Cristália,Aché,0.06198516889719138
+Municipal,Cristália,Blau,0.004093278038137321
+Municipal,Cristália,Cristália,805.8667048584692
+Municipal,Cristália,EMS (NC),0.060113064020755405
+Municipal,Cristália,Eurofarma,0.06644652060458678
+Municipal,Cristália,Fresenius,0.02063395481575604
+Municipal,Cristália,Hipolabor,0.11503656836114275
+Municipal,Cristália,Johnson & Johnson,0.0037362021669462343
+Municipal,Cristália,Lafepe,0.01163346580471636
+Municipal,Cristália,Novartis,0.018395935050014512
+Municipal,Cristália,Novo Nordisk,1.324797741435567
+Municipal,Cristália,Outros,0.876383246698494
+Municipal,Cristália,Prati-Donaduzzi,0.19884945080439526
+Municipal,Cristália,Sanofi,0.29481737141706954
+Municipal,Cristália,Sun Pharma,0.15087887167047462
+Municipal,Cristália,Teuto,0.24072712251051107
+Municipal,Cristália,União Química,0.1725988878874275
+Municipal,EMS (NC),Abbott,0.00016852089487899083
+Municipal,EMS (NC),Aché,0.0038447730090910505
+Municipal,EMS (NC),Boehringer Ingelheim,0.00023098462639613938
+Municipal,EMS (NC),Bristol Myers Squibb,0.003637911381514723
+Municipal,EMS (NC),Cristália,0.022487615653924466
+Municipal,EMS (NC),EMS (NC),19.93801993249884
+Municipal,EMS (NC),Hipolabor,0.3319718924597535
+Municipal,EMS (NC),Merck KGaA,0.001466934265899025
+Municipal,EMS (NC),Outros,0.2691255541643094
+Municipal,EMS (NC),Prati-Donaduzzi,0.07100902093962085
+Municipal,EMS (NC),Sun Pharma,0.004571208279165471
+Municipal,EMS (NC),Teuto,0.05277200711467875
+Municipal,EMS (NC),União Química,0.02407093785707434
+Municipal,Elfa,AbbVie,0.295686142256295
+Municipal,Elfa,Abbott,0.7917851257338286
+Municipal,Elfa,Accord (Intas),0.5458914820109841
+Municipal,Elfa,Aché,10.583969035460449
+Municipal,Elfa,Amgen,4.5131227775921765
+Municipal,Elfa,AstraZeneca,19.564470590225493
+Municipal,Elfa,Bayer,3.3668483007913386
+Municipal,Elfa,Blau,1.9260095128391868
+Municipal,Elfa,Boehringer Ingelheim,10.892158488784377
+Municipal,Elfa,Bristol Myers Squibb,0.12719380024345645
+Municipal,Elfa,Cristália,5.661055823713991
+Municipal,Elfa,EMS (NC),4.066734493079069
+Municipal,Elfa,Eli Lilly,6.2053175083978465
+Municipal,Elfa,Eurofarma,4.3149497463754525
+Municipal,Elfa,Fresenius,0.0045184653122846774
+Municipal,Elfa,GSK,2.0170008643624624
+Municipal,Elfa,Hipolabor,0.06878248835208894
+Municipal,Elfa,Johnson & Johnson,4.16734336520171
+Municipal,Elfa,MSD,2.7399314047298424
+Municipal,Elfa,Merck KGaA,0.8219655595617308
+Municipal,Elfa,Novartis,23.169963735736886
+Municipal,Elfa,Novo Nordisk,1.5260820274485982
+Municipal,Elfa,Não identificado,67.93869539089008
+Municipal,Elfa,Outros,51.409882409233965
+Municipal,Elfa,Pfizer,1.9530504158711322
+Municipal,Elfa,Prati-Donaduzzi,0.7634665664965442
+Municipal,Elfa,Roche,9.29838510119368
+Municipal,Elfa,Sandoz,5.713900051292737
+Municipal,Elfa,Sanofi,32.131859943376305
+Municipal,Elfa,Sun Pharma,4.41230930120735
+Municipal,Elfa,Takeda,2.664726604398517
+Municipal,Elfa,Teuto,0.9189650870488497
+Municipal,Elfa,União Química,6.03927601636578
+Municipal,Eli Lilly,Eli Lilly,12.324125881066486
+Municipal,Eli Lilly,Johnson & Johnson,0.05946300400950368
+Municipal,GSK,GSK,18.286000609070932
+Municipal,Hospfar,AbbVie,0.23851713237293626
+Municipal,Hospfar,Abbott,2.7182408353427547
+Municipal,Hospfar,Aché,0.18632282032641767
+Municipal,Hospfar,Boehringer Ingelheim,9.897701467845609
+Municipal,Hospfar,Cristália,0.22560102281081262
+Municipal,Hospfar,EMS (NC),0.556891288702057
+Municipal,Hospfar,Eli Lilly,12.901753597029725
+Municipal,Hospfar,Eurofarma,8.970760970070687
+Municipal,Hospfar,GSK,0.03607401873505736
+Municipal,Hospfar,MSD,0.5645705457573287
+Municipal,Hospfar,Novartis,4.422346924237202
+Municipal,Hospfar,Não identificado,1.9282309355329372
+Municipal,Hospfar,Outros,29.640286258164714
+Municipal,Hospfar,Pfizer,41.091385809084755
+Municipal,Hospfar,Prati-Donaduzzi,0.023246746543186227
+Municipal,Hospfar,Roche,0.6971699113741482
+Municipal,Hospfar,Sandoz,0.0031846471325967995
+Municipal,Hospfar,Sanofi,11.344751988452431
+Municipal,Hospfar,Sun Pharma,0.003025673614106301
+Municipal,Hospfar,Takeda,2.2037335303603633
+Municipal,Hospfar,Teuto,0.10168482511949613
+Municipal,Hospfar,União Química,0.11583964419168234
+Municipal,Interlab,AbbVie,0.01649632715751934
+Municipal,Interlab,Aché,18.844396118168206
+Municipal,Interlab,AstraZeneca,3.985968419122164
+Municipal,Interlab,Boehringer Ingelheim,0.3269754749705433
+Municipal,Interlab,Bristol Myers Squibb,0.11768659351307269
+Municipal,Interlab,Celltrion,0.6443051471597518
+Municipal,Interlab,Cristália,0.00250326752122206
+Municipal,Interlab,EMS (NC),0.26353669328905965
+Municipal,Interlab,Eli Lilly,35.8610942438419
+Municipal,Interlab,Eurofarma,0.01106643287191402
+Municipal,Interlab,Fresenius,0.004114126970884634
+Municipal,Interlab,Hipolabor,0.0007288214966096554
+Municipal,Interlab,Johnson & Johnson,0.11099981496553939
+Municipal,Interlab,MSD,0.01839684114966082
+Municipal,Interlab,Merck KGaA,0.13571525130707388
+Municipal,Interlab,Novartis,57.13765036529862
+Municipal,Interlab,Não identificado,32.27342212187964
+Municipal,Interlab,Outros,28.809521153635806
+Municipal,Interlab,Pfizer,8.9494234956834
+Municipal,Interlab,Prati-Donaduzzi,0.0009479288378642026
+Municipal,Interlab,Roche,0.016595546381201982
+Municipal,Interlab,Sandoz,4.505571491104375
+Municipal,Interlab,Sanofi,0.18563294456373208
+Municipal,Interlab,Takeda,24.003502231477555
+Municipal,Interlab,Teuto,0.0011213613838730143
+Municipal,Interlab,União Química,0.8293335479189935
+Municipal,Johnson & Johnson,Johnson & Johnson,2.2493989515735984
+Municipal,Lafepe,Lafepe,0.464117940203731
+Municipal,Merck KGaA,Aché,0.005401733972674231
+Municipal,Merck KGaA,MSD,0.0006651057952242078
+Municipal,Merck KGaA,Merck KGaA,3.2113317127959347
+Municipal,Merck KGaA,Outros,0.015211437238406922
+Municipal,Merck KGaA,Sanofi,0.017383224223828105
+Municipal,Multicare,AstraZeneca,1.930167397692476
+Municipal,Multicare,BioMarin,0.07508799670525294
+Municipal,Multicare,Merck KGaA,0.01927889062112601
+Municipal,Multicare,Outros,0.4527248486400341
+Municipal,Novartis,Boehringer Ingelheim,1.7080331290856763e-05
+Municipal,Novartis,Novartis,7.992124744150445
+Municipal,Oncoprod,AbbVie,0.32665546700439424
+Municipal,Oncoprod,Abbott,0.7260495477448442
+Municipal,Oncoprod,Amgen,0.5670497669052488
+Municipal,Oncoprod,AstraZeneca,4.242598627110498
+Municipal,Oncoprod,Bayer,5.823986495534348
+Municipal,Oncoprod,Biogen,13.671678639806343
+Municipal,Oncoprod,Blau,0.8825774928975445
+Municipal,Oncoprod,Boehringer Ingelheim,0.6988634413323008
+Municipal,Oncoprod,Bristol Myers Squibb,0.4070086011012077
+Municipal,Oncoprod,Celltrion,3.184325652157098
+Municipal,Oncoprod,EMS (NC),0.5644251861547812
+Municipal,Oncoprod,Eli Lilly,0.10412181997296147
+Municipal,Oncoprod,Eurofarma,0.022601123397684705
+Municipal,Oncoprod,GSK,2.1888146617737787
+Municipal,Oncoprod,Ipsen,0.2473179037090136
+Municipal,Oncoprod,Johnson & Johnson,7.295522414687663
+Municipal,Oncoprod,MSD,11.918435906739088
+Municipal,Oncoprod,Merck KGaA,0.05789387210558684
+Municipal,Oncoprod,Novartis,4.1360083652882285
+Municipal,Oncoprod,Novo Nordisk,5.317394953419884
+Municipal,Oncoprod,Não identificado,99.12175836033252
+Municipal,Oncoprod,Outros,4.164892491336401
+Municipal,Oncoprod,Pfizer,4.518237430336741
+Municipal,Oncoprod,Roche,2.0025997903196373
+Municipal,Oncoprod,Sanofi,0.1979465189683976
+Municipal,Oncoprod,Takeda,0.27189302801351906
+Municipal,Oncoprod,Teuto,0.0015814814812905168
+Municipal,Oncovit,Abbott,0.3178592320236404
+Municipal,Oncovit,Aché,2.2407418993977934
+Municipal,Oncovit,Amgen,2.1284937757005937
+Municipal,Oncovit,Bayer,1.1152765149304524
+Municipal,Oncovit,Blau,0.2652162211820392
+Municipal,Oncovit,Boehringer Ingelheim,0.18833960332324187
+Municipal,Oncovit,EMS (NC),0.011766997126508723
+Municipal,Oncovit,GSK,0.009289616769017942
+Municipal,Oncovit,MSD,0.00012888500903477848
+Municipal,Oncovit,Novartis,0.0644263604664295
+Municipal,Oncovit,Não identificado,25.472967319752183
+Municipal,Oncovit,Outros,7.548258038839623
+Municipal,Oncovit,Sandoz,1.6382323828452066
+Municipal,Oncovit,Sun Pharma,69.06617301699401
+Municipal,Oncovit,Takeda,1.2069991323775449
+Municipal,Oncovit,Teuto,0.01832962161122352
+Municipal,Oncovit,União Química,0.08714094139271417
+Municipal,Outros,AbbVie,16.832165885903144
+Municipal,Outros,Abbott,147.3730802253392
+Municipal,Outros,Accord (Intas),51.99501842906988
+Municipal,Outros,Aché,132.46430603025522
+Municipal,Outros,Amgen,11.75469997324268
+Municipal,Outros,AstraZeneca,110.2029061863304
+Municipal,Outros,Bayer,60.511712984030034
+Municipal,Outros,BioMarin,0.001151619625000478
+Municipal,Outros,Biogen,7.2470885469575865
+Municipal,Outros,Bionovis,0.6652699561842343
+Municipal,Outros,Blau,279.58479204831406
+Municipal,Outros,Boehringer Ingelheim,361.4803340744006
+Municipal,Outros,Bristol Myers Squibb,7.653544736314182
+Municipal,Outros,Celltrion,3.9710621923096556
+Municipal,Outros,Cristália,297.8155269625535
+Municipal,Outros,EMS (NC),999.9538888505621
+Municipal,Outros,Eli Lilly,42.33839439048024
+Municipal,Outros,Eurofarma,411.83869543675837
+Municipal,Outros,Fresenius,267.4597594336816
+Municipal,Outros,GSK,187.50907303923952
+Municipal,Outros,Hipolabor,637.7103723812752
+Municipal,Outros,Ipsen,0.16670309229636812
+Municipal,Outros,Johnson & Johnson,33.78128908422828
+Municipal,Outros,Lafepe,0.2943975917393106
+Municipal,Outros,MSD,25.04205580339511
+Municipal,Outros,Merck KGaA,63.79430203958193
+Municipal,Outros,Novartis,104.39164151537072
+Municipal,Outros,Novo Nordisk,187.75304415882135
+Municipal,Outros,Não identificado,1765.9742775445807
+Municipal,Outros,Outros,4599.1556971140935
+Municipal,Outros,Pfizer,51.56788389496495
+Municipal,Outros,Prati-Donaduzzi,715.3266136916014
+Municipal,Outros,Roche,146.93078938445197
+Municipal,Outros,Sandoz,90.84346321684976
+Municipal,Outros,Sanofi,190.7514316826743
+Municipal,Outros,Sun Pharma,307.0087540481173
+Municipal,Outros,Takeda,48.65650199125141
+Municipal,Outros,Teuto,636.0214009940529
+Municipal,Outros,União Química,291.2423106646018
+Municipal,Pfizer,EMS (NC),0.0005871625824881387
+Municipal,Pfizer,Pfizer,2.8381371105210125
+Municipal,Prati-Donaduzzi,Aché,0.0159981073572371
+Municipal,Prati-Donaduzzi,Boehringer Ingelheim,0.097948821159813
+Municipal,Prati-Donaduzzi,Cristália,0.06845555457378895
+Municipal,Prati-Donaduzzi,EMS (NC),0.2708805725424638
+Municipal,Prati-Donaduzzi,Eurofarma,0.033375102148802994
+Municipal,Prati-Donaduzzi,GSK,0.0011643903000405878
+Municipal,Prati-Donaduzzi,Hipolabor,0.05684490081932095
+Municipal,Prati-Donaduzzi,Lafepe,0.015104300625880415
+Municipal,Prati-Donaduzzi,Novartis,0.19588925652569458
+Municipal,Prati-Donaduzzi,Outros,0.6725497645338921
+Municipal,Prati-Donaduzzi,Prati-Donaduzzi,562.7454945935135
+Municipal,Prati-Donaduzzi,Sandoz,0.0014815420559265214
+Municipal,Prati-Donaduzzi,Sanofi,0.04043424042483805
+Municipal,Prati-Donaduzzi,Teuto,0.06850428413331543
+Municipal,Promefarma,AbbVie,0.008574507559646496
+Municipal,Promefarma,Abbott,0.030361438392255965
+Municipal,Promefarma,Accord (Intas),1.837431728831486
+Municipal,Promefarma,Aché,0.8877395957900251
+Municipal,Promefarma,Amgen,0.056455070108269764
+Municipal,Promefarma,AstraZeneca,1.0393735684800727
+Municipal,Promefarma,Bayer,16.84148042881539
+Municipal,Promefarma,Blau,3.0146909559792254
+Municipal,Promefarma,Boehringer Ingelheim,0.0961692809605358
+Municipal,Promefarma,Cristália,0.39892911326417463
+Municipal,Promefarma,EMS (NC),0.747926661747168
+Municipal,Promefarma,Eurofarma,0.8314660314143824
+Municipal,Promefarma,Fresenius,0.10465313944160912
+Municipal,Promefarma,Hipolabor,1.4140455391200957
+Municipal,Promefarma,Johnson & Johnson,0.01311378801924704
+Municipal,Promefarma,MSD,0.2633362561914165
+Municipal,Promefarma,Merck KGaA,33.99922022155128
+Municipal,Promefarma,Novartis,6.505165118599584
+Municipal,Promefarma,Não identificado,40.44762003791629
+Municipal,Promefarma,Outros,132.43096745818627
+Municipal,Promefarma,Pfizer,0.008182257151622355
+Municipal,Promefarma,Prati-Donaduzzi,6.096992533498836
+Municipal,Promefarma,Roche,53.90602494370932
+Municipal,Promefarma,Sandoz,46.67180787757546
+Municipal,Promefarma,Sanofi,0.36401808382239054
+Municipal,Promefarma,Sun Pharma,1.0071018187740426
+Municipal,Promefarma,Takeda,0.2503194384011074
+Municipal,Promefarma,Teuto,6.1863186663195515
+Municipal,Promefarma,União Química,41.62088723602289
+Municipal,Rioclarense,AbbVie,0.17156234795340056
+Municipal,Rioclarense,Abbott,0.14280294356102222
+Municipal,Rioclarense,Accord (Intas),2.0424904620062394
+Municipal,Rioclarense,Aché,31.939642916577103
+Municipal,Rioclarense,AstraZeneca,0.0672143335536952
+Municipal,Rioclarense,Bayer,0.013612133831648448
+Municipal,Rioclarense,Blau,3.185514102995446
+Municipal,Rioclarense,Boehringer Ingelheim,0.5920986461176186
+Municipal,Rioclarense,Bristol Myers Squibb,0.0075729689543137324
+Municipal,Rioclarense,Cristália,24.838175189328137
+Municipal,Rioclarense,EMS (NC),6.166066454176556
+Municipal,Rioclarense,Eurofarma,1.244197206829799
+Municipal,Rioclarense,Fresenius,0.3817966336539926
+Municipal,Rioclarense,GSK,0.036434909404767596
+Municipal,Rioclarense,Hipolabor,66.91055174011129
+Municipal,Rioclarense,Johnson & Johnson,0.01478021917407124
+Municipal,Rioclarense,Lafepe,0.0016817210032918023
+Municipal,Rioclarense,MSD,0.09490441204476113
+Municipal,Rioclarense,Merck KGaA,2.5644447120138603
+Municipal,Rioclarense,Novartis,3.2918415205145672
+Municipal,Rioclarense,Novo Nordisk,0.16744817178158616
+Municipal,Rioclarense,Não identificado,105.29834561755658
+Municipal,Rioclarense,Outros,173.43700328473605
+Municipal,Rioclarense,Pfizer,0.9137646619131415
+Municipal,Rioclarense,Prati-Donaduzzi,16.661791376587935
+Municipal,Rioclarense,Roche,0.7357876598954978
+Municipal,Rioclarense,Sandoz,12.756498663735906
+Municipal,Rioclarense,Sanofi,2.3667490018475736
+Municipal,Rioclarense,Sun Pharma,0.2022653256740559
+Municipal,Rioclarense,Takeda,1.229606173783433
+Municipal,Rioclarense,Teuto,42.99588985944913
+Municipal,Rioclarense,União Química,16.580684439344907
+Municipal,Roche,Roche,31.212903408639047
+Municipal,Sanofi,GSK,0.09158973126911303
+Municipal,Sanofi,Sanofi,61.20972779287516
+Municipal,Uni Hospitalar,Abbott,6.776605330459215
+Municipal,Uni Hospitalar,Aché,0.6407323586084778
+Municipal,Uni Hospitalar,Bayer,0.06289544584102638
+Municipal,Uni Hospitalar,Boehringer Ingelheim,2.0315295539430642
+Municipal,Uni Hospitalar,EMS (NC),5.552660370603156
+Municipal,Uni Hospitalar,Eurofarma,23.27335969502866
+Municipal,Uni Hospitalar,GSK,0.8137392755307982
+Municipal,Uni Hospitalar,Ipsen,0.021158284876584367
+Municipal,Uni Hospitalar,Novo Nordisk,1.0518477453378434
+Municipal,Uni Hospitalar,Não identificado,30.319327241221455
+Municipal,Uni Hospitalar,Outros,17.194634533329296
+Municipal,Uni Hospitalar,Pfizer,0.444937885790353
+Municipal,Uni Hospitalar,Roche,0.5606367135494874
+Municipal,Uni Hospitalar,Teuto,0.09809082848771923
+Municipal,Uni Hospitalar,União Química,0.5905354607376004
+Municipal,União Química,AbbVie,0.0020909650336477
+Municipal,União Química,Blau,0.23461951894567762
+Municipal,União Química,Cristália,2.529218327048832
+Municipal,União Química,Outros,8.91954225690816
+Municipal,União Química,Prati-Donaduzzi,0.006148603706377053
+Municipal,União Química,Sanofi,0.0050537940670976975
+Municipal,União Química,Sun Pharma,0.07461038259502387
+Municipal,União Química,Teuto,0.23130358893420672
+Municipal,União Química,União Química,131.348210044601
+Municipal,Viveo (CM Hospitalar),AbbVie,0.06645612748851647
+Municipal,Viveo (CM Hospitalar),Abbott,3.1535938564028445
+Municipal,Viveo (CM Hospitalar),Aché,0.7319750893554721
+Municipal,Viveo (CM Hospitalar),Amgen,3.8879155815393447
+Municipal,Viveo (CM Hospitalar),AstraZeneca,6.344894523828645
+Municipal,Viveo (CM Hospitalar),Bayer,10.881791195792314
+Municipal,Viveo (CM Hospitalar),Biogen,4.335836777375315
+Municipal,Viveo (CM Hospitalar),Blau,1.123102972013103
+Municipal,Viveo (CM Hospitalar),Boehringer Ingelheim,24.46930928263893
+Municipal,Viveo (CM Hospitalar),Bristol Myers Squibb,3.9560479185518163
+Municipal,Viveo (CM Hospitalar),Celltrion,0.1545128006864406
+Municipal,Viveo (CM Hospitalar),Cristália,0.002061104497459921
+Municipal,Viveo (CM Hospitalar),EMS (NC),0.13455018589044263
+Municipal,Viveo (CM Hospitalar),Eli Lilly,2.1586362028044483
+Municipal,Viveo (CM Hospitalar),Eurofarma,0.9006363985712349
+Municipal,Viveo (CM Hospitalar),Fresenius,0.005359245923985908
+Municipal,Viveo (CM Hospitalar),GSK,16.91566329619602
+Municipal,Viveo (CM Hospitalar),Hipolabor,0.0012265056074196084
+Municipal,Viveo (CM Hospitalar),Ipsen,5.903159017315196
+Municipal,Viveo (CM Hospitalar),Johnson & Johnson,60.951728011007106
+Municipal,Viveo (CM Hospitalar),MSD,31.585066343850244
+Municipal,Viveo (CM Hospitalar),Merck KGaA,1.8658510313064296
+Municipal,Viveo (CM Hospitalar),Novartis,18.26394847431931
+Municipal,Viveo (CM Hospitalar),Novo Nordisk,2.82932005767898
+Municipal,Viveo (CM Hospitalar),Não identificado,190.1822789082881
+Municipal,Viveo (CM Hospitalar),Outros,59.57904097184608
+Municipal,Viveo (CM Hospitalar),Pfizer,4.266422646966107
+Municipal,Viveo (CM Hospitalar),Prati-Donaduzzi,0.4933643278469776
+Municipal,Viveo (CM Hospitalar),Roche,12.083185314578186
+Municipal,Viveo (CM Hospitalar),Sanofi,41.79015253640795
+Municipal,Viveo (CM Hospitalar),Sun Pharma,1.3089441542603344
+Municipal,Viveo (CM Hospitalar),Takeda,1.5002866533148105
+Municipal,Viveo (CM Hospitalar),Teuto,0.3940723110025954
+Municipal,Viveo (CM Hospitalar),União Química,0.03940057784535253
+Municipal,raiz 08958628,AstraZeneca,0.39999989418399867
+Municipal,raiz 08958628,Blau,0.0063430021032958705
+Municipal,raiz 08958628,Eli Lilly,0.056613470274896466
+Municipal,raiz 08958628,GSK,0.8363672323365483
+Municipal,raiz 08958628,Novartis,0.11699093199304436
+Municipal,raiz 08958628,Não identificado,11.826663186077315
+Municipal,raiz 08958628,Outros,2.807460414507221
+Municipal,raiz 08958628,Pfizer,0.45150732544765476
+Municipal,raiz 08958628,Roche,0.3453214496200813
+Municipal,raiz 08958628,Sanofi,1.0237321928528935
+Municipal,raiz 08958628,Teuto,0.1013987976599352
+Municipal,raiz 09944371,Aché,48.17527833208067
+Municipal,raiz 09944371,Blau,0.18853033333546895
+Municipal,raiz 09944371,Cristália,0.3935406977075496
+Municipal,raiz 09944371,EMS (NC),5.706400986484225
+Municipal,raiz 09944371,Eli Lilly,0.22357857768057698
+Municipal,raiz 09944371,Eurofarma,0.020870999913813738
+Municipal,raiz 09944371,Fresenius,0.41938824329898855
+Municipal,raiz 09944371,Hipolabor,0.004797715568564822
+Municipal,raiz 09944371,Merck KGaA,0.0019584522980532794
+Municipal,raiz 09944371,Novo Nordisk,1.0386451384902693
+Municipal,raiz 09944371,Não identificado,16.82422027895971
+Municipal,raiz 09944371,Outros,10.143058757173778
+Municipal,raiz 09944371,Sandoz,0.056435994754562305
+Municipal,raiz 09944371,Sun Pharma,0.011709150313563396
+Municipal,raiz 09944371,Takeda,0.01613963962139819
+Municipal,raiz 09944371,Teuto,2.0408587346416573
+Municipal,raiz 09944371,União Química,1.5150333518220678
+Municipal,raiz 12499494,AbbVie,0.005786890707117543
+Municipal,raiz 12499494,Amgen,0.01609517300963808
+Municipal,raiz 12499494,Bayer,1.3294593043126306
+Municipal,raiz 12499494,EMS (NC),0.0009630574844494417
+Municipal,raiz 12499494,GSK,0.4413518080208231
+Municipal,raiz 12499494,Johnson & Johnson,0.1517445214788029
+Municipal,raiz 12499494,MSD,1.5624739695356598
+Municipal,raiz 12499494,Novartis,0.48117073534834687
+Municipal,raiz 12499494,Novo Nordisk,0.9673732475389779
+Municipal,raiz 12499494,Não identificado,94.85552505213413
+Municipal,raiz 12499494,Outros,0.2677522780457799
+Municipal,raiz 12499494,Roche,0.35430425002291277
+Municipal,raiz 12499494,Sanofi,0.1299471467035024
+Municipal,raiz 12499494,Sun Pharma,0.0203922976595831
+Não informado,AbbVie,AbbVie,561.6502185082282
+Não informado,AbbVie,Abbott,0.02811903051558105
+Não informado,AbbVie,Boehringer Ingelheim,8.22310540255842
+Não informado,AbbVie,Outros,0.34581009625438724
+Não informado,AbbVie,Takeda,5.466937137155974
+Não informado,Amgen,Amgen,128.44747516261637
+Não informado,Amgen,Johnson & Johnson,2.0950810726125613
+Não informado,AstraZeneca,AstraZeneca,104.93381540369514
+Não informado,Bayer,Bayer,104.83832110330486
+Não informado,Blau,Blau,131.35765632177154
+Não informado,Blau,Cristália,0.005558165536451084
+Não informado,Blau,Hipolabor,0.01403209004284372
+Não informado,Blau,Outros,0.0008610600708108646
+Não informado,Bristol Myers Squibb,AstraZeneca,28.956656130811243
+Não informado,Bristol Myers Squibb,Bristol Myers Squibb,139.71274389202048
+Não informado,Bristol Myers Squibb,Outros,3.212115462805944
+Não informado,Ciamed,Abbott,38.134607132241555
+Não informado,Ciamed,Aché,0.03153147546228745
+Não informado,Ciamed,Bayer,1.1139761040030867
+Não informado,Ciamed,Cristália,0.0465534048376316
+Não informado,Ciamed,EMS (NC),0.01689993428697731
+Não informado,Ciamed,Eurofarma,0.5205198946726716
+Não informado,Ciamed,GSK,56.672260899340564
+Não informado,Ciamed,Hipolabor,0.014828258628272726
+Não informado,Ciamed,Merck KGaA,0.022921759189637646
+Não informado,Ciamed,Novartis,8.245048484981682
+Não informado,Ciamed,Novo Nordisk,4.528101720757509
+Não informado,Ciamed,Outros,22.896831117495758
+Não informado,Ciamed,Roche,10.916861899725939
+Não informado,Ciamed,Sandoz,0.041041553888886945
+Não informado,Ciamed,Sun Pharma,0.049708757042134316
+Não informado,Ciamed,Takeda,0.002555868437209691
+Não informado,Ciamed,Teuto,0.031763348669444254
+Não informado,Ciamed,União Química,0.14456619486612862
+Não informado,Cristália,AbbVie,0.004529246849517325
+Não informado,Cristália,Abbott,0.01738673155630692
+Não informado,Cristália,Aché,0.01857318309702067
+Não informado,Cristália,AstraZeneca,0.13979478421003094
+Não informado,Cristália,Blau,7.545957322136999
+Não informado,Cristália,Boehringer Ingelheim,0.00012710528002969333
+Não informado,Cristália,Cristália,619.3553930206905
+Não informado,Cristália,EMS (NC),0.252277729515787
+Não informado,Cristália,Eurofarma,13.627238148351495
+Não informado,Cristália,Fresenius,0.001031313309963629
+Não informado,Cristália,GSK,0.3581405614189049
+Não informado,Cristália,Hipolabor,0.007119812813844868
+Não informado,Cristália,Johnson & Johnson,0.716772255448517
+Não informado,Cristália,Novartis,0.1135885412345173
+Não informado,Cristália,Outros,2.381026868559277
+Não informado,Cristália,Pfizer,0.25390656462126027
+Não informado,Cristália,Prati-Donaduzzi,0.008760664257989556
+Não informado,Cristália,Roche,0.01853866534191812
+Não informado,Cristália,Sanofi,3.7675839379165987
+Não informado,Cristália,Sun Pharma,0.09089714260714421
+Não informado,Cristália,Teuto,4.350526663558284
+Não informado,Cristália,União Química,0.7881622992407523
+Não informado,EMS (NC),EMS (NC),208.29670376247304
+Não informado,EMS (NC),Eurofarma,0.13374341662977562
+Não informado,EMS (NC),GSK,0.61743579663541
+Não informado,EMS (NC),Novartis,0.08556547833593268
+Não informado,EMS (NC),Outros,0.013128450091921658
+Não informado,EMS (NC),Sanofi,1.1843850418343284e-07
+Não informado,Elfa,AbbVie,6.234591774491562
+Não informado,Elfa,Abbott,0.01103128268356705
+Não informado,Elfa,Accord (Intas),7.207195079892744
+Não informado,Elfa,Aché,89.72943556883378
+Não informado,Elfa,Amgen,18.554808116389456
+Não informado,Elfa,AstraZeneca,37.87721847076448
+Não informado,Elfa,Bayer,17.836112373504374
+Não informado,Elfa,Blau,61.02164379394066
+Não informado,Elfa,Boehringer Ingelheim,216.64182040749301
+Não informado,Elfa,Bristol Myers Squibb,1.5534799033625846
+Não informado,Elfa,Celltrion,35.82512119979654
+Não informado,Elfa,Cristália,0.6532366462868358
+Não informado,Elfa,EMS (NC),194.42400222034428
+Não informado,Elfa,Eli Lilly,1.6952802940805267
+Não informado,Elfa,Eurofarma,3.3028018858326407
+Não informado,Elfa,GSK,27.735528302358453
+Não informado,Elfa,Hipolabor,0.058084319697819506
+Não informado,Elfa,Ipsen,5.708506365512896
+Não informado,Elfa,Johnson & Johnson,30.09909278287836
+Não informado,Elfa,MSD,1.1307383613381985
+Não informado,Elfa,Merck KGaA,41.76071852069072
+Não informado,Elfa,Novartis,77.77702135347359
+Não informado,Elfa,Novo Nordisk,1.494255970940579
+Não informado,Elfa,Outros,321.94185540388565
+Não informado,Elfa,Pfizer,32.26240139654398
+Não informado,Elfa,Prati-Donaduzzi,0.01044021963295289
+Não informado,Elfa,Roche,63.58335257524129
+Não informado,Elfa,Sandoz,45.997531007837765
+Não informado,Elfa,Sanofi,194.88138411632698
+Não informado,Elfa,Sun Pharma,7.094115289491631
+Não informado,Elfa,Takeda,13.471222996809708
+Não informado,Elfa,Teuto,9.951650575820695
+Não informado,Elfa,União Química,17.354807119228965
+Não informado,Eli Lilly,Eli Lilly,96.47322179810372
+Não informado,GSK,GSK,41.221663440112025
+Não informado,Hospfar,AbbVie,0.019149101165982
+Não informado,Hospfar,Aché,15.774583167121394
+Não informado,Hospfar,AstraZeneca,0.024148341621190162
+Não informado,Hospfar,Bayer,0.001497553204673894
+Não informado,Hospfar,Boehringer Ingelheim,1.6093619187659565
+Não informado,Hospfar,Bristol Myers Squibb,0.020049719880509107
+Não informado,Hospfar,Celltrion,3.722154429208009
+Não informado,Hospfar,Cristália,0.03566650326339947
+Não informado,Hospfar,EMS (NC),0.00035742365036191834
+Não informado,Hospfar,Eurofarma,9.377809848986928
+Não informado,Hospfar,Fresenius,0.000496814948076031
+Não informado,Hospfar,GSK,3.590915779483429
+Não informado,Hospfar,Hipolabor,0.00017206212914500297
+Não informado,Hospfar,Ipsen,9.716219294017101
+Não informado,Hospfar,MSD,0.0015402605796715802
+Não informado,Hospfar,Novartis,2.6748319530812776
+Não informado,Hospfar,Outros,61.461191170361474
+Não informado,Hospfar,Pfizer,4.9624809136102614
+Não informado,Hospfar,Roche,0.0028234721288508194
+Não informado,Hospfar,Sanofi,0.473366828893173
+Não informado,Hospfar,Takeda,1.1952534880046786
+Não informado,Hospfar,Teuto,0.006328928456570952
+Não informado,Hospfar,União Química,0.00576163947128773
+Não informado,Interlab,Aché,30.35037190709052
+Não informado,Interlab,Bayer,0.0056856777083842906
+Não informado,Interlab,Bristol Myers Squibb,0.006320138064455108
+Não informado,Interlab,Celltrion,0.36067664298285357
+Não informado,Interlab,EMS (NC),0.000581792973048207
+Não informado,Interlab,Eli Lilly,81.79299844300431
+Não informado,Interlab,GSK,0.27113882042217197
+Não informado,Interlab,Johnson & Johnson,1.2289574562376295
+Não informado,Interlab,MSD,0.0015610925539788348
+Não informado,Interlab,Merck KGaA,1.3988670595797217
+Não informado,Interlab,Novartis,87.73249437546332
+Não informado,Interlab,Novo Nordisk,0.027871917559845243
+Não informado,Interlab,Outros,12.059356454125583
+Não informado,Interlab,Pfizer,1.3876880347645923
+Não informado,Interlab,Sandoz,8.916534563286909
+Não informado,Interlab,Sun Pharma,0.004631250656099471
+Não informado,Interlab,Takeda,57.10358805953343
+Não informado,Interlab,Teuto,0.05514617408377903
+Não informado,Interlab,União Química,0.25504601493482126
+Não informado,Johnson & Johnson,Accord (Intas),0.09177000229270972
+Não informado,Johnson & Johnson,Johnson & Johnson,401.65624859467965
+Não informado,Johnson & Johnson,Outros,0.451122592197298
+Não informado,Lafepe,Lafepe,0.009527506787732181
+Não informado,Merck KGaA,Aché,0.14659467292993456
+Não informado,Merck KGaA,MSD,54.63269153112531
+Não informado,Merck KGaA,Merck KGaA,53.039578316327415
+Não informado,Novartis,GSK,31.13127515342641
+Não informado,Novartis,Johnson & Johnson,0.0015336920886431635
+Não informado,Novartis,Novartis,886.4895922084177
+Não informado,Novartis,Sandoz,26.278234593070632
+Não informado,Oncoprod,AbbVie,0.6522495077966102
+Não informado,Oncoprod,Abbott,0.26118257233445696
+Não informado,Oncoprod,Aché,0.0033227408933768307
+Não informado,Oncoprod,Amgen,0.04579691210742705
+Não informado,Oncoprod,AstraZeneca,41.747698475045986
+Não informado,Oncoprod,Bayer,1.5413971704726381
+Não informado,Oncoprod,Biogen,100.14159044182216
+Não informado,Oncoprod,Boehringer Ingelheim,14.8500507692472
+Não informado,Oncoprod,Bristol Myers Squibb,4.445035392131729
+Não informado,Oncoprod,GSK,1.4781767434574808
+Não informado,Oncoprod,Johnson & Johnson,17.885540323669307
+Não informado,Oncoprod,MSD,11.236259189907498
+Não informado,Oncoprod,Merck KGaA,0.0036948138392338347
+Não informado,Oncoprod,Novartis,66.4431334978569
+Não informado,Oncoprod,Novo Nordisk,6.0278558366596435
+Não informado,Oncoprod,Outros,91.72005880134054
+Não informado,Oncoprod,Pfizer,71.92861011786174
+Não informado,Oncoprod,Roche,0.05278026155764908
+Não informado,Oncoprod,Sandoz,6.944082523809947
+Não informado,Oncoprod,Sanofi,0.0015033118693207486
+Não informado,Oncoprod,Takeda,27.596092464219137
+Não informado,Oncovit,Aché,8.760443935927153
+Não informado,Oncovit,AstraZeneca,0.09760440111011097
+Não informado,Oncovit,Bayer,4.402201190689179
+Não informado,Oncovit,Blau,8.187734799988869
+Não informado,Oncovit,Cristália,0.012230736471712838
+Não informado,Oncovit,EMS (NC),0.17696743573573828
+Não informado,Oncovit,GSK,0.6954794102595818
+Não informado,Oncovit,Hipolabor,0.01731861529489977
+Não informado,Oncovit,MSD,10.20539800466879
+Não informado,Oncovit,Novartis,16.197894181901784
+Não informado,Oncovit,Outros,18.981913860225823
+Não informado,Oncovit,Roche,4.870202957864062
+Não informado,Oncovit,Sandoz,1.142506003242273
+Não informado,Oncovit,Takeda,16.39030666139199
+Não informado,Oncovit,União Química,0.013205647407736162
+Não informado,Outros,AbbVie,23.68841709753662
+Não informado,Outros,Abbott,197.42935401344278
+Não informado,Outros,Accord (Intas),150.81122436088594
+Não informado,Outros,Aché,130.14606295136537
+Não informado,Outros,Amgen,22.621275191472662
+Não informado,Outros,AstraZeneca,96.8799301744192
+Não informado,Outros,Bayer,50.57681706880578
+Não informado,Outros,BioMarin,0.0605750370647476
+Não informado,Outros,Biogen,13.971860777614074
+Não informado,Outros,Blau,201.66323655446567
+Não informado,Outros,Boehringer Ingelheim,151.50249072865373
+Não informado,Outros,Bristol Myers Squibb,53.80611260923243
+Não informado,Outros,Celltrion,16.532289204262224
+Não informado,Outros,Cristália,188.25846412018748
+Não informado,Outros,EMS (NC),620.8613272766082
+Não informado,Outros,Eli Lilly,20.713818524743967
+Não informado,Outros,Eurofarma,279.6510099044157
+Não informado,Outros,Fresenius,99.69080019747514
+Não informado,Outros,GSK,105.52169814079953
+Não informado,Outros,Hipolabor,476.81205719685494
+Não informado,Outros,Ipsen,94.98293946324794
+Não informado,Outros,Johnson & Johnson,59.44229352293276
+Não informado,Outros,Lafepe,2.8029530292472695
+Não informado,Outros,MSD,25.659415273060773
+Não informado,Outros,Merck KGaA,60.02795459134747
+Não informado,Outros,Novartis,79.247741243721
+Não informado,Outros,Novo Nordisk,206.93587851917232
+Não informado,Outros,Não identificado,91.18781675777775
+Não informado,Outros,Outros,3282.5688478194506
+Não informado,Outros,Pfizer,165.16366840139003
+Não informado,Outros,Prati-Donaduzzi,680.4520659710761
+Não informado,Outros,Roche,160.23975597211236
+Não informado,Outros,Sandoz,254.76943297234487
+Não informado,Outros,Sanofi,135.71842302488577
+Não informado,Outros,Sun Pharma,254.26675838854968
+Não informado,Outros,Takeda,85.10079306417764
+Não informado,Outros,Teuto,554.0233442909346
+Não informado,Outros,União Química,201.98699622971034
+Não informado,Pfizer,Pfizer,41.65547809039292
+Não informado,Prati-Donaduzzi,Abbott,0.0010911522486842678
+Não informado,Prati-Donaduzzi,Aché,0.007809087220602911
+Não informado,Prati-Donaduzzi,EMS (NC),1.4079655622244365
+Não informado,Prati-Donaduzzi,Eurofarma,4.493778985139776
+Não informado,Prati-Donaduzzi,GSK,0.5746152943561917
+Não informado,Prati-Donaduzzi,Outros,0.7287478795293473
+Não informado,Prati-Donaduzzi,Prati-Donaduzzi,319.45431446567494
+Não informado,Prati-Donaduzzi,Sandoz,0.00047734363104356964
+Não informado,Prati-Donaduzzi,Teuto,6.751084407863128
+Não informado,Promefarma,AbbVie,0.0014705696627658684
+Não informado,Promefarma,Abbott,0.03816755160801519
+Não informado,Promefarma,Accord (Intas),1.9449129994226522
+Não informado,Promefarma,Aché,0.054320041729638426
+Não informado,Promefarma,AstraZeneca,0.0033625264610564415
+Não informado,Promefarma,Bayer,17.063240305879884
+Não informado,Promefarma,Blau,0.009596364874071613
+Não informado,Promefarma,Boehringer Ingelheim,0.00047755715288113633
+Não informado,Promefarma,Bristol Myers Squibb,0.0014832942167672673
+Não informado,Promefarma,Cristália,0.1956370380875881
+Não informado,Promefarma,EMS (NC),0.34054925254934276
+Não informado,Promefarma,Eurofarma,0.3206883883050405
+Não informado,Promefarma,GSK,0.006939118030246993
+Não informado,Promefarma,Hipolabor,4.137307629106186
+Não informado,Promefarma,Johnson & Johnson,0.003627803174447917
+Não informado,Promefarma,Lafepe,0.011761113521041519
+Não informado,Promefarma,MSD,0.5369067075748192
+Não informado,Promefarma,Merck KGaA,17.453014838786082
+Não informado,Promefarma,Novartis,7.916263091547931
+Não informado,Promefarma,Não identificado,0.18365599037973426
+Não informado,Promefarma,Outros,135.81366029882062
+Não informado,Promefarma,Pfizer,0.0013828636477887977
+Não informado,Promefarma,Prati-Donaduzzi,9.510351280633406
+Não informado,Promefarma,Roche,0.007515399173063864
+Não informado,Promefarma,Sandoz,52.076676413889466
+Não informado,Promefarma,Sanofi,0.4333942350848863
+Não informado,Promefarma,Sun Pharma,0.01163446961571317
+Não informado,Promefarma,Takeda,0.016541710418379645
+Não informado,Promefarma,Teuto,0.7308164588957242
+Não informado,Promefarma,União Química,21.875088119029353
+Não informado,Rioclarense,AbbVie,0.13113004379009424
+Não informado,Rioclarense,Abbott,0.12811896778600304
+Não informado,Rioclarense,Accord (Intas),2.439910095416411
+Não informado,Rioclarense,Aché,0.5756953436686912
+Não informado,Rioclarense,AstraZeneca,0.016824914639528427
+Não informado,Rioclarense,Bayer,0.024411856414102616
+Não informado,Rioclarense,Blau,1.4846652445080826
+Não informado,Rioclarense,Boehringer Ingelheim,0.01807364625588176
+Não informado,Rioclarense,Bristol Myers Squibb,0.013176203267970492
+Não informado,Rioclarense,Celltrion,0.06416251948045817
+Não informado,Rioclarense,Cristália,17.75148419503633
+Não informado,Rioclarense,EMS (NC),0.2352485361695991
+Não informado,Rioclarense,Eurofarma,0.29919224973915454
+Não informado,Rioclarense,Fresenius,0.029073251199600723
+Não informado,Rioclarense,GSK,0.058054666602532
+Não informado,Rioclarense,Hipolabor,43.22539975316819
+Não informado,Rioclarense,Johnson & Johnson,0.016736099331824957
+Não informado,Rioclarense,Lafepe,2.8234721288508197e-05
+Não informado,Rioclarense,MSD,0.24149930039090822
+Não informado,Rioclarense,Merck KGaA,11.021741738476582
+Não informado,Rioclarense,Novartis,3.381688724349172
+Não informado,Rioclarense,Novo Nordisk,0.00033630901636163397
+Não informado,Rioclarense,Outros,129.7368732699181
+Não informado,Rioclarense,Pfizer,0.011660551008786995
+Não informado,Rioclarense,Prati-Donaduzzi,14.879695069343713
+Não informado,Rioclarense,Roche,0.02622470213359755
+Não informado,Rioclarense,Sandoz,30.19180644226415
+Não informado,Rioclarense,Sanofi,2.6060096443512855
+Não informado,Rioclarense,Sun Pharma,0.10260665838814496
+Não informado,Rioclarense,Takeda,0.01747601417959264
+Não informado,Rioclarense,Teuto,90.93508691551429
+Não informado,Rioclarense,União Química,7.735459683307587
+Não informado,Roche,Roche,2206.7456219749693
+Não informado,Roche,União Química,62.486555302459735
+Não informado,Sanofi,Sanofi,371.0513951674619
+Não informado,Takeda,Outros,0.00025434778094064465
+Não informado,Takeda,Sanofi,0.0025251861773334465
+Não informado,Takeda,Takeda,11.846663673823608
+Não informado,Uni Hospitalar,Abbott,0.8082854029764093
+Não informado,Uni Hospitalar,Aché,7.019224562579922
+Não informado,Uni Hospitalar,Bayer,0.46446291632006165
+Não informado,Uni Hospitalar,Cristália,0.17046898675602778
+Não informado,Uni Hospitalar,EMS (NC),21.209153670006877
+Não informado,Uni Hospitalar,Eurofarma,7.865486442284269
+Não informado,Uni Hospitalar,GSK,0.0043600066986929685
+Não informado,Uni Hospitalar,Ipsen,2.7149345005074443
+Não informado,Uni Hospitalar,Merck KGaA,0.021967695449539963
+Não informado,Uni Hospitalar,Outros,25.62099703507225
+Não informado,Uni Hospitalar,Teuto,0.2656848558807482
+Não informado,Uni Hospitalar,União Química,0.23738079049881036
+Não informado,União Química,Aché,0.04353040496367557
+Não informado,União Química,Cristália,0.0004318903340374263
+Não informado,União Química,EMS (NC),0.003984228173776996
+Não informado,União Química,Novartis,0.06541878806590909
+Não informado,União Química,Outros,0.2800876562259446
+Não informado,União Química,Prati-Donaduzzi,0.00034901838802286475
+Não informado,União Química,Teuto,0.049952682160153535
+Não informado,União Química,União Química,101.40906758439066
+Não informado,Viveo (CM Hospitalar),AbbVie,0.04955165784384988
+Não informado,Viveo (CM Hospitalar),Abbott,0.339541473368293
+Não informado,Viveo (CM Hospitalar),Aché,16.541662520219415
+Não informado,Viveo (CM Hospitalar),Amgen,95.25626897566936
+Não informado,Viveo (CM Hospitalar),AstraZeneca,0.33940657904218763
+Não informado,Viveo (CM Hospitalar),Bayer,14.596336800653381
+Não informado,Viveo (CM Hospitalar),Blau,0.15574769164947305
+Não informado,Viveo (CM Hospitalar),Boehringer Ingelheim,13.321118687033463
+Não informado,Viveo (CM Hospitalar),Bristol Myers Squibb,1.8513563403200148
+Não informado,Viveo (CM Hospitalar),Celltrion,1.5373862441903063
+Não informado,Viveo (CM Hospitalar),Cristália,0.021901211678550244
+Não informado,Viveo (CM Hospitalar),EMS (NC),0.24220049480691444
+Não informado,Viveo (CM Hospitalar),Eurofarma,0.07103536337832689
+Não informado,Viveo (CM Hospitalar),GSK,14.64279603440116
+Não informado,Viveo (CM Hospitalar),Hipolabor,0.00031468036185632774
+Não informado,Viveo (CM Hospitalar),Ipsen,1.6758584101828946
+Não informado,Viveo (CM Hospitalar),Johnson & Johnson,95.7478237546733
+Não informado,Viveo (CM Hospitalar),MSD,29.979014228244207
+Não informado,Viveo (CM Hospitalar),Merck KGaA,0.7241790852053588
+Não informado,Viveo (CM Hospitalar),Novartis,25.454013663108977
+Não informado,Viveo (CM Hospitalar),Novo Nordisk,1.2518550001185884
+Não informado,Viveo (CM Hospitalar),Outros,109.54922199650342
+Não informado,Viveo (CM Hospitalar),Pfizer,105.39325861181896
+Não informado,Viveo (CM Hospitalar),Roche,193.96019958516925
+Não informado,Viveo (CM Hospitalar),Sanofi,24.432052296880546
+Não informado,Viveo (CM Hospitalar),Takeda,29.113912619782173
+Não informado,Viveo (CM Hospitalar),Teuto,0.03161187643447054
+Não informado,Viveo (CM Hospitalar),União Química,0.000705825110705782
+Não informado,raiz 08958628,AstraZeneca,4.0340874403556075
+Não informado,raiz 08958628,Outros,1.7533988057315766
+Não informado,raiz 08958628,Sanofi,0.10732189528463362
+Não informado,raiz 09944371,Aché,6.855505432966147
+Não informado,raiz 09944371,Blau,0.06986228748108958
+Não informado,raiz 09944371,Cristália,0.03378028256634369
+Não informado,raiz 09944371,EMS (NC),48.52329798818095
+Não informado,raiz 09944371,Fresenius,0.0030527945236675765
+Não informado,raiz 09944371,GSK,0.5202642315695565
+Não informado,raiz 09944371,Hipolabor,0.0016286571860785054
+Não informado,raiz 09944371,Outros,3.7819429434302325
+Não informado,raiz 09944371,Sandoz,0.014166014950615759
+Não informado,raiz 09944371,Teuto,0.9097277644411161
+Não informado,raiz 09944371,União Química,1.1645237197002263
+Não informado,raiz 12499494,Amgen,1.2803420302115847
+Não informado,raiz 12499494,AstraZeneca,0.004493875203515972
+Não informado,raiz 12499494,Bayer,0.10785762232275992
+Não informado,raiz 12499494,Blau,7.5039355452296315
+Não informado,raiz 12499494,Boehringer Ingelheim,1.9700803419440511
+Não informado,raiz 12499494,EMS (NC),11.98409479724306
+Não informado,raiz 12499494,GSK,0.16007636328453884
+Não informado,raiz 12499494,Johnson & Johnson,11.337603869112023
+Não informado,raiz 12499494,MSD,8.335981558937279
+Não informado,raiz 12499494,Merck KGaA,0.03028066961321229
+Não informado,raiz 12499494,Novartis,1.7218446913611603
+Não informado,raiz 12499494,Novo Nordisk,0.8265679824791429
+Não informado,raiz 12499494,Outros,19.68182242194641
+Não informado,raiz 12499494,Pfizer,0.0011273612245442995
+Não informado,raiz 12499494,Prati-Donaduzzi,0.04690776396947799
+Não informado,raiz 12499494,Roche,5.414237371075037
+Não informado,raiz 12499494,Sandoz,1.1308977388832588
+Não informado,raiz 12499494,Sanofi,3.8294124151179596
+Não informado,raiz 12499494,União Química,0.0018913625174703543
+Privada,Bayer,Bayer,2.0817319375719583
+Privada,Blau,Blau,2.4444980045846583
+Privada,Ciamed,Outros,1.8816641148497657
+Privada,Cristália,Cristália,10.148079940009243
+Privada,Cristália,EMS (NC),9.196963483692939e-05
+Privada,Cristália,Novo Nordisk,0.0004334972835778017
+Privada,Cristália,União Química,0.0009656811657877584
+Privada,EMS (NC),EMS (NC),3.6615069216324057
+Privada,Elfa,Abbott,0.005474383026007701
+Privada,Elfa,Cristália,0.0011002324847474273
+Privada,Elfa,EMS (NC),1.2039442016298346e-05
+Privada,Elfa,Eurofarma,2.1107313975612155e-05
+Privada,Elfa,Fresenius,0.0021869882350642415
+Privada,Elfa,Johnson & Johnson,0.0005979067492051955
+Privada,Elfa,Não identificado,0.001780368494120851
+Privada,Elfa,Outros,0.059992143582952843
+Privada,Elfa,Prati-Donaduzzi,0.0002212594225428328
+Privada,Elfa,Sandoz,7.994780645231042e-05
+Privada,Elfa,Sanofi,0.02684493511611995
+Privada,Elfa,Teuto,0.0005033955216363898
+Privada,Eli Lilly,Eli Lilly,0.07935657624050353
+Privada,Hospfar,AbbVie,0.0002374776886389126
+Privada,Hospfar,Abbott,0.0021758079860579494
+Privada,Hospfar,Aché,0.0011532908527476754
+Privada,Hospfar,AstraZeneca,0.002272706476761137
+Privada,Hospfar,Blau,0.0038091518299935316
+Privada,Hospfar,Boehringer Ingelheim,0.037494652098176436
+Privada,Hospfar,Cristália,0.07693462524586983
+Privada,Hospfar,EMS (NC),0.0014333479664037907
+Privada,Hospfar,Eli Lilly,0.00013401326911390536
+Privada,Hospfar,Eurofarma,0.09692534219249269
+Privada,Hospfar,Hipolabor,0.004009650611598782
+Privada,Hospfar,Johnson & Johnson,0.0018333510224681998
+Privada,Hospfar,MSD,0.026304054984770963
+Privada,Hospfar,Novartis,0.21759690210447027
+Privada,Hospfar,Não identificado,0.018101974559389854
+Privada,Hospfar,Outros,0.2756933742927771
+Privada,Hospfar,Pfizer,0.01360629843684972
+Privada,Hospfar,Prati-Donaduzzi,0.00016670109190890066
+Privada,Hospfar,Sanofi,0.25234749840932336
+Privada,Hospfar,Sun Pharma,0.0001902671278444332
+Privada,Hospfar,Takeda,0.01211043740298247
+Privada,Hospfar,Teuto,0.026046653841860883
+Privada,Hospfar,União Química,0.003866234113099768
+Privada,Oncoprod,Outros,0.02848420812786024
+Privada,Oncovit,Outros,0.0009283371487651096
+Privada,Outros,AbbVie,0.006784005580804633
+Privada,Outros,Abbott,2.947837898405555
+Privada,Outros,Accord (Intas),0.054595420635917144
+Privada,Outros,Aché,0.003677674573740439
+Privada,Outros,AstraZeneca,0.06223230522485248
+Privada,Outros,Bayer,0.003735234209556993
+Privada,Outros,Blau,0.24629898112826548
+Privada,Outros,Boehringer Ingelheim,0.06822264058371987
+Privada,Outros,Bristol Myers Squibb,0.0008430973795608215
+Privada,Outros,Cristália,0.35072309791626594
+Privada,Outros,EMS (NC),0.013811615674241428
+Privada,Outros,Eurofarma,0.28329791374888785
+Privada,Outros,Fresenius,0.8079300308188446
+Privada,Outros,GSK,0.02782570725703932
+Privada,Outros,Hipolabor,12.299725359545105
+Privada,Outros,MSD,0.012133817235175688
+Privada,Outros,Novartis,1.6874107164617462
+Privada,Outros,Novo Nordisk,8.208792572445082e-05
+Privada,Outros,Não identificado,4.950670363353026
+Privada,Outros,Outros,103.18580151007892
+Privada,Outros,Pfizer,0.019049668923954828
+Privada,Outros,Prati-Donaduzzi,0.010701550608858046
+Privada,Outros,Sandoz,0.010975719843883607
+Privada,Outros,Sanofi,0.01674333793699491
+Privada,Outros,Sun Pharma,1.0449863829925183
+Privada,Outros,Takeda,0.0039595078375338775
+Privada,Outros,Teuto,5.325549743464083
+Privada,Outros,União Química,0.10253417831035276
+Privada,Prati-Donaduzzi,Prati-Donaduzzi,19.560733062664568
+Privada,Rioclarense,AbbVie,2.9463943703914478e-05
+Privada,Rioclarense,Cristália,0.0026766021848954455
+Privada,Rioclarense,EMS (NC),0.002072722221909477
+Privada,Rioclarense,GSK,0.0003224582714609924
+Privada,Rioclarense,Hipolabor,0.0010579459204440856
+Privada,Rioclarense,Novartis,0.002144927291059478
+Privada,Rioclarense,Não identificado,0.15346881358261413
+Privada,Rioclarense,Outros,4.494213955860194
+Privada,Rioclarense,Teuto,0.0002502352945237135
+Privada,Rioclarense,União Química,0.0013859079810281275
+Privada,Uni Hospitalar,EMS (NC),4.57150983382689e-06
+Privada,União Química,União Química,2.3867313561533026
+Privada,Viveo (CM Hospitalar),Abbott,0.002176909444679471
+Privada,Viveo (CM Hospitalar),Aché,1.6987096673605646e-05
+Privada,Viveo (CM Hospitalar),Blau,0.0032642463616953605
+Privada,Viveo (CM Hospitalar),Cristália,0.004372628449402912
+Privada,Viveo (CM Hospitalar),EMS (NC),9.846681758762266e-05
+Privada,Viveo (CM Hospitalar),Eurofarma,0.009167188450934257
+Privada,Viveo (CM Hospitalar),Fresenius,0.0010791409407095202
+Privada,Viveo (CM Hospitalar),GSK,0.006912386415587913
+Privada,Viveo (CM Hospitalar),Novartis,0.019391386677795105
+Privada,Viveo (CM Hospitalar),Não identificado,0.06924956620210478
+Privada,Viveo (CM Hospitalar),Outros,17.01868012835312
+Privada,Viveo (CM Hospitalar),Pfizer,0.00018085081805611163
+Privada,Viveo (CM Hospitalar),Prati-Donaduzzi,0.00010235471659374019
+Privada,Viveo (CM Hospitalar),Roche,0.0012098097685716276
+Privada,Viveo (CM Hospitalar),Takeda,0.0007654359143453843
+Privada,Viveo (CM Hospitalar),Teuto,0.0027698640391198574
+Privada,Viveo (CM Hospitalar),União Química,0.004420182631036544

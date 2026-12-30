@@ -1,0 +1,9 @@
+"""Validação externa dos códigos do DataJud: mesmo processo (pseudônimo) nas duas bases. Compara sentença/recurso codificados com o que o texto diz."""
+from c4 import *; import pandas as pd
+p = pd.read_parquet(D4 / "processos.parquet"); d = pd.read_parquet(D4 / "decisoes.parquet"); d = d[d.pid.notna() & d.merito_alvo]; j = d.merge(p[["trib", "pid", "sent", "sent_data", "tut1", "g2", "g2_data", "aj"]], on=["trib", "pid"], suffixes=("", "_dj")); R = {"ligados": len(j), "processos": int(j.pid.nunique()), "por_trib": j.trib.value_counts().to_dict()}; ct = {}
+def cmp(nome, x, a, b):
+    if len(x): ct[nome] = [int((x[a] == x[b]).sum()), len(x)]; print("\n##", nome, ct[nome]); print(pd.crosstab(x[a], x[b]).to_string()); print(x.groupby("trib").apply(lambda g: (g[a] == g[b]).mean(), include_groups=False).round(2).to_dict())
+j["dt"] = pd.to_datetime(j.data, errors="coerce"); m = {"proc": "favorável", "parc": "favorável", "improc": "desfavorável"}; j["cod"] = j.sent.map(m)
+s = j[(j.inst == "G1") & j.cod.notna() & j.acesso.isin(["concedido", "negado"])].copy(); s["txt"] = s.acesso.map({"concedido": "favorável", "negado": "desfavorável"}); cmp("sentença: código x texto da sentença", s, "cod", "txt")
+a = j[(j.inst != "G1") & j.cod.notna() & j.origem.notna() & (j.dt > j.sent_data)].copy(); a["txt"] = a.origem.map({"concedeu": "favorável", "negou": "desfavorável"}); cmp("sentença: código x origem narrada no acórdão", a, "cod", "txt")
+r = j[(j.inst != "G1") & j.g2.isin(["g2_prov", "g2_parc", "g2_nao"]) & j.recurso.notna() & ((j.dt - j.g2_data).dt.days.abs() <= 45)].copy(); r["cod2"] = r.g2.map({"g2_prov": "reformada", "g2_parc": "parcial", "g2_nao": "mantida"}); cmp("recurso: código x texto", r, "cod2", "recurso"); R["comparacoes"] = ct; json.dump(R, open(D4 / "res_validacao_codigos.json", "w"), ensure_ascii=False, indent=1); print(R)

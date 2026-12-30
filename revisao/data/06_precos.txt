@@ -1,0 +1,18 @@
+A. efeito no ano 3 | base: (np.float64(-43.41738174676038), 131)
+   média por substância (peso igual): (np.float64(-43.427179070366684), 131)
+   mediana entre substâncias: -29.4 | com queda: 77 % de 131
+   concentração: 5 substâncias somam 10 % das células do ano 3
+   anos do efeito: {2014: 6, 2015: 15, 2016: 8, 2017: 4, 2018: 30, 2019: 10, 2020: 37, 2021: 12, 2022: 28, 2023: 21, 2024: 18, 2025: 10, 2026: 17}
+   sem 2017-2019: (np.float64(-44.70024770911797), 93)
+   só entradas até 2016: (np.float64(-41.689775359136625), 41)  a partir de 2018: (np.float64(-45.44197173857473), 69)
+   com pré-período observado: (np.float64(-43.41738174676038), 131)
+   substâncias tratadas: 268 com pré e com ano>=3: 168
+   só itens vistos antes E no ano 3: (np.float64(-43.49251221391981), 131)
+                                   amostra  efeito_pct    lo    hi  substancias
+                                    só BPS       -42.2 -49.8 -34.4          127
+                     ≥5 compras por célula       -50.9 -60.4 -38.9           57
+                  entrada a partir de 2016       -42.8 -55.2 -33.5           97
+só tratados (sem controles nunca expostos)       -41.1 -50.0 -32.7          123
+                 preço do próprio pioneiro       -25.7 -37.4 -12.2           53
+                      entrada por genérico       -58.8 -68.4 -49.4           30
+                      entrada sem genérico       -38.1 -49.9 -25.9          101

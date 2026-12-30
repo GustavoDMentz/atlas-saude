@@ -1,0 +1,71 @@
+{
+ "base (1ª decisão, 1º de julho)": 0.7580447047915666,
+ "corte em 1º de janeiro": 0.7696471378650497,
+ "corte em 31 de dezembro": 0.6226213674648137,
+ "incluindo os nunca avaliados": 0.8222180693127211,
+ "antes do protocolo na CONITEC": 0.6135106976061935,
+ "só 2012–2021": 0.7446174334143321,
+ "só 2015–2021": 0.6655541141018475,
+ "sem eculizumabe": 0.7988622276270687,
+ "sem os 5 maiores": 0.5857355868179506,
+ "sem os 10 maiores": 0.4172131031960879,
+ "por item, sem peso de valor": 0.47977214601255525,
+ "IC 95% reamostrando medicamentos": [
+  0.6496927927922912,
+  0.8718466925142502
+ ],
+ "decomposição": {
+  "antes do registro na Anvisa": 0.3704,
+  "com registro, antes da decisão": 0.3842,
+  "demais": 0.242,
+  "registro não localizado, antes da decisão": 0.0034
+ },
+ "por ano": {
+  "2010": 0.946,
+  "2011": 0.989,
+  "2012": 0.99,
+  "2013": 0.991,
+  "2014": 0.977,
+  "2015": 0.907,
+  "2016": 0.922,
+  "2017": 0.929,
+  "2018": 0.871,
+  "2019": 0.008,
+  "2020": 0.08,
+  "2021": 0.022
+ },
+ "comparação: dispensas NÃO judiciais do Ministério": 0.19387576022695524,
+ "n_nao_judicial": 760,
+ "decisão favorável por judicialização prévia": {
+  "nenhuma": {
+   "size": 113,
+   "mean": 0.566
+  },
+  "1 a 9": {
+   "size": 124,
+   "mean": 0.548
+  },
+  "10 ou mais": {
+   "size": 384,
+   "mean": 0.508
+  }
+ },
+ "modelo decisão ~ judicialização": {
+  "log_jud": [
+   0.95,
+   0.86,
+   1.05
+  ],
+  "externa": [
+   0.41,
+   0.28,
+   0.59
+  ],
+  "ano": [
+   1.0,
+   0.96,
+   1.05
+  ],
+  "n": 621
+ }
+}

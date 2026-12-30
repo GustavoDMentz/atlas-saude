@@ -1,0 +1,1097 @@
+{
+ "n_processos": 42596,
+ "tribunais": 30,
+ "Brasil": {
+  "tutela_decidida": 0.6255,
+  "tutela_decidida_lo": 0.6172,
+  "tutela_decidida_hi": 0.6337,
+  "tutela_decidida_n": 42596.0,
+  "tutela_concedida": 0.6628,
+  "tutela_concedida_lo": 0.6525,
+  "tutela_concedida_hi": 0.673,
+  "tutela_concedida_n": 27575.0,
+  "procedencia": 0.7016,
+  "procedencia_lo": 0.6893,
+  "procedencia_hi": 0.7137,
+  "procedencia_n": 19378.0,
+  "proced_integral": 0.618,
+  "proced_integral_lo": 0.605,
+  "proced_integral_hi": 0.6309,
+  "proced_integral_n": 19378.0,
+  "exito_ajuizada": 0.3848,
+  "exito_ajuizada_lo": 0.3737,
+  "exito_ajuizada_hi": 0.396,
+  "exito_ajuizada_n": 24359.0,
+  "sem_merito": 0.2173,
+  "sem_merito_lo": 0.208,
+  "sem_merito_hi": 0.2269,
+  "sem_merito_n": 24359.0,
+  "acordo": 0.0083,
+  "acordo_lo": 0.0065,
+  "acordo_hi": 0.0107,
+  "acordo_n": 24359.0,
+  "obito": 0.0395,
+  "obito_lo": 0.0353,
+  "obito_hi": 0.0443,
+  "obito_n": 24359.0,
+  "sem_resultado": 0.2446,
+  "sem_resultado_lo": 0.2349,
+  "sem_resultado_hi": 0.2546,
+  "sem_resultado_n": 24359.0,
+  "algum_deferimento": 0.56,
+  "algum_deferimento_lo": 0.5486,
+  "algum_deferimento_hi": 0.5713,
+  "algum_deferimento_n": 24359.0,
+  "limite_inf": 0.3848,
+  "limite_sup": 0.6294,
+  "reforma_favoravel": 0.1164,
+  "reforma_favoravel_lo": 0.1012,
+  "reforma_favoravel_hi": 0.1335,
+  "reforma_favoravel_n": 4637.0,
+  "reforma_desfavoravel": 0.2198,
+  "reforma_desfavoravel_lo": 0.1883,
+  "reforma_desfavoravel_hi": 0.2549,
+  "reforma_desfavoravel_n": 1710.0,
+  "dias_tutela": 15.0,
+  "dias_sentenca": 211.0,
+  "n": 42596.0,
+  "cif": {
+   "180": {
+    "1": 0.15,
+    "2": 0.066,
+    "3": 0.133
+   },
+   "365": {
+    "1": 0.275,
+    "2": 0.119,
+    "3": 0.184
+   },
+   "730": {
+    "1": 0.366,
+    "2": 0.151,
+    "3": 0.227
+   },
+   "1095": {
+    "1": 0.391,
+    "2": 0.162,
+    "3": 0.248
+   }
+  }
+ },
+ "Estadual": {
+  "tutela_decidida": 0.6972,
+  "tutela_decidida_lo": 0.6871,
+  "tutela_decidida_hi": 0.7072,
+  "tutela_decidida_n": 32071.0,
+  "tutela_concedida": 0.7335,
+  "tutela_concedida_lo": 0.7218,
+  "tutela_concedida_hi": 0.7449,
+  "tutela_concedida_n": 22271.0,
+  "procedencia": 0.7793,
+  "procedencia_lo": 0.7649,
+  "procedencia_hi": 0.793,
+  "procedencia_n": 15062.0,
+  "proced_integral": 0.6784,
+  "proced_integral_lo": 0.6624,
+  "proced_integral_hi": 0.694,
+  "proced_integral_n": 15062.0,
+  "exito_ajuizada": 0.4538,
+  "exito_ajuizada_lo": 0.4394,
+  "exito_ajuizada_hi": 0.4684,
+  "exito_ajuizada_n": 18311.0,
+  "sem_merito": 0.2104,
+  "sem_merito_lo": 0.1988,
+  "sem_merito_hi": 0.2225,
+  "sem_merito_n": 18311.0,
+  "acordo": 0.0123,
+  "acordo_lo": 0.0095,
+  "acordo_hi": 0.0159,
+  "acordo_n": 18311.0,
+  "obito": 0.0339,
+  "obito_lo": 0.0291,
+  "obito_hi": 0.0396,
+  "obito_n": 18311.0,
+  "sem_resultado": 0.2154,
+  "sem_resultado_lo": 0.2037,
+  "sem_resultado_hi": 0.2276,
+  "sem_resultado_n": 18311.0,
+  "algum_deferimento": 0.6637,
+  "algum_deferimento_lo": 0.6498,
+  "algum_deferimento_hi": 0.6773,
+  "algum_deferimento_n": 18311.0,
+  "limite_inf": 0.4538,
+  "limite_sup": 0.6692,
+  "reforma_favoravel": 0.1356,
+  "reforma_favoravel_lo": 0.1153,
+  "reforma_favoravel_hi": 0.1588,
+  "reforma_favoravel_n": 3590.0,
+  "reforma_desfavoravel": 0.301,
+  "reforma_desfavoravel_lo": 0.2454,
+  "reforma_desfavoravel_hi": 0.3632,
+  "reforma_desfavoravel_n": 974.0,
+  "dias_tutela": 14.0,
+  "dias_sentenca": 213.0,
+  "n": 32071.0,
+  "cif": {
+   "180": {
+    "1": 0.161,
+    "2": 0.04,
+    "3": 0.121
+   },
+   "365": {
+    "1": 0.306,
+    "2": 0.082,
+    "3": 0.168
+   },
+   "730": {
+    "1": 0.421,
+    "2": 0.113,
+    "3": 0.213
+   },
+   "1095": {
+    "1": 0.452,
+    "2": 0.124,
+    "3": 0.24
+   }
+  }
+ },
+ "Federal": {
+  "tutela_decidida": 0.4898,
+  "tutela_decidida_lo": 0.4763,
+  "tutela_decidida_hi": 0.5032,
+  "tutela_decidida_n": 10525.0,
+  "tutela_concedida": 0.4725,
+  "tutela_concedida_lo": 0.4536,
+  "tutela_concedida_hi": 0.4915,
+  "tutela_concedida_n": 5304.0,
+  "procedencia": 0.5352,
+  "procedencia_lo": 0.5143,
+  "procedencia_hi": 0.556,
+  "procedencia_n": 4316.0,
+  "proced_integral": 0.4884,
+  "proced_integral_lo": 0.4676,
+  "proced_integral_hi": 0.5094,
+  "proced_integral_n": 4316.0,
+  "exito_ajuizada": 0.2467,
+  "exito_ajuizada_lo": 0.2313,
+  "exito_ajuizada_hi": 0.2628,
+  "exito_ajuizada_n": 6048.0,
+  "sem_merito": 0.231,
+  "sem_merito_lo": 0.2159,
+  "sem_merito_hi": 0.2467,
+  "sem_merito_n": 6048.0,
+  "acordo": 0.0005,
+  "acordo_lo": 0.0001,
+  "acordo_hi": 0.0022,
+  "acordo_n": 6048.0,
+  "obito": 0.0507,
+  "obito_lo": 0.0433,
+  "obito_hi": 0.0594,
+  "obito_n": 6048.0,
+  "sem_resultado": 0.303,
+  "sem_resultado_lo": 0.2865,
+  "sem_resultado_hi": 0.3201,
+  "sem_resultado_n": 6048.0,
+  "algum_deferimento": 0.3527,
+  "algum_deferimento_lo": 0.3354,
+  "algum_deferimento_hi": 0.3703,
+  "algum_deferimento_n": 6048.0,
+  "limite_inf": 0.2467,
+  "limite_sup": 0.5498,
+  "reforma_favoravel": 0.0788,
+  "reforma_favoravel_lo": 0.0595,
+  "reforma_favoravel_hi": 0.1039,
+  "reforma_favoravel_n": 1047.0,
+  "reforma_desfavoravel": 0.1508,
+  "reforma_desfavoravel_lo": 0.1183,
+  "reforma_desfavoravel_hi": 0.1902,
+  "reforma_desfavoravel_n": 736.0,
+  "dias_tutela": 24.0,
+  "dias_sentenca": 204.0,
+  "n": 10525.0,
+  "cif": {
+   "180": {
+    "1": 0.128,
+    "2": 0.118,
+    "3": 0.156
+   },
+   "365": {
+    "1": 0.212,
+    "2": 0.191,
+    "3": 0.216
+   },
+   "730": {
+    "1": 0.259,
+    "2": 0.226,
+    "3": 0.253
+   },
+   "1095": {
+    "1": 0.272,
+    "2": 0.238,
+    "3": 0.265
+   }
+  }
+ },
+ "reg_CO": {
+  "tutela_decidida": 0.6157,
+  "tutela_decidida_lo": 0.6016,
+  "tutela_decidida_hi": 0.6296,
+  "tutela_decidida_n": 6071.0,
+  "tutela_concedida": 0.6758,
+  "tutela_concedida_lo": 0.6588,
+  "tutela_concedida_hi": 0.6924,
+  "tutela_concedida_n": 3929.0,
+  "procedencia": 0.804,
+  "procedencia_lo": 0.7877,
+  "procedencia_hi": 0.8193,
+  "procedencia_n": 3202.0,
+  "proced_integral": 0.6332,
+  "proced_integral_lo": 0.6138,
+  "proced_integral_hi": 0.6522,
+  "proced_integral_n": 3202.0,
+  "exito_ajuizada": 0.4922,
+  "exito_ajuizada_lo": 0.4726,
+  "exito_ajuizada_hi": 0.5118,
+  "exito_ajuizada_n": 3194.0,
+  "sem_merito": 0.1472,
+  "sem_merito_lo": 0.1338,
+  "sem_merito_hi": 0.1616,
+  "sem_merito_n": 3194.0,
+  "acordo": 0.0699,
+  "acordo_lo": 0.0606,
+  "acordo_hi": 0.0806,
+  "acordo_n": 3194.0,
+  "obito": 0.0276,
+  "obito_lo": 0.0218,
+  "obito_hi": 0.0348,
+  "obito_n": 3194.0,
+  "sem_resultado": 0.1943,
+  "sem_resultado_lo": 0.1793,
+  "sem_resultado_hi": 0.2103,
+  "sem_resultado_n": 3194.0,
+  "algum_deferimento": 0.6407,
+  "algum_deferimento_lo": 0.6216,
+  "algum_deferimento_hi": 0.6593,
+  "algum_deferimento_n": 3194.0,
+  "limite_inf": 0.4922,
+  "limite_sup": 0.6865,
+  "reforma_favoravel": 0.1704,
+  "reforma_favoravel_lo": 0.1439,
+  "reforma_favoravel_hi": 0.2007,
+  "reforma_favoravel_n": 863.0,
+  "reforma_desfavoravel": 0.3507,
+  "reforma_desfavoravel_lo": 0.283,
+  "reforma_desfavoravel_hi": 0.4249,
+  "reforma_desfavoravel_n": 209.0,
+  "dias_tutela": 12.0,
+  "dias_sentenca": 174.0,
+  "n": 6071.0
+ },
+ "reg_JF": {
+  "tutela_decidida": 0.4898,
+  "tutela_decidida_lo": 0.4763,
+  "tutela_decidida_hi": 0.5032,
+  "tutela_decidida_n": 10525.0,
+  "tutela_concedida": 0.4725,
+  "tutela_concedida_lo": 0.4536,
+  "tutela_concedida_hi": 0.4915,
+  "tutela_concedida_n": 5304.0,
+  "procedencia": 0.5352,
+  "procedencia_lo": 0.5143,
+  "procedencia_hi": 0.556,
+  "procedencia_n": 4316.0,
+  "proced_integral": 0.4884,
+  "proced_integral_lo": 0.4676,
+  "proced_integral_hi": 0.5094,
+  "proced_integral_n": 4316.0,
+  "exito_ajuizada": 0.2467,
+  "exito_ajuizada_lo": 0.2313,
+  "exito_ajuizada_hi": 0.2628,
+  "exito_ajuizada_n": 6048.0,
+  "sem_merito": 0.231,
+  "sem_merito_lo": 0.2159,
+  "sem_merito_hi": 0.2467,
+  "sem_merito_n": 6048.0,
+  "acordo": 0.0005,
+  "acordo_lo": 0.0001,
+  "acordo_hi": 0.0022,
+  "acordo_n": 6048.0,
+  "obito": 0.0507,
+  "obito_lo": 0.0433,
+  "obito_hi": 0.0594,
+  "obito_n": 6048.0,
+  "sem_resultado": 0.303,
+  "sem_resultado_lo": 0.2865,
+  "sem_resultado_hi": 0.3201,
+  "sem_resultado_n": 6048.0,
+  "algum_deferimento": 0.3527,
+  "algum_deferimento_lo": 0.3354,
+  "algum_deferimento_hi": 0.3703,
+  "algum_deferimento_n": 6048.0,
+  "limite_inf": 0.2467,
+  "limite_sup": 0.5498,
+  "reforma_favoravel": 0.0788,
+  "reforma_favoravel_lo": 0.0595,
+  "reforma_favoravel_hi": 0.1039,
+  "reforma_favoravel_n": 1047.0,
+  "reforma_desfavoravel": 0.1508,
+  "reforma_desfavoravel_lo": 0.1183,
+  "reforma_desfavoravel_hi": 0.1902,
+  "reforma_desfavoravel_n": 736.0,
+  "dias_tutela": 24.0,
+  "dias_sentenca": 204.0,
+  "n": 10525.0
+ },
+ "reg_N": {
+  "tutela_decidida": 0.6874,
+  "tutela_decidida_lo": 0.6745,
+  "tutela_decidida_hi": 0.7,
+  "tutela_decidida_n": 6056.0,
+  "tutela_concedida": 0.7442,
+  "tutela_concedida_lo": 0.7291,
+  "tutela_concedida_hi": 0.7587,
+  "tutela_concedida_n": 4054.0,
+  "procedencia": 0.8017,
+  "procedencia_lo": 0.7852,
+  "procedencia_hi": 0.8172,
+  "procedencia_n": 2926.0,
+  "proced_integral": 0.6826,
+  "proced_integral_lo": 0.6637,
+  "proced_integral_hi": 0.701,
+  "proced_integral_n": 2926.0,
+  "exito_ajuizada": 0.456,
+  "exito_ajuizada_lo": 0.4379,
+  "exito_ajuizada_hi": 0.4741,
+  "exito_ajuizada_n": 3665.0,
+  "sem_merito": 0.3009,
+  "sem_merito_lo": 0.2845,
+  "sem_merito_hi": 0.3178,
+  "sem_merito_n": 3665.0,
+  "acordo": 0.0081,
+  "acordo_lo": 0.0055,
+  "acordo_hi": 0.0121,
+  "acordo_n": 3665.0,
+  "obito": 0.0356,
+  "obito_lo": 0.0295,
+  "obito_hi": 0.043,
+  "obito_n": 3665.0,
+  "sem_resultado": 0.1319,
+  "sem_resultado_lo": 0.12,
+  "sem_resultado_hi": 0.1446,
+  "sem_resultado_n": 3665.0,
+  "algum_deferimento": 0.6188,
+  "algum_deferimento_lo": 0.601,
+  "algum_deferimento_hi": 0.6363,
+  "algum_deferimento_n": 3665.0,
+  "limite_inf": 0.456,
+  "limite_sup": 0.5878,
+  "reforma_favoravel": 0.1121,
+  "reforma_favoravel_lo": 0.0893,
+  "reforma_favoravel_hi": 0.1399,
+  "reforma_favoravel_n": 757.0,
+  "reforma_desfavoravel": 0.3763,
+  "reforma_desfavoravel_lo": 0.3202,
+  "reforma_desfavoravel_hi": 0.4358,
+  "reforma_desfavoravel_n": 287.0,
+  "dias_tutela": 14.0,
+  "dias_sentenca": 223.0,
+  "n": 6056.0
+ },
+ "reg_NE": {
+  "tutela_decidida": 0.7414,
+  "tutela_decidida_lo": 0.7328,
+  "tutela_decidida_hi": 0.7498,
+  "tutela_decidida_n": 12258.0,
+  "tutela_concedida": 0.704,
+  "tutela_concedida_lo": 0.6936,
+  "tutela_concedida_hi": 0.7141,
+  "tutela_concedida_n": 9144.0,
+  "procedencia": 0.7579,
+  "procedencia_lo": 0.7459,
+  "procedencia_hi": 0.7695,
+  "procedencia_n": 6174.0,
+  "proced_integral": 0.6521,
+  "proced_integral_lo": 0.6389,
+  "proced_integral_hi": 0.6652,
+  "proced_integral_n": 6174.0,
+  "exito_ajuizada": 0.5006,
+  "exito_ajuizada_lo": 0.4874,
+  "exito_ajuizada_hi": 0.5138,
+  "exito_ajuizada_n": 6661.0,
+  "sem_merito": 0.2098,
+  "sem_merito_lo": 0.1993,
+  "sem_merito_hi": 0.2208,
+  "sem_merito_n": 6661.0,
+  "acordo": 0.0228,
+  "acordo_lo": 0.0192,
+  "acordo_hi": 0.0271,
+  "acordo_n": 6661.0,
+  "obito": 0.0345,
+  "obito_lo": 0.03,
+  "obito_hi": 0.0397,
+  "obito_n": 6661.0,
+  "sem_resultado": 0.1473,
+  "sem_resultado_lo": 0.1382,
+  "sem_resultado_hi": 0.1569,
+  "sem_resultado_n": 6661.0,
+  "algum_deferimento": 0.7025,
+  "algum_deferimento_lo": 0.6903,
+  "algum_deferimento_hi": 0.7145,
+  "algum_deferimento_n": 6661.0,
+  "limite_inf": 0.5006,
+  "limite_sup": 0.6479,
+  "reforma_favoravel": 0.1158,
+  "reforma_favoravel_lo": 0.0989,
+  "reforma_favoravel_hi": 0.1351,
+  "reforma_favoravel_n": 1371.0,
+  "reforma_desfavoravel": 0.3111,
+  "reforma_desfavoravel_lo": 0.257,
+  "reforma_desfavoravel_hi": 0.371,
+  "reforma_desfavoravel_n": 276.0,
+  "dias_tutela": 16.0,
+  "dias_sentenca": 221.0,
+  "n": 12258.0
+ },
+ "reg_S": {
+  "tutela_decidida": 0.6694,
+  "tutela_decidida_lo": 0.6301,
+  "tutela_decidida_hi": 0.7065,
+  "tutela_decidida_n": 2913.0,
+  "tutela_concedida": 0.8005,
+  "tutela_concedida_lo": 0.7569,
+  "tutela_concedida_hi": 0.838,
+  "tutela_concedida_n": 1839.0,
+  "procedencia": 0.8131,
+  "procedencia_lo": 0.7645,
+  "procedencia_hi": 0.8536,
+  "procedencia_n": 1149.0,
+  "proced_integral": 0.7392,
+  "proced_integral_lo": 0.686,
+  "proced_integral_hi": 0.7862,
+  "proced_integral_n": 1149.0,
+  "exito_ajuizada": 0.5028,
+  "exito_ajuizada_lo": 0.4581,
+  "exito_ajuizada_hi": 0.5474,
+  "exito_ajuizada_n": 1948.0,
+  "sem_merito": 0.1891,
+  "sem_merito_lo": 0.1565,
+  "sem_merito_hi": 0.2267,
+  "sem_merito_n": 1948.0,
+  "acordo": 0.0033,
+  "acordo_lo": 0.0008,
+  "acordo_hi": 0.0137,
+  "acordo_n": 1948.0,
+  "obito": 0.0358,
+  "obito_lo": 0.0225,
+  "obito_hi": 0.0565,
+  "obito_n": 1948.0,
+  "sem_resultado": 0.1959,
+  "sem_resultado_lo": 0.1628,
+  "sem_resultado_hi": 0.2339,
+  "sem_resultado_n": 1948.0,
+  "algum_deferimento": 0.6914,
+  "algum_deferimento_lo": 0.6486,
+  "algum_deferimento_hi": 0.7312,
+  "algum_deferimento_n": 1948.0,
+  "limite_inf": 0.5028,
+  "limite_sup": 0.6987,
+  "reforma_favoravel": 0.1602,
+  "reforma_favoravel_lo": 0.09,
+  "reforma_favoravel_hi": 0.2689,
+  "reforma_favoravel_n": 250.0,
+  "reforma_desfavoravel": 0.3974,
+  "reforma_desfavoravel_lo": 0.2372,
+  "reforma_desfavoravel_hi": 0.5831,
+  "reforma_desfavoravel_n": 117.0,
+  "dias_tutela": 13.0,
+  "dias_sentenca": 249.0,
+  "n": 2913.0
+ },
+ "reg_SE": {
+  "tutela_decidida": 0.7112,
+  "tutela_decidida_lo": 0.6954,
+  "tutela_decidida_hi": 0.7265,
+  "tutela_decidida_n": 4773.0,
+  "tutela_concedida": 0.7359,
+  "tutela_concedida_lo": 0.7177,
+  "tutela_concedida_hi": 0.7533,
+  "tutela_concedida_n": 3305.0,
+  "procedencia": 0.7648,
+  "procedencia_lo": 0.7404,
+  "procedencia_hi": 0.7875,
+  "procedencia_n": 1611.0,
+  "proced_integral": 0.6761,
+  "proced_integral_lo": 0.6496,
+  "proced_integral_hi": 0.7016,
+  "proced_integral_n": 1611.0,
+  "exito_ajuizada": 0.4144,
+  "exito_ajuizada_lo": 0.3935,
+  "exito_ajuizada_hi": 0.4356,
+  "exito_ajuizada_n": 2843.0,
+  "sem_merito": 0.2231,
+  "sem_merito_lo": 0.2058,
+  "sem_merito_hi": 0.2415,
+  "sem_merito_n": 2843.0,
+  "acordo": 0.0023,
+  "acordo_lo": 0.001,
+  "acordo_hi": 0.0054,
+  "acordo_n": 2843.0,
+  "obito": 0.0342,
+  "obito_lo": 0.0272,
+  "obito_hi": 0.0428,
+  "obito_n": 2843.0,
+  "sem_resultado": 0.2528,
+  "sem_resultado_lo": 0.2346,
+  "sem_resultado_hi": 0.2718,
+  "sem_resultado_n": 2843.0,
+  "algum_deferimento": 0.6507,
+  "algum_deferimento_lo": 0.63,
+  "algum_deferimento_hi": 0.6708,
+  "algum_deferimento_n": 2843.0,
+  "limite_inf": 0.4144,
+  "limite_sup": 0.6671,
+  "reforma_favoravel": 0.1262,
+  "reforma_favoravel_lo": 0.0933,
+  "reforma_favoravel_hi": 0.1685,
+  "reforma_favoravel_n": 349.0,
+  "reforma_desfavoravel": 0.2037,
+  "reforma_desfavoravel_lo": 0.1296,
+  "reforma_desfavoravel_hi": 0.3054,
+  "reforma_desfavoravel_n": 85.0,
+  "dias_tutela": 10.0,
+  "dias_sentenca": 247.5,
+  "n": 4773.0
+ },
+ "concentracao": {
+  "tjac": {
+   "fatia": 0.661,
+   "maior": {
+    "p": 0.23376623376623376,
+    "lo": 0.1739024421385531,
+    "hi": 0.3065893927136024,
+    "n": 154
+   },
+   "demais": {
+    "p": 0.7341772151898734,
+    "lo": 0.6275675648945112,
+    "hi": 0.8190679419040057,
+    "n": 79
+   },
+   "varas": 18
+  },
+  "tjal": {
+   "fatia": 0.331,
+   "maior": {
+    "p": 0.8947368421052632,
+    "lo": 0.7887695089206027,
+    "hi": 0.9508560104608731,
+    "n": 57
+   },
+   "demais": {
+    "p": 0.8869565217391304,
+    "lo": 0.8161594465142679,
+    "hi": 0.9327365629638946,
+    "n": 115
+   },
+   "varas": 29
+  },
+  "tjam": {
+   "fatia": 0.444,
+   "maior": {
+    "p": 0.640625,
+    "lo": 0.5182062363615084,
+    "hi": 0.7471176946778538,
+    "n": 64
+   },
+   "demais": {
+    "p": 0.8625,
+    "lo": 0.7703270280036946,
+    "hi": 0.9214536632044886,
+    "n": 80
+   },
+   "varas": 49
+  },
+  "tjap": {
+   "fatia": 0.224,
+   "maior": {
+    "p": 0.7441860465116279,
+    "lo": 0.5976131013174515,
+    "hi": 0.8507063412293445,
+    "n": 43
+   },
+   "demais": {
+    "p": 0.7919463087248322,
+    "lo": 0.719838067248006,
+    "hi": 0.8493786904933418,
+    "n": 149
+   },
+   "varas": 25
+  },
+  "tjba": {
+   "fatia": 0.256,
+   "maior": {
+    "p": 0.47530864197530875,
+    "lo": 0.39987222586437354,
+    "hi": 0.551888972773363,
+    "n": 162
+   },
+   "demais": {
+    "p": 0.7944915254237288,
+    "lo": 0.755729753873083,
+    "hi": 0.828498274949954,
+    "n": 472
+   },
+   "varas": 165
+  },
+  "tjce": {
+   "fatia": 0.167,
+   "maior": {
+    "p": 0.6860680844705647,
+    "lo": 0.6171734856779869,
+    "hi": 0.747634018687027,
+    "n": 209
+   },
+   "demais": {
+    "p": 0.7671687467066632,
+    "lo": 0.7393733809142172,
+    "hi": 0.7928303791505699,
+    "n": 1040
+   },
+   "varas": 143
+  },
+  "tjdft": {
+   "fatia": 0.647,
+   "maior": {
+    "p": 0.7,
+    "lo": 0.6561118410295768,
+    "hi": 0.7405023080479869,
+    "n": 450
+   },
+   "demais": {
+    "p": 0.9105691056910569,
+    "lo": 0.8683120256153325,
+    "hi": 0.9402002477610787,
+    "n": 246
+   },
+   "varas": 61
+  },
+  "tjgo": {
+   "fatia": 0.119,
+   "maior": {
+    "p": 0.9933733970694661,
+    "lo": 0.9582170421353376,
+    "hi": 0.9989805203166054,
+    "n": 127
+   },
+   "demais": {
+    "p": 0.8402705886409696,
+    "lo": 0.8147771239412098,
+    "hi": 0.8628458711029068,
+    "n": 942
+   },
+   "varas": 183
+  },
+  "tjma": {
+   "fatia": 0.357,
+   "maior": {
+    "p": 0.6495726495726496,
+    "lo": 0.5982846624788644,
+    "hi": 0.69762201813581,
+    "n": 351
+   },
+   "demais": {
+    "p": 0.7804107424960506,
+    "lo": 0.7465227997079927,
+    "hi": 0.8109156590861565,
+    "n": 633
+   },
+   "varas": 91
+  },
+  "tjmg": {
+   "fatia": 0.026,
+   "maior": {
+    "p": 0.9055651112467404,
+    "lo": 0.7245793789640633,
+    "hi": 0.9721859370372463,
+    "n": 25
+   },
+   "demais": {
+    "p": 0.7079509162680313,
+    "lo": 0.6775337796630836,
+    "hi": 0.7366142648828504,
+    "n": 943
+   },
+   "varas": 308
+  },
+  "tjms": {
+   "fatia": 0.038,
+   "maior": {
+    "p": 0.9166666666666666,
+    "lo": 0.741507847985494,
+    "hi": 0.9768416721570263,
+    "n": 24
+   },
+   "demais": {
+    "p": 0.8159203980099502,
+    "lo": 0.7830205976304127,
+    "hi": 0.844820341421887,
+    "n": 603
+   },
+   "varas": 96
+  },
+  "tjmt": {
+   "fatia": 0.21,
+   "maior": {
+    "p": 0.7531571384108021,
+    "lo": 0.6815712135031211,
+    "hi": 0.8130637704438035,
+    "n": 170
+   },
+   "demais": {
+    "p": 0.7499116281347525,
+    "lo": 0.7142135526890157,
+    "hi": 0.7825084783247505,
+    "n": 640
+   },
+   "varas": 97
+  },
+  "tjpa": {
+   "fatia": 0.087,
+   "maior": {
+    "p": 0.9345768043891811,
+    "lo": 0.8372901914483198,
+    "hi": 0.9754031255876244,
+    "n": 66
+   },
+   "demais": {
+    "p": 0.9315656866203462,
+    "lo": 0.9073434190835127,
+    "hi": 0.9498060672453571,
+    "n": 694
+   },
+   "varas": 118
+  },
+  "tjpb": {
+   "fatia": 0.446,
+   "maior": {
+    "p": 0.6732456140350876,
+    "lo": 0.6289042650387604,
+    "hi": 0.7146923125653535,
+    "n": 456
+   },
+   "demais": {
+    "p": 0.8024691358024689,
+    "lo": 0.7677092039173512,
+    "hi": 0.8331580068815811,
+    "n": 567
+   },
+   "varas": 43
+  },
+  "tjpe": {
+   "fatia": 0.142,
+   "maior": {
+    "p": 0.6188955810700645,
+    "lo": 0.5407599892508519,
+    "hi": 0.6913255684600852,
+    "n": 159
+   },
+   "demais": {
+    "p": 0.8677402954172269,
+    "lo": 0.8445960831098401,
+    "hi": 0.8878951614621625,
+    "n": 964
+   },
+   "varas": 225
+  },
+  "tjpr": {
+   "fatia": 0.089,
+   "maior": {
+    "p": 0.30002716312501304,
+    "lo": 0.2057326871780163,
+    "hi": 0.4149608349816778,
+    "n": 73
+   },
+   "demais": {
+    "p": 0.6949955383813218,
+    "lo": 0.6599684898925438,
+    "hi": 0.7279020223734842,
+    "n": 749
+   },
+   "varas": 173
+  },
+  "tjrj": {
+   "fatia": 0.108,
+   "maior": {
+    "p": 1.0,
+    "lo": 0.9272147930325474,
+    "hi": 1.0,
+    "n": 56
+   },
+   "demais": {
+    "p": 0.9214949428768938,
+    "lo": 0.8912077740317998,
+    "hi": 0.9438812708534068,
+    "n": 464
+   },
+   "varas": 119
+  },
+  "tjrn": {
+   "fatia": 0.07,
+   "maior": {
+    "p": 0.6231884057971013,
+    "lo": 0.5052166912305034,
+    "hi": 0.7281664305021327,
+    "n": 69
+   },
+   "demais": {
+    "p": 0.707608695652174,
+    "lo": 0.6774010723196395,
+    "hi": 0.736089725236998,
+    "n": 920
+   },
+   "varas": 131
+  },
+  "tjro": {
+   "fatia": 0.094,
+   "maior": {
+    "p": 0.4878048780487805,
+    "lo": 0.3425418723993569,
+    "hi": 0.6351574068413481,
+    "n": 41
+   },
+   "demais": {
+    "p": 0.649746192893401,
+    "lo": 0.6014004501434088,
+    "hi": 0.6952000059174958,
+    "n": 394
+   },
+   "varas": 60
+  },
+  "tjrr": {
+   "fatia": 0.715,
+   "maior": {
+    "p": 0.8924731182795699,
+    "lo": 0.8132707103232821,
+    "hi": 0.9405375704155738,
+    "n": 93
+   },
+   "demais": {
+    "p": 0.972972972972973,
+    "lo": 0.8617562156243666,
+    "hi": 0.9952131489450924,
+    "n": 37
+   },
+   "varas": 10
+  },
+  "tjrs": {
+   "fatia": 0.054,
+   "maior": {
+    "p": 0.9090909090909091,
+    "lo": 0.6226353745137961,
+    "hi": 0.983768247737174,
+    "n": 11
+   },
+   "demais": {
+    "p": 0.8341968911917098,
+    "lo": 0.7753117410431022,
+    "hi": 0.8800375347197446,
+    "n": 193
+   },
+   "varas": 100
+  },
+  "tjsc": {
+   "fatia": 0.138,
+   "maior": {
+    "p": 0.6470588235294118,
+    "lo": 0.4129996672121182,
+    "hi": 0.826905138560951,
+    "n": 17
+   },
+   "demais": {
+    "p": 0.7641509433962265,
+    "lo": 0.6749843605150814,
+    "hi": 0.8348406966581572,
+    "n": 106
+   },
+   "varas": 50
+  },
+  "tjsp": {
+   "fatia": 0.041,
+   "maior": {
+    "p": 0.6,
+    "lo": 0.23071993220883708,
+    "hi": 0.8823817688407467,
+    "n": 5
+   },
+   "demais": {
+    "p": 0.8474576271186441,
+    "lo": 0.7717264797068208,
+    "hi": 0.9012784709832555,
+    "n": 118
+   },
+   "varas": 83
+  },
+  "tjto": {
+   "fatia": 0.201,
+   "maior": {
+    "p": 0.7345656491953464,
+    "lo": 0.6677758883191409,
+    "hi": 0.7921082927919867,
+    "n": 207
+   },
+   "demais": {
+    "p": 0.8032894736842104,
+    "lo": 0.7735144208939391,
+    "hi": 0.8300103704095241,
+    "n": 825
+   },
+   "varas": 63
+  },
+  "trf1": {
+   "fatia": 0.063,
+   "maior": {
+    "p": 0.42857142857142855,
+    "lo": 0.15821692226262674,
+    "hi": 0.7495457695909741,
+    "n": 7
+   },
+   "demais": {
+    "p": 0.6923076923076923,
+    "lo": 0.5980776769142673,
+    "hi": 0.7728367012106863,
+    "n": 104
+   },
+   "varas": 63
+  },
+  "trf2": {
+   "fatia": 0.069,
+   "maior": {
+    "p": 0.2158406702391144,
+    "lo": 0.1323296557094646,
+    "hi": 0.33189475372244504,
+    "n": 67
+   },
+   "demais": {
+    "p": 0.5516414393070469,
+    "lo": 0.5181030202029853,
+    "hi": 0.5847166344803567,
+    "n": 911
+   },
+   "varas": 59
+  },
+  "trf3": {
+   "fatia": 0.321,
+   "maior": {
+    "p": 0.37446808510638285,
+    "lo": 0.3150730821683726,
+    "hi": 0.4379012740576782,
+    "n": 235
+   },
+   "demais": {
+    "p": 0.501981161381859,
+    "lo": 0.45817091088874395,
+    "hi": 0.545761012358593,
+    "n": 498
+   },
+   "varas": 142
+  },
+  "trf4": {
+   "fatia": 0.211,
+   "maior": {
+    "p": 0.3851026843917496,
+    "lo": 0.313063136310915,
+    "hi": 0.4625569667509839,
+    "n": 178
+   },
+   "demais": {
+    "p": 0.45180240048427667,
+    "lo": 0.4101736330184741,
+    "hi": 0.49411673639974585,
+    "n": 666
+   },
+   "varas": 47
+  },
+  "trf5": {
+   "fatia": 0.064,
+   "maior": {
+    "p": 0.755341223376375,
+    "lo": 0.6061991661000584,
+    "hi": 0.8609552744931047,
+    "n": 45
+   },
+   "demais": {
+    "p": 0.7292955033387865,
+    "lo": 0.6924628706900872,
+    "hi": 0.7632251888724183,
+    "n": 653
+   },
+   "varas": 95
+  },
+  "trf6": {
+   "fatia": 0.075,
+   "maior": {
+    "p": 0.542688367610254,
+    "lo": 0.42746849784639324,
+    "hi": 0.6535153538733868,
+    "n": 71
+   },
+   "demais": {
+    "p": 0.6403722479163411,
+    "lo": 0.6081025039957937,
+    "hi": 0.6714205875253747,
+    "n": 881
+   },
+   "varas": 65
+  }
+ },
+ "sentenca_por_tutela": {
+  "sim": {
+   "p": 0.9215564438248107,
+   "lo": 0.9107155163881423,
+   "hi": 0.931180533664448,
+   "n": 9924
+  },
+  "parcial": {
+   "p": 0.9367696436357483,
+   "lo": 0.8992969646832135,
+   "hi": 0.9609045291134698,
+   "n": 919
+  },
+  "nao": {
+   "p": 0.29613502422666926,
+   "lo": 0.2752637911483823,
+   "hi": 0.31789462448633043,
+   "n": 5753
+  }
+ },
+ "vies_classe": {
+  "Estadual": {
+   "todas": {
+    "p": 0.7792821845708762,
+    "lo": 0.7649184749723882,
+    "hi": 0.7930057544066772,
+    "n": 15062
+   },
+   "sem_execucao": {
+    "p": 0.7516829576375558,
+    "lo": 0.734917719990304,
+    "hi": 0.7677229954835748,
+    "n": 12062
+   }
+  },
+  "Federal": {
+   "todas": {
+    "p": 0.5352481823834252,
+    "lo": 0.5143434922531211,
+    "hi": 0.5560297570484238,
+    "n": 4316
+   },
+   "sem_execucao": {
+    "p": 0.45591459354765385,
+    "lo": 0.4330305737803164,
+    "hi": 0.47898627945376804,
+    "n": 3536
+   }
+  }
+ }
+}

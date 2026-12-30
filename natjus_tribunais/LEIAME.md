@@ -1,0 +1,1 @@
+Pesquisa NatJus (28/12/2026). `src/10_matriz.py` gera os CSVs; `src/11_relatorio.py`, o Markdown. Documentos originais em /mnt/dados_linux/datasets/atlas/natjus/bruto; URLs e SHA-256 em data/manifesto.csv.

@@ -1,0 +1,12 @@
+"""Mascara nomes de pessoas em decisões: sequências de palavras capitalizadas sem termo institucional, geográfico-institucional ou farmacológico."""
+import re
+P = r"[A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-záéíóúâêôãõçü]+"; M = r"[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{2,}"; C = r"(?:\s+(?:d[aeo]s?|e|DE|DA|DO|DOS|DAS|E))?"
+INST = re.compile(r"\bestado\b|munic|uni[ãa]o|minist|tribunal|superior|justi|federal|supremo|turma|se[çc][ãa]o|c[âa]mara|\bvara\b|\bjuiz\b|\bju[íi]zo\b|c[óo]digo|processo|constitui|\blei\b|s[úu]mula|\btema\b|recurso|agravo|conflito|compet|sa[úu]de|sistema|[úu]nico|nacional|secret|conselho|comiss|ag[êe]ncia|vigil|sanit|protocolo|cl[íi]nic|diretriz|terap|rela[çc]|medicament|hospital|instituto|universidade|defensoria|p[úu]blic|procurad|advoc|fazenda|governo|distrito|rep[úu]blica|brasil|di[áa]rio|regional|regi[ãa]o|comarca|direito|\bcivil\b|\bpenal\b|repercuss|\bgeral\b|especial|extraordin|pleno|\bcorte\b|regimento|s[ãa]o paulo|\bminas\b|gerais|janeiro|catarina|\bgrande\b|\bparan\b|\bbahia\b|\bcear\b|pernamb|\bgoi[áa]s\b|\bmato\b|grosso|esp[íi]rito|\bsanto\b|\bsul\b|\bnorte\b|decis|ementa|ac[óo]rd|ministro|relator|\brel\b|\btrata\b|\bnos\b|\bpara\b|assim|portanto|\bante\b|\btese\b|registro|\bdje\b|\bcpc\b|\bstj\b|\bstf\b|\bsus\b|conitec|anvisa|\bnat\b|\brename\b|incid|mandado|seguran|tutela|obriga|fornec|tratament|doen|c[âa]ncer|s[íi]ndrome|ab[ei]\b|mabe|nibe", re.I)
+SEQ = re.compile(rf"\b(?:{P}{C}\s+){{1,6}}{P}\b")  # maiúsculas só são tratadas no contexto de parte (GAT): ementas têm texto técnico em caixa alta
+GAT = re.compile(rf"((?:ajuizad[ao]|propost[ao]|interpost[ao]|impetrad[ao]|formulad[ao]|manejad[ao]|opost[ao]s?|em favor|autora?|paciente|menor|recorrente|agravante|agravad[ao]|impetrante|representad[ao])\s+(?:por|de|a|o)?\s*)((?:{P}{C}\s+){{1,6}}{P}|(?:{M}{C}\s+){{1,6}}{M})")
+def limpar(t):
+    f = lambda s: s if INST.search(s) else "[NOME]"; t = GAT.sub(lambda m: m.group(1) + f(m.group(2)), t)
+    return SEQ.sub(lambda m: f(m.group()) if len(re.findall(r"\w{3,}", m.group())) >= 2 else m.group(), t)
+CAB = re.compile(r"((?:APELANTE|APELAD[OA]|AGRAVANTE|AGRAVAD[OA]|RECORRENTE|RECORRID[OA]|REPRESENTANTE(?: LEGAL)?|IMPETRANTE|IMPETRAD[OA]|AUTORA?|REQUERENTE|EMBARGANTE|EMBARGAD[OA])(?:\(S\))?\s*:\s*)((?:[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{2,}\s+){1,8}?)(?=[A-Z]{3,}[A-Z ]*:|EMENTA|DECIS|RELATOR|[a-z]|$)")
+_l = limpar
+def limpar(t): return CAB.sub(lambda m: m.group(1) + (m.group(2) if re.search(r"DISTRITO|ESTADO|UNI|MUNIC|MINIST|DEFENS", m.group(2)) else "[NOME] "), _l(t))

@@ -1,0 +1,18 @@
+id,revisao
+12f8165f49,excluído: QALY total 35-43: unidade implausível
+2352a670c2,excluído: várias tecnologias
+2d302c9b44,excluído: linha de outra tecnologia
+340383f4ce,excluído: desfecho clínico lido como QALY
+42ae5d0e9f,excluído: coincidência aritmética
+491fcd6e95,excluído: linha de outra tecnologia
+794dd6cbb8,"excluído: razão média, não incremental"
+84ea8e2a3d,excluído: custo total lido como RCEI
+96c63985cb,excluído: duplicata
+c2e0ff13fa,excluído: cenário não identificado
+c91c649388,excluído: estudo estrangeiro
+e2598d8306,excluído: RCEI por ano de vida
+e5c04dfec7,excluído: anos de vida lidos como QALY
+e7f5a75da3,excluído: direção invertida
+f1ea00fd5b,excluído: RCEI não confirmada
+f7098bd1a9,excluído: linha de outra estratégia
+f808351c2c,excluído: tecnologia é o comparador

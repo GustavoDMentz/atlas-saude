@@ -1,0 +1,47 @@
+<meta charset=utf-8><meta name=viewport content='width=device-width'><style>body{font:16px/1.55 system-ui;max-width:900px;margin:2rem auto;padding:0 1rem;color:#191919}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:14px}td,th{border:1px solid #ddd;padding:.35rem .6rem}img{max-width:100%}</style><h1>Atlas, Fase VII: dicionário de dados</h1>
+<h2><code>execucao_fns.parquet</code></h2>
+<p>Execução do Fundo Nacional de Saúde por ação, plano, grupo e fonte, 2015-26 (SIOP). 5054 linhas. Colunas: <code>uo</code>, <code>ac</code>, <code>acl</code>, <code>poc</code>, <code>pol</code>, <code>gnd</code>, <code>fonte</code>, <code>ploa</code>, <code>dini</code>, <code>datual</code>, <code>emp</code>, <code>liq</code>, <code>pago</code>, <code>ano</code>, <code>jud</code>.</p>
+<h2><code>serie_planos.csv</code></h2>
+<p>Planos da ação 4705. 31 linhas. Colunas: <code>ano</code>, <code>poc</code>, <code>pol</code>, <code>ploa</code>, <code>dini</code>, <code>datual</code>, <code>emp</code>, <code>liq</code>, <code>pago</code>.</p>
+<h2><code>alteracoes.parquet</code></h2>
+<p>Atos de alteração orçamentária, 2023-26. 121657 linhas. Colunas: <code>ano</code>, <code>classificacao_alteracao</code>, <code>tipo_instrumento_legal</code>, <code>numero_documento</code>, <code>data_publicacao_instrumento_legal</code>, <code>esfera</code>, <code>orgao</code>, <code>unidade</code>, <code>funcao</code>, <code>subfuncao</code>, <code>programa</code>, <code>acao</code>, <code>localizador</code>, <code>plano_orcamentario</code>, <code>categoria_economica</code>, <code>grupo_despesa</code>, <code>modalidade</code>, <code>fonte</code>, <code>idoc</code>, <code>iduso</code>, <code>resultado_primario</code>, <code>tipo_credito</code>, <code>val_acrescimo</code>, <code>val_reducao</code>, <code>liq</code>, <code>jud</code>, <code>ms</code>.</p>
+<h2><code>origem_destino.csv</code></h2>
+<p>Matriz origem-destino por ato e fonte, com limites. 167 linhas. Colunas: <code>ano</code>, <code>ato</code>, <code>instrumento</code>, <code>data</code>, <code>fonte</code>, <code>sentido</code>, <code>judicial</code>, <code>orgao</code>, <code>acao</code>, <code>plano</code>, <code>contrapartida</code>, <code>total_contrapartidas</code>, <code>minimo</code>, <code>maximo</code>, <code>proporcional</code>, <code>saldo_fonte</code>.</p>
+<h2><code>origens_2023.csv</code></h2>
+<p>Resumo de 2023. 9 linhas. Colunas: <code>rub</code>, <code>acao</code>, <code>plano</code>, <code>corte</code>, <code>minimo</code>, <code>maximo</code>, <code>prop</code>.</p>
+<h2><code>conciliacao_dotacao.csv</code></h2>
+<p>Dotação inicial, atos, trocas internas, final. 4 linhas. Colunas: <code>ano</code>, <code>inicial</code>, <code>atual</code>, <code>variacao</code>, <code>por_atos</code>, <code>sem_ato_publicado</code>.</p>
+<h2><code>movimento_interno_4705.csv</code></h2>
+<p>Trocas entre planos da 4705. 22 linhas. Colunas: <code>ano</code>, <code>poc</code>, <code>var</code>, <code>atos</code>, <code>interno</code>.</p>
+<h2><code>elemento91_ms.csv</code></h2>
+<p>Elemento sentenças judiciais por ação do Ministério. 423 linhas. Colunas: <code>uo</code>, <code>ac</code>, <code>acl</code>, <code>poc</code>, <code>el</code>, <code>emp</code>, <code>liq</code>, <code>pago</code>, <code>ano</code>.</p>
+<h2><code>metas_fisicas.csv</code></h2>
+<p>Metas físicas do SIOP, 2019-25. 6093 linhas. Colunas: <code>acao</code>, <code>tituloacao</code>, <code>descricaoproduto</code>, <code>descricaounidademedida</code>, <code>localizador</code>, <code>qtdemetaloa</code>, <code>dotacaoinicial</code>, <code>dotacaoatual</code>, <code>liquidado</code>, <code>reprogramadofisico</code>, <code>realizadoloa</code>, <code>realizadorap</code>, <code>codigo_po</code>, <code>titulo_po</code>, <code>descricaoproduto_po</code>, <code>descricaounidademedida_po</code>, <code>metaloaproposta_po</code>, <code>dotacaoinicial_po</code>, <code>liquidado_po</code>, <code>realizado_po</code>, <code>qtdemetaatual_po</code>, <code>qtdemetaatual</code>, <code>ano</code>, <code>autorizado</code>.</p>
+<h2><code>textos_judicializacao_siop.csv</code></h2>
+<p>Textos dos gestores que citam 'judicia'. 128 linhas. Colunas: <code>ano</code>, <code>acao</code>, <code>titulo</code>, <code>po</code>, <code>po_t</code>, <code>campo</code>, <code>pergunta</code>, <code>texto</code>.</p>
+<h2><code>precos_publicos.csv</code></h2>
+<p>Preços por natureza (aquisição, SUS, repasse). 29 linhas. Colunas: <code>item</code>, <code>unidade</code>, <code>preco</code>, <code>natureza</code>, <code>fonte</code>.</p>
+<h2><code>preco_vacinas.csv</code></h2>
+<p>Preço por dose nos contratos do Ministério. 13 linhas. Colunas: <code>vacina</code>, <code>doses_mi</code>, <code>valor_mi</code>, <code>preco_dose</code>, <code>minimo</code>, <code>maximo</code>, <code>ultimo</code>, <code>anos</code>, <code>n</code>.</p>
+<h2><code>equivalencias.csv</code></h2>
+<p>Equivalências físicas. 609 linhas. Colunas: <code>despesa</code>, <code>valor</code>, <code>item</code>, <code>natureza</code>, <code>equivalente</code>.</p>
+<h2><code>estados_capitais_sentencas.csv</code></h2>
+<p>Sentenças pagas, estados e capitais (R$ mi). 77 linhas. Colunas: <code>uf</code>, <code>ano</code>, <code>mes</code>, <code>saude</code>, <code>sent_saude</code>, <code>sent_fora</code>.</p>
+<h2><code>sentencas_estados_fonte.csv</code></h2>
+<p>Sentenças por fonte e subfunção. 323 linhas. Colunas: <code>uf</code>, <code>ano</code>, <code>f3</code>, <code>sf</code>, <code>v</code>.</p>
+<h2><code>dotacao_estados.csv</code></h2>
+<p>Dotação inicial e final por grupo. 188 linhas. Colunas: <code>uf</code>, <code>ano</code>, <code>grupo</code>, <code>inicial</code>, <code>atual</code>, <code>var</code>.</p>
+<h2><code>dotacao_sentencas_estados.csv</code></h2>
+<p>Dotação de sentenças e grupos que perderam. 20 linhas. Colunas: <code>uf</code>, <code>ano</code>, <code>inicial</code>, <code>atual</code>, <code>var</code>, <code>var_total</code>, <code>perderam</code>.</p>
+<h2><code>painel_estados.csv</code></h2>
+<p>Painel por habitante, 2023-25. 81 linhas. Colunas: <code>uf</code>, <code>ano</code>, <code>jud</code>, <code>resto</code>, <code>proprio</code>, <code>invest</code>, <code>vig</code>, <code>ab</code>, <code>af</code>, <code>pop</code>.</p>
+<h2><code>passivo_medicamento.csv</code></h2>
+<p>Gasto futuro por medicamento. 84 linhas. Colunas: <code>medicamento</code>, <code>classe</code>, <code>gasto_anual_mi</code>, <code>compras</code>, <code>patente_br</code>, <code>vp_0</code>, <code>vp_0_min</code>, <code>vp_0_max</code>, <code>vp_3</code>, <code>vp_3_min</code>, <code>vp_3_max</code>, <code>vp_5</code>, <code>vp_5_min</code>, <code>vp_5_max</code>, <code>vp_7</code>, <code>vp_7_min</code>, <code>vp_7_max</code>, <code>tratamentos_eq_min</code>, <code>tratamentos_eq_max</code>.</p>
+<h2><code>projecao_2050.csv</code></h2>
+<p>Projeção anual por cenário. 72 linhas. Colunas: <code>cenario</code>, <code>ano</code>, <code>p5</code>, <code>p50</code>, <code>p95</code>, <code>entradas</code>, <code>estoque_atual</code>.</p>
+<h2><code>limites_interfederativos.csv</code></h2>
+<p>Simulação de limites. 24 linhas. Colunas: <code>populacao</code>, <code>n</code>, <code>limite_sm</code>, <code>limite_reais</code>, <code>processos_acima</code>, <code>processos_mudam</code>, <code>custo_uniao</code>, <code>uniao_ic5</code>, <code>uniao_ic95</code>, <code>custo_uniao_teto13</code>, <code>transferido_pp</code>.</p>
+<h2><code>uniao_mensal.csv</code></h2>
+<p>Desembolso federal mensal. 40 linhas. Colunas: <code>mes</code>, <code>liq</code>, <code>pago</code>, <code>rap</code>, <code>emp</code>, <code>desembolso</code>, <code>real26</code>.</p>
+<h2><code>qaly_beneficio.csv</code></h2>
+<p>Benefício líquido por limiar e preço. 96 linhas. Colunas: <code>medicamento</code>, <code>limiar</code>, <code>preco</code>, <code>qaly</code>, <code>custo_incremental_mi</code>, <code>rcei</code>, <code>bml_mi</code>, <code>bls_qaly</code>.</p>

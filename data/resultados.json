@@ -1,0 +1,1201 @@
+{
+ "relatorios_decisao_mista": 21,
+ "n_recomendacoes_total": 1308,
+ "n_universo_acesso": 934,
+ "pdf_ligado": 0.95,
+ "pib_ultimo_ano": 2024,
+ "taxa_global": {
+  "p": 0.609,
+  "inf": 0.578,
+  "sup": 0.64
+ },
+ "taxa_origem": {
+  "Externa": {
+   "positivas": 181,
+   "n": 410,
+   "taxa": 0.441,
+   "ic_inf": 0.394,
+   "ic_sup": 0.49
+  },
+  "Interna": {
+   "positivas": 367,
+   "n": 494,
+   "taxa": 0.743,
+   "ic_inf": 0.703,
+   "ic_sup": 0.779
+  }
+ },
+ "taxa_tipo": {
+  "Medicamento": {
+   "positivas": 388,
+   "n": 712,
+   "taxa": 0.545,
+   "ic_inf": 0.508,
+   "ic_sup": 0.581
+  },
+  "Procedimento": {
+   "positivas": 145,
+   "n": 161,
+   "taxa": 0.901,
+   "ic_inf": 0.845,
+   "ic_sup": 0.938
+  },
+  "Produto": {
+   "positivas": 36,
+   "n": 61,
+   "taxa": 0.59,
+   "ic_inf": 0.465,
+   "ic_sup": 0.705
+  }
+ },
+ "taxa_demandante": {
+  "empresa": {
+   "positivas": 148,
+   "n": 332,
+   "taxa": 0.446,
+   "ic_inf": 0.393,
+   "ic_sup": 0.5
+  },
+  "governo_federal": {
+   "positivas": 358,
+   "n": 478,
+   "taxa": 0.749,
+   "ic_inf": 0.708,
+   "ic_sup": 0.786
+  },
+  "governo_subnacional": {
+   "positivas": 9,
+   "n": 15,
+   "taxa": 0.6,
+   "ic_inf": 0.357,
+   "ic_sup": 0.802
+  },
+  "pessoa_fisica": {
+   "positivas": 1,
+   "n": 1,
+   "taxa": 1.0,
+   "ic_inf": 0.207,
+   "ic_sup": 1.0
+  },
+  "sociedade_academia_justica": {
+   "positivas": 32,
+   "n": 78,
+   "taxa": 0.41,
+   "ic_inf": 0.308,
+   "ic_sup": 0.521
+  }
+ },
+ "taxa_ano": {
+  "2012": {
+   "positivas": 31,
+   "n": 44,
+   "taxa": 0.705,
+   "ic_inf": 0.558,
+   "ic_sup": 0.818
+  },
+  "2013": {
+   "positivas": 27,
+   "n": 54,
+   "taxa": 0.5,
+   "ic_inf": 0.371,
+   "ic_sup": 0.629
+  },
+  "2014": {
+   "positivas": 47,
+   "n": 62,
+   "taxa": 0.758,
+   "ic_inf": 0.638,
+   "ic_sup": 0.848
+  },
+  "2015": {
+   "positivas": 50,
+   "n": 66,
+   "taxa": 0.758,
+   "ic_inf": 0.642,
+   "ic_sup": 0.845
+  },
+  "2016": {
+   "positivas": 17,
+   "n": 32,
+   "taxa": 0.531,
+   "ic_inf": 0.364,
+   "ic_sup": 0.691
+  },
+  "2017": {
+   "positivas": 32,
+   "n": 39,
+   "taxa": 0.821,
+   "ic_inf": 0.673,
+   "ic_sup": 0.91
+  },
+  "2018": {
+   "positivas": 39,
+   "n": 72,
+   "taxa": 0.542,
+   "ic_inf": 0.427,
+   "ic_sup": 0.652
+  },
+  "2019": {
+   "positivas": 32,
+   "n": 55,
+   "taxa": 0.582,
+   "ic_inf": 0.45,
+   "ic_sup": 0.703
+  },
+  "2020": {
+   "positivas": 37,
+   "n": 61,
+   "taxa": 0.607,
+   "ic_inf": 0.481,
+   "ic_sup": 0.719
+  },
+  "2021": {
+   "positivas": 30,
+   "n": 71,
+   "taxa": 0.423,
+   "ic_inf": 0.315,
+   "ic_sup": 0.538
+  },
+  "2022": {
+   "positivas": 49,
+   "n": 80,
+   "taxa": 0.612,
+   "ic_inf": 0.503,
+   "ic_sup": 0.712
+  },
+  "2023": {
+   "positivas": 28,
+   "n": 52,
+   "taxa": 0.538,
+   "ic_inf": 0.405,
+   "ic_sup": 0.667
+  },
+  "2024": {
+   "positivas": 43,
+   "n": 75,
+   "taxa": 0.573,
+   "ic_inf": 0.461,
+   "ic_sup": 0.679
+  },
+  "2025": {
+   "positivas": 54,
+   "n": 93,
+   "taxa": 0.581,
+   "ic_inf": 0.479,
+   "ic_sup": 0.676
+  },
+  "2026": {
+   "positivas": 53,
+   "n": 78,
+   "taxa": 0.679,
+   "ic_inf": 0.57,
+   "ic_sup": 0.773
+  }
+ },
+ "divergencias_ms": [
+  {
+   "linha_planilha": 506,
+   "ano": 2022,
+   "tecnologia": "Diretrizes Brasileiras",
+   "rec_conitec": "Aprovar",
+   "decisao_ms": "Não aprovar"
+  },
+  {
+   "linha_planilha": 938,
+   "ano": 2017,
+   "tecnologia": "Betainterferona",
+   "rec_conitec": "Restringir uso",
+   "decisao_ms": "Não Restringir uso"
+  }
+ ],
+ "desfecho_demandas": {
+  "Externa": {
+   "desfavorável": 242,
+   "em curso/outro": 49,
+   "encerrada pela Conitec": 7,
+   "favorável": 196,
+   "retirada": 15
+  },
+  "Interna": {
+   "desfavorável": 129,
+   "em curso/outro": 34,
+   "encerrada pela Conitec": 17,
+   "favorável": 506,
+   "retirada": 85
+  }
+ },
+ "prazo_mediano": 235.0,
+ "prazo_acima_180": 0.6589002795899348,
+ "prazo_acima_270": 0.3811742777260019,
+ "prazo_origem": {
+  "Externa": 281.0,
+  "Interna": 174.5
+ },
+ "n_prazo": 1073,
+ "prazo_270_2026": 0.6666666666666666,
+ "n_relatorios_com_pdf": 759,
+ "metodos": {
+  "2012–14": {
+   "m_cua": 0.018,
+   "m_markov": 0.245,
+   "m_psp": 0.0,
+   "m_psa": 0.1,
+   "m_desc5": 0.118,
+   "m_rcei_qaly": 0.036,
+   "m_rcei": 0.109,
+   "m_limiar": 0.036,
+   "m_io": 0.255,
+   "m_grade": 0.027,
+   "m_vida": 0.045,
+   "n": 110
+  },
+  "2015–17": {
+   "m_cua": 0.135,
+   "m_markov": 0.258,
+   "m_psp": 0.0,
+   "m_psa": 0.27,
+   "m_desc5": 0.169,
+   "m_rcei_qaly": 0.135,
+   "m_rcei": 0.202,
+   "m_limiar": 0.079,
+   "m_io": 0.551,
+   "m_grade": 0.135,
+   "m_vida": 0.056,
+   "n": 89
+  },
+  "2018–20": {
+   "m_cua": 0.268,
+   "m_markov": 0.439,
+   "m_psp": 0.03,
+   "m_psa": 0.378,
+   "m_desc5": 0.299,
+   "m_rcei_qaly": 0.262,
+   "m_rcei": 0.341,
+   "m_limiar": 0.134,
+   "m_io": 0.811,
+   "m_grade": 0.378,
+   "m_vida": 0.146,
+   "n": 164
+  },
+  "2021–23": {
+   "m_cua": 0.419,
+   "m_markov": 0.425,
+   "m_psp": 0.075,
+   "m_psa": 0.667,
+   "m_desc5": 0.473,
+   "m_rcei_qaly": 0.489,
+   "m_rcei": 0.516,
+   "m_limiar": 0.242,
+   "m_io": 0.952,
+   "m_grade": 0.753,
+   "m_vida": 0.172,
+   "n": 186
+  },
+  "2024–26": {
+   "m_cua": 0.667,
+   "m_markov": 0.571,
+   "m_psp": 0.152,
+   "m_psa": 0.843,
+   "m_desc5": 0.643,
+   "m_rcei_qaly": 0.633,
+   "m_rcei": 0.657,
+   "m_limiar": 0.505,
+   "m_io": 0.986,
+   "m_grade": 0.943,
+   "m_vida": 0.352,
+   "n": 210
+  }
+ },
+ "n_rcei_antes_filtros": 283,
+ "n_rcei_qaly": 226,
+ "rcei_real_por_decisao": {
+  "False": {
+   "n": 115,
+   "mediana": 337583.9895200711,
+   "q1": 82613.52095425672,
+   "q3": 894972.2417317515
+  },
+  "True": {
+   "n": 111,
+   "mediana": 74579.36,
+   "q1": 11134.511440143586,
+   "q3": 182185.8975489993
+  }
+ },
+ "rcei_mult_por_decisao": {
+  "False": {
+   "n": 115,
+   "mediana": 5.983564013216358,
+   "q1": 1.4790730731054489,
+   "q3": 16.373361530098965
+  },
+  "True": {
+   "n": 111,
+   "mediana": 1.2984185921272142,
+   "q1": 0.19266879543720128,
+   "q3": 3.1018696775636734
+  }
+ },
+ "rcei_mult_fase_decisao": {
+  "antes|False": {
+   "n": 47,
+   "mediana": 6.668212266359347,
+   "q1": 0.38840964008420875,
+   "q3": 17.88113996336127
+  },
+  "antes|True": {
+   "n": 37,
+   "mediana": 1.4175645307503346,
+   "q1": 0.2576287220013121,
+   "q3": 5.343697941433275
+  },
+  "depois|False": {
+   "n": 68,
+   "mediana": 5.735575484867012,
+   "q1": 2.0904141247122365,
+   "q3": 14.56689576741577
+  },
+  "depois|True": {
+   "n": 74,
+   "mediana": 1.0460363558137034,
+   "q1": 0.10876172078313491,
+   "q3": 2.4303091204278204
+  }
+ },
+ "rcei_prob_superioridade": 0.7068546807677243,
+ "rcei_mw_p": 7.768021146092861e-08,
+ "rcei_faixa": {
+  "antes|≤1": {
+   "positivas": 16,
+   "n": 31,
+   "taxa": 0.516,
+   "ic_inf": 0.348,
+   "ic_sup": 0.68
+  },
+  "antes|1–3": {
+   "positivas": 8,
+   "n": 11,
+   "taxa": 0.727,
+   "ic_inf": 0.434,
+   "ic_sup": 0.903
+  },
+  "antes|3–10": {
+   "positivas": 5,
+   "n": 16,
+   "taxa": 0.312,
+   "ic_inf": 0.142,
+   "ic_sup": 0.556
+  },
+  "antes|>10": {
+   "positivas": 8,
+   "n": 26,
+   "taxa": 0.308,
+   "ic_inf": 0.165,
+   "ic_sup": 0.5
+  },
+  "depois|≤1": {
+   "positivas": 36,
+   "n": 47,
+   "taxa": 0.766,
+   "ic_inf": 0.628,
+   "ic_sup": 0.864
+  },
+  "depois|1–3": {
+   "positivas": 23,
+   "n": 33,
+   "taxa": 0.697,
+   "ic_inf": 0.527,
+   "ic_sup": 0.826
+  },
+  "depois|3–10": {
+   "positivas": 8,
+   "n": 31,
+   "taxa": 0.258,
+   "ic_inf": 0.137,
+   "ic_sup": 0.432
+  },
+  "depois|>10": {
+   "positivas": 7,
+   "n": 31,
+   "taxa": 0.226,
+   "ic_inf": 0.114,
+   "ic_sup": 0.398
+  }
+ },
+ "rcei_nominal_pos": {
+  "≤40 mil": {
+   "positivas": 34,
+   "n": 44,
+   "taxa": 0.773,
+   "ic_inf": 0.63,
+   "ic_sup": 0.872
+  },
+  "40–120 mil": {
+   "positivas": 17,
+   "n": 26,
+   "taxa": 0.654,
+   "ic_inf": 0.462,
+   "ic_sup": 0.806
+  },
+  ">120 mil": {
+   "positivas": 23,
+   "n": 72,
+   "taxa": 0.319,
+   "ic_inf": 0.223,
+   "ic_sup": 0.434
+  }
+ },
+ "limiar_citado": {
+  "2012": {
+   "n_rel": 1.0,
+   "cita_40k": 0.0,
+   "cita_120k": 0.0,
+   "pib_pc": 24357.57
+  },
+  "2013": {
+   "n_rel": 2.0,
+   "cita_40k": 0.0,
+   "cita_120k": 0.0,
+   "pib_pc": 26761.66
+  },
+  "2014": {
+   "n_rel": 1.0,
+   "cita_40k": 0.0,
+   "cita_120k": 0.0,
+   "pib_pc": 28778.07
+  },
+  "2015": {
+   "n_rel": 2.0,
+   "cita_40k": 0.0,
+   "cita_120k": 0.0,
+   "pib_pc": 29623.01
+  },
+  "2016": {
+   "n_rel": 4.0,
+   "cita_40k": 0.0,
+   "cita_120k": 0.0,
+   "pib_pc": 30751.45
+  },
+  "2017": {
+   "n_rel": 1.0,
+   "cita_40k": 0.0,
+   "cita_120k": 0.0,
+   "pib_pc": 32091.26
+  },
+  "2018": {
+   "n_rel": 4.0,
+   "cita_40k": 0.0,
+   "cita_120k": 0.0,
+   "pib_pc": 33913.6
+  },
+  "2019": {
+   "n_rel": 4.0,
+   "cita_40k": 0.0,
+   "cita_120k": 0.0,
+   "pib_pc": 35541.76
+  },
+  "2020": {
+   "n_rel": 14.0,
+   "cita_40k": 0.0,
+   "cita_120k": 0.0,
+   "pib_pc": 36381.01
+  },
+  "2021": {
+   "n_rel": 12.0,
+   "cita_40k": 0.0,
+   "cita_120k": 0.0,
+   "pib_pc": 42893.92
+  },
+  "2022": {
+   "n_rel": 15.0,
+   "cita_40k": 1.0,
+   "cita_120k": 1.0,
+   "pib_pc": 47802.24
+  },
+  "2023": {
+   "n_rel": 18.0,
+   "cita_40k": 10.0,
+   "cita_120k": 6.0,
+   "pib_pc": 51693.92
+  },
+  "2024": {
+   "n_rel": 28.0,
+   "cita_40k": 16.0,
+   "cita_120k": 14.0,
+   "pib_pc": 55410.12
+  },
+  "2025": {
+   "n_rel": 42.0,
+   "cita_40k": 31.0,
+   "cita_120k": 17.0,
+   "pib_pc": NaN
+  },
+  "2026": {
+   "n_rel": 36.0,
+   "cita_40k": 24.0,
+   "cita_120k": 14.0,
+   "pib_pc": NaN
+  }
+ },
+ "io5a_por_decisao_real": {
+  "False": {
+   "n": 204,
+   "mediana": 130706938.42785746,
+   "q1": 6457570.827530768,
+   "q3": 566435571.7947512
+  },
+  "True": {
+   "n": 279,
+   "mediana": 9306157.210342804,
+   "q1": -1433575.052392323,
+   "q3": 106947274.68574134
+  }
+ },
+ "io5a_economia": {
+  "False": 0.1715686274509804,
+  "True": 0.26881720430107525
+ },
+ "reversao": {
+  "False": {
+   "False": 282,
+   "True": 110
+  },
+  "True": {
+   "False": 5,
+   "True": 232
+  }
+ },
+ "reversao_periodo": {
+  "2012–14|desf": {
+   "positivas": 2,
+   "n": 44,
+   "taxa": 0.045,
+   "ic_inf": 0.013,
+   "ic_sup": 0.151
+  },
+  "2012–14|fav": {
+   "positivas": 0,
+   "n": 25,
+   "taxa": 0.0,
+   "ic_inf": 0.0,
+   "ic_sup": 0.133
+  },
+  "2015–17|desf": {
+   "positivas": 8,
+   "n": 39,
+   "taxa": 0.205,
+   "ic_inf": 0.108,
+   "ic_sup": 0.355
+  },
+  "2015–17|fav": {
+   "positivas": 0,
+   "n": 32,
+   "taxa": 0.0,
+   "ic_inf": 0.0,
+   "ic_sup": 0.107
+  },
+  "2018–20|desf": {
+   "positivas": 24,
+   "n": 80,
+   "taxa": 0.3,
+   "ic_inf": 0.211,
+   "ic_sup": 0.408
+  },
+  "2018–20|fav": {
+   "positivas": 1,
+   "n": 35,
+   "taxa": 0.029,
+   "ic_inf": 0.005,
+   "ic_sup": 0.145
+  },
+  "2021–23|desf": {
+   "positivas": 27,
+   "n": 112,
+   "taxa": 0.241,
+   "ic_inf": 0.171,
+   "ic_sup": 0.328
+  },
+  "2021–23|fav": {
+   "positivas": 1,
+   "n": 67,
+   "taxa": 0.015,
+   "ic_inf": 0.003,
+   "ic_sup": 0.08
+  },
+  "2024–26|desf": {
+   "positivas": 49,
+   "n": 117,
+   "taxa": 0.419,
+   "ic_inf": 0.333,
+   "ic_sup": 0.509
+  },
+  "2024–26|fav": {
+   "positivas": 3,
+   "n": 78,
+   "taxa": 0.038,
+   "ic_inf": 0.013,
+   "ic_sup": 0.107
+  }
+ },
+ "modelo_A": {
+  "externa": {
+   "RC": 0.422,
+   "inf": 0.3,
+   "sup": 0.594,
+   "p": 0.0,
+   "n": 904
+  },
+  "procedimento": {
+   "RC": 5.821,
+   "inf": 3.057,
+   "sup": 11.084,
+   "p": 0.0,
+   "n": 904
+  },
+  "produto": {
+   "RC": 1.259,
+   "inf": 0.713,
+   "sup": 2.224,
+   "p": 0.427,
+   "n": 904
+  },
+  "oncologia": {
+   "RC": 0.618,
+   "inf": 0.369,
+   "sup": 1.036,
+   "p": 0.068,
+   "n": 904
+  },
+  "infectologia": {
+   "RC": 4.428,
+   "inf": 2.429,
+   "sup": 8.07,
+   "p": 0.0,
+   "n": 904
+  },
+  "genetica": {
+   "RC": 0.888,
+   "inf": 0.451,
+   "sup": 1.75,
+   "p": 0.732,
+   "n": 904
+  },
+  "ano": {
+   "RC": 0.989,
+   "inf": 0.949,
+   "sup": 1.031,
+   "p": 0.599,
+   "n": 904
+  }
+ },
+ "modelo_B": {
+  "log10_rcei_pib": {
+   "RC": 0.851,
+   "inf": 0.575,
+   "sup": 1.258,
+   "p": 0.418,
+   "n": 221
+  },
+  "externa": {
+   "RC": 0.727,
+   "inf": 0.38,
+   "sup": 1.388,
+   "p": 0.333,
+   "n": 221
+  },
+  "oncologia": {
+   "RC": 1.155,
+   "inf": 0.535,
+   "sup": 2.495,
+   "p": 0.713,
+   "n": 221
+  },
+  "pos_limiar": {
+   "RC": 1.241,
+   "inf": 0.692,
+   "sup": 2.225,
+   "p": 0.468,
+   "n": 221
+  },
+  "interacao_rcei_pos": {
+   "RC": 0.462,
+   "inf": 0.226,
+   "sup": 0.945,
+   "p": 0.034,
+   "n": 221
+  }
+ },
+ "ausencia_rcei": {
+  "Externa": {
+   "positivas": 180,
+   "n": 373,
+   "taxa": 0.483,
+   "ic_inf": 0.432,
+   "ic_sup": 0.533
+  },
+  "Interna": {
+   "positivas": 97,
+   "n": 365,
+   "taxa": 0.266,
+   "ic_inf": 0.223,
+   "ic_sup": 0.313
+  }
+ },
+ "taxa_com_sem_rcei": {
+  "False": {
+   "positivas": 314,
+   "n": 476,
+   "taxa": 0.66,
+   "ic_inf": 0.616,
+   "ic_sup": 0.701
+  },
+  "True": {
+   "positivas": 133,
+   "n": 283,
+   "taxa": 0.47,
+   "ic_inf": 0.413,
+   "ic_sup": 0.528
+  }
+ },
+ "modelo_B_min": {
+  "RC": 0.59,
+  "inf": 0.431,
+  "sup": 0.808,
+  "p": 0.001,
+  "n": 221
+ },
+ "modelo_B_max": {
+  "RC": 0.453,
+  "inf": 0.319,
+  "sup": 0.642,
+  "p": 0.0,
+  "n": 221
+ },
+ "modelo_B_sem_interacao": {
+  "log10_rcei_pib": {
+   "RC": 0.572,
+   "inf": 0.409,
+   "sup": 0.798,
+   "p": 0.001,
+   "n": 221
+  },
+  "externa": {
+   "RC": 0.782,
+   "inf": 0.419,
+   "sup": 1.461,
+   "p": 0.441,
+   "n": 221
+  },
+  "oncologia": {
+   "RC": 1.244,
+   "inf": 0.586,
+   "sup": 2.641,
+   "p": 0.57,
+   "n": 221
+  },
+  "pos_limiar": {
+   "RC": 1.187,
+   "inf": 0.651,
+   "sup": 2.164,
+   "p": 0.575,
+   "n": 221
+  }
+ },
+ "modelo_B_todos_niveis": {
+  "RC": 0.551,
+  "inf": 0.398,
+  "sup": 0.764,
+  "p": 0.0,
+  "n": 252
+ },
+ "pos2022_cenarios": {
+  "cenários cruzam um limiar": {
+   "positivas": 8,
+   "n": 17,
+   "taxa": 0.471,
+   "ic_inf": 0.262,
+   "ic_sup": 0.69
+  },
+  "todos >120 mil": {
+   "positivas": 23,
+   "n": 71,
+   "taxa": 0.324,
+   "ic_inf": 0.227,
+   "ic_sup": 0.439
+  },
+  "todos entre 40 e 120 mil": {
+   "positivas": 13,
+   "n": 18,
+   "taxa": 0.722,
+   "ic_inf": 0.491,
+   "ic_sup": 0.875
+  },
+  "todos ≤40 mil": {
+   "positivas": 30,
+   "n": 36,
+   "taxa": 0.833,
+   "ic_inf": 0.681,
+   "ic_sup": 0.921
+  }
+ },
+ "pos_acima120_favoraveis": [
+  {
+   "ano_pub": 2026,
+   "tecnologia": "Transplante de Células Progenitoras Hematopoéticas Alogênico",
+   "indicacao": "Pacientes com linfoma difuso de grandes células B recidivado após transplante de células progenitoras hematopoéticas autólogo",
+   "area": "Oncologia",
+   "tipo_demandante": "governo_federal",
+   "rcei_qaly": 145000.0,
+   "rcei_qaly_min": 145000.0,
+   "rcei_qaly_max": 145266.21,
+   "rcei_qaly_pagina": 12.0,
+   "id": "c664398d32"
+  },
+  {
+   "ano_pub": 2026,
+   "tecnologia": "Iptacopana",
+   "indicacao": "adultos com hemoglobinúria paroxística noturna previamente tratados com inibidor de C5 e com hemoglobina <10 g/dL",
+   "area": "Hematologia",
+   "tipo_demandante": "empresa",
+   "rcei_qaly": 490146.0,
+   "rcei_qaly_min": 490146.0,
+   "rcei_qaly_max": 1268782.0,
+   "rcei_qaly_pagina": 11.0,
+   "id": "0ada916bd7"
+  },
+  {
+   "ano_pub": 2026,
+   "tecnologia": "Adalimumabe",
+   "indicacao": "Uveítes não infecciosas em crianças e adolescentes não associadas à artrite idiopática juvenil",
+   "area": "Oftalmologia",
+   "tipo_demandante": "governo_federal",
+   "rcei_qaly": 130252.93,
+   "rcei_qaly_min": 130252.93,
+   "rcei_qaly_max": 130252.93,
+   "rcei_qaly_pagina": 14.0,
+   "id": "970d5b6bd5"
+  },
+  {
+   "ano_pub": 2026,
+   "tecnologia": "Lenalidomida",
+   "indicacao": "Mieloma múltiplo recém-diagnosticados que foram submetidos ao transplante de células-tronco",
+   "area": "Hematologia",
+   "tipo_demandante": "sociedade_academia_justica",
+   "rcei_qaly": 134000.0,
+   "rcei_qaly_min": 134000.0,
+   "rcei_qaly_max": 134000.0,
+   "rcei_qaly_pagina": 11.0,
+   "id": "b27ba90532"
+  },
+  {
+   "ano_pub": 2025,
+   "tecnologia": "Emicizumabe",
+   "indicacao": "Hemofilia A grave ou com nível de atividade de fator VIII inferior a 2%, sem anticorpos inibidores do fator VIII, com até 6 anos de idade no início do tratamento.",
+   "area": "Hematologia",
+   "tipo_demandante": "empresa",
+   "rcei_qaly": 1716401.0,
+   "rcei_qaly_min": 1716401.0,
+   "rcei_qaly_max": 1716401.0,
+   "rcei_qaly_pagina": 12.0,
+   "id": "651d2a0ee5"
+  },
+  {
+   "ano_pub": 2025,
+   "tecnologia": "Micofenolato de sódio",
+   "indicacao": "Síndrome nefrótica primária em crianças e adolescentes",
+   "area": "Nefrologia/Urologia",
+   "tipo_demandante": "governo_federal",
+   "rcei_qaly": 524722.0,
+   "rcei_qaly_min": 524722.0,
+   "rcei_qaly_max": 524722.0,
+   "rcei_qaly_pagina": 12.0,
+   "id": "a6c089e8aa"
+  },
+  {
+   "ano_pub": 2025,
+   "tecnologia": "Larotrectinibe",
+   "indicacao": "Pacientes pediátricos com tumores sólidos localmente avançados ou metastáticos positivos para fusão do gene NTRK",
+   "area": "Oncologia",
+   "tipo_demandante": "sociedade_academia_justica",
+   "rcei_qaly": 718891.17,
+   "rcei_qaly_min": 718891.17,
+   "rcei_qaly_max": 718891.17,
+   "rcei_qaly_pagina": 14.0,
+   "id": "40e3879aa1"
+  },
+  {
+   "ano_pub": 2025,
+   "tecnologia": "Trastuzumabe",
+   "indicacao": "Adultos com câncer de estômago ou da junção esofagogástrica, avançado ou metastático, HER2+ e não tratados anteriormente (1ª linha)",
+   "area": "Oncologia",
+   "tipo_demandante": "governo_federal",
+   "rcei_qaly": 134884.96,
+   "rcei_qaly_min": 134884.96,
+   "rcei_qaly_max": 134884.96,
+   "rcei_qaly_pagina": 13.0,
+   "id": "f124fce68d"
+  },
+  {
+   "ano_pub": 2025,
+   "tecnologia": "Deferiprona",
+   "indicacao": "Sobrecarga de ferro em pacientes com doença falciforme",
+   "area": "Hematologia",
+   "tipo_demandante": "governo_federal",
+   "rcei_qaly": 1929582.79,
+   "rcei_qaly_min": 1929582.79,
+   "rcei_qaly_max": 1929582.79,
+   "rcei_qaly_pagina": 12.0,
+   "id": "2f16614a74"
+  },
+  {
+   "ano_pub": 2025,
+   "tecnologia": "Vacina vírus sincicial respiratório A e B (recombinante)",
+   "indicacao": "Prevenção da doença do trato respiratório inferior causada pelo vírus sincicial respiratório (VSR) em crianças até os 6 meses de idade",
+   "area": "Imunologia/Alergia",
+   "tipo_demandante": "empresa",
+   "rcei_qaly": 148030.45,
+   "rcei_qaly_min": 148000.0,
+   "rcei_qaly_max": 180300.5,
+   "rcei_qaly_pagina": 12.0,
+   "id": "c412a2492a"
+  },
+  {
+   "ano_pub": 2025,
+   "tecnologia": "Betadinutuximabe",
+   "indicacao": "Neuroblastoma de alto risco (HRNB) na fase de manutenção",
+   "area": "Oncologia",
+   "tipo_demandante": "empresa",
+   "rcei_qaly": 305660.33,
+   "rcei_qaly_min": 305660.33,
+   "rcei_qaly_max": 305709.02,
+   "rcei_qaly_pagina": 12.0,
+   "id": "309271b084"
+  },
+  {
+   "ano_pub": 2025,
+   "tecnologia": "Ponatinibe",
+   "indicacao": "Resgate de pacientes com leucemia mieloide crônica em que houve falha aos inibidores de tirosina quinase de segunda geração",
+   "area": "Oncologia",
+   "tipo_demandante": "sociedade_academia_justica",
+   "rcei_qaly": 288287.38,
+   "rcei_qaly_min": 288287.38,
+   "rcei_qaly_max": 288287.38,
+   "rcei_qaly_pagina": 13.0,
+   "id": "79dd11abd7"
+  },
+  {
+   "ano_pub": 2024,
+   "tecnologia": "Maribavir",
+   "indicacao": "Citomegalovírus refratário, com ou sem resistência, em pacientes adultos pós-transplantes",
+   "area": "Infectologia",
+   "tipo_demandante": "empresa",
+   "rcei_qaly": 121606.06,
+   "rcei_qaly_min": 121606.06,
+   "rcei_qaly_max": 121606.06,
+   "rcei_qaly_pagina": 12.0,
+   "id": "7f8e85163b"
+  },
+  {
+   "ano_pub": 2024,
+   "tecnologia": "Dispositivo de Assistência Ventricular Esquerda",
+   "indicacao": "De fluxo contínuo e centrífugo para pacientes com insuficiência cardíaca avançada do ventrículo esquerdo, inelegíveis ao transplante de coração (terapia de destino).",
+   "area": "Cardiovascular",
+   "tipo_demandante": "empresa",
+   "rcei_qaly": 190646.81,
+   "rcei_qaly_min": 190646.81,
+   "rcei_qaly_max": 190646.81,
+   "rcei_qaly_pagina": 13.0,
+   "id": "3f6d7f6ccd"
+  },
+  {
+   "ano_pub": 2024,
+   "tecnologia": "Insulinas análogas de ação prolongada",
+   "indicacao": "Diabetes Mellitus tipo 2.",
+   "area": "Endocrinologia",
+   "tipo_demandante": "governo_federal",
+   "rcei_qaly": 1546181.23,
+   "rcei_qaly_min": 1546181.23,
+   "rcei_qaly_max": 1546181.23,
+   "rcei_qaly_pagina": 11.0,
+   "id": "f479ea6c66"
+  },
+  {
+   "ano_pub": 2024,
+   "tecnologia": "TSH recombinante",
+   "indicacao": "Diagnóstico de carcinoma diferenciado de tireoide com indicação de iodo radioativo e contraindicação à indução de hipotireoidismo endógeno ou incapacidade de produção do TSH endógeno",
+   "area": "Oncologia",
+   "tipo_demandante": "governo_federal",
+   "rcei_qaly": 211710.0,
+   "rcei_qaly_min": 211710.0,
+   "rcei_qaly_max": 211710.0,
+   "rcei_qaly_pagina": 9.0,
+   "id": "d2a6389ad9"
+  },
+  {
+   "ano_pub": 2024,
+   "tecnologia": "Tafamidis 61mg",
+   "indicacao": "Cardiopatia amiloide associada à transtirretina (selvagem ou hereditária), classe NYHA II e III acima de 60 anos de idade",
+   "area": "Cardiovascular",
+   "tipo_demandante": "empresa",
+   "rcei_qaly": 121659.66,
+   "rcei_qaly_min": 121659.66,
+   "rcei_qaly_max": 121659.66,
+   "rcei_qaly_pagina": 13.0,
+   "id": "dccb086ccd"
+  },
+  {
+   "ano_pub": 2024,
+   "tecnologia": "Pamoato de pasireotida",
+   "indicacao": "Acromegalia",
+   "area": "Endocrinologia",
+   "tipo_demandante": "empresa",
+   "rcei_qaly": 155460.35,
+   "rcei_qaly_min": 155460.35,
+   "rcei_qaly_max": 155460.35,
+   "rcei_qaly_pagina": 15.0,
+   "id": "122ee2b9c8"
+  },
+  {
+   "ano_pub": 2024,
+   "tecnologia": "Mepolizumabe",
+   "indicacao": "Asma eosinofílica grave refratária entre 6 e 17 anos de idade",
+   "area": "Pneumologia",
+   "tipo_demandante": "governo_federal",
+   "rcei_qaly": 216922.61,
+   "rcei_qaly_min": 216922.61,
+   "rcei_qaly_max": 216922.61,
+   "rcei_qaly_pagina": 12.0,
+   "id": "589668da4f"
+  },
+  {
+   "ano_pub": 2023,
+   "tecnologia": "Inibidor de C1 esterase derivado do plasma humano",
+   "indicacao": "Crises de angioedema hereditário tipos I e II, condicionado ao uso restrito hospitalar",
+   "area": "Imunologia/Alergia",
+   "tipo_demandante": "empresa",
+   "rcei_qaly": 9625501.47,
+   "rcei_qaly_min": 9625501.47,
+   "rcei_qaly_max": 9625501.47,
+   "rcei_qaly_pagina": 13.0,
+   "id": "4d84050517"
+  },
+  {
+   "ano_pub": 2023,
+   "tecnologia": "Acetato de icatibanto",
+   "indicacao": "Crises de angioedema hereditário tipos I e II, condicionado ao uso restrito hospitalar",
+   "area": "Imunologia/Alergia",
+   "tipo_demandante": "empresa",
+   "rcei_qaly": 2722440.88,
+   "rcei_qaly_min": 2722440.88,
+   "rcei_qaly_max": 2722440.88,
+   "rcei_qaly_pagina": 15.0,
+   "id": "05b4237bc2"
+  },
+  {
+   "ano_pub": 2023,
+   "tecnologia": "Elexacaftor + Tezacaftor + Ivacaftor (combinação)",
+   "indicacao": "Fibrose cística com 6 anos de idade ou mais com ao menos uma mutação f508del no gene regulador de condução transmembrana de fibrose cística.",
+   "area": "Pneumologia",
+   "tipo_demandante": "empresa",
+   "rcei_qaly": 576521.0,
+   "rcei_qaly_min": 576521.0,
+   "rcei_qaly_max": 576521.0,
+   "rcei_qaly_pagina": 14.0,
+   "id": "a43ed36d1e"
+  },
+  {
+   "ano_pub": 2023,
+   "tecnologia": "Alfagalsidase",
+   "indicacao": "Tratamento da doença de Fabry clássica em pacientes a partir dos sete anos de idade",
+   "area": "Genética",
+   "tipo_demandante": "empresa",
+   "rcei_qaly": 213473.0,
+   "rcei_qaly_min": 213473.0,
+   "rcei_qaly_max": 213473.0,
+   "rcei_qaly_pagina": 10.0,
+   "id": "3d98d46d83"
+  }
+ ],
+ "pos_abaixo40_desfavoraveis": [
+  {
+   "ano_pub": 2026,
+   "tecnologia": "Toxina botulínica A",
+   "indicacao": "Tratamento profilático de migrânea crônica em adultos que apresentaram resposta inadequada, intolerância ou são contraindicados a pelo menos 3 medicamentos profiláticos",
+   "area": "Neurologia",
+   "tipo_demandante": "empresa",
+   "rcei_qaly": 8633.0,
+   "rcei_qaly_min": 7407.0,
+   "rcei_qaly_max": 13954.0,
+   "rcei_qaly_pagina": 14.0,
+   "id": "f59aaaab93"
+  },
+  {
+   "ano_pub": 2026,
+   "tecnologia": "Pertuzumabe em combinação com trastuzumabe e quimioterapia",
+   "indicacao": "Tratamento neoadjuvante de pacientes com câncer de mama HER2-positivo inicial",
+   "area": "Oncologia",
+   "tipo_demandante": "empresa",
+   "rcei_qaly": 29951.94,
+   "rcei_qaly_min": 29951.94,
+   "rcei_qaly_max": 29951.94,
+   "rcei_qaly_pagina": 14.0,
+   "id": "261997a996"
+  },
+  {
+   "ano_pub": 2025,
+   "tecnologia": "Dapagliflozina",
+   "indicacao": "Pacientes adultos com insuficiência cardíaca com fração de ejeção ligeiramente reduzida ou preservada (FEVE > 40%), classe funcional NYHA II a IV e em uso de terapia padrão.",
+   "area": "Cardiovascular",
+   "tipo_demandante": "empresa",
+   "rcei_qaly": 20493.13,
+   "rcei_qaly_min": 20493.13,
+   "rcei_qaly_max": 20493.13,
+   "rcei_qaly_pagina": 11.0,
+   "id": "5ac1783234"
+  },
+  {
+   "ano_pub": 2025,
+   "tecnologia": "Finerenona",
+   "indicacao": "Doença renal crônica estágios 3 e 4 com albuminúria associada ao diabetes tipo 2",
+   "area": "Nefrologia/Urologia",
+   "tipo_demandante": "empresa",
+   "rcei_qaly": 7561.57,
+   "rcei_qaly_min": 7561.57,
+   "rcei_qaly_max": 9586.9,
+   "rcei_qaly_pagina": 11.0,
+   "id": "a7dfaecee7"
+  },
+  {
+   "ano_pub": 2025,
+   "tecnologia": "Bosutinibe",
+   "indicacao": "Segunda linha de pacientes com leucemia mieloide crônica com cromossomo Philadelphia positivo com resistência ou intolerância a pelo menos uma terapia prévia, incluindo imatinibe",
+   "area": "Oncologia",
+   "tipo_demandante": "empresa",
+   "rcei_qaly": 18186.86,
+   "rcei_qaly_min": 18186.86,
+   "rcei_qaly_max": 18186.86,
+   "rcei_qaly_pagina": 12.0,
+   "id": "5f1f4db35e"
+  },
+  {
+   "ano_pub": 2025,
+   "tecnologia": "Sistema de monitorização contínuo de glicose",
+   "indicacao": "Monitoramento da glicose em pacientes com Diabetes Mellitus tipo 1 e 2",
+   "area": "Endocrinologia",
+   "tipo_demandante": "sociedade_academia_justica",
+   "rcei_qaly": 26384.43,
+   "rcei_qaly_min": 26384.43,
+   "rcei_qaly_max": 39872.33,
+   "rcei_qaly_pagina": 13.0,
+   "id": "ad14a314f2"
+  }
+ ],
+ "aglomeracao_40000": {
+  "abaixo_20pct": 4,
+  "acima_20pct": 2
+ },
+ "aglomeracao_120000": {
+  "abaixo_20pct": 11,
+  "acima_20pct": 7
+ }
+}

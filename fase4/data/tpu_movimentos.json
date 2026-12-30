@@ -1,0 +1,1300 @@
+{
+"26": {
+"nome": "Distribuição",
+"pais": [
+18
+]
+},
+"123": {
+"nome": "Remessa",
+"pais": [
+48
+]
+},
+"22": {
+"nome": "Baixa Definitiva",
+"pais": [
+18
+]
+},
+"132": {
+"nome": "Recebimento",
+"pais": [
+48
+]
+},
+"848": {
+"nome": "Trânsito em julgado",
+"pais": [
+48
+]
+},
+"246": {
+"nome": "Definitivo",
+"pais": [
+861
+]
+},
+"12164": {
+"nome": "Outras Decisões",
+"pais": [
+3
+]
+},
+"332": {
+"nome": "Tutela Provisória",
+"pais": [
+817
+]
+},
+"981": {
+"nome": "Recebimento",
+"pais": [
+18
+]
+},
+"219": {
+"nome": "Procedência",
+"pais": [
+385
+]
+},
+"982": {
+"nome": "Remessa",
+"pais": [
+18
+]
+},
+"36": {
+"nome": "Redistribuição",
+"pais": [
+18
+]
+},
+"941": {
+"nome": "Incompetência",
+"pais": [
+11
+]
+},
+"12215": {
+"nome": "Processo devolvido à Secretaria",
+"pais": [
+48
+]
+},
+"239": {
+"nome": "Não-Provimento",
+"pais": [
+385
+]
+},
+"785": {
+"nome": "Tutela Provisória",
+"pais": [
+968
+]
+},
+"12283": {
+"nome": "Confirmada",
+"pais": [
+12281
+]
+},
+"12200": {
+"nome": "Mérito",
+"pais": [
+12199
+]
+},
+"849": {
+"nome": "Reativação",
+"pais": [
+48
+]
+},
+"220": {
+"nome": "Improcedência",
+"pais": [
+385
+]
+},
+"11022": {
+"nome": "Julgamento em Diligência",
+"pais": [
+11021
+]
+},
+"339": {
+"nome": "Liminar",
+"pais": [
+817
+]
+},
+"10966": {
+"nome": "Mudança de Classe Processual",
+"pais": [
+48
+]
+},
+"12142": {
+"nome": "Mudança de Parte",
+"pais": [
+48
+]
+},
+"200": {
+"nome": "Não-Acolhimento de Embargos de Declaração",
+"pais": [
+385
+]
+},
+"14738": {
+"nome": "Retificação de Classe Processual",
+"pais": [
+48
+]
+},
+"14739": {
+"nome": "Evolução da Classe Processual",
+"pais": [
+48
+]
+},
+"196": {
+"nome": "Extinção da execução ou do cumprimento da sentença",
+"pais": [
+385
+]
+},
+"12104": {
+"nome": "Inclusão em pauta",
+"pais": [
+12103
+]
+},
+"12115": {
+"nome": "Para Julgamento",
+"pais": [
+12104
+]
+},
+"12143": {
+"nome": "Mudança de Assunto Processual",
+"pais": [
+48
+]
+},
+"12293": {
+"nome": "Ato cumprido pela parte ou interessado (sem atributo)",
+"pais": [
+12292
+]
+},
+"12185": {
+"nome": "Decisão Interlocutória de Mérito",
+"pais": [
+3
+]
+},
+"787": {
+"nome": "Gratuidade da Justiça",
+"pais": [
+817
+]
+},
+"898": {
+"nome": "Por decisão judicial",
+"pais": [
+25
+]
+},
+"463": {
+"nome": "Desistência",
+"pais": [
+456
+]
+},
+"11024": {
+"nome": "Assistência Judiciária Gratuita",
+"pais": [
+11023
+]
+},
+"493": {
+"nome": "Entrega em carga/vista",
+"pais": [
+48
+]
+},
+"461": {
+"nome": "Ausência das condições da ação",
+"pais": [
+456
+]
+},
+"12066": {
+"nome": "Cumprimento de Levantamento da Suspensão ",
+"pais": [
+48
+]
+},
+"12548": {
+"nome": "Expedição de alvará de levantamento",
+"pais": [
+11009
+]
+},
+"12270": {
+"nome": "Documento",
+"pais": [
+12269
+]
+},
+"237": {
+"nome": "Provimento",
+"pais": [
+385
+]
+},
+"221": {
+"nome": "Procedência em Parte",
+"pais": [
+385
+]
+},
+"12116": {
+"nome": "Para Julgamento",
+"pais": [
+12105
+]
+},
+"14736": {
+"nome": "Inclusão no Juízo 100% Digital",
+"pais": [
+48
+]
+},
+"12444": {
+"nome": "deferimento",
+"pais": [
+3
+]
+},
+"12295": {
+"nome": "Depósito de Bens/Dinheiro",
+"pais": [
+12292
+]
+},
+"198": {
+"nome": "Acolhimento de Embargos de Declaração",
+"pais": [
+385
+]
+},
+"238": {
+"nome": "Provimento em Parte",
+"pais": [
+385
+]
+},
+"12296": {
+"nome": "Registro Processual",
+"pais": [
+18
+]
+},
+"15101": {
+"nome": "Conclusão",
+"pais": [
+12289
+]
+},
+"464": {
+"nome": "Ação intransmissível",
+"pais": [
+456
+]
+},
+"12067": {
+"nome": "Levantamento da Suspensão ou Dessobrestamento",
+"pais": [
+3
+]
+},
+"12387": {
+"nome": "Decisão de Saneamento e Organização",
+"pais": [
+3
+]
+},
+"12252": {
+"nome": "Sentença confirmada",
+"pais": [
+385
+]
+},
+"792": {
+"nome": "Liminar",
+"pais": [
+968
+]
+},
+"12187": {
+"nome": "Homologação de Decisão de Juiz Leigo",
+"pais": [
+385
+]
+},
+"14904": {
+"nome": "Agendada",
+"pais": [
+14901
+]
+},
+"454": {
+"nome": "Indeferimento da petição inicial",
+"pais": [
+456
+]
+},
+"889": {
+"nome": "Tutela Provisória",
+"pais": [
+888
+]
+},
+"12430": {
+"nome": "Arquivamento",
+"pais": [
+1013
+]
+},
+"459": {
+"nome": "Ausência de pressupostos processuais",
+"pais": [
+456
+]
+},
+"11385": {
+"nome": "Execução/Cumprimento de Sentença Iniciada (o)",
+"pais": [
+48
+]
+},
+"1059": {
+"nome": "Sem efeito suspensivo",
+"pais": [
+1060
+]
+},
+"12740": {
+"nome": "de Conciliação",
+"pais": [
+970
+]
+},
+"12648": {
+"nome": "Determinação de Diligência",
+"pais": [
+1013
+]
+},
+"458": {
+"nome": "Abandono da causa",
+"pais": [
+456
+]
+},
+"893": {
+"nome": "Desarquivamento",
+"pais": [
+48
+]
+},
+"12268": {
+"nome": "Em Secretaria",
+"pais": [
+12263
+]
+},
+"230": {
+"nome": "Recurso prejudicado",
+"pais": [
+218
+]
+},
+"12174": {
+"nome": "Enviada ao Tribunal/Ente Devedor",
+"pais": [
+12173
+]
+},
+"265": {
+"nome": "Recurso Extraordinário com repercussão geral",
+"pais": [
+25
+]
+},
+"12065": {
+"nome": "Cumprimento de Suspensão ou Sobrestamento",
+"pais": [
+48
+]
+},
+"479": {
+"nome": "Custas",
+"pais": [
+16
+]
+},
+"12255": {
+"nome": "Redistribuição por prevenção",
+"pais": [
+1013
+]
+},
+"12529": {
+"nome": "Decisão",
+"pais": [
+12524
+]
+},
+"871": {
+"nome": "Acolhimento em parte de Embargos de Declaração",
+"pais": [
+385
+]
+},
+"12311": {
+"nome": "Pedido de inclusão",
+"pais": [
+12310
+]
+},
+"12457": {
+"nome": "Expedição de precatório/rpv",
+"pais": [
+1013
+]
+},
+"417": {
+"nome": "Inclusão em pauta",
+"pais": [
+48
+]
+},
+"11983": {
+"nome": "Retificação de movimento",
+"pais": [
+48
+]
+},
+"15164": {
+"nome": "Não Acolhimento de Embargos de Declaração",
+"pais": [
+3
+]
+},
+"1063": {
+"nome": "Determinação de arquivamento de procedimentos investigatórios",
+"pais": [
+1013
+]
+},
+"12176": {
+"nome": "Paga",
+"pais": [
+12173
+]
+},
+"11380": {
+"nome": "Autor falecido e sem habilitação de sucessores",
+"pais": [
+456
+]
+},
+"11020": {
+"nome": "Requisição de Informações",
+"pais": [
+11009
+]
+},
+"12455": {
+"nome": "Indeferimento",
+"pais": [
+3
+]
+},
+"235": {
+"nome": "Não Conhecimento de recurso",
+"pais": [
+218
+]
+},
+"12203": {
+"nome": "Adiado",
+"pais": [
+12198
+]
+},
+"12646": {
+"nome": "Determinada a Redistribuição",
+"pais": [
+1013
+]
+},
+"12306": {
+"nome": "Perito",
+"pais": [
+12300
+]
+},
+"12254": {
+"nome": "Sentença desconstituída",
+"pais": [
+385
+]
+},
+"135": {
+"nome": "Apensamento",
+"pais": [
+48
+]
+},
+"12253": {
+"nome": "Sentença confirmada em parte",
+"pais": [
+385
+]
+},
+"432": {
+"nome": "Recurso Extraordinário",
+"pais": [
+207
+]
+},
+"961": {
+"nome": "Suscitação de Conflito de Competência",
+"pais": [
+3
+]
+},
+"15417": {
+"nome": "Migração de Sistema Eletrônico",
+"pais": [
+48
+]
+},
+"12325": {
+"nome": "Perda do objeto",
+"pais": [
+456
+]
+},
+"11012": {
+"nome": "Conflito de Competência",
+"pais": [
+11025
+]
+},
+"14903": {
+"nome": "Determinada/Designada",
+"pais": [
+14901
+]
+},
+"118": {
+"nome": "Protocolo de Petição",
+"pais": [
+48
+]
+},
+"236": {
+"nome": "Negação de Seguimento",
+"pais": [
+218
+]
+},
+"12313": {
+"nome": "Pedido de Inclusão em Pauta de Sessão Virtual",
+"pais": [
+12310
+]
+},
+"15162": {
+"nome": "Acolhimento de Embargos de Declaração",
+"pais": [
+3
+]
+},
+"12619": {
+"nome": "Recebimento do CEJUSC ou Centros de Conciliação/Mediação",
+"pais": [
+48
+]
+},
+"456": {
+"nome": "Extinção",
+"pais": [
+218
+]
+},
+"15216": {
+"nome": "Determinação de Citação",
+"pais": [
+11009
+]
+},
+"12307": {
+"nome": "Decretação de revelia",
+"pais": [
+3
+]
+},
+"12614": {
+"nome": "Remessa para o CEJUSC ou Centros de Conciliação/Mediação",
+"pais": [
+48
+]
+},
+"15085": {
+"nome": "Emenda à Inicial",
+"pais": [
+1013
+]
+},
+"12205": {
+"nome": "Retirado",
+"pais": [
+12198
+]
+},
+"892": {
+"nome": "Liminar",
+"pais": [
+888
+]
+},
+"944": {
+"nome": "Desistência de Recurso",
+"pais": [
+378
+]
+},
+"488": {
+"nome": "Cancelamento de Distribuição",
+"pais": [
+18
+]
+},
+"14974": {
+"nome": "Levantamento da Causa Suspensiva ou de Sobrestamento",
+"pais": [
+48
+]
+},
+"245": {
+"nome": "Provisório",
+"pais": [
+861
+]
+},
+"460": {
+"nome": "Perempção, litispendência ou coisa julgada",
+"pais": [
+456
+]
+},
+"11373": {
+"nome": "Anulação de sentença/acórdão",
+"pais": [
+218
+]
+},
+"272": {
+"nome": "A depender do julgamento de outra causa, de outro juízo ou declaração incidente",
+"pais": [
+25
+]
+},
+"83": {
+"nome": "Cancelamento da distribuição",
+"pais": [
+3
+]
+},
+"433": {
+"nome": "Recurso Especial",
+"pais": [
+207
+]
+},
+"347": {
+"nome": "Tutela Provisória",
+"pais": [
+157
+]
+},
+"11379": {
+"nome": "Incompetência em razão da pessoa",
+"pais": [
+456
+]
+},
+"11378": {
+"nome": "Incompetência territorial",
+"pais": [
+456
+]
+},
+"12214": {
+"nome": "Processo Encaminhado",
+"pais": [
+48
+]
+},
+"12175": {
+"nome": "Preparada para Envio",
+"pais": [
+12173
+]
+},
+"897": {
+"nome": "Retirada de pauta",
+"pais": [
+48
+]
+},
+"466": {
+"nome": "Homologação de Transação",
+"pais": [
+385
+]
+},
+"193": {
+"nome": "Julgamento",
+"pais": [
+1
+]
+},
+"334": {
+"nome": "Gratuidade da Justiça",
+"pais": [
+968
+]
+},
+"12749": {
+"nome": "de Instrução",
+"pais": [
+970
+]
+},
+"970": {
+"nome": "Audiência",
+"pais": [
+48
+]
+},
+"394": {
+"nome": "Com efeito suspensivo",
+"pais": [
+1060
+]
+},
+"14732": {
+"nome": "Conversão de Autos Físicos em Eletrônicos",
+"pais": [
+48
+]
+},
+"972": {
+"nome": "Provimento Monocrático",
+"pais": [
+385
+]
+},
+"12303": {
+"nome": "Defensor Dativo",
+"pais": [
+12300
+]
+},
+"901": {
+"nome": "Negação Monocrática de Provimento",
+"pais": [
+385
+]
+},
+"11796": {
+"nome": "Declaração de competência em conflito",
+"pais": [
+385
+]
+},
+"11377": {
+"nome": "Inadmissibilidade do procedimento sumaríssimo",
+"pais": [
+456
+]
+},
+"14975": {
+"nome": "Suspensão/Sobrestamento por Recurso Extraordinário com Repercussão Geral",
+"pais": [
+14974
+]
+},
+"14093": {
+"nome": "Voto do Relator",
+"pais": [
+14092
+]
+},
+"12309": {
+"nome": "Retirada",
+"pais": [
+12103
+]
+},
+"11975": {
+"nome": "Recurso Especial repetitivo",
+"pais": [
+25
+]
+},
+"14096": {
+"nome": "Audiência Pública",
+"pais": [
+970
+]
+},
+"12766": {
+"nome": "Por Divergência de Entendimento com o STF",
+"pais": [
+12765
+]
+},
+"14234": {
+"nome": "Acolhimento em Parte",
+"pais": [
+14231
+]
+},
+"12750": {
+"nome": "de Instrução e Julgamento",
+"pais": [
+970
+]
+},
+"12150": {
+"nome": "Impedimento",
+"pais": [
+11
+]
+},
+"12258": {
+"nome": "Emissão de juízo de retratação pelo Órgão Julgador",
+"pais": [
+385
+]
+},
+"25": {
+"nome": "Suspensão ou Sobrestamento",
+"pais": [
+3
+]
+},
+"14961": {
+"nome": "Erro ou Recusa na Comunicação",
+"pais": [
+12281
+]
+},
+"12271": {
+"nome": "Petição",
+"pais": [
+12269
+]
+},
+"442": {
+"nome": "Segurança",
+"pais": [
+210
+]
+},
+"12621": {
+"nome": "Recebimento no CEJUSC ou Centros de Conciliação/Mediação",
+"pais": [
+48
+]
+},
+"15621": {
+"nome": "Negação de Seguimento ao Recurso Extraordinário (Tema RG)",
+"pais": [
+3
+]
+},
+"15562": {
+"nome": "Por Divergência de Entendimento com o STF",
+"pais": [
+15561
+]
+},
+"268": {
+"nome": "Morte ou perda da capacidade",
+"pais": [
+25
+]
+},
+"15163": {
+"nome": "Acolhimento em Parte de Embargos de Declaração",
+"pais": [
+3
+]
+},
+"190": {
+"nome": "Reforma de decisão anterior",
+"pais": [
+3
+]
+},
+"218": {
+"nome": "Sem Resolução de Mérito",
+"pais": [
+193
+]
+},
+"12261": {
+"nome": "Emenda a inicial",
+"pais": [
+160
+]
+},
+"446": {
+"nome": "Segurança",
+"pais": [
+212
+]
+},
+"348": {
+"nome": "Liminar",
+"pais": [
+157
+]
+},
+"15086": {
+"nome": "Deferimento em Parte",
+"pais": [
+3
+]
+},
+"14099": {
+"nome": "Homologação de Acordo em Execução ou em Cumprimento de Sentença",
+"pais": [
+385
+]
+},
+"804": {
+"nome": "Recurso",
+"pais": [
+163
+]
+},
+"371": {
+"nome": "Incompetência",
+"pais": [
+133
+]
+},
+"242": {
+"nome": "Conhecimento em Parte e Não-Provimento ou Denegação",
+"pais": [
+385
+]
+},
+"275": {
+"nome": "Força maior",
+"pais": [
+25
+]
+},
+"18": {
+"nome": "Distribuidor",
+"pais": [
+14
+]
+},
+"48": {
+"nome": "Escrivão/Diretor de Secretaria/Secretário Jurídico",
+"pais": [
+14
+]
+},
+"861": {
+"nome": "Arquivamento",
+"pais": [
+48
+]
+},
+"3": {
+"nome": "Decisão",
+"pais": [
+1
+]
+},
+"817": {
+"nome": "Concessão",
+"pais": [
+3
+]
+},
+"385": {
+"nome": "Com Resolução do Mérito",
+"pais": [
+193
+]
+},
+"11": {
+"nome": "Declaração",
+"pais": [
+3
+]
+},
+"968": {
+"nome": "Não-Concessão",
+"pais": [
+3
+]
+},
+"12281": {
+"nome": "Comunicação eletrônica",
+"pais": [
+48
+]
+},
+"12199": {
+"nome": "Julgado",
+"pais": [
+12198
+]
+},
+"11021": {
+"nome": "Conversão",
+"pais": [
+11009
+]
+},
+"12103": {
+"nome": "Pauta",
+"pais": [
+48
+]
+},
+"12292": {
+"nome": "Ato cumprido pela parte ou interessado",
+"pais": [
+48
+]
+},
+"11023": {
+"nome": "Concessão",
+"pais": [
+11009
+]
+},
+"11009": {
+"nome": "Despacho",
+"pais": [
+1
+]
+},
+"12269": {
+"nome": "Desentranhamento",
+"pais": [
+48
+]
+},
+"12105": {
+"nome": "Inclusão em Pauta de Sessão Virtual",
+"pais": [
+12103
+]
+},
+"12289": {
+"nome": "Cancelamento",
+"pais": [
+48
+]
+},
+"14901": {
+"nome": "Perícia",
+"pais": [
+48
+]
+},
+"888": {
+"nome": "Concessão em parte",
+"pais": [
+3
+]
+},
+"1013": {
+"nome": "Determinação",
+"pais": [
+3
+]
+},
+"1060": {
+"nome": "Recurso",
+"pais": [
+160
+]
+},
+"12263": {
+"nome": "Intimação",
+"pais": [
+48
+]
+},
+"12173": {
+"nome": "Pequeno Valor",
+"pais": [
+12165
+]
+},
+"16": {
+"nome": "Cálculo",
+"pais": [
+15
+]
+},
+"12524": {
+"nome": "Juiz Leigo",
+"pais": [
+12522
+]
+},
+"12310": {
+"nome": "Pauta",
+"pais": [
+11009
+]
+},
+"12198": {
+"nome": "Deliberado em Sessão",
+"pais": [
+48
+]
+},
+"12300": {
+"nome": "Nomeação",
+"pais": [
+3
+]
+},
+"207": {
+"nome": "Não-Admissão",
+"pais": [
+3
+]
+},
+"11025": {
+"nome": "Suspensão ou Sobrestamento",
+"pais": [
+11009
+]
+},
+"378": {
+"nome": "Homologação",
+"pais": [
+3
+]
+},
+"157": {
+"nome": "Revogação",
+"pais": [
+3
+]
+},
+"1": {
+"nome": "Magistrado",
+"pais": []
+},
+"14092": {
+"nome": "Voto",
+"pais": [
+1
+]
+},
+"12765": {
+"nome": "Envio para Juízo de Retratação ",
+"pais": [
+3
+]
+},
+"14231": {
+"nome": "Impugnação ao Cumprimento de Sentença",
+"pais": [
+3
+]
+},
+"210": {
+"nome": "Concessão",
+"pais": [
+385
+]
+},
+"15561": {
+"nome": "Envio para Juízo de Retratação",
+"pais": [
+11009
+]
+},
+"160": {
+"nome": "Recebimento",
+"pais": [
+3
+]
+},
+"212": {
+"nome": "Denegação",
+"pais": [
+385
+]
+},
+"163": {
+"nome": "Não-Recebimento",
+"pais": [
+3
+]
+},
+"133": {
+"nome": "Acolhimento de exceção",
+"pais": [
+3
+]
+},
+"14": {
+"nome": "Serventuário",
+"pais": []
+},
+"12165": {
+"nome": "Requisição de Pagamento",
+"pais": [
+48
+]
+},
+"15": {
+"nome": "Contador",
+"pais": [
+14
+]
+},
+"12522": {
+"nome": "Auxiliar da Justiça",
+"pais": [
+14
+]
+}
+}

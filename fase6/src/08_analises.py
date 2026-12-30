@@ -1,0 +1,47 @@
+"""Distribuições, exposição por faixa de RCEI, associações e curvas por preço observado."""
+from c6 import *; import json, pathlib, pandas as pd, numpy as np, statsmodels.api as sm, statsmodels.formula.api as smf, warnings; warnings.filterwarnings("ignore")
+ROOT4B = pathlib.Path(__file__).resolve().parents[2]/"fase4b"; z = pd.read_csv(D6/"avaliacoes.csv"); R = {}; md = z[z.tipo.eq("Medicamento") & ~z.dup].copy(); md["instavel"] = md.dq.abs().lt(.005) | md.alerta.fillna("").str.contains("unidade|plausível")
+R["cobertura"] = dict(avaliacoes=len(z), medicamentos=len(md), trio=int(md.dc.notna().sum()), so_rcei=int(md.dc.isna().sum()), quadrantes=md.quadrante.value_counts().to_dict(), instaveis=int(md.instavel.sum()), por_ano=md.groupby("ano").size().to_dict())
+P = [1,5,10,25,50,75,90,95,99]
+def dist(v, w=None): v = v[v > 0]; return dict(n=len(v), media=float(v.mean()), geometrica=float(np.exp(np.log(v).mean())), dp=float(v.std()), **{f"p{p}": float(np.percentile(v, p)) for p in P}, iqr=float(np.percentile(v,75)-np.percentile(v,25)))
+ne = md[md.quadrante.eq("NE") & ~md.instavel]; R["dist"] = dist(ne.rcei_real); R["dist_trio"] = dist(ne[ne.dc.notna()].rcei_real); R["dist_dq"] = dist(ne.dq.dropna()); G = {}
+for nm, g in [("incorporado", ne[ne.decisao_positiva == True]), ("não incorporado", ne[ne.decisao_positiva == False]), ("até nov/2022", ne[ne.data_publicacao < "2022-11-01"]), ("após nov/2022", ne[ne.data_publicacao >= "2022-11-01"]), ("demanda interna", ne[ne.demanda.fillna("").str.contains("nterna")]), ("demanda externa", ne[ne.demanda.fillna("").str.contains("xterna")])]: G[nm] = dist(g.rcei_real)
+R["grupos"] = G; R["ano"] = {int(a): dict(n=len(g), p50=float(g.rcei_real.median())) for a, g in ne.groupby("ano") if len(g) >= 5}
+FX = [0,40e3,120e3,200e3,500e3,1e6,1e12]; LB = ["até 40 mil","40–120 mil","120–200 mil","200–500 mil","500 mil–1 mi","acima de 1 mi"]; ne["faixa"] = pd.cut(ne.rcei_real, FX, labels=LB); R["faixas"] = ne.groupby("faixa", observed=False).agg(n=("id","size"), incorporado=("decisao_positiva", lambda s: float(pd.to_numeric(s, errors="coerce").mean()))).to_dict("index")
+# --- fármaco -> faixa de RCEI entre TODAS as avaliações (indicação da compra é desconhecida)
+raiz = lambda s: re.sub(r"[aeo]$", "", re.findall(r"[a-z]{5,}", sa(s))[0]) if re.findall(r"[a-z]{5,}", sa(s)) else None
+ap = {}
+for x in ne[ne.tecnologia.notna()].itertuples():
+    for w in re.findall(r"[a-z]{7,}", sa(x.tecnologia)): ap.setdefault(re.sub(r"[aeo]$", "", w), []).append((x.rcei_real, x.id))
+ap.update({"delandistrogen": [(float(z[z.id.str.startswith("a7462b")].rcei_real.iloc[0]), "a7462b")]}); STOP = "tratament associad monoterapi combinaca intravenos sodic acetat cloridrat maleat linhas primeir segund adolescent paciente adultos meglumin vedotin terapia inibidor humana pegol solucao vacina enzimatic reposica".split()
+def rz(nome):
+    for w in re.findall(r"[a-z]{7,}", sa(nome)):
+        w = re.sub(r"[aeo]$", "", w)
+        if w in ap and w not in STOP: v = [a for a, _ in ap[w]]; return min(v), max(v), len(v)
+    return np.nan, np.nan, 0
+c = pd.read_csv(D5/"contratos_judiciais_itens.csv"); c["n2"] = c.nome.fillna(c.farmaco); g = c.groupby("n2").valor.sum().reset_index(); g[["rmin","rmax","nav"]] = [rz(x) for x in g.n2]; TT = g.valor.sum(); g.sort_values("valor", ascending=False).to_csv(D6/"exposicao_contratos_judiciais.csv", index=False)
+b = pd.read_parquet(D2/"aquisicoes.parquet", columns=["fonte","ano","nome_pdm","valor_real","tipo_compra","valor_suspeito","valor_nominal","uasg"]); b = b[(b.ano >= 2020) & b.uasg.ne("250005") & ~b.valor_suspeito & (b.valor_nominal < 1e8) & b.tipo_compra.notna()]; E = {}
+def exposicao(q, col, nome):
+    q = q.copy(); q["fmin"] = pd.cut(q.rmin, FX, labels=LB).astype(object).where(q.rmin.notna(), "sem RCEI/QALY localizada"); q["fmax"] = pd.cut(q.rmax, FX, labels=LB).astype(object).where(q.rmax.notna(), "sem RCEI/QALY localizada"); t = q[col].sum(); return {k: dict(pela_menor=float(q[q.fmin == k][col].sum()/t), pela_maior=float(q[q.fmax == k][col].sum()/t)) for k in LB+["sem RCEI/QALY localizada"]} | {"total_mi": float(t/1e6)}
+E["contratos judiciais do MS, 2023-26"] = exposicao(g, "valor", "ms")
+for tc, nm in (("JUDICIAL","compras judiciais, demais entes, 2020-26"), ("ADMINISTRATIVA","compras administrativas, demais entes, 2020-26")):
+    h = b[b.tipo_compra.eq(tc)].groupby("nome_pdm").valor_real.sum().reset_index(); h[["rmin","rmax","nav"]] = [rz(x) for x in h.nome_pdm]; E[nm] = exposicao(h, "valor_real", nm)
+R["exposicao"] = E
+# --- QALYs modelados condicionais: valor contratado / custo farmacêutico por tratamento completo do modelo (supõe entrega e persistência iguais às do modelo)
+from importlib import import_module; M = import_module("07_recalculo"); T = pd.read_csv(D6/"limiares_precos.csv"); rr = pd.read_csv(D6/"rcei_recalculadas.csv"); Q = []; CH = {"Vosoritida":"VOSORIT","Delandistrogeno (Elevidys)":"DELANDIST","Onasemnogeno (Zolgensma)":"ONASEMN","Alfagalsidase":"ALFAGALS","Patisirana":"PATISIR","Lumasirana":"LUMASIR","Nivolumabe":"NIVOLUM","Pembrolizumabe":"PEMBROL"}
+for x in T.itertuples():
+    if x.medicamento not in CH: continue
+    v = g[g.n2.str.upper().str.contains(CH[x.medicamento])].valor.sum(); D = x.dc_original-x.custo_nao_farmaceutico; j = rr[(rr.medicamento == x.medicamento) & rr.preco_tipo.isin(["Ministério (mediana)","judicial (mediana)","P50"])]; p = j[j.preco_tipo.eq("Ministério (mediana)")].preco; p = float(p.iloc[0]) if len(p) else x.preco_observado; cm = D*p/x.preco_modelo if x.medicamento != "Onasemnogeno (Zolgensma)" else p; n = v/cm; Q.append(dict(medicamento=x.medicamento, contratado_mi=v/1e6, custo_farmaco_tratamento_mi=cm/1e6, tratamentos_equivalentes=n, qaly_modelados=n*x.dq, rcei_ms=(x.custo_nao_farmaceutico+D*p/x.preco_modelo)/x.dq))
+pd.DataFrame(Q).to_csv(D6/"qaly_condicional_judicial.csv", index=False); print(pd.DataFrame(Q).round(2).to_string())
+# --- associações
+y = ne[ne.decisao_positiva.isin([True, False, "True", "False"])].copy(); y["fav"] = y.decisao_positiva.astype(str).eq("True").astype(int); y["lr"] = np.log10(y.rcei_real); y["pos22"] = (y.data_publicacao >= "2022-11-01").astype(int); y["interna"] = y.demanda.fillna("").str.contains("nterna").astype(int); y["g"] = y.tecnologia.map(lambda s: raiz(s) or s); y["alto"] = np.log10(y.io5a.where(y.io5a > 0)*1.0)
+def lg(fm, d): m = smf.logit(fm, d).fit(disp=0, cov_type="cluster", cov_kwds={"groups": pd.factorize(d.g)[0]}); return {k: dict(rc=float(np.exp(v)), lo=float(np.exp(m.conf_int().loc[k,0])), hi=float(np.exp(m.conf_int().loc[k,1])), p=float(m.pvalues[k])) for k, v in m.params.items() if k != "Intercept"} | {"n": int(m.nobs)}
+R["assoc"] = {"decisão ~ RCEI": lg("fav ~ lr", y), "+ período e origem": lg("fav ~ lr + pos22 + interna", y), "interação": lg("fav ~ lr*pos22 + interna", y), "antes": lg("fav ~ lr + interna", y[y.pos22 == 0]), "depois": lg("fav ~ lr + interna", y[y.pos22 == 1]), "+ impacto orçamentário": lg("fav ~ lr + alto + pos22", y.dropna(subset=["alto"]))}
+y2 = y[y.rec_inicial_pdf.eq("desfavoravel")]; R["reversao"] = dict(n=len(y2), revertidas=int(y2.fav.sum()), mediana_revertida=float(y2[y2.fav == 1].rcei_real.median()), mediana_mantida=float(y2[y2.fav == 0].rcei_real.median()), modelo=lg("fav ~ lr", y2) if y2.fav.nunique() == 2 else None)
+d = pd.read_parquet(D4/"decisoes_analise.parquet", columns=["trib","pid","ano","med1","acesso","inst"]); d = d[d.acesso.isin(["concedido","negado"])]; d[["rmin","rmax","nav"]] = [rz(x) for x in d.med1]; d = d[d.nav > 0].drop_duplicates(["trib","pid","med1"]); d["y"] = d.acesso.eq("concedido").astype(int); d["lr"] = np.log10(np.sqrt(d.rmin*d.rmax)); d["g"] = d.med1; d["ano"] = d.ano.astype(int); R["judicial_rcei"] = dict(decisoes=len(d), farmacos=int(d.med1.nunique()), taxa=float(d.y.mean()), modelo=lg("y ~ lr + C(trib) + ano", d)["lr"]); d["f"] = pd.cut(d.rmin, FX, labels=LB); R["judicial_faixa"] = d.groupby("f", observed=True).y.agg(["size","mean"]).round(3).to_dict("index")
+# --- mudança após set/2024: a razão passou a pesar? (textos da Fase IV) e taxas nacionais da coleta complementar (fase4b, só leitura)
+q = d.merge(pd.read_parquet(D4/"decisoes_analise.parquet", columns=["trib","pid","med1","data"]).drop_duplicates(["trib","pid","med1"]), on=["trib","pid","med1"], how="left"); q["pos24"] = (q.data >= "2024-10-01").astype(int); ok = q.groupby("trib").y.agg(["size","nunique"]); q = q[q.trib.isin(ok[(ok["size"] >= 20) & (ok["nunique"] == 2)].index)]
+m = lg("y ~ lr*pos24 + C(trib)", q); R["judicial_2024"] = dict(n=len(q), antes=dict(n=int((q.pos24 == 0).sum()), taxa=float(q.y[q.pos24 == 0].mean())), depois=dict(n=int((q.pos24 == 1).sum()), taxa=float(q.y[q.pos24 == 1].mean())), lr_antes=m["lr"], interacao=m["lr:pos24"], faixa={k: g.groupby("f", observed=True).y.agg(["size","mean"]).round(3).to_dict("index") for k, g in (("antes", q[q.pos24 == 0]), ("depois", q[q.pos24 == 1]))}); print("JUD2024", R["judicial_2024"])
+R["nacional"] = json.load(open(ROOT4B/"data/res_nacional.json"))["sintese"]
+# --- curva por preço: parcela das compras observadas cujo preço levaria a RCEI <= limiar
+json.dump(R, open(D6/"resultados.json","w"), ensure_ascii=False, indent=1, default=lambda o: o.item() if hasattr(o, "item") else str(o)); print(json.dumps({k: R[k] for k in ("cobertura","dist","grupos","faixas","exposicao","assoc","reversao","judicial_rcei","judicial_faixa")}, ensure_ascii=False, default=str)[:9000])

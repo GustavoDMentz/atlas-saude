@@ -1,0 +1,9 @@
+"""Errata da Fase II: Elevidys e registros de preço. A Fase II fica intacta; aqui se grava a correção e o efeito nos totais publicados."""
+from c5 import *; import pandas as pd
+a = pd.read_parquet(D2/"aquisicoes.parquet", columns=["fonte","ano","data","forma","nome_pdm","catmat","qtd","preco","valor_nominal","valor_real","uasg","valor_suspeito","cnpj_fornecedor","cnpj_inst","tipo_compra"])
+e = a[a.catmat.eq(624170) & a.qtd.eq(136)]; f = float((e.valor_real/e.valor_nominal).iloc[0]); CONTR = 102705368.22
+m = a[a.uasg.eq("250005") & a.fonte.eq("COMPRAS")]; T = m.groupby("ano").agg(publicado_bi=("valor_nominal", lambda s: s.sum()/1e9), sisrp_bi=("valor_nominal", lambda s: s[m.loc[s.index,"forma"].eq("SISRP")].sum()/1e9)); T["corrigido_bi"] = T.publicado_bi; T.loc[2025,"corrigido_bi"] += (CONTR - e.valor_nominal.sum())/1e9
+T["share_registro_preco"] = T.sisrp_bi/T.publicado_bi; T.round(3).to_csv(D5/"errata_fase2_ms_ano.csv"); print(T.round(3))
+s = pd.read_csv(D2/"tab_compras_situacao.csv"); print(s.to_string())
+k = ["fonte","catmat","qtd","preco","cnpj_fornecedor"]; g = a[(a.valor_nominal > 2e7) & ~a.valor_suspeito & a.cnpj_fornecedor.notna()].copy(); g["sem"] = g.data.dt.year; d = g[g.duplicated(k+["sem"], keep=False)].sort_values(k+["data"]); d["repetido"] = d.duplicated(k+["sem"]); d.to_csv(D5/"candidatos_duplicidade_grandes.csv", index=False)
+R = dict(elevidys_registros_fase2_bi=float(e.valor_nominal.sum()/1e9), elevidys_contrato_2025_mi=CONTR/1e6, excesso_nominal_bi=float((e.valor_nominal.sum()-CONTR)/1e9), excesso_real_bi=float((e.valor_real.sum()-CONTR*f)/1e9), outros_repetidos_n=int((d.repetido & ~d.catmat.eq(624170)).sum()), outros_repetidos_bi=float(d[d.repetido & ~d.catmat.eq(624170)].valor_nominal.sum()/1e9)); json.dump(R, open(D5/"errata_fase2.json","w"), indent=1); print(R)

@@ -1,0 +1,67 @@
+{
+ "anos": 3.92,
+ "base_descentralizada_ano_mi": 11502.894266560537,
+ "base_judicial_ano_mi": 1742.069298913541,
+ "base_ministerio_ano_mi": 9656.181401851227,
+ "precedente_top5": 0.5824651459279292,
+ "precedente_top": {
+  "NUSINERSENA": 109.3,
+  "DUPILUMABE": 39.9,
+  "BETA-AGALSIDASE": 36.0,
+  "NIVOLUMABE": 14.8,
+  "ANFOTERICINA B": 13.6,
+  "SIROLIMO": 11.8,
+  "MIGLUSTATE": 10.2,
+  "PEMBROLIZUMABE": 10.2,
+  "VEDOLIZUMABE": 9.0,
+  "UPADACITINIBE": 7.7,
+  "ALFA-ALGLICOSIDASE": 5.7,
+  "RIBOCICLIBE": 5.5,
+  "ABEMACICLIBE": 5.3,
+  "RUXOLITINIBE": 5.2,
+  "BEVACIZUMABE": 5.0
+ },
+ "imposto": {
+  "ICMS 0%": {
+   "mediana_ms_sobre_outros": 0.8758166426750684,
+   "economia_precedente_ano_mi": 366.6969900479887
+  },
+  "ICMS 12%": {
+   "mediana_ms_sobre_outros": 0.9952461848580323,
+   "economia_precedente_ano_mi": 239.14951586778
+  },
+  "ICMS 17%": {
+   "mediana_ms_sobre_outros": 1.0552007743073115,
+   "economia_precedente_ano_mi": 199.40179219436226
+  },
+  "ICMS 20%": {
+   "mediana_ms_sobre_outros": 1.0947708033438355,
+   "economia_precedente_ano_mi": 176.49933783884234
+  }
+ },
+ "precedente_sem_razao_<0,2": 351.99397287258375,
+ "trajetoria_ms": {
+  "um fabricante": {
+   "itens": 111,
+   "var_aa": [
+    -0.14957876926837854,
+    -0.07279269793637488,
+    -0.04063236265847059,
+    -0.010209892230084505,
+    0.009724134444412114
+   ],
+   "cairam": 0.8108108108108109
+  },
+  "dois ou mais": {
+   "itens": 146,
+   "var_aa": [
+    -0.4312211011502555,
+    -0.2631972145335881,
+    -0.10852899403095573,
+    -0.016651536729402144,
+    0.00867441473614472
+   ],
+   "cairam": 0.8698630136986302
+  }
+ }
+}

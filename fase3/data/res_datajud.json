@@ -1,0 +1,145 @@
+{
+ "tribunais": [
+  "tjac",
+  "tjal",
+  "tjam",
+  "tjap",
+  "tjba",
+  "tjce",
+  "tjdft",
+  "tjes",
+  "tjgo",
+  "tjma",
+  "tjmg",
+  "tjms",
+  "tjmt",
+  "tjpa",
+  "tjpb",
+  "tjpe",
+  "tjpi",
+  "tjpr",
+  "tjrj",
+  "tjrn",
+  "tjro",
+  "tjrr",
+  "tjrs",
+  "tjsc",
+  "tjse",
+  "tjsp",
+  "tjto",
+  "trf1",
+  "trf2",
+  "trf3",
+  "trf4",
+  "trf5",
+  "trf6"
+ ],
+ "estaveis": [
+  "tjba",
+  "tjce",
+  "tjes",
+  "tjgo",
+  "tjma",
+  "tjmg",
+  "tjms",
+  "tjmt",
+  "tjpa",
+  "tjpb",
+  "tjpe",
+  "tjpi",
+  "tjpr",
+  "tjrj",
+  "tjrn",
+  "tjro",
+  "tjrs",
+  "tjsc",
+  "tjse",
+  "tjsp",
+  "tjto",
+  "trf2",
+  "trf3",
+  "trf4",
+  "trf5"
+ ],
+ "processos_total": 705448,
+ "ITS Tema 1234 Federal": {
+  "n_meses": 70,
+  "media_12m_antes": 863.5833333333334,
+  "media_12m_depois": 962.4166666666666,
+  "nivel": [
+   1.171,
+   0.923,
+   1.486
+  ],
+  "tendencia_pos": [
+   1.009,
+   0.996,
+   1.023
+  ],
+  "tendencia_pre": [
+   0.985,
+   0.98,
+   0.99
+  ]
+ },
+ "ITS Tema 1234 Estadual": {
+  "n_meses": 70,
+  "media_12m_antes": 4672.583333333333,
+  "media_12m_depois": 3902.9166666666665,
+  "nivel": [
+   1.058,
+   0.825,
+   1.356
+  ],
+  "tendencia_pos": [
+   0.965,
+   0.943,
+   0.988
+  ],
+  "tendencia_pre": [
+   1.003,
+   1.001,
+   1.005
+  ]
+ },
+ "placebo out/2023 Federal": {
+  "n_meses": 82,
+  "media_12m_antes": 1128.8333333333333,
+  "media_12m_depois": 863.5833333333334,
+  "nivel": [
+   0.678,
+   0.523,
+   0.879
+  ],
+  "tendencia_pos": [
+   0.996,
+   0.983,
+   1.009
+  ],
+  "tendencia_pre": [
+   1.003,
+   0.993,
+   1.014
+  ]
+ },
+ "placebo out/2023 Estadual": {
+  "n_meses": 82,
+  "media_12m_antes": 4240.416666666667,
+  "media_12m_depois": 4672.583333333333,
+  "nivel": [
+   1.209,
+   0.982,
+   1.49
+  ],
+  "tendencia_pos": [
+   0.974,
+   0.961,
+   0.986
+  ],
+  "tendencia_pre": [
+   1.005,
+   1.0,
+   1.011
+  ]
+ }
+}

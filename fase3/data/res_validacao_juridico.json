@@ -1,0 +1,17 @@
+{
+ "acesso": {
+  "n": 37,
+  "classificados": 30,
+  "acertos": 30
+ },
+ "natjus": {
+  "n": 24,
+  "classificados": 18,
+  "acertos": 17,
+  "falsos": 0
+ },
+ "conjunto": {
+  "n": 17,
+  "ambos_certos": 16
+ }
+}

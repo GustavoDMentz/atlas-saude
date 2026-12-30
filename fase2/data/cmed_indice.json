@@ -1,0 +1,226 @@
+[
+ {
+  "arquivo": "pmvg_2026_00.bin",
+  "periodo": 2026,
+  "ordem": 0,
+  "n_listas": 8,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/arquivos/xls_conformidade_gov_20260424_10462568.xlsx/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2026_06.bin",
+  "periodo": 2026,
+  "ordem": 6,
+  "n_listas": 8,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/arquivos/lista_pmvg__20261009_115232673.xlsx/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2025_00.bin",
+  "periodo": 2025,
+  "ordem": 0,
+  "n_listas": 12,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/arquivos/xls_conformidade_gov_20250414_195721251.xls/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2025_06.bin",
+  "periodo": 2025,
+  "ordem": 6,
+  "n_listas": 12,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/arquivos/xls_conformidade_gov_20251007_180845178.xlsx/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2024_00.bin",
+  "periodo": 2024,
+  "ordem": 0,
+  "n_listas": 12,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/arquivos/xls_conformidade_gov_20240429_164029250.xls/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2024_06.bin",
+  "periodo": 2024,
+  "ordem": 6,
+  "n_listas": 12,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/arquivos/xls_conformidade_gov_20241018_171712476.xls/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2023_00.bin",
+  "periodo": 2023,
+  "ordem": 0,
+  "n_listas": 20,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/arquivos/xls_conformidade_gov_20230412_113739348.xls/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2023_06.bin",
+  "periodo": 2023,
+  "ordem": 6,
+  "n_listas": 20,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/arquivos/xls_conformidade_gov_20230714_135416984.xls/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2022_00.bin",
+  "periodo": 2022,
+  "ordem": 0,
+  "n_listas": 22,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/arquivos/xls_conformidade_gov_20220412_215333673_1.xls/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2022_06.bin",
+  "periodo": 2022,
+  "ordem": 6,
+  "n_listas": 22,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/arquivos/xls_conformidade_gov_20220812_171849372.xls/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2021_00.bin",
+  "periodo": 2021,
+  "ordem": 0,
+  "n_listas": 10,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/arquivos/xls_conformidade_gov_20210412091937763.xls/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2021_06.bin",
+  "periodo": 2021,
+  "ordem": 6,
+  "n_listas": 10,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/arquivos/xls_conformidade_gov_20211227_214630205.xls/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2020_00.bin",
+  "periodo": 2020,
+  "ordem": 0,
+  "n_listas": 12,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5220json-file-1/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2020_06.bin",
+  "periodo": 2020,
+  "ordem": 6,
+  "n_listas": 12,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/xls_conformidade_gov_2020_10_02_1300.xls/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2019_00.bin",
+  "periodo": 2019,
+  "ordem": 0,
+  "n_listas": 12,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5230json-file-1/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2019_06.bin",
+  "periodo": 2019,
+  "ordem": 6,
+  "n_listas": 12,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5242json-file-1/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2018_00.bin",
+  "periodo": 2018,
+  "ordem": 0,
+  "n_listas": 12,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5254json-file-1/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2018_06.bin",
+  "periodo": 2018,
+  "ordem": 6,
+  "n_listas": 12,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5266json-file-1/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2017_00.bin",
+  "periodo": 2017,
+  "ordem": 0,
+  "n_listas": 12,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5278json-file-1/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2017_06.bin",
+  "periodo": 2017,
+  "ordem": 6,
+  "n_listas": 12,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5290json-file-1/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2016_00.bin",
+  "periodo": 2016,
+  "ordem": 0,
+  "n_listas": 12,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5302json-file-1/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2016_06.bin",
+  "periodo": 2016,
+  "ordem": 6,
+  "n_listas": 12,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5314json-file-1/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2015_00.bin",
+  "periodo": 2015,
+  "ordem": 0,
+  "n_listas": 11,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5326json-file-1/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2015_06.bin",
+  "periodo": 2015,
+  "ordem": 6,
+  "n_listas": 11,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5338json-file-1/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2014_00.bin",
+  "periodo": 2014,
+  "ordem": 0,
+  "n_listas": 12,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5348json-file-1/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2014_06.bin",
+  "periodo": 2014,
+  "ordem": 6,
+  "n_listas": 12,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5360json-file-1/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2013_00.bin",
+  "periodo": 2013,
+  "ordem": 0,
+  "n_listas": 10,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5372json-file-1/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2013_06.bin",
+  "periodo": 2013,
+  "ordem": 6,
+  "n_listas": 10,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5384json-file-1/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2012_00.bin",
+  "periodo": 2012,
+  "ordem": 0,
+  "n_listas": 12,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5392json-file-1/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2012_06.bin",
+  "periodo": 2012,
+  "ordem": 6,
+  "n_listas": 12,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5404json-file-1/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2011_00.bin",
+  "periodo": 2011,
+  "ordem": 0,
+  "n_listas": 6,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5416json-file-1/@@download/file"
+ },
+ {
+  "arquivo": "pmvg_2011_05.bin",
+  "periodo": 2011,
+  "ordem": 5,
+  "n_listas": 6,
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos/anos-anteriores/arquivos/5426json-file-1/@@download/file"
+ }
+]

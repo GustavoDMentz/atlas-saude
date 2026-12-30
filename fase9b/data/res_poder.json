@@ -1,0 +1,58 @@
+{
+ "modelo_hhi": {
+  "log volume": {
+   "coef": -0.07118237483750503,
+   "ep": 0.0012959491578471575
+  },
+  "HHI fabricantes (0 a 1)": {
+   "coef": 0.0871233416310544,
+   "ep": 0.04358299331158987
+  },
+  "HHI compradores (0 a 1)": {
+   "coef": -0.06641357856589655,
+   "ep": 0.027536601990904942
+  },
+  "log nº de vendedores": {
+   "coef": -0.10812605678594263,
+   "ep": 0.02039411005998004
+  },
+  "volume × HHI": {
+   "coef": 0.022522050733295475,
+   "ep": 0.00455199647104369
+  },
+  "judicial": {
+   "coef": 0.1534835701369122,
+   "ep": 0.008384095344395428
+  },
+  "Ministério": {
+   "coef": -0.13361277674391417,
+   "ep": 0.02032146706571721
+  }
+ },
+ "modelo_hhi_n": 858266,
+ "fragmentacao": {
+  "dobrar_volume_anual_pct": -4.299059935433014,
+  "dobrar_numero_de_compras_pct": 5.063380086373082,
+  "lo": 4.7574015637392275,
+  "hi": 5.370252320142543,
+  "n": 665275,
+  "com_2_ou_mais": 0.1311532824771711,
+  "valor_com_2_ou_mais": 0.35712377810867985
+ },
+ "dependencia": {
+  "pares": 69836,
+  "um_vendedor": 0.06357752448593848,
+  "um_fabricante": 0.33860759493670883,
+  "valor_um_vendedor": 0.2521853654628357,
+  "valor_um_fabricante": 0.4864389317077061,
+  "varios_vendedores_um_fabricante": 0.31294297089597606
+ },
+ "bilateral": {
+  "itens": 71,
+  "valor_bi": 27.75964035512879,
+  "var_aa_mediana": -0.045605049796733466,
+  "sem_queda": 2,
+  "com_serie": 32,
+  "parcela_valor": 0.23335477440913918
+ }
+}

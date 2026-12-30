@@ -1,0 +1,24 @@
+                        size  median
+o                                   
+extraído: A: trio conf  91.0   199.0
+extraído: B: trio coer  36.0   285.0
+extraído: revisão manu  16.0   914.0
+reconstruído: T: totai  15.0   205.0
+só RCEI (Fase I)        83.0   107.0
+revisao
+lido, mantido                                               192
+não relido                                                  105
+RCEI lida na página                                           8
+corrigido: incluído à mão                                     3
+corrigido: ΔC era o custo total                               3
+corrigido: trio era coincidência entre subgrupos              1
+corrigido: x bypass sob demanda; ΔC arredondado no texto      1
+corrigido: ΔQALY era o total do comparador                    1
+Name: count, dtype: int64
+                                  tecnologia                                indicacao       dq     rcei_real                                  alerta
+150                      Certolizumabe pegol      Psoríase em placas moderada a grave  0.00019  3.837195e+08   ΔQALY próximo de zero: razão instável
+228                                Risdiplam  Atrofia muscular espinhal (AME) tipo II  0.18410  9.297454e+07                                     NaN
+199                           Pegcetacoplana  Indivíduos com hemoglobinúria paroxí...  0.01000  6.539536e+07                                     NaN
+67                            Pegcetacoplana  pacientes adultos com hemoglobinúria...      NaN  5.193650e+07                                     NaN
+291  Inibidor da C1 esterase derivado de ...  Profilaxia de crises de angioedema h...  0.83000  4.419272e+07                                     NaN
+271                               Icatibanto  Crise aguda moderada ou grave do ang...      NaN  1.961619e+07                                     NaN

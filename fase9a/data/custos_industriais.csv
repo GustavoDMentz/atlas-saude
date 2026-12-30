@@ -1,0 +1,13 @@
+med,plataforma,medida,valor_texto,valor,unidade,fonte,classe,nota
+galsulfase,enzima,custo de vendas do produto,"14,3% da venda líquida em 2013 (18% em 2010, 15% em 2012)",0.143,fração da venda,"BioMarin, relatório anual à SEC 2010/2013",B,"venda 271,2 e lucro bruto 232,4 mi; inclui envase e distribuição"
+eculizumabe,anticorpo,custo de vendas da Alexion quando o Soliris era o único produto,"11,9% da venda em 2011; 7,8% em 2014",0.078,fração da venda,"Alexion, relatório anual à SEC 2011/2014",B,inclui royalties: é um teto do custo industrial
+elexacaftor,pequena molécula,custo mínimo de produção por paciente-ano,US$ 5.676 (4.628 a 6.723),5676.0,USD por ano,PMID 35440408,C,engenharia de custos a partir da rota química
+elexacaftor,pequena molécula,custo de vendas da Vertex,"13,8% em 2025, quase tudo royalties",0.138,fração da venda,"Vertex, relatório anual à SEC 2025",B,corporativo; não é custo de produção
+risdiplam,pequena molécula,preço genérico estimado por frasco de 60 mg,"US$ 1,2 a 1,3 (12,83 com margem de 1.000%)",1.2,USD por frasco,"Barber, comentário à OMS, 2023; KEI, 2024",C,IFA de US$ 8.700/kg (até 30.000/kg pelo KEI)
+onasemnogeno e delandistrogeno,terapia gênica,custo por dose de vetor AAV,cai até 100 vezes com escala; estudo não identifica o produto,,,PMID 42481647,D,"autores da Thermo Fisher, fornecedora do setor; sem valor aplicável a um produto"
+plataforma,anticorpo,custo por grama em grande escala,US$ 89 a 121 por grama,105.0,USD por grama,PMC7381290; PMC5098453,D,modelos de processo; substância sem envase
+plataforma,terapia celular,"CAR-T acadêmico, custo por produto",cerca de EUR 60 mil; até 33 mil com mais máquinas,60000.0,EUR por produto,PMID 32535920,C,"centro acadêmico alemão, 2018"
+nusinersena,antissenso,custo por grama,não localizado,,,busca sem resultado,F,
+"lumasirana, patisirana, vutrisirana",siRNA,custo por grama,não localizado; só intensidade de insumos (cerca de 4.000 kg por kg),,,"CPI, 2026",F,
+"alfagalsidase, elosulfase, alfacerliponase",enzima,custo do produto,não localizado,,,busca sem resultado,F,
+"vosoritida, burosumabe, inebilizumabe, ravulizumabe e demais anticorpos",biológico,custo do produto,não localizado,,,busca sem resultado,F,

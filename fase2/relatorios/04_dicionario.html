@@ -1,0 +1,117 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Atlas II – 04_dicionario</title><style>body{max-width:880px;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#191919}table{border-collapse:collapse;font-size:.88rem;display:block;overflow-x:auto}td,th{border:1px solid #ddd;padding:.35rem .6rem;text-align:left}img{max-width:100%}h2{margin-top:2.2rem}code{background:#f3f3f3;padding:0 .25em}</style><h1>Dicionário de dados, Fase II</h1>
+<table>
+<thead>
+<tr>
+<th>Arquivo (fase2/data)</th>
+<th>Unidade</th>
+<th>Conteúdo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>manifesto_fase2.csv</td>
+<td>arquivo baixado</td>
+<td>Fonte, URL, SHA-256, bytes, data</td>
+</tr>
+<tr>
+<td>bps_unificado.parquet</td>
+<td>compra declarada</td>
+<td>BPS 1997–2026 em esquema único</td>
+</tr>
+<tr>
+<td>compras_unificado.parquet</td>
+<td>item homologado</td>
+<td>Preços do Compras.gov.br</td>
+</tr>
+<tr>
+<td>cmed_precos.parquet</td>
+<td>apresentação × lista</td>
+<td>PF e PMVG por embalagem e por unidade</td>
+</tr>
+<tr>
+<td><strong>aquisicoes.parquet</strong></td>
+<td>compra</td>
+<td>Base longitudinal: BPS + Compras.gov.br, sem duplicatas, com CMED</td>
+</tr>
+<tr>
+<td>aquisicoes_teto.parquet</td>
+<td>compra, mesma ordem</td>
+<td>Validação do vínculo e classe em relação ao teto</td>
+</tr>
+<tr>
+<td>vinculo_conitec_pdm.csv</td>
+<td>recomendação × princípio</td>
+<td>Vínculo CONITEC–CATMAT</td>
+</tr>
+<tr>
+<td>proposto_x_pago.csv</td>
+<td>apresentação</td>
+<td>Preço oferecido e preços homologados</td>
+</tr>
+<tr>
+<td>rcei_recalculada.csv, impacto_x_compra.csv</td>
+<td>caso</td>
+<td>Reconstruções e comparação de impacto</td>
+</tr>
+<tr>
+<td>tab_<em>.csv, res_</em>.json</td>
+<td>–</td>
+<td>Resultados</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Variável (aquisicoes)</th>
+<th>Definição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>BPS ou COMPRAS</td>
+</tr>
+<tr>
+<td>catmat, pdm, nome_pdm</td>
+<td>Item e princípio ativo no catálogo federal</td>
+</tr>
+<tr>
+<td>preco, qtd</td>
+<td>Preço unitário nominal e quantidade comprada</td>
+</tr>
+<tr>
+<td>preco_real, fator_ipca</td>
+<td>Reais de nov/2026</td>
+</tr>
+<tr>
+<td>un_norm, tipo_unid</td>
+<td>Unidade padronizada; forma (comprimido) ou recipiente (frasco, ampola)</td>
+</tr>
+<tr>
+<td>tipo_compra</td>
+<td>Administrativa ou judicial; vazio = desconhecida. No COMPRAS vem de busca por texto no objeto</td>
+</tr>
+<tr>
+<td>tipo_origem, marca_verificada</td>
+<td>Marca original e se foi conferida na planilha antiga (2020–2022)</td>
+</tr>
+<tr>
+<td>registro, apresentacao, n_unid</td>
+<td>Registro Anvisa, apresentação e unidades por embalagem na CMED</td>
+</tr>
+<tr>
+<td>teto_un, teto_tipo, razao_teto</td>
+<td>Teto por unidade, PF ou PMVG, e preço ÷ teto</td>
+</tr>
+<tr>
+<td>valor_suspeito</td>
+<td>Preço a mais de 10× da mediana do item em 3 anos (n≥5) ou valor acima de R$ 5 bi</td>
+</tr>
+<tr>
+<td>uasg</td>
+<td>Unidade compradora; 250005 = compra centralizada do Ministério</td>
+</tr>
+</tbody>
+</table>
+<p>Classes de teto: dentro (até 1,05×); acima (1,05–3×); provável preço da embalagem; acima de 3× não explicado; não comparável.</p></html>

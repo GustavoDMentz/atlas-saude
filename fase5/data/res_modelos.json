@@ -1,0 +1,284 @@
+{
+ "m1_2023_bi": {
+  "federal": 2.242,
+  "estados_observado_10": 1.721278,
+  "estados_27": [
+   2.078,
+   2.397,
+   2.752
+  ],
+  "municipios": [
+   0.439,
+   0.582,
+   0.754
+  ],
+  "total": [
+   4.875,
+   5.225,
+   5.613
+  ],
+  "documentado": 4.08
+ },
+ "m1_share": {
+  "federal": [
+   0.4,
+   0.429,
+   0.46
+  ],
+  "estados": [
+   0.421,
+   0.459,
+   0.496
+  ],
+  "municipios": [
+   0.086,
+   0.111,
+   0.141
+  ]
+ },
+ "m1_per_capita_2023": [
+  24.004,
+  25.729,
+  27.636
+ ],
+ "serie_federal_djud": {
+  "2020": {
+   "nominal_bi": 1.117854,
+   "real2026_bi": 1.607,
+   "acoes": 2521,
+   "por_acao_mil": 443.4
+  },
+  "2021": {
+   "nominal_bi": 1.735302,
+   "real2026_bi": 2.305,
+   "acoes": 3661,
+   "por_acao_mil": 474.0
+  },
+  "2022": {
+   "nominal_bi": 1.808658,
+   "real2026_bi": 2.197,
+   "acoes": 4511,
+   "por_acao_mil": 400.9
+  },
+  "2023": {
+   "nominal_bi": 2.242405,
+   "real2026_bi": 2.604,
+   "acoes": 4900,
+   "por_acao_mil": 457.6
+  },
+  "2024": {
+   "nominal_bi": 2.732452,
+   "real2026_bi": 3.04,
+   "acoes": 4887,
+   "por_acao_mil": 559.1
+  }
+ },
+ "m1b_2024_bi": {
+  "federal": 2.732,
+  "estados_sentencas_pagas": 3.881,
+  "estados_na_303": 1.806,
+  "estados_sem_registro": [
+   "AM",
+   "RR",
+   "PA",
+   "MA",
+   "CE",
+   "PE",
+   "SE",
+   "BA",
+   "RJ",
+   "SP"
+  ],
+  "documentado": 6.614,
+  "estados_medicamentos": [
+   3.675,
+   4.145,
+   4.628
+  ],
+  "municipios": [
+   0.483,
+   0.643,
+   0.839
+  ],
+  "total": [
+   7.023,
+   7.53,
+   8.043
+  ]
+ },
+ "m1b_share": {
+  "federal": [
+   0.34,
+   0.363,
+   0.389
+  ],
+  "estados": [
+   0.518,
+   0.551,
+   0.581
+  ],
+  "municipios": [
+   0.065,
+   0.085,
+   0.11
+  ]
+ },
+ "m1b_per_capita": [
+  33.036,
+  35.418,
+  37.832
+ ],
+ "ipea_2023_em_reais_2024_bi": [
+  5.088,
+  5.454,
+  5.858
+ ],
+ "m2": {
+  "contratos_vigentes": 48,
+  "valor_global_bi": 0.572,
+  "empenhado_nao_pago_2025_bi": 0.471,
+  "nota": "valor global é teto do contrato, parte já paga"
+ },
+ "acoes_novas_ano": {
+  "estadual": 59375,
+  "federal": 20208,
+  "razao_f3": 1.21
+ },
+ "m3_coorte_anual_bi": {
+  "concedidas_estadual": [
+   38675.106,
+   39406.576,
+   40118.03
+  ],
+  "concedidas_federal": [
+   6805.827,
+   7118.694,
+   7441.776
+  ],
+  "atendidas_MS_por_concedida": [
+   0.657,
+   0.687,
+   0.718
+  ],
+  "estadual": [
+   0.853,
+   1.222,
+   1.649
+  ],
+  "federal": [
+   0.703,
+   1.287,
+   2.007
+  ],
+  "total_100": [
+   1.769,
+   2.532,
+   3.362
+  ],
+  "cumprimento_25": [
+   0.442,
+   0.633,
+   0.841
+  ],
+  "cumprimento_50": [
+   0.885,
+   1.266,
+   1.681
+  ],
+  "cumprimento_75": [
+   1.327,
+   1.899,
+   2.522
+  ]
+ },
+ "m4_pendentes": {
+  "share_pendente": {
+   "E": 0.11400095515749607,
+   "F": 0.09541632029348147
+  },
+  "estoque_estadual": 33641,
+  "estoque_federal": 9583,
+  "exposicao_anual_bi": [
+   0.606,
+   0.905,
+   1.309
+  ]
+ },
+ "base_2026_bi": [
+  7.872,
+  8.991,
+  10.186
+ ],
+ "crescimento_real_obs": {
+  "federal_2020_24": 0.173,
+  "estados10_2019_23": 0.089,
+  "municipios_2019_23": 0.052
+ },
+ "reducao_media_patentes_f3": 0.357,
+ "m5": {
+  "conservador": {
+   "acumulado_bi": [
+    48.853,
+    61.233,
+    76.767
+   ],
+   "ano_2035": [
+    4.092,
+    5.858,
+    8.273
+   ]
+  },
+  "intermediário": {
+   "acumulado_bi": [
+    67.199,
+    83.793,
+    104.307
+   ],
+   "ano_2035": [
+    6.981,
+    9.788,
+    13.484
+   ]
+  },
+  "estresse": {
+   "acumulado_bi": [
+    96.202,
+    122.491,
+    156.333
+   ],
+   "ano_2035": [
+    12.287,
+    17.706,
+    25.367
+   ]
+  }
+ },
+ "m5_politicas_economia_bi": {
+  "preco_administrativo": [
+   0.298,
+   3.078,
+   6.21
+  ],
+  "quartil_inferior": [
+   2.77,
+   5.698,
+   9.344
+  ],
+  "nota": "contrafactuais de preço da etapa 09, aplicados ao intermediário; hipótese forte"
+ },
+ "sens_2023": {
+  "gasto_medicamentos_estados": 0.58,
+  "municipios": 0.41
+ },
+ "sens_coorte": {
+  "prob_estadual": 0.03,
+  "prob_federal": 0.07,
+  "custo_estadual": 0.52,
+  "custo_federal": 0.27,
+  "fracao_alto_custo_federal": 0.78
+ },
+ "qaly_equivalente_2024": {
+  "40000": 68311,
+  "120000": 22770
+ }
+}

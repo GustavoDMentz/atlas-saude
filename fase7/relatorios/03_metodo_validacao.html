@@ -1,0 +1,100 @@
+<meta charset=utf-8><meta name=viewport content='width=device-width'><style>body{font:16px/1.55 system-ui;max-width:900px;margin:2rem auto;padding:0 1rem;color:#191919}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:14px}td,th{border:1px solid #ddd;padding:.35rem .6rem}img{max-width:100%}</style><h1>Atlas, Fase VII: método, validação e lacunas</h1>
+<h2>Classes de evidência</h2>
+<ul>
+<li><strong>A:</strong> transferência documentada como destinada à judicialização. Nenhuma encontrada.</li>
+<li><strong>B:</strong> mesmo ato e mesma fonte de recursos, sem justificativa explícita.</li>
+<li><strong>C:</strong> associação estatística ou simultaneidade.</li>
+<li><strong>D:</strong> equivalência financeira.</li>
+</ul>
+<h2>Parâmetros do modelo</h2>
+<table>
+<thead>
+<tr>
+<th>Parâmetro</th>
+<th>Valor</th>
+<th>Natureza</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gasto por medicamento</td>
+<td>média de 2024 a 2026 dos contratos judiciais</td>
+<td>Observado</td>
+</tr>
+<tr>
+<td>Base nacional de 2026</td>
+<td>Fase V, 2024 corrigido, × 0,95 a 1,08</td>
+<td>Estimado</td>
+</tr>
+<tr>
+<td>Saída anual, crônicos</td>
+<td>5% a 18% (carteira federal)</td>
+<td><strong>Suposto</strong></td>
+</tr>
+<tr>
+<td>Saída anual, oncológicos</td>
+<td>40% a 80%</td>
+<td><strong>Suposto</strong></td>
+</tr>
+<tr>
+<td>Saída anual, estoque nacional</td>
+<td>10% a 30%</td>
+<td><strong>Suposto</strong></td>
+</tr>
+<tr>
+<td>Parte recorrente do gasto estadual</td>
+<td>70% a 95%</td>
+<td><strong>Suposto</strong></td>
+</tr>
+<tr>
+<td>Queda de preço com concorrente</td>
+<td>20% a 50%, 1 a 5 anos após a patente</td>
+<td>Estimado (Fase III)</td>
+</tr>
+<tr>
+<td>Mortalidade</td>
+<td>não separada; óbito registrado em 3,5% das ações estaduais e 4,7% das federais</td>
+<td>Observado, incompleto</td>
+</tr>
+</tbody>
+</table>
+<p>Mortalidade, interrupção, revogação, troca de tratamento e incorporação ao SUS entram <strong>juntas</strong> na taxa de saída, porque nenhuma fonte pública as separa. Dose por idade e peso não foi modelada na projeção. As faixas de 90% refletem as premissas, não erro amostral.</p>
+<h2>Validações</h2>
+<ul>
+<li><strong>Execução:</strong> o pago pelo plano 0004 coincide entre SIOP e Portal da Transparência em 2023, 2024 e 2025.</li>
+<li><strong>Remanejamentos:</strong> as trocas internas da ação 4705 somam zero em cada ano.</li>
+<li><strong>Estados:</strong> matriz contábil e balanço diferem em 3% a 4% (Fase V).</li>
+<li><strong>SIGTAP:</strong> o valor da hemodiálise confere com a portaria de maio de 2026.</li>
+<li><strong>Modelo:</strong> estoque e fluxo conferidos por identidade; testes automáticos em <code>testes/</code>.</li>
+<li><strong>Não feito:</strong> auditoria por pessoa ou equipe independente.</li>
+</ul>
+<h2>Divergências em relação às fases anteriores</h2>
+<ul>
+<li><strong>Projeção 2027–2035:</strong> R$ 71 bi aqui, R$ 84 bi na Fase V. O modelo novo separa entradas e saídas; nenhum dos dois é previsão.</li>
+<li><strong>Contratos vigentes e contingência:</strong> repetidos da Fase V, sem recálculo.</li>
+<li>As fases congeladas não foram alteradas.</li>
+</ul>
+<h2>Correções durante a fase</h2>
+<ul>
+<li>A primeira matriz de origem partia a rubrica de vacinas em duas linhas e zerava o mínimo; corrigido.</li>
+<li>A incerteza da permanência era sorteada por medicamento, o que estreitava a faixa; passou a ser comum.</li>
+<li>Estados que não detalham a dotação por elemento foram excluídos da comparação.</li>
+</ul>
+<h2>Lacunas</h2>
+<ul>
+<li>SIAFI e Tesouro Gerencial exigem credencial. Atos por plano, só de 2023 em diante.</li>
+<li>Pedidos internos do DJUD, bloqueios judiciais federais e valores recuperados: não localizados em fonte pública.</li>
+<li>Dotação de 2024 em 12 estados e de 2025 nos que responderam; a API do Tesouro é lenta e a coleta foi priorizada.</li>
+<li>Estoques de vacinas, cobertura e atrasos de entrega não foram reconstruídos por imunizante.</li>
+<li>Remanejamentos estaduais por decreto não foram lidos.</li>
+<li>Dados federais mensais de janeiro a julho de 2026 ausentes.</li>
+</ul>
+<h2>Minutas de pedido de informação (não enviadas)</h2>
+<ol>
+<li><strong>Ministério da Saúde:</strong> pedidos de recursos do DJUD às secretarias desde 2020, com valor, data, plano de origem e de destino, sem dados pessoais.</li>
+<li><strong>Ministério da Saúde:</strong> número anual de pacientes atendidos por decisão judicial, por medicamento, com entradas, saídas e motivo da saída, em dados agregados.</li>
+<li><strong>Secretarias estaduais de Saúde:</strong> dotação inicial e final para decisões judiciais, atos de suplementação e fontes anuladas, de 2019 a 2026.</li>
+<li><strong>Secretaria-Geral do STF e comissão interfederativa:</strong> estudos que embasaram o limite de 210 salários mínimos.</li>
+</ol>
+<h2>Fontes principais</h2>
+<p><a href="https://orcamento.dados.gov.br/siopdoc/doku.php/acesso_publico:dados_abertos">SIOP, dados abertos</a> · <a href="https://www.in.gov.br/web/dou/-/portaria-gm/mpo-n-282-de-9-de-outubro-de-2023-515462246">Portaria 282/2023</a> · <a href="https://www.in.gov.br/en/web/dou/-/portaria-gm/mpo-n-316-de-3-de-novembro-de-2023-520679591">Portaria 316/2023</a> · <a href="https://www.in.gov.br/en/web/dou/-/portaria-gm/mpo-n-319-de-7-de-novembro-de-2023-521374446">Portaria 319/2023</a> · <a href="https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt6212_20_12_2024.html">Portaria 6.212/2024</a> · <a href="https://www.lex.com.br/portaria-ms-no-7-676-de-14-de-agosto-de-2025/">Portaria 7.676/2025</a> · <a href="https://portal.tcu.gov.br/data/files/D0/34/50/FB/11886910CEFACB59E18818A8/Programa%20Nacional%20de%20Imunizacoes%20_PNI_.pdf">TCU, vacinas</a> · <a href="https://futurodasaude.com.br/tcu-cobra-medidas-para-reduzir-judicializacao-de-medicamentos-ja-incorporados-ao-sus/">TCU, judicialização, segundo a imprensa</a> · <a href="https://www.tjsc.jus.br/web/imprensa/-/novo-modelo-para-demandas-de-saude-adotado-no-tjsc-reduz-judicializacao-e-gasto-publico">TJSC, economia declarada</a> · <a href="https://apidatalake.tesouro.gov.br/ords/siconfi/tt/msc_orcamentaria">Tesouro, matriz contábil</a></p>

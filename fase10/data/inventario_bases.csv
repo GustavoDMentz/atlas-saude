@@ -1,0 +1,292 @@
+pasta,arquivo,tipo,linhas,colunas,mb,campos
+data,amostra_validacao.csv,validação,45.0,7,0.01,id; lote; periodo; ano_pub; tecnologia; indicacao; url
+data,base_analitica.csv,derivada (tratada),1308.0,73,1.69,linha_planilha; ano; tecnologia; rel_tecnico; rel_sociedade; rec_conitec; decisao_ms; portaria; data_publicacao; tipo; indicacao; num_relatorio; acao; rec_positiva; decisao_positiva; ms_divergiu; ano_divergente; universo_acesso; id; metodo; escore; url; paginas; fonte_num; capa; pcdt; rcei_outro_des
+data,base_relatorios_analise.csv,derivada (tratada),759.0,94,1.33,linha_planilha; ano; tecnologia; rel_tecnico; rel_sociedade; rec_conitec; decisao_ms; portaria; data_publicacao; tipo; indicacao; num_relatorio; acao; rec_positiva; decisao_positiva; ms_divergiu; ano_divergente; universo_acesso; id; metodo; escore; url; paginas; fonte_num; capa; pcdt; rcei_outro_des
+data,cobertura_acervo.csv,derivada (tratada),18.0,7,0.0,classe; inventariados; tentados; arquivos; hash_ok; MB; conteudo_unico
+data,demandas.csv,derivada (tratada),1280.0,14,0.41,linha_planilha; origem; data_protocolo; tipo; tema; demandante; tecnologia; status; indicacao; motivo; data_decisao; area; tipo_demandante; dias_ate_decisao
+data,estabilidade_planilhas.csv,derivada (tratada),18.0,7,0.0,data; arquivo; linhas; max_pub; chaves_removidas; chaves_novas; decisao_alterada
+data,indice_textos.csv,manifesto/proveniência,1266.0,8,0.31,id; classe; url; arquivo; paginas; caracteres; paginas_vazias; estado
+data,inventario_urls.csv,manifesto/proveniência,13125.0,6,3.53,url; lastmod; caminho; classe; ano_url; inventariado_em
+data,ipca_fator.csv,derivada (tratada),191.0,2,0.01,data; fator
+data,ligacao.csv,derivada (tratada),1308.0,4,0.04,linha_planilha; id; metodo; escore
+data,ligacao_demandas.csv,derivada (tratada),998.0,6,0.02,linha_planilha; linha_demanda; dif_dias; esc_nome; esc_indicacao; candidatos
+data,manifesto.csv,manifesto/proveniência,2679.0,11,0.87,url; classe; arquivo; sha256; bytes; content_type; http_status; last_modified; lastmod_sitemap; coletado_em; erro
+data,manifesto_externo.csv,manifesto/proveniência,2.0,5,0.0,arquivo; url; sha256; bytes; coletado_em
+data,parametros_ocorrencias.csv.gz,derivada (tratada),70607.0,9,3.96,id; parametro; pagina; no_resumo; secao; valor_num; valor_texto; unidade; trecho
+data,pib_per_capita.csv,derivada (tratada),29.0,2,0.0,ano; pib_pc
+data,recomendacoes.csv,derivada (tratada),1308.0,18,0.3,linha_planilha; ano; tecnologia; rel_tecnico; rel_sociedade; rec_conitec; decisao_ms; portaria; data_publicacao; tipo; indicacao; num_relatorio; acao; rec_positiva; decisao_positiva; ms_divergiu; ano_divergente; universo_acesso
+data,referencia_anexoA_2022.csv,derivada (tratada),56.0,4,0.01,unidade; tecnologia; valor; linha
+data,relatorios.csv,derivada (tratada),1187.0,7,0.54,id; url; paginas; num_relatorio; fonte_num; capa; pcdt
+data,relatorios_parametros.csv,derivada (tratada),1187.0,53,1.32,id; url; paginas; num_relatorio; fonte_num; capa; pcdt; rcei_outro_desfecho; dominante_resumo; sem_desconto_declarado; modelo; tipo_analise; sensibilidade; rec_inicial_pdf; rec_inicial_pagina; rec_final_pdf; votacao_final; certeza_min; certeza_max; rcei_qaly; rcei_qaly_nivel; rcei_qaly_pagina; rcei_
+data,tab_desfecho_demandas.csv,resultado de análise,2.0,6,0.0,origem; desfavorável; em curso/outro; encerrada pela Conitec; favorável; retirada
+data,tab_limiar_citado.csv,resultado de análise,15.0,5,0.0,ano_pub; n_rel; cita_40k; cita_120k; pib_pc
+data,tab_metodos_periodo.csv,resultado de análise,5.0,13,0.0,periodo; m_cua; m_markov; m_psp; m_psa; m_desc5; m_rcei_qaly; m_rcei; m_limiar; m_io; m_grade; m_vida; n
+data,tab_modelo_A_todas.csv,resultado de análise,8.0,6,0.0,Unnamed: 0; RC; inf; sup; p; n
+data,tab_modelo_B_max.csv,resultado de análise,5.0,6,0.0,Unnamed: 0; RC; inf; sup; p; n
+data,tab_modelo_B_min.csv,resultado de análise,5.0,6,0.0,Unnamed: 0; RC; inf; sup; p; n
+data,tab_modelo_B_rcei.csv,resultado de análise,6.0,6,0.0,Unnamed: 0; RC; inf; sup; p; n
+data,tab_modelo_B_sem_interacao.csv,resultado de análise,5.0,6,0.0,Unnamed: 0; RC; inf; sup; p; n
+data,tab_modelo_B_todos_niveis.csv,resultado de análise,5.0,6,0.0,Unnamed: 0; RC; inf; sup; p; n
+data,tab_pos2022_cenarios.csv,resultado de análise,4.0,6,0.0,classe_limiar; positivas; n; taxa; ic_inf; ic_sup
+data,tab_prazos.csv,resultado de análise,15.0,7,0.0,ano_dec; count; 25%; 50%; 75%; acima_180; acima_270
+data,tab_rcei_faixa.csv,resultado de análise,8.0,7,0.0,fase; faixa; positivas; n; taxa; ic_inf; ic_sup
+data,tab_rcei_limiar_nominal_pos2022.csv,resultado de análise,3.0,6,0.0,faixa_nom; positivas; n; taxa; ic_inf; ic_sup
+data,tab_reversao.csv,resultado de análise,2.0,3,0.0,ini; False; True
+data,tab_robustez_interacao.csv,resultado de análise,6.0,5,0.0,Definição da RCEI; n; RC até nov/2022 (IC 95%); RC após nov/2022 (IC 95%); p da diferença
+data,tab_taxa_acao.csv,resultado de análise,2.0,6,0.0,acao; positivas; n; taxa; ic_inf; ic_sup
+data,tab_taxa_ano_pub.csv,resultado de análise,15.0,6,0.0,ano_pub; positivas; n; taxa; ic_inf; ic_sup
+data,tab_taxa_area.csv,resultado de análise,18.0,6,0.0,area; positivas; n; taxa; ic_inf; ic_sup
+data,tab_taxa_origem.csv,resultado de análise,2.0,6,0.0,origem; positivas; n; taxa; ic_inf; ic_sup
+data,tab_taxa_tipo.csv,resultado de análise,3.0,6,0.0,tipo; positivas; n; taxa; ic_inf; ic_sup
+data,tab_taxa_tipo_demandante.csv,resultado de análise,5.0,6,0.0,tipo_demandante; positivas; n; taxa; ic_inf; ic_sup
+data,validacao_anexoA.csv,validação,45.0,8,0.01,unidade; tecnologia; oficial; relatorio_no_acervo; achado_em_ocorrencias; unidade_ok; igual_principal; principais
+data,validacao_manual_loteB.csv,validação,120.0,5,0.0,id; parametro; resultado; extraido; referencia
+data,validacao_manual_resumo.csv,validação,6.0,8,0.0,parametro; VP; ERRO; FP; FN; VN; precisao; sensibilidade
+fase2,amostra_vinculo_cmed.csv,validação,60.0,10,0.01,descricao; un_norm; substancia; apresentacao; preco; teto_un; n_unid; comparavel_cmed; ok; classe
+fase2,amostra_vinculo_conitec.csv,validação,60.0,10,0.01,linha_planilha; ano; tecnologia; indicacao; decisao_ms; codigoPdm; nomePdm; n_itens; n_termos; alvo
+fase2,aquisicoes.parquet,derivada (tratada),993396.0,77,83.65,ano_arquivo; catmat; descricao; unidade; generico; registro; data; modalidade; tipo_compra; cnpj_fabricante; fabricante; cnpj_fornecedor; fornecedor; cnpj_inst; instituicao; municipio; esfera; uf; qtd; preco; total; insercao; classe; capacidade; id_bps; recarga; total_calc; tipo_origem; marca_verifi
+fase2,aquisicoes_teto.parquet,derivada (tratada),993396.0,5,4.53,linha; nome_ok; dose_ok; vinculo_cmed_ok; classe_teto
+fase2,bps_unificado.parquet,derivada (tratada),1161866.0,29,46.53,ano_arquivo; catmat; descricao; unidade; generico; registro; data; modalidade; tipo_compra; cnpj_fabricante; fabricante; cnpj_fornecedor; fornecedor; cnpj_inst; instituicao; municipio; esfera; uf; qtd; preco; total; insercao; classe; capacidade; id_bps; recarga; total_calc; tipo_origem; marca_verifi
+fase2,casos_preco_candidatos.csv,derivada (tratada),113.0,8,0.08,id; linha; pdm; tecnologia; publicacao; trecho; central; outras
+fase2,catmat_6505.csv.gz,catálogo oficial,12456.0,14,0.29,codigoItem; codigoGrupo; nomeGrupo; codigoClasse; nomeClasse; codigoPdm; nomePdm; descricaoItem; statusItem; itemSustentavel; codigo_ncm; descricao_ncm; aplica_margem_preferencia; dataHoraAtualizacao
+fase2,cmed_precos.parquet,derivada (tratada),785539.0,20,36.74,substancia; laboratorio; ggrem; registro; produto; apresentacao; classe; tipo; pf0; pf18; pmvg0; pmvg18; cap; data_lista; n_unid; tipo_unid; pf0_un; pf18_un; pmvg0_un; pmvg18_un
+fase2,compras_cobertura.csv,derivada (tratada),385.0,3,0.0,codigoPdm; paginas; registros
+fase2,compras_unificado.parquet,derivada (tratada),146542.0,30,14.23,id_item; id_compra; data; data_resultado; forma; modalidade_cod; cnpj_fornecedor; fornecedor; marca; catmat; descricao; pdm; nome_pdm; qtd; preco; unidade; capacidade; un_medida; uasg; instituicao; orgao; orgao_cod; uf; municipio; poder; esfera; objeto; detalhe; judicial_texto; total_calc
+fase2,impacto_x_compra.csv,derivada (tratada),7.0,4,0.0,Tecnologia; Impacto incremental previsto (R$ mi); Compra centralizada homologada (R$ mi); Ressalva
+fase2,ipca_fator_2009.csv,derivada (tratada),216.0,2,0.01,data; fator
+fase2,manifesto_fase2.csv,manifesto/proveniência,815.0,8,0.25,fonte; url; arquivo; sha256; bytes; content_type; last_modified; coletado_em
+fase2,proposto_x_pago.csv,derivada (tratada),27.0,17,0.0,id; medicamento; portaria; proposto; n_central; central_ponderado; central_maior_lote; qtd_maior_lote; data_maior_lote; n_descentral; descentral_mediana; n_antes; antes_mediana; rz_central_ponderado; rz_central_maior_lote; rz_descentral_mediana; rz_antes_mediana
+fase2,rcei_recalculada.csv,derivada (tratada),6.0,16,0.0,id; caso; decisao; preco_1; rcei_1; preco_2; rcei_2; reais_por_qaly_por_real; limiar; preco_no_limiar; n_central; preco_central; rcei_central; n_outras; preco_outras; rcei_outras
+fase2,tab_compras_situacao.csv,resultado de análise,15.0,4,0.0,grupo; sit; registros; real_mi
+fase2,tab_entrada_generico.csv,resultado de análise,9.0,8,0.0,rel; mean; sem; n; pdms; indice; inf; sup
+fase2,tab_evento.csv,resultado de análise,20.0,8,0.0,fav; rel; mean; sem; size; indice; inf; sup
+fase2,tab_execucao_medicamentos.csv,resultado de análise,14.0,7,0.0,ano; Código Ação; Nome Ação; Valor Empenhado (R$); Valor Liquidado (R$); Valor Pago (R$); Valor Restos a Pagar Pagos (R$)
+fase2,tab_fe_esfera.csv,resultado de análise,3.0,7,0.0,Unnamed: 0; coef; ep; efeito_pct; inf; sup; n
+fase2,tab_fe_esfera_vol.csv,resultado de análise,4.0,7,0.0,Unnamed: 0; coef; ep; efeito_pct; inf; sup; n
+fase2,tab_fe_judicial.csv,resultado de análise,1.0,7,0.0,Unnamed: 0; coef; ep; efeito_pct; inf; sup; n
+fase2,tab_fe_judicial_vol.csv,resultado de análise,2.0,7,0.0,Unnamed: 0; coef; ep; efeito_pct; inf; sup; n
+fase2,tab_fe_modalidade.csv,resultado de análise,5.0,7,0.0,Unnamed: 0; coef; ep; efeito_pct; inf; sup; n
+fase2,tab_fe_regiao.csv,resultado de análise,5.0,7,0.0,Unnamed: 0; coef; ep; efeito_pct; inf; sup; n
+fase2,tab_fe_volume.csv,resultado de análise,1.0,7,0.0,Unnamed: 0; coef; ep; efeito_pct; inf; sup; n
+fase2,tab_fe_volume_2009_2014.csv,resultado de análise,1.0,7,0.0,Unnamed: 0; coef; ep; efeito_pct; inf; sup; n
+fase2,tab_fe_volume_2015_2019.csv,resultado de análise,1.0,7,0.0,Unnamed: 0; coef; ep; efeito_pct; inf; sup; n
+fase2,tab_fe_volume_2020_2022.csv,resultado de análise,1.0,7,0.0,Unnamed: 0; coef; ep; efeito_pct; inf; sup; n
+fase2,tab_fe_volume_2023_2026.csv,resultado de análise,1.0,7,0.0,Unnamed: 0; coef; ep; efeito_pct; inf; sup; n
+fase2,tab_indice.csv,manifesto/proveniência,17.0,6,0.0,ano; r; rn; itens; indice_real; indice_nominal
+fase2,tab_judicial_pos_incorporacao.csv,resultado de análise,23.0,5,0.0,pdm; nome; ano0; antes; depois
+fase2,tab_ms_judicial_ano.csv,resultado de análise,12.0,6,0.0,ano; itens; nominal_mi; real_mi; principios; top5
+fase2,tab_ms_judicial_custo_unitario.csv,resultado de análise,20.0,5,0.0,cat; pu; n; real_mi; descricao
+fase2,tab_ms_judicial_medicamentos.csv,resultado de análise,595.0,9,0.03,nome; real_mi; itens; primeiro; ultimo; pdm; share; incorporado_em; 1a_decisao
+fase2,tab_ms_judicial_situacao.csv,resultado de análise,12.0,6,0.0,"ano; antes da 1ª decisão; com decisão favorável; sem decisão da CONITEC (2012–26); só desfavoráveis e fora de PCDT; só desfavoráveis, mas em PCDT"
+fase2,tab_teto_ano.csv,resultado de análise,16.0,4,0.0,ano; n; acima; razao_mediana
+fase2,vinculo_conitec_pdm.csv,derivada (tratada),838.0,10,0.12,linha_planilha; ano; tecnologia; indicacao; decisao_ms; codigoPdm; nomePdm; n_itens; n_termos; alvo
+fase3,amostra_tjdft.csv,validação,40.0,1,0.0,uuid
+fase3,calendario_patentes.csv,derivada (tratada),45.0,16,0.01,medicamento; estado; vencimento_chave; documento; tipo; primeira_a_vencer; base; confianca; antes_adi5529; nulidade_ou_acao; entrada_observada; concorrente; n_br; n_nao_lidas; regex; projetar
+fase3,concorrentes_cmed.csv,derivada (tratada),52.0,9,0.01,medicamento; primeira_lista; labs_2026; labs_max; originador; primeiro_concorrente; entrada_concorrente; concorrentes; tipos_2026
+fase3,cronologia_juridica.csv,derivada (tratada),12.0,5,0.0,data; marco; conteudo; fonte; verificacao
+fase3,datajud_ano_tribunal.csv,derivada (tratada),12.0,34,0.0,data; tjac; tjal; tjam; tjap; tjba; tjce; tjdft; tjes; tjgo; tjma; tjmg; tjms; tjmt; tjpa; tjpb; tjpe; tjpi; tjpr; tjrj; tjrn; tjro; tjrr; tjrs; tjsc; tjse; tjsp; tjto; trf1; trf2; trf3; trf4; trf5; trf6
+fase3,datajud_mensal.csv,derivada (tratada),4719.0,19,0.32,trib; mes; n; homolog_acordo; incompetencia; nao_padronizado; oncologico; tutela_sim; proc_parcial; padronizado; com_registro; tutela_parcial; sem_registro; sem_merito; tutela_nao; improcedente; procedente; data; ramo
+fase3,datajud_semestre.csv,derivada (tratada),48.0,18,0.0,ramo; sem; n; procedente; proc_parcial; improcedente; tutela_sim; tutela_nao; sem_merito; incompetencia; nao_padronizado; padronizado; sem_registro; oncologico; procedencia; tutela_concedida; incomp; share_nao_padronizado
+fase3,judicial_ms_cronologia.csv,derivada (tratada),595.0,8,0.03,pdm; nome; real; registro; cmed_1a_lista; registro_anvisa_base; decisao; protocolo
+fase3,litigios_patentes.csv,derivada (tratada),10.0,4,0.0,medicamento; quem_moveu; litigio; fonte
+fase3,manifesto_fase3.csv,manifesto/proveniência,1040.0,6,0.25,fonte; url; arquivo; sha256; bytes; coletado_em
+fase3,patentes_br.csv,derivada (tratada),65.0,17,0.02,medicamento; semente; br; documento; titulo; titular; prioridade; deposito; concessao; situacao; vencimento; base_vencimento; confianca; ultimos_despachos; acao_judicial; nulidade_admin; vencimento_antes_adi
+fase3,patentes_br_eventos.csv,derivada (tratada),425.0,2,0.08,br; evento
+fase3,patentes_br_tipadas.csv,derivada (tratada),65.0,18,0.02,medicamento; semente; br; documento; titulo; titular; prioridade; deposito; concessao; situacao; vencimento; base_vencimento; confianca; ultimos_despachos; acao_judicial; nulidade_admin; vencimento_antes_adi; tipo
+fase3,patentes_sementes.csv,derivada (tratada),59.0,7,0.01,medicamento; semente; titulo; titular; prioridade; deposito; br
+fase3,preco_pos_entrada.csv,derivada (tratada),122.0,4,0.0,medicamento; rel; razao; entrada
+fase3,projecao_ano.csv,resultado de análise,9.0,4,0.0,Unnamed: 0; p5; p50; p95
+fase3,projecao_medicamento.csv,resultado de análise,20.0,8,0.0,medicamento; gasto_anual_base_mi; vencimento_chave; economia_2027_35_mi_p5; mediana; p95; share_judicial; share_ms
+fase3,stj_ano.csv,derivada (tratada),6.0,15,0.0,ano; conitec; natjus; evidencia; tema106; tema6; tema1234; tema793; sv60_61; honorarios; registro_anvisa; n; dias; por_dia; conflito_comp
+fase3,stj_decisoes.csv,derivada (tratada),1187.0,29,0.34,id; dia; lote; classe; tipo; teor; mono; assuntos; n_carac; conitec; natjus; custo_efetividade; impacto_orcamentario; registro_anvisa; nao_incorporado; tema106; tema6; tema1234; tema793; tema500; sv60_61; evidencia; alternativa_sus; honorarios; medicamentos; n_med; recorrente; origem_concedeu; orige
+fase3,tjdft_decisoes.csv,derivada (tratada),2885.0,34,0.72,uuid; acordao; data; orgao; classe; turma_recursal; lote; conitec; natjus; custo_efetividade; impacto_orcamentario; registro_anvisa; nao_incorporado; tema106; tema6; tema1234; tema793; tema500; sv60_61; evidencia; alternativa_sus; honorarios; plano; embargos; medicamento; medicamentos; origem; recur
+fase3,tjdft_semestre.csv,derivada (tratada),20.0,14,0.0,sem; natjus; conitec; custo_efetividade; impacto_orcamentario; evidencia; registro_anvisa; tema106; tema6; tema1234; sv60_61; alternativa_sus; c; n
+fase3,trajetoria_pos_entrada.csv,derivada (tratada),106.0,5,0.0,medicamento; entrada; rel; razao; n
+fase3,validacao_tjdft.csv,validação,40.0,6,0.0,k; uuid; acesso_ref; acesso; natjus_ref; natjus
+fase4,agregado_33_tribunais.csv,derivada (tratada),33.0,10,0.0,trib; ajuizadas; merito; procedencia_agr; tutela_agr; lo; hi; procedencia; tutela_concedida; procedencia_n
+fase4,amostra_teste_a.csv,validação,70.0,3,0.0,uid; trib; inst
+fase4,amostra_teste_b.csv,validação,66.0,3,0.0,uid; trib; inst
+fase4,amostra_teste_c.csv,validação,54.0,3,0.0,uid; trib; inst
+fase4,decisoes.parquet,derivada (tratada),23996.0,54,1.25,uid; trib; tot_tri; n_tri; ini; pid; data; classe; inst; rep; med; lote; conitec; natjus; custo_efetividade; impacto_orcamentario; registro_anvisa; nao_incorporado; tema106; tema6; tema1234; tema793; tema500; sv60_61; evidencia; alternativa_sus; honorarios; rec; medicamento; plano; publico; pedido_m
+fase4,decisoes_analise.parquet,derivada (tratada),12135.0,64,0.73,uid; trib; tot_tri; n_tri; ini; pid; data; classe; inst; rep; med; lote; conitec; natjus; custo_efetividade; impacto_orcamentario; registro_anvisa; nao_incorporado; tema106; tema6; tema1234; tema793; tema500; sv60_61; evidencia; alternativa_sus; honorarios; rec; medicamento; plano; publico; pedido_m
+fase4,decisoes_economia.csv,derivada (tratada),4380.0,79,2.54,uid; trib; tot_tri; n_tri; ini; pid; data; classe; inst; rep; med; lote; conitec; natjus; custo_efetividade; impacto_orcamentario; registro_anvisa; nao_incorporado; tema106; tema6; tema1234; tema793; tema500; sv60_61; evidencia; alternativa_sus; honorarios; rec; medicamento; plano; publico; pedido_m
+fase4,incidencia_tribunal.csv,derivada (tratada),30.0,13,0.0,Unnamed: 0; exito_180; improc_180; sem_merito_180; exito_365; improc_365; sem_merito_365; exito_730; improc_730; sem_merito_730; exito_1095; improc_1095; sem_merito_1095
+fase4,manifesto_fase4.csv,manifesto/proveniência,612.0,6,0.14,fonte; url; arquivo; sha256; bytes; coletado_em
+fase4,matriz_cobertura.csv,derivada (tratada),33.0,7,0.0,Tribunal; Processos na amostra; Ajuizamento; Sem resultado (24+ meses); Decisões com texto; Jurisprudência; Avaliação
+fase4,medicamento_economia.csv,derivada (tratada),393.0,5,0.01,med1; decisoes; preco; valor_mediano_compra; taxa
+fase4,mencoes_tribunal_semestre.csv,derivada (tratada),166.0,11,0.01,trib; sem; natjus; conitec; evidencia; tema6; tema1234; tema106; custo_efetividade; impacto_orcamentario; n
+fase4,modelo_decisoes.csv,derivada (tratada),67.0,4,0.0,Unnamed: 0; rc; lo; hi
+fase4,prob_tribunal.csv,derivada (tratada),30.0,57,0.01,trib; tutela_decidida; tutela_decidida_lo; tutela_decidida_hi; tutela_decidida_n; tutela_concedida; tutela_concedida_lo; tutela_concedida_hi; tutela_concedida_n; procedencia; procedencia_lo; procedencia_hi; procedencia_n; proced_integral; proced_integral_lo; proced_integral_hi; proced_integral_n; ex
+fase4,processos.parquet,derivada (tratada),46617.0,47,2.0,trib; ano; janela; total_celula; pid; grau; classe; ibge; org; aj; atual; n_mov; q; peso; nao_padron; padron; com_reg; sem_reg; onco; trat_hosp; menor; sent_data; sent; tut_data; tut1; tut_alguma; tut_revog; generico; acordo; sem_merito; obito; desist; sem_objeto; incomp; transito; baixa; exec_; evo
+fase4,serie_processos.csv,resultado de análise,480.0,8,0.02,tipo; ramo; trib; q; p; lo; hi; n
+fase4,validacao_a.csv,validação,70.0,7,0.0,uid; trib; inst; ref; pred; via; mt
+fase4,validacao_b.csv,validação,66.0,7,0.0,uid; trib; inst; ref; pred; via; mt
+fase4,validacao_c.csv,validação,54.0,7,0.0,uid; trib; inst; ref; pred; via; mt
+fase4b,antes_depois.csv,resultado de análise,66.0,23,0.01,des; trib; a22; a22_lo; a22_hi; a22_n; pre; pre_lo; pre_hi; pre_n; pos; pos_lo; pos_hi; pos_n; dif; aj; aj_ep; tend; tend_ep; alem; alem_ep; alem_lo; alem_hi
+fase4b,cobertura_mensal.csv,derivada (tratada),,1,0.0,erro: EmptyDataError
+fase4b,cobertura_trimestral.csv,derivada (tratada),744.0,7,0.02,trib; ano; mes; total; amostra; g2_ok; parcial
+fase4b,manifesto_fase4b.csv,manifesto/proveniência,57.0,6,0.01,fonte; url; arquivo; sha256; bytes; coletado_em
+fase4b,manifesto_fase4b_todos.csv,manifesto/proveniência,694.0,6,0.15,fonte; url; arquivo; sha256; bytes; coletado_em
+fase4b,processos.parquet,derivada (tratada),188469.0,46,7.38,trib; ano; janela; total_celula; pid; grau; classe; ibge; org; aj; atual; n_mov; q; peso; nao_padron; padron; com_reg; sem_reg; onco; trat_hosp; menor; sent_data; sent; tut_data; tut1; tut_alguma; tut_revog; generico; acordo; sem_merito; obito; desist; sem_objeto; incomp; transito; baixa; exec_; evo
+fase4b,queda_trimestral.csv,resultado de análise,63.0,9,0.0,trib; tri; n; lim90; sent365; je; nao_padron; onco; classe436
+fase4b,taxas.csv,resultado de análise,297.0,36,0.06,trib; ano; processos; tutela_decidida; tutela_decidida_lo; tutela_decidida_hi; tutela_decidida_n; tutela_concedida; tutela_concedida_lo; tutela_concedida_hi; tutela_concedida_n; procedencia; procedencia_lo; procedencia_hi; procedencia_n; exito_ajuizada; exito_ajuizada_lo; exito_ajuizada_hi; exito_aj
+fase4b,volume_tribunal.csv,derivada (tratada),33.0,10,0.0,trib; 2019; 2020; 2021; 2022; 2023; 2024; 2025; 2026; var_23_25
+fase5,acoes_novas_ano.csv,derivada (tratada),33.0,2,0.0,Unnamed: 0; 0
+fase5,amostra_validacao_contratos.csv,validação,30.0,6,0.0,numeroContrato; ano; unidadesRequisitantes; nomeRazaoSocialFornecedor; objeto; valorGlobal
+fase5,candidatos_duplicidade_grandes.csv,derivada (tratada),41.0,17,0.01,fonte; ano; data; forma; nome_pdm; catmat; qtd; preco; valor_nominal; valor_real; uasg; valor_suspeito; cnpj_fornecedor; cnpj_inst; tipo_compra; sem; repetido
+fase5,contratos_judiciais_farmaco.csv,derivada (tratada),85.0,6,0.0,farmaco; 2023; 2024; 2025; 2026; total
+fase5,contratos_judiciais_itens.csv,derivada (tratada),170.0,16,0.04,numeroControlePncpContrato; ano; farmaco; descricaoIitem; codigoItem; quantidadeItem; valorUnitarioItem; valorTotalItem; valor; nomeRazaoSocialFornecedor; nomeModalidadeCompra; unidadesRequisitantes; dataVigenciaInicial; pdm; nome; sit
+fase5,contratos_judiciais_ms.csv,derivada (tratada),110.0,40,0.06,codigoOrgao; codigoUnidadeGestora; nomeUnidadeGestora; codigoUnidadeGestoraOrigemContrato; nomeUnidadeGestoraOrigemContrato; receitaDespesa; numeroContrato; codigoUnidadeRealizadoraCompra; nomeUnidadeRealizadoraCompra; numeroCompra; codigoModalidadeCompra; nomeModalidadeCompra; codigoTipo; nomeTipo;
+fase5,contratos_judiciais_situacao.csv,derivada (tratada),5.0,7,0.0,sit; 2023; 2024; 2025; 2026; total; share
+fase5,custos_tratamento.csv,derivada (tratada),37.0,19,0.01,medicamento; indicacao; catmat; unidade; unidades_ano1; unidades_manutencao; preco_q1; preco_mediano; preco_q3; n_precos; custo_ano1; custo_ano1_q1; custo_ano1_q3; custo_manutencao; dose_unica; duracao; premissas; fonte; conferida
+fase5,decisoes_custo.parquet,derivada (tratada),12135.0,18,0.54,uid; pid; trib; ano; inst; med1; acesso; tutela; via; natjus_conclusao; conitec_desfavoravel; k; custo_min; custo_max; manut_min; manut_max; conferida; indicacoes
+fase5,errata_fase2_ms_ano.csv,derivada (tratada),6.0,5,0.0,ano; publicado_bi; sisrp_bi; corrigido_bi; share_registro_preco
+fase5,execucao_federal.csv,derivada (tratada),1359.0,12,0.35,ano; po_judicial; Nome Unidade Gestora; Código Ação; Nome Ação; Plano Orçamentário; Modalidade da Despesa; Nome Elemento de Despesa; empenhado; liquidado; pago; rap_pago
+fase5,manifesto_fase5.csv,manifesto/proveniência,451.0,6,0.12,fonte; url; arquivo; sha256; bytes; coletado_em
+fase5,manifesto_msc.csv,manifesto/proveniência,78.0,5,0.01,msc_16_2024.json.gz; cb3fa6c1d990a59a708797ba6b52ffc418d13dbfb5d78c73492f4bffafddf303; 9054; 1050; 2026-12-23T23:28:12
+fase5,posologia_trechos.csv,derivada (tratada),231.0,4,0.13,medicamento; arquivo; pagina; trecho
+fase5,premio_preco.csv,derivada (tratada),14.0,6,0.0,Unnamed: 0; premio; lo; hi; n; jud
+fase5,projecao.csv,resultado de análise,27.0,5,0.0,cenario; ano; p5; p50; p95
+fase5,sentencas_estados.csv,derivada (tratada),83.0,14,0.01,uf; ano; saude_pago; sentencas_pago; sentencas_custeio; sentencas_303; linhas; entregou; pop; saude_dca; af303; confere_dca; pc; share_saude
+fase5,serie_plano_judicial.csv,resultado de análise,11.0,6,0.0,ano; Nome Elemento de Despesa; empenhado; liquidado; pago; rap_pago
+fase5,siconfi_estados.csv,derivada (tratada),2781.0,6,0.23,ano; uf; pop; conta; coluna; valor
+fase6,amostra_cega.csv,validação,34.0,6,0.0,id; pagina; dc; dq; rcei; origem
+fase6,amostra_cega_2.csv,validação,30.0,6,0.0,id; pagina; dc; dq; rcei; origem
+fase6,amostra_dev.csv,validação,24.0,1,0.0,id
+fase6,apos_decisao.csv,derivada (tratada),22.0,9,0.0,medicamento; decisao; publicacao; n_ministerio; rz_ministerio; n_administrativo; rz_administrativo; n_judicial; rz_judicial
+fase6,avaliacoes.csv,derivada (tratada),324.0,47,0.29,id; pagina; dc; dq; rcei; origem; pontos; tot_q; tot_c; c1; c0; q1; q0; rcei_calc; quadrante; tecnologia; indicacao; tipo; demanda; tipo_demandante; area; data_publicacao; rec_positiva; decisao_positiva; acao; num_relatorio; pcdt; modelo; horizonte_ae; taxa_desconto; rec_inicial_pdf; rec_final_pdf; 
+fase6,base_candidata.csv,derivada (tratada),266.0,37,0.08,id; pagina; dc; dq; rcei; erro; tol; linhas; lq; lc; lx; cq; cc; cx; casas; tot_q; tot_c; ctx_qaly; ctx_av; ctx_rcei; ctx_inc; linha_rcei; pontos; n_pag; pares_dc; desfecho; f1; f1_exp; bate_f1; nome_linha; linha_inc; estrangeiro; media; cen_alt; rank; n_cenarios; classe
+fase6,base_economica.csv,derivada (tratada),222.0,44,0.2,id; pagina; dc; dq; rcei; origem; pontos; n_cenarios; tot_q; tot_c; lq; lc; lx; c1; c0; q1; q0; rcei_calc; quadrante; tecnologia; indicacao; tipo; demanda; tipo_demandante; area; data_publicacao; rec_positiva; decisao_positiva; acao; num_relatorio; pcdt; modelo; horizonte_ae; taxa_desconto; rec_inic
+fase6,cenarios.csv,derivada (tratada),2071.0,35,0.54,id; pagina; dc; dq; rcei; erro; tol; linhas; lq; lc; lx; cq; cc; cx; casas; tot_q; tot_c; ctx_qaly; ctx_av; ctx_rcei; ctx_inc; linha_rcei; pontos; n_pag; pares_dc; desfecho; f1; f1_exp; bate_f1; nome_linha; linha_inc; estrangeiro; media; cen_alt; rank
+fase6,componente_farmaceutico.csv,derivada (tratada),11.0,9,0.0,id; tecnologia; pagina; rotulo; farm_tec; farm_comp; farm_inc; dc; share
+fase6,excluidos_revisao.csv,validação,17.0,2,0.0,id; revisao
+fase6,exposicao_contratos_judiciais.csv,resultado de análise,82.0,5,0.0,n2; valor; rmin; rmax; nav
+fase6,limiares_precos.csv,derivada (tratada),22.0,39,0.01,id; medicamento; indicacao; unidade; fidelidade; dq; dc_original; rcei_original; custo_nao_farmaceutico; preco_modelo; preco_observado; n_precos; fonte; preco_max_20k; desconto_20k; bmli_20k; preco_max_40k; desconto_40k; bmli_40k; preco_max_60k; desconto_60k; bmli_60k; preco_max_80k; desconto_80k; b
+fase6,qaly_condicional_judicial.csv,derivada (tratada),8.0,6,0.0,medicamento; contratado_mi; custo_farmaco_tratamento_mi; tratamentos_equivalentes; qaly_modelados; rcei_ms
+fase6,rcei_recalculadas.csv,derivada (tratada),240.0,14,0.05,id; medicamento; indicacao; unidade; fidelidade; preco_tipo; n_precos; preco; dq; dc; rcei; rcei_min; rcei_max; preco_sobre_modelo
+fase6,reconstruidos.csv,derivada (tratada),20.0,11,0.0,origem; pagina; dc; dq; rcei; c1; c0; q1; q0; tol; id
+fase6,tabela_final.csv,resultado de análise,251.0,14,0.05,Medicamento; Indicação; Ano; Decisão; QALY incremental; Custo incremental (R$); RCEI original (R$/QALY); RCEI Ministério; RCEI administrativa; RCEI judicial; Contratos judiciais do MS (R$ mi); Desconto p/ 40 mil (%); Desconto p/ 120 mil (%); Origem
+fase6,trios_todos.csv.gz,derivada (tratada),4809.0,23,0.16,id; pagina; dc; dq; rcei; erro; tol; linhas; lq; lc; lx; cq; cc; cx; casas; tot_q; tot_c; ctx_qaly; ctx_av; ctx_rcei; ctx_inc; linha_rcei; pontos
+fase6,validacao_cega_1.csv,validação,8.0,4,0.0,n; trio_correto; caso_base_correto; erro
+fase6,validacao_cega_2.csv,validação,8.0,4,0.0,n; trio_correto; caso_base_correto; erro
+fase7,alteracoes.parquet,derivada (tratada),121657.0,28,3.04,ano; classificacao_alteracao; tipo_instrumento_legal; numero_documento; data_publicacao_instrumento_legal; esfera; orgao; unidade; funcao; subfuncao; programa; acao; localizador; plano_orcamentario; categoria_economica; grupo_despesa; modalidade; fonte; idoc; iduso; resultado_primario; tipo_credito;
+fase7,atos_judiciais.csv,derivada (tratada),43.0,11,0.01,ano; tipo_instrumento_legal; numero_documento; data_publicacao_instrumento_legal; classificacao_alteracao; tipo_credito; acao; plano_orcamentario; fonte; val_acrescimo; val_reducao
+fase7,conciliacao_dotacao.csv,derivada (tratada),4.0,6,0.0,ano; inicial; atual; variacao; por_atos; sem_ato_publicado
+fase7,dotacao_estados.csv,derivada (tratada),188.0,6,0.01,uf; ano; grupo; inicial; atual; var
+fase7,dotacao_sentencas_estados.csv,derivada (tratada),20.0,7,0.0,uf; ano; inicial; atual; var; var_total; perderam
+fase7,elemento91_ms.csv,derivada (tratada),423.0,9,0.04,uo; ac; acl; poc; el; emp; liq; pago; ano
+fase7,equivalencias.csv,derivada (tratada),609.0,5,0.06,despesa; valor; item; natureza; equivalente
+fase7,estados_capitais_sentencas.csv,derivada (tratada),77.0,6,0.0,uf; ano; mes; saude; sent_saude; sent_fora
+fase7,estados_var_gasto.csv,derivada (tratada),16.0,4,0.0,uf; g24; g25; var_real
+fase7,execucao_fns.parquet,derivada (tratada),5054.0,16,0.23,uo; ac; acl; poc; pol; gnd; fonte; ploa; dini; datual; emp; liq; pago; ano; jud; __index_level_0__
+fase7,gasto_2026_x_concessao.csv,derivada (tratada),8.0,3,0.0,Unnamed: 0; dif_concessao_pp; var_gasto_real_2026
+fase7,itens_vacina_bruto.csv,derivada (tratada),80.0,35,0.04,codigoOrgao; codigoUnidadeGestora; codigoUnidadeGestoraOrigemContrato; codigoUnidadeRealizadoraCompra; codigoModalidadeCompra; numeroContrato; niFornecedor; nomeRazaoSocialFornecedor; processo; dataVigenciaInicial; dataVigenciaFinal; valorGlobal; tipoItem; codigoItem; descricaoIitem; quantidadeItem;
+fase7,limites_interfederativos.csv,derivada (tratada),24.0,11,0.0,populacao; n; limite_sm; limite_reais; processos_acima; processos_mudam; custo_uniao; uniao_ic5; uniao_ic95; custo_uniao_teto13; transferido_pp
+fase7,manifesto_avulsos.csv,manifesto/proveniência,24.0,4,0.0,arquivo; sha256; bytes; modificado_em
+fase7,manifesto_fase7.csv,manifesto/proveniência,45.0,6,0.03,fonte; url; arquivo; sha256; bytes; coletado_em
+fase7,manifesto_msc.csv,manifesto/proveniência,100.0,4,0.01,c5_43_202412.json.gz; 77ac1e5519cbce9bd6e492a26e577d9108179626c71e4921b89481ac299aec5f; 10284; 2026-12-24T14:14:37
+fase7,metas_fisicas.csv,derivada (tratada),6093.0,24,1.48,acao; tituloacao; descricaoproduto; descricaounidademedida; localizador; qtdemetaloa; dotacaoinicial; dotacaoatual; liquidado; reprogramadofisico; realizadoloa; realizadorap; codigo_po; titulo_po; descricaoproduto_po; descricaounidademedida_po; metaloaproposta_po; dotacaoinicial_po; liquidado_po; re
+fase7,movimento_interno_4705.csv,derivada (tratada),22.0,5,0.0,ano; poc; var; atos; interno
+fase7,origem_destino.csv,derivada (tratada),167.0,16,0.06,ano; ato; instrumento; data; fonte; sentido; judicial; orgao; acao; plano; contrapartida; total_contrapartidas; minimo; maximo; proporcional; saldo_fonte
+fase7,origens_2023.csv,derivada (tratada),9.0,7,0.0,rub; acao; plano; corte; minimo; maximo; prop
+fase7,painel_estados.csv,derivada (tratada),81.0,10,0.01,uf; ano; jud; resto; proprio; invest; vig; ab; af; pop
+fase7,passivo_medicamento.csv,derivada (tratada),84.0,19,0.02,medicamento; classe; gasto_anual_mi; compras; patente_br; vp_0; vp_0_min; vp_0_max; vp_3; vp_3_min; vp_3_max; vp_5; vp_5_min; vp_5_max; vp_7; vp_7_min; vp_7_max; tratamentos_eq_min; tratamentos_eq_max
+fase7,preco_insumos.csv,derivada (tratada),8.0,8,0.0,item; n; un; p25; mediana; p75; ponderado; desc
+fase7,preco_vacinas.csv,derivada (tratada),13.0,9,0.0,vacina; doses_mi; valor_mi; preco_dose; minimo; maximo; ultimo; anos; n
+fase7,precos_publicos.csv,derivada (tratada),29.0,5,0.0,item; unidade; preco; natureza; fonte
+fase7,projecao_2050.csv,resultado de análise,72.0,7,0.0,cenario; ano; p5; p50; p95; entradas; estoque_atual
+fase7,qaly_beneficio.csv,derivada (tratada),96.0,8,0.01,medicamento; limiar; preco; qaly; custo_incremental_mi; rcei; bml_mi; bls_qaly
+fase7,sentencas_estados_fonte.csv,derivada (tratada),323.0,5,0.01,uf; ano; f3; sf; v
+fase7,serie_planos.csv,resultado de análise,31.0,9,0.01,ano; poc; pol; ploa; dini; datual; emp; liq; pago
+fase7,textos_judicializacao_siop.csv,derivada (tratada),128.0,8,0.04,ano; acao; titulo; po; po_t; campo; pergunta; texto
+fase7,textos_vacina_basica.csv,derivada (tratada),29.0,5,0.01,ano; acao; po; pergunta; texto
+fase7,uniao_mensal.csv,derivada (tratada),40.0,7,0.0,mes; liq; pago; rap; emp; desembolso; real26
+fase7,vacinas_contratos.csv,derivada (tratada),67.0,38,0.04,codigoOrgao; codigoUnidadeGestora; codigoUnidadeGestoraOrigemContrato; codigoUnidadeRealizadoraCompra; codigoModalidadeCompra; numeroContrato; niFornecedor; nomeRazaoSocialFornecedor; processo; dataVigenciaInicial; dataVigenciaFinal; valorGlobal; tipoItem; codigoItem; descricaoIitem; quantidadeItem;
+fase8,base_uf.csv,derivada (tratada),27.0,54,0.02,uf; nome; pop; regiao; p60; p0_14; homens; nasc; renda; gini; pib_pc; estudo; vida; plano; adv; geneticista_sus; geneticista; neurologista_sus; neurologista; hematologista_sus; hematologista; oncologista_sus; oncologista; pneumologista_sus; pneumologista; imunologista_sus; imunologista; reumatologis
+fase8,base_uf_modelo.csv,derivada (tratada),27.0,58,0.02,uf; nome; pop; regiao; p60; p0_14; homens; nasc; renda; gini; pib_pc; estudo; vida; plano; adv; geneticista_sus; geneticista; neurologista_sus; neurologista; hematologista_sus; hematologista; oncologista_sus; oncologista; pneumologista_sus; pneumologista; imunologista_sus; imunologista; reumatologis
+fase8,centros_raras.csv,derivada (tratada),50.0,5,0.0,CNES; CODUFMUN; SGRUPHAB; CMPT_FIM; g
+fase8,convergencia_uf.csv,derivada (tratada),81.0,4,0.0,cenario; uf; pacientes; mi
+fase8,decomposicao_todas_acoes.csv,derivada (tratada),14.0,4,0.0,uf; propensao; concessao; gasto_por_acao
+fase8,decomposicao_uf.csv,derivada (tratada),14.0,7,0.0,uf; gasto_relativo; demografia; diagnostico; propensao_ajuizar; concessao; gasto_por_acao_favoravel
+fase8,especialistas_mun.csv,derivada (tratada),5570.0,14,0.19,mun; cardiologista; dermatologista; endocrinologista; geneticista; hematologista; imunologista; nefrologista; neurologista; oncologista; outro médico; pediatra; pneumologista; reumatologista
+fase8,esperado_registrado.csv,derivada (tratada),18.0,12,0.0,doenca; registrados; esperado_baixo; esperado; esperado_alto; razao; razao_min; razao_max; taxa_central; base; origem; nota
+fase8,esperado_registrado_uf.csv,derivada (tratada),432.0,5,0.02,doenca; uf; registrados; esperado; razao
+fase8,exposicao_doenca.csv,resultado de análise,11.0,15,0.0,doenca; custo_paciente_ano; tratados; gasto_atual_mi; elegiveis_min; elegiveis; elegiveis_max; potencial_mi_min; potencial_mi; potencial_mi_max; adicional_mi_min; adicional_mi; adicional_mi_max; cobertura; prob_excede
+fase8,fluxo_uf.csv,derivada (tratada),56.0,3,0.0,uf; ufat; n
+fase8,habilitacoes.csv,derivada (tratada),37256.0,4,1.01,CNES; CODUFMUN; SGRUPHAB; CMPT_FIM
+fase8,ibge_censo_idade.csv,derivada (tratada),7236.0,7,0.34,cod; nome; per; valor; Sexo; Idade; Forma de declaração da idade
+fase8,ibge_estudo.csv,derivada (tratada),216.0,6,0.01,cod; nome; per; valor; Sexo; Grupo de idade
+fase8,ibge_gini.csv,derivada (tratada),27.0,4,0.0,cod; nome; per; valor
+fase8,ibge_nasc.csv,derivada (tratada),27.0,7,0.0,cod; nome; per; valor; Ano de nascimento; Idade da mãe na ocasião do parto; Sexo
+fase8,ibge_pib.csv,derivada (tratada),27.0,4,0.0,cod; nome; per; valor
+fase8,ibge_pop2026.csv,derivada (tratada),27.0,4,0.0,cod; nome; per; valor
+fase8,ibge_pop2026mun.csv,derivada (tratada),5571.0,4,0.2,cod; nome; per; valor
+fase8,ibge_renda.csv,derivada (tratada),432.0,5,0.02,cod; nome; per; valor; Classes de percentual das pessoas em ordem crescente de rendimento domiciliar per capita
+fase8,ibge_vida.csv,derivada (tratada),1647.0,6,0.06,cod; nome; per; valor; Sexo; Ano
+fase8,manifesto_avulsos.csv,manifesto/proveniência,9.0,4,0.0,arquivo; sha256; bytes; modificado_em
+fase8,manifesto_fase8.csv,manifesto/proveniência,172.0,6,0.04,fonte; url; arquivo; sha256; bytes; coletado_em
+fase8,municipios.csv,derivada (tratada),5571.0,7,0.37,codigo_ibge; nome; uf; pop; latitude; longitude; dist_km
+fase8,obitos_uf.csv,derivada (tratada),27.0,17,0.0,uf; AME; Acondroplasia (Q77.4); Amiloidose; Distrofia muscular (G71.0); Doença falciforme; Esclerose múltipla; Esfingolipidoses (E75.2); Fibrose cística; Fibrose pulmonar; Glicogenoses; HPN; Hemofilia; MPS; Neuromielite óptica; Neurônio motor (G12.2); SHU
+fase8,permanencia.csv,derivada (tratada),23.0,10,0.0,doenca; estoque_set25; estoque_set26; saida_12m; lo; hi; entradas_12m; entradas_taxa; var_estoque; ufs
+fase8,pop_idade_uf.csv,derivada (tratada),1134.0,4,0.02,uf; Sexo; ini; valor
+fase8,precos_doencas.csv,derivada (tratada),12.0,4,0.0,medicamento; preco_ministerio; mediana_todas; razao
+fase8,projecao_doencas.csv,resultado de análise,120.0,6,0.01,cenario; ano; p5; p50; p95; entradas
+fase8,tratados_uf.csv,derivada (tratada),27.0,18,0.0,uf; AME 5q; Fibrose cística; HPN; Fabry; Gaucher; Pompe; MPS I; MPS II; MPS IVA e VI; Amiloidose hereditária; Esclerose múltipla; Neuromielite óptica; SHUa; Duchenne; Hipofosfatemia ligada ao X; Hipertensão pulmonar; Hemofilia A
+fase8,volume_x_registro.csv,derivada (tratada),8.0,7,0.0,medicamento; unidades_ano; unidades_por_paciente; pacientes_volume; pacientes_registro; anos; razao
+fase9a,acima_do_limite_para_revisao.csv,validação,400.0,24,0.11,ano; catmat; substancia; preco; qtd; valor_real; comparavel_cmed; razao_teto; pmvg0_un; pf18_un; pf0_un; cap; judicial_texto; tipo_compra; esfera; uf; modalidade; forma; fonte; laboratorio; data; mediana_ref; classe; razao_pf18
+fase9a,amostra_auditoria_grupos.csv,validação,45.0,9,0.01,fabricante; marca; fornecedor; nome_pdm; g_fab; base_fab; g_forn; valor_real; ano
+fase9a,base_ix_b_medicamentos.csv,derivada (tratada),26.0,56,0.02,med; plataforma; desenvolvedor_original; controlador_tecnologia; grupo_no_brasil; titulares_registro_cmed; n_titulares; primeira_lista_cmed; fornecedores; n_fornecedores; parcela_intermediarios; primeira_compra; ifa_e_fabrica; aprovacao_eua; aprovacao_ue; patente_br; vencimento_br; exclusividade_orf
+fase9a,cadeia_medicamentos.csv,derivada (tratada),26.0,13,0.01,med; plataforma; desenvolvedor_original; controlador_tecnologia; grupo_no_brasil; titulares_registro_cmed; n_titulares; primeira_lista_cmed; fornecedores; n_fornecedores; parcela_intermediarios; primeira_compra; ifa_e_fabrica
+fase9a,compras_limpa.parquet,derivada (tratada),953350.0,51,49.67,nome_pdm; descricao; catmat; substancia; fabricante; laboratorio; marca; fornecedor; cnpj_fornecedor; esfera; uf; regiao; ano; data; qtd; preco; preco_real; valor_nominal; valor_real; fonte; modalidade; modalidade_cod; forma; tipo_compra; n_ref; mediana_ref; unidade; un_norm; n_unid; instituicao; cn
+fase9a,concentracao_ano.csv,derivada (tratada),17.0,13,0.0,ano; entidades; valor_total_bi; coberto; cr1; cr3; cr5; cr10; cr25; cr50; hhi; n_efetivo; hhi_dentro_pdm
+fase9a,concentracao_mercados.csv,derivada (tratada),12390.0,11,1.71,mercado; valor; n; hhi; cr1; cr3; n_forn; hhi_forn; cr1_forn; definicao; periodo
+fase9a,concentracao_recortes.csv,derivada (tratada),16.0,7,0.0,dimensao; valor; total_bi; cr5_grupos; hhi_grupos; hhi_dentro_pdm; parcela_1_fabricante
+fase9a,cronologia.csv,derivada (tratada),26.0,13,0.0,med; plataforma; aprovacao_eua; aprovacao_ue; primeira_lista_cmed; primeira_compra; patente_br; vencimento_br; exclusividade_orfa_eua; patente_eua_ultima; concorrente_mesmo_ativo; biossimilares_ue; sem_concorrente
+fase9a,custos_industriais.csv,derivada (tratada),12.0,9,0.0,med; plataforma; medida; valor_texto; valor; unidade; fonte; classe; nota
+fase9a,desconto_x_fabricantes.csv,derivada (tratada),6.0,8,0.0,faixa; n; substancias; mediana; p25; p75; valor; mediana_por_substancia
+fase9a,desenvolvimento.csv,derivada (tratada),13.0,6,0.0,med; item; valor; unidade; fonte; natureza
+fase9a,ensaios_nih.csv,derivada (tratada),25.0,11,0.0,med; ensaios; industria; com_governo; participantes; primeiro; n; nih_total; nih_mi; nih_ini; nih_nuc
+fase9a,eventos_societarios.csv,resultado de análise,20.0,8,0.0,med; tipo; ano; evento; valor; unidade; fonte; qualidade
+fase9a,excluidos_quantidade.csv,derivada (tratada),463.0,9,0.07,ano; fonte; nome_pdm; fornecedor; instituicao; qtd; q90; preco; valor_real
+fase9a,financas.csv,derivada (tratada),327.0,22,0.08,empresa; ano; moeda; aquisicoes; caixa_operacional; custo_vendas; dividendos; investimento_fixo; lucro_liquido; lucro_operacional; p_d; receita; recompras; vendas_adm; margem_bruta; margem_operacional; margem_liquida; pd_receita; vendas_adm_receita; fluxo_livre; devolvido_acionistas; tipo
+fase9a,financas_2025_web.csv,derivada (tratada),27.0,10,0.01,empresa; ano_fiscal; moeda; receita_total; receita_produto_prioritario; produto; p_d; lucro_liquido; fonte_url; observacao
+fase9a,financas_longo.csv,derivada (tratada),3229.0,6,0.23,empresa; ano; moeda; item; valor; tag
+fase9a,fluxos_prioritarios.csv,derivada (tratada),679.0,9,0.07,med; g_fab; g_forn; comprador; judicial; tipo_valor; regiao; compras; valor_real_mi
+fase9a,fornecedores_receita.csv,derivada (tratada),60.0,8,0.01,raiz; grupo_atribuido; valor_mi; razao; cnae; uf; situacao; socios_pj
+fase9a,manifesto_avulsos.csv,manifesto/proveniência,374.0,2,0.04,sha256; arquivo
+fase9a,manifesto_fase9a.csv,manifesto/proveniência,446.0,6,0.11,fonte; url; arquivo; sha256; bytes; coletado_em
+fase9a,matriz_fluxos.csv,derivada (tratada),1743.0,4,0.09,comprador; g_forn; g_fab; valor_mi
+fase9a,pagos_ms_grupo_ano.csv,derivada (tratada),1334.0,5,0.06,ano; grupo; natureza; v; real
+fase9a,pagos_ms_ranking.csv,derivada (tratada),124.0,5,0.01,grupo; natureza; real; parcela; acumulado
+fase9a,patentes_br_novas.csv,derivada (tratada),31.0,17,0.01,medicamento; semente; titulo_semente; br; documento; titulo; titular; deposito; concessao; situacao; vencimento; base_vencimento; confianca; ultimos_despachos; acao_judicial; vencimento_antes_adi; semente_adequada
+fase9a,posicao_brasil.csv,derivada (tratada),24.0,20,0.01,med; min; median; max; size; pais_min; ms; outros; pf; pmvg; asp_eua; pf_sobre_min; pf_sobre_mediana; pmvg_sobre_min; pmvg_sobre_mediana; ms_sobre_min; ms_sobre_mediana; outros_sobre_min; outros_sobre_mediana; ms_sobre_asp
+fase9a,precos_brasil.csv,derivada (tratada),41.0,10,0.0,med; quem; n; preco; minimo; p25; p75; ultimo_ano; unidades; valor_mi
+fase9a,precos_internacionais.csv,derivada (tratada),176.0,14,0.03,med; unidade; pais; tipo; valor; moeda; data; fonte; imposto; brl; comparavel_lista; brl_ppc; pct_pib_pc; x_gasto_publico_saude_pc
+fase9a,prioritarios_valor.csv,derivada (tratada),24.0,14,0.0,med; quem; n; preco; minimo; p25; p75; ultimo_ano; unidades; valor_mi; o; custo_ano; dq; jud
+fase9a,ranking_beneficiarios.csv,derivada (tratada),400.0,8,0.05,periodo; papel; posicao; grupo; valor_mi; parcela; acumulado; nome
+fase9a,receitas_produto.csv,derivada (tratada),144.0,6,0.01,med; ano; valor_mi; moeda; fonte; cobertura
+fase9a,registrado_x_pago_ms.csv,derivada (tratada),69.0,4,0.0,grupo; registrado_mi; pago_mi; pago_sobre_registrado
+fase9b,acordos_risco.csv,derivada (tratada),9.0,7,0.0,pais; tecnologia; tipo; situacao; clausulas; fonte; qualidade_da_fonte
+fase9b,amostra_auditoria_pares.csv,validação,40.0,10,0.01,item; ano; fab; desc; un_ms; un_out; p_ms; p_out; r; n_out
+fase9b,contratos_simulados.csv,derivada (tratada),240.0,9,0.03,contrato; falha_anual; desconto; custo_adm; custo_vp; economia_pct; economia_por_risco_pct; falha_48m; custo_por_sucesso
+fase9b,entrada_por_substancia.csv,resultado de análise,199.0,10,0.02,s; ef; itens; n; tipo; efeito_pct; incumbente; e2; n_final; primeira_compra_entrante
+fase9b,entradas_cmed.csv,derivada (tratada),5984.0,9,0.67,s; inicio; n0; n_final; e2; e3; e4; incumbente; tipo
+fase9b,estrategias.csv,derivada (tratada),7.0,11,0.0,estrategia; base_ano_mi; coberto; economia_ano_mi; pct_da_base; liquida_ano_mi; liquida_pct; pct_do_coberto; judicial_ano_mi; judicial_pct; judicial_coberto
+fase9b,estrategias_6_7.csv,derivada (tratada),77.0,7,0.01,estrategia; medicamento; comprador; razao; gasto_ano_mi; economia_ano_mi; viavel
+fase9b,estrategias_recortes.csv,derivada (tratada),491.0,5,0.05,estrategia; recorte; chave; economia_ano_mi; gasto_ano_mi
+fase9b,evento_entrada.csv,resultado de análise,87.0,8,0.01,rel; efeito_pct; lo; hi; n; substancias; grupo; medida
+fase9b,licitacoes_itens.parquet,derivada (tratada),522123.0,26,15.43,idCompra; idCompraItem; unidadeOrgaoCodigoUnidade; orgaoEntidadeCnpj; numeroItemPncp; descricaoResumida; codItemCatalogo; codigoPdm; nomePdm; unidadeMedida; orcamentoSigiloso; criterioJulgamentoNome; situacaoCompraItemNome; tipoBeneficioNome; quantidade; valorUnitarioEstimado; temResultado; codForne
+fase9b,manifesto_fase9b.csv,manifesto/proveniência,60.0,6,0.02,fonte; url; arquivo; sha256; bytes; coletado_em
+fase9b,modelos_preco_a.csv,resultado de análise,39.0,11,0.01,modelo; amostra; variavel; coef; ep; lo; hi; n; itens; r2_dentro; efeito_pct
+fase9b,modelos_preco_b.csv,resultado de análise,67.0,11,0.01,modelo; amostra; variavel; coef; ep; lo; hi; n; itens; r2_dentro; efeito_pct
+fase9b,monopolio_bilateral.csv,derivada (tratada),71.0,9,0.01,item; v; nome; fab; vms; parc; aa; var; anos
+fase9b,orcamento_constante.csv,derivada (tratada),55.0,8,0.01,reducao; doenca; reducao_pct; tratados; tratamentos_adicionais; economia_mi; lacuna_p75; cobre_p75
+fase9b,painel_precos.parquet,derivada (tratada),912124.0,25,24.56,catmat; un_norm; ano; data; qtd; preco_real; valor_real; comprador; regiao; fonte; forma; modalidade; tipo_compra; judicial; g_fab; base_fab; g_forn; nat_forn; med; nome_pdm; uf; item; n_fab; n_forn; trim
+fase9b,pares_centralizado.csv,derivada (tratada),2254.0,17,0.46,item; ano; p_ms; q_ms; v_ms; n_ms; p_out; q_out; v_out; n_out; p25_out; r; nivel; nome_pdm; med; n_fab; g_fab
+fase9b,potencial_concorrencia.csv,derivada (tratada),50.0,12,0.01,medicamento; gasto_ano_mi; parcela_ministerio; fabricantes; fabricantes_nas_compras; situacao; vencimento; concorrente_registrado; potencial_min_mi; potencial_mi; potencial_max_mi; classe
+fase9b,prioritarios_ms_x_outros.csv,derivada (tratada),31.0,14,0.01,med; item; ms; ms_ultimo; adm; jud; est; n_ms; n_out; q_ms; q_out; v_ms_mi; v_out_mi; razao_adm_ms
+fase9b,projecoes.csv,resultado de análise,480.0,6,0.03,bloco; cenario; ano; p5; p50; p95
+fase9b,rcei_cenarios.csv,derivada (tratada),141.0,14,0.03,medicamento; fidelidade; cenario; preco; dq; dc; rcei; bmli_120k; bmli_500k; blis_120k; blis_500k; preco_max_120k; preco_max_500k; base_do_calculo
+fase9b,trajetoria_ministerio.csv,derivada (tratada),257.0,9,0.04,item; nome; anos; p0; p1; var; aa; um_fab; v_ano_mi
+natjus_tribunais,fontes_natjus.csv,derivada (tratada),80.0,6,0.02,uf; url; data_ou_referencia; arquivo_acervo; sha256; coletado_em
+natjus_tribunais,matriz_natjus_27_tribunais.csv,derivada (tratada),27.0,22,0.03,uf; tribunal; regiao; modelo; descricao_modelo; graduacoes; especializacao; experiencia_previa; areas_nao_clinicas; remuneracao_por_nota; custo_orcamento; profissionais; demanda_producao; treinamento; supervisao_avaliacao; ingresso_sem_experiencia; grau_evidencia; lacunas; fontes; datas_fontes; arqu

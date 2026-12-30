@@ -1,0 +1,20 @@
+"""Testes da IX-B: coerência entre arquivos e com as fases congeladas."""
+import sys, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]/"src")); from cb import *; import pandas as pd, numpy as np
+C = lambda n: pd.read_csv(DB/n); J = lambda n: json.load(open(DB/n)); T = []; ok = lambda n, c: T.append((n, bool(c)))
+s = C("estrategias.csv").set_index("estrategia"); ok("economia condicional >= líquida", (s.economia_ano_mi >= s.liquida_ano_mi-1e-6).all()); ok("precedente <= aritmética", s.economia_ano_mi.iloc[1] <= s.economia_ano_mi.iloc[0]); ok("economia <= base", (s.economia_ano_mi <= s.base_ano_mi).all()); ok("UF <= nacional no volume", s.economia_ano_mi.iloc[2] <= s.economia_ano_mi.iloc[3])
+p = C("pares_centralizado.csv"); ok("razão dos pares", np.allclose(p.r, p.p_ms/p.p_out)); d = pd.read_parquet(DB/"painel_precos.parquet", columns=["preco_real","qtd","valor_real","ano"]); ok("preços e quantidades positivos", (d.preco_real > 0).all() and (d.qtd > 0).all()); ok("anos no intervalo", d.ano.between(2010, 2026).all())
+R = J("res_projecoes.json"); S8 = json.load(open(D8/"res_simulacao.json")); f7 = json.load(open(D7/"res_atuarial.json")); ok("bloco B reproduz a Fase VII em 2050 (5%)", abs(R["B"]["Fase VII, intermediário"]["acum"]["2050"][1]/f7["aberto"]["intermediário"]["acum"]["2050"][1]-1) < .05); ok("bloco A = gasto atual x 24", abs(R["A"]["Ministério, cobertura atual"]["acum"]["2050"][1]-24*S8["atual_bi"]) < .01)
+for b in "AB":
+    for r in (("0%","3%"),("3%","5%"),("5%","7%")): ok(f"valor presente decresce {b} {r}", all(v["vp"][r[0]][1] > v["vp"][r[1]][1] for v in R[b].values()))
+    ok(f"acumulado cresce {b}", all(v["acum"]["2030"][1] < v["acum"]["2035"][1] < v["acum"]["2050"][1] for v in R[b].values()))
+B = {k: v["acum"]["2050"][1] for k, v in R["B"].items()}; ok("otimista < intermediário < conservador < base", B["Conjunto otimista"] < B["Conjunto intermediário"] < B["Conjunto conservador"] < B["Fase VII, intermediário"])
+x = R["reducao_que_paga_p75"]; g, e = S8["atual_bi"], S8["convergencia"]["percentil 75"]["bi"]; ok("redução que paga a expansão fecha", abs((g+e)*(1-x)-g) < 1e-9)
+q = C("rcei_cenarios.csv"); ok("RCEI = dc/dq", np.allclose(q.rcei, q.dc/q.dq)); ok("BMLI", np.allclose(q.bmli_120k, 120e3*q.dq-q.dc)); ok("BLIS = BMLI/λ", np.allclose(q.blis_120k, q.bmli_120k/120e3)); f6 = pd.read_csv(D6/"rcei_recalculadas.csv"); a = f6[f6.preco_tipo.eq("proposto à CONITEC")].set_index("medicamento").rcei; w = q[q.cenario.eq("preço proposto à CONITEC")].set_index("medicamento").rcei; ok("RCEI original igual à Fase VI", np.allclose(a.reindex(w.index), w, rtol=1e-6))
+c = C("contratos_simulados.csv"); ok("à vista não economiza", c[(c.contrato == "à vista")].economia_pct.abs().max() < 1e-12); ok("mais falha, mais economia", c[(c.contrato == "vigente 40/20/20/20")&(c.desconto == 0)&(c.custo_adm == 0)].sort_values("falha_anual").economia_pct.is_monotonic_increasing); ok("Zolgensma sem falha nem desconto = preço cheio", abs(c[(c.contrato == "vigente 40/20/20/20")&(c.desconto == 0)&(c.custo_adm == 0)&(c.falha_anual == 0)].economia_pct.iloc[0]) < 1e-9)
+v = C("evento_entrada.csv"); z = v[(v.grupo == "todas")&(v.medida == "preço")]; ok("tendência prévia dentro de ±5%", z[z.rel < 0].efeito_pct.abs().max() < 5); ok("IC contém o centro", ((v.lo <= v.efeito_pct)&(v.efeito_pct <= v.hi)).all())
+l = J("res_licitacoes.json"); i = pd.read_parquet(DB/"licitacoes_itens.parquet", columns=["idCompraItem"]); ok("itens de licitação únicos", i.idCompraItem.nunique() == l["itens"]); ok("situações somam até 1", all(t["deserto"]+t["fracassado"]+t["homologado"] <= 1+1e-9 for t in l["situacao"].values()))
+h = open(FB/"relatorios/painel.html").read(); ok("painel sem NaN", "NaN" not in h.split("const $=")[0])
+mf = pd.read_csv(MAN); ok("manifesto confere com o acervo", all(hashlib.sha256((ACV/r.arquivo).read_bytes()).hexdigest() == r.sha256 for r in mf.itertuples()))
+for n, o in T: 
+    if not o: print("FALHA", n)
+print(f"{sum(o for _, o in T)} de {len(T)} testes ok")

@@ -1,0 +1,9 @@
+processos 188469 -> 171261 sem execuções autônomas
+{'tjac': -22.1, 'tjal': -12.6, 'tjmt': -9.7, 'tjse': -3.9, 'tjrr': -3.5, 'tjsp': -2.5, 'tjms': -2.2, 'tjce': -0.6, 'tjap': -0.1, 'tjpb': 0.7, 'tjes': 1.6, 'tjrn': 2.2, 'tjmg': 2.3, 'tjto': 3.3, 'tjrs': 3.6, 'tjgo': 4.1, 'tjma': 4.5, 'tjpr': 4.8, 'tjpe': 5.0, 'tjro': 5.7, 'tjsc': 10.7, 'tjam': 11.1, 'tjpa': 11.6, 'tjpi': 12.3, 'tjrj': 12.6, 'tjdft': 16.0, 'tjba': 21.4}
+rótulo estável (±5 p.p.): 15 [-6.1, -10.4, -1.8, 16141]
+rótulo instável: 12 [-6.4, -12.3, -0.5, 11050]
+varas com rótulo estável: 151 [-6.2, -13.2, 0.9, 4816]
+pior caso: 5% dos 'não padronizados' pós seriam padronizados negados -> [-0.3, -3.7, 3.1, 27191]
+pior caso: 10% dos 'não padronizados' pós seriam padronizados negados -> [4.9, 2.2, 7.5, 27191]
+pior caso: 15% dos 'não padronizados' pós seriam padronizados negados -> [10.0, 7.0, 13.1, 27191]
+pior caso: 20% dos 'não padronizados' pós seriam padronizados negados -> [14.8, 11.5, 18.1, 27191]

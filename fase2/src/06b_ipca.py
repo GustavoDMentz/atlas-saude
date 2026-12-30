@@ -1,0 +1,2 @@
+from c2 import *; import pandas as pd, json
+p = baixar("contexto", "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01/12/2008&dataFinal=31/12/2026", "ipca_2009_2026.json", (b"[",)); c = pd.DataFrame(json.loads(p.read_bytes())); c["data"] = pd.to_datetime(c.data, dayfirst=True); i = (1 + c.valor.astype(float) / 100).cumprod(); c["fator"] = i.iloc[-1] / i; c[["data", "fator"]].to_csv(D2 / "ipca_fator_2009.csv", index=False); print(c.iloc[[0, -1]])

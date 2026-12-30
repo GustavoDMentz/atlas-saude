@@ -1,0 +1,61 @@
+linha_planilha,ano,tecnologia,indicacao,decisao_ms,codigoPdm,nomePdm,n_itens,n_termos,alvo
+1271,2012,Calcipotriol+dipropionato de betametasona,Psoríase,Não incorporar,13237,BETAMETASONA VALERATO,10,1,True
+696,2020,Citrato de tofacitinibe,Adultos com artrite psoríaca ativa moderada a grave intolerantes ou com falha terapêutica aos medicamentos modificadores do curso da doença sintéticos ou biológicos,Incorporar,15122,TOFACITINIBE,4,1,True
+259,2024,Baricitinibe,Dermatite atópica moderada a grave em adultos,Não incorporar,19858,BARICITINIBE,2,1,True
+702,2020,"Terapia-alvo (vemurafenibe, dabrafenibe, cobimetinibe, trametinibe) e imunoterapia (ipilimumabe, nivolumabe, pembrolizumabe)",Primeira linha do melanoma avançado não-cirúrgico e metastático,Incorporar,12703,VEMURAFENIBE,4,1,True
+221,2025,Migalastate,Adultos e adolescentes de 12 anos ou mais com diagnóstico de doença de Fabry e que possuam uma variante patogênica suscetível,Não incorporar,19610,MIGALASTATE,1,1,True
+1022,2016,Golimumabe,Espondilite ancilosante,Incorporar,1392,GOLIMUMABE,11,1,True
+970,2017,Teriflunomida,Primeira linha de tratamento da esclerose múltipla remitente recorrente,Incorporar,13913,TERIFLUNOMIDA,2,1,True
+1122,2015,Azitromicina 250mg,Tratamento ou quimioprofilaxia da coqueluche,Incorporar,3167,AZITROMICINA,19,1,True
+1277,2012,Ustequinumabe,Psoríase moderada a grave em adultos,Não incorporar,13187,USTEQUINUMABE,4,1,True
+796,2019,Pamidronato dissódico,Doença de Paget óssea,Excluir,10328,PAMIDRONATO SÓDICO,10,1,True
+536,2021,Imunoglobulina humana pó liofilizado para solução injetável ou solução injetável na concentração de 3 g ou 6 g,Imunossupressão em transplante renal,Excluir,8325,IMUNOGLOBULINA HUMANA,0,1,True
+245,2024,Rituximabe,Adultos com púrpura trombocitopênica idiopática primária refratária ou dependente de corticosteroide,Incorporar,11761,RITUXIMABE,5,1,True
+1292,2012,Formoterol,Medicamentos para tratamento da doença pulmonar obstrutiva crônica (DPOC),Incorporar,15643,FORMOTEROL FUMARATO,38,1,True
+522,2021,Imiglucerase pó para solução injetável 200 U,Doença de Gaucher,Excluir,17685,IMIGLUCERASE,4,1,True
+159,2025,Infliximabe por via subcutânea,"Doença de Crohn moderada a grave que tiveram resposta inadequada às terapias convencionais, com fístula perianal complexa",Incorporar,6234,INFLIXIMABE,7,1,True
+660,2020,Implante biodegradável de dexametasona,Edema macular diabético em pacientes não responsivos à terapia prévia com anti-VEGF,Não incorporar,6143,DEXAMETASONA,45,1,True
+600,2021,Certolizumabe pegol,Artrite psoríaca em primeira linha de tratamento biológico (MMCD-b),Não incorporar,15388,CERTOLIZUMABE PEGOL,3,2,True
+453,2022,"Anticorpos monoclonais (bevacizumabe, cetuximabe, panitumumabe) associados à quimioterapia",Câncer colorretal metastático,Não incorporar,18858,CETUXIMABE,3,1,True
+571,2021,Eculizumabe,Hemoglobinúria Paroxística Noturna,Não excluir,2554,ECULIZUMABE,2,1,True
+154,2025,Selumetinibe,Pediátricos com neurofibromatose tipo 1 (NF1) e neurofibroma plexiforme inoperável sintomático,Não incorporar,19926,SELUMETINIBE,2,1,True
+227,2025,Ganciclovir intravenoso,Profilaxia e terapia preemptiva para infecção e doença por citomegalovírus (CMV) e tratamento da doença por CMV após transplante de órgão sólidos (TOS) e transplante de células-tronco hematopoiéticas (TCTH),Incorporar,7919,GANCICLOVIR SÓDICO,8,1,True
+453,2022,"Anticorpos monoclonais (bevacizumabe, cetuximabe, panitumumabe) associados à quimioterapia",Câncer colorretal metastático,Não incorporar,18741,BEVACIZUMABE,1,1,True
+959,2017,Alfataliglicerase,Uso pediátrico na doença de Gaucher,Ampliar,12223,ALFATALIGLICERASE,2,1,True
+544,2021,Sulfato de quinina comprimido 500 mg,Malária,Excluir,12350,QUININA,8,1,True
+78,2026,Testosterona injetável,Uso da testosterona injetável em homens e em adolescentes do sexo masculino com hipogonadismo hipogonadotrófico orgânico,Incorporar,18220,TESTOSTERONA,6,1,True
+240,2025,Pegcetacoplana,Hemoglobinúria paroxística noturna para pacientes sem tratamento prévio com inibidores do complemento,Não incorporar,30083,PEGCETACOPLANA,2,1,True
+556,2021,"Inibidores de ciclina (abemaciclibe, palbociclibe e succinato de ribociclibe)",Adultas com câncer de mama avançado ou metastático com HR+ e HER2-,Incorporar,19735,ABEMACICLIBE,4,1,True
+860,2018,Ustequinumabe,Segunda etapa de tratamento após falha da primeira etapa da segunda linha de tratamento da psoríase,Incorporar,13187,USTEQUINUMABE,4,1,True
+1301,2012,Abatacepte,Artrite reumatoide,Incorporar,1605,ABATACEPTE,4,1,True
+1112,2015,Eritropoietina,Doença falciforme,Não incorporar,6869,ALFAEPOETINA,0,1,True
+195,2025,Lanadelumabe,Profilaxia de longo prazo em pacientes com angioedema hereditário tipo I e II,Não incorporar,19910,LANADELUMABE,1,1,True
+627,2021,Spray de Formoterol + Budesonida,Asma,Não incorporar,3946,BUDESONIDA,30,1,True
+143,2025,Micofenolato de sódio,Síndrome nefrótica primária em crianças e adolescentes,Incorporar,5061,CITRATO DE SÓDIO,4,1,True
+689,2020,Risedronato 5mg,Doença de paget,Excluir,11758,RISEDRONATO SÓDICO,6,1,True
+373,2023,Rituximabe associado à quimioterapia com fludarabina e ciclofosfamida,Primeira linha da leucemia linfocítica crônica,Incorporar,11761,RITUXIMABE,5,1,True
+475,2022,Algestona acetofenida + enantato de estradiol (150 mg + 10mg),Mulheres em idade fértil,Incorporar,7178,ESTRADIOL,51,1,True
+836,2018,Alfagalsidase e beta-agalsidase,Terapia de reposição enzimática na doença de Fabry,Não incorporar,2209,BETA-AGALSIDASE,3,1,True
+1106,2015,Sofosbuvir,Hepatite viral C crônica,Incorporar,18640,SOFOSBUVIR,6,1,True
+723,2020,Tolterodina,Disfunção de armazenamento em pacientes com bexiga neurogênica,Não incorporar,18471,TOLTERODINA TARTARATO,4,1,True
+650,2020,Dasatinibe,Adultos com leucemia linfoblástica aguda cromossomo Philadelphia positivo resistentes/Intolerantes ao mesilato de imatinibe,Não Ampliar,16536,DASATINIBE,7,1,True
+371,2023,Suspensão oral de hidróxido de alumínio na concentração de 60 mg/mL,"Gastrite, úlceras gástricas e duodenais e esofagite de refluxo",Incorporar,2582,ACETATO DE ALUMÍNIO,2,1,True
+398,2023,Empagliflozina,"Adultos com Insuficiência Cardíaca com Fração de Ejeção Preservada e Levemente Reduzida (FEVE > 40%) e classes funcionais NYHA II e III, adicional ao tratamento padrão",Não incorporar,2569,EMPAGLIFLOZINA,6,1,True
+916,2018,Enoxaparina,Gestantes com trombofilia,Incorporar,6577,ENOXAPARINA,14,1,True
+645,2021,Burosumabe,Hipofosfatemia ligada ao cromossomo X em adultos,Não incorporar,19688,BUROSUMABE,3,1,True
+170,2025,Nivolumabe e pembrolizumabe,Primeira linha do carcinoma de esôfago avançado ou metastático em pacientes com maior expressão de PD-L1,Não incorporar,12996,PEMBROLIZUMABE,3,1,True
+846,2018,"Podofilotoxina 1,5 mg/g e imiquimode 50 mg/g",Condilomas acuminados decorrentes de infecção por papilomavírus humano (HPV),Incorporar,19149,IMIQUIMODE,1,1,True
+1111,2015,Cetuximabe,Câncer de cabeça e pescoço metastático,Não incorporar,18858,CETUXIMABE,3,1,True
+453,2022,"Anticorpos monoclonais (bevacizumabe, cetuximabe, panitumumabe) associados à quimioterapia",Câncer colorretal metastático,Não incorporar,5264,PANITUMUMABE,2,1,True
+820,2019,Infliximabe,Retocolite ulcerativa moderada a grave,Incorporar,6234,INFLIXIMABE,7,1,True
+657,2020,Cloridrato de Prasugrel,Redução de eventos aterotrombóticos em pacientes diabéticos com síndrome coronariana aguda que realizaram angioplastia coronariana primária,Não incorporar,1653,PRASUGREL CLORIDRATO,3,1,True
+447,2022,Voriconazol,Pacientes com aspergilose invasiva,Incorporar,16625,VORICONAZOL,8,1,True
+1271,2012,Calcipotriol+dipropionato de betametasona,Psoríase,Não incorporar,6243,BETAMETASONA DIPROPIONATO + BETAMETASONA FOSFATO,3,2,True
+1257,2013,Tadalafila,Hipertensão arterial pulmonar,Não incorporar,18949,TADALAFILA,2,1,True
+1072,2015,Sirolimo,Imunossupressão em transplante cardíaco,Incorporar,14024,SIROLIMO,4,1,True
+460,2022,Associação fixa de hidrato de calcipotriol e dipropionato de betametasona,Psoríase vulgarbapós falha de corticoide tópico isolado,Não incorporar,1253,BETAMETASONA,52,1,True
+81,2026,Vismodegibe,Carcinoma basocelular localmente avançado ou metastático sem indicação de cirurgia e radioterapia,Não Incorporar,4303,VISMODEGIBE,2,1,True
+431,2022,Alfa-alglicosidase,Doença de Pompe de início tardio,Não incorporar,1769,ALFA-ALGLICOSIDASE,2,1,True
+1010,2016,Darunavir,Infecção pelo HIV,Incorporar,19009,DARUNAVIR,5,1,True
+899,2018,Acetato de lanreotida,Tumores neuroendócrinos gastroenteropancreáticos,Não incorporar,17666,LANREOTIDA ACETATO,13,1,True
+518,2021,Fluvastatina 20 mg e 40 mg,Dislipidemia,Excluir,14430,FLUVASTATINA,5,1,True

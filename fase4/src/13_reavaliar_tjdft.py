@@ -1,0 +1,6 @@
+"""Reexame dos acórdãos do TJDFT sem classe na Fase III."""
+from c4 import *; import pandas as pd
+a = pd.read_csv(D3 / "tjdft_decisoes.csv").set_index("uuid"); d = pd.read_parquet(D4 / "decisoes.parquet").query("trib=='tjdft'").drop_duplicates("uid").set_index("uid"); X = json.load(open(D4 / "res_textos.json"))["taxa_tribunal"]["tjdft"]
+n = a.index[a.acesso.isna()]; j = d.reindex(n); k = j[j.acesso.notna()]; c = d.reindex(a.index[a.acesso.notna()]); c = c[c.acesso.notna()]; q = a.acesso.notna(); t3 = float((a.acesso[q] == "concedido").mean()); r = dict(n_antigos=len(n), agora=len(k), conc=float((k.acesso == "concedido").mean()), conc_classificados=float((c.acesso == "concedido").mean()), taxa_f3=t3, taxa_f4=X["corrigida"], piso=float((a.acesso == "concedido").mean()), teto=float((a.acesso != "negado").mean()))
+r["leitura"] = "A exclusão alterava materialmente a taxa: os casos sem classe não eram uma amostra neutra. Parte da mudança vem também das regras novas e do recorte (só 2019 em diante)." if abs(r["taxa_f4"][0] - t3) >= .05 else "A exclusão não alterava materialmente a taxa central, mas os limites mostram que ela era mais incerta do que parecia."
+json.dump(r, open(D4 / "res_tjdft_reavaliacao.json", "w"), indent=1); print(r)

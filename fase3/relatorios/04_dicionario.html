@@ -1,0 +1,121 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Atlas III – 04_dicionario</title><style>body{max-width:900px;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#191919}table{border-collapse:collapse;font-size:.86rem;display:block;overflow-x:auto}td,th{border:1px solid #ddd;padding:.35rem .6rem;text-align:left}img{max-width:100%}h2{margin-top:2.2rem}code{background:#f3f3f3;padding:0 .25em}</style><h1>Dicionário de dados, Fase III</h1>
+<table>
+<thead>
+<tr>
+<th>Arquivo (fase3/data)</th>
+<th>Unidade</th>
+<th>Conteúdo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>manifesto_fase3.csv</td>
+<td>arquivo</td>
+<td>Fonte, URL, SHA-256, data</td>
+</tr>
+<tr>
+<td>datajud_mensal.csv</td>
+<td>tribunal × mês de ajuizamento</td>
+<td>Processos de 1º grau e juizados; quantos têm cada movimento</td>
+</tr>
+<tr>
+<td>datajud_semestre.csv</td>
+<td>ramo × semestre</td>
+<td>Procedência = (total + parcial) ÷ sentenças de mérito</td>
+</tr>
+<tr>
+<td>tjdft_decisoes.csv</td>
+<td>acórdão</td>
+<td>Resultado, NatJus, menções, medicamentos, lote</td>
+</tr>
+<tr>
+<td>stj_decisoes.csv</td>
+<td>decisão</td>
+<td>Amostra de dias sorteados</td>
+</tr>
+<tr>
+<td>natjus_painel.json</td>
+<td>total</td>
+<td>Leitura do painel do CNJ</td>
+</tr>
+<tr>
+<td>cronologia_juridica.csv</td>
+<td>marco</td>
+<td>Data, conteúdo, fonte, verificação</td>
+</tr>
+<tr>
+<td>robustez76.json, judicial_ms_cronologia.csv</td>
+<td>teste, medicamento</td>
+<td>Reexame do resultado da Fase II</td>
+</tr>
+<tr>
+<td>patentes_sementes.csv</td>
+<td>publicação</td>
+<td>Famílias de partida</td>
+</tr>
+<tr>
+<td>patentes_br_tipadas.csv</td>
+<td>patente brasileira</td>
+<td>Situação, prazo, base, confiança, contestação</td>
+</tr>
+<tr>
+<td>patentes_br_eventos.csv</td>
+<td>despacho</td>
+<td>Eventos do INPI</td>
+</tr>
+<tr>
+<td>calendario_patentes.csv</td>
+<td>medicamento</td>
+<td>Patente mais longa entre as consultadas</td>
+</tr>
+<tr>
+<td>litigios_patentes.csv</td>
+<td>medicamento</td>
+<td>Ações sobre a patente, codificadas à mão a partir dos despachos</td>
+</tr>
+<tr>
+<td>concorrentes_cmed.csv, trajetoria_pos_entrada.csv</td>
+<td>medicamento</td>
+<td>Entrada de laboratórios e preço</td>
+</tr>
+<tr>
+<td>projecao_*.csv, res_projecao.json</td>
+<td>cenário</td>
+<td>Simulação 2027–2035</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Variável</th>
+<th>Definição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>acesso (TJDFT)</td>
+<td>Resultado para o paciente após o recurso; vazio = não identificado</td>
+</tr>
+<tr>
+<td>natjus_conclusao</td>
+<td>Conclusão do parecer segundo a ementa</td>
+</tr>
+<tr>
+<td>situacao (patentes)</td>
+<td>Pelo último despacho; "em vigor (presumida)" = concedida, dentro do prazo e sem extinção na fonte</td>
+</tr>
+<tr>
+<td>confianca</td>
+<td>alta = prazo publicado pelo INPI; média = estimado, concedida; baixa = estimado, não concedida</td>
+</tr>
+<tr>
+<td>vencimento_antes_adi</td>
+<td>Prazo com o mínimo de 10 anos da concessão, afastado pela ADI 5529</td>
+</tr>
+<tr>
+<td>tipo</td>
+<td>Classificação automática pelo título; só orientativa</td>
+</tr>
+</tbody>
+</table></html>

@@ -1,0 +1,19 @@
+pmvg_2024_06.bin 24874 ['CONFAZ 87', 'ICMS 0%']
+pmvg_2025_06.bin 26513 ['CONFAZ 87', 'ICMS 0%']
+pmvg_2026_00.bin 25183 ['CONFAZ 87', 'ICMS 0%']
+apresentações isentas 11.0 %
+['substancia', 'laboratorio', 'ggrem', 'registro', 'produto', 'apresentacao', 'classe', 'tipo', 'pf0', 'pf18', 'pmvg0', 'pmvg18', 'cap', 'data_lista', 'n_unid', 'tipo_unid', 'pf0_un', 'pf18_un', 'pmvg0_un', 'pmvg18_un', 'id_ativo', 'id_formulacao', 'registro9']
+todas as compras do MS
+             pares  itens   dif    lo    hi
+g                                          
+isento       125.0   59.0 -40.3 -55.6 -19.6
+misto         95.0   40.0 -13.3 -34.5  -0.6
+sem vínculo   35.0   33.0  -8.0 -12.4  -2.9
+tributado    713.0  392.0 -10.9 -13.8  -7.4
+sem atas
+             pares  itens  dif    lo    hi
+g                                         
+isento        76.0   46.0 -7.1 -35.0  -0.8
+misto         53.0   27.0  4.1  -3.1  16.9
+sem vínculo   27.0   26.0 -5.4 -10.8  12.1
+tributado    577.0  355.0 -7.2 -10.9  -4.0

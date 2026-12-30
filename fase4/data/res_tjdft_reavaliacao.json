@@ -1,0 +1,16 @@
+{
+ "n_antigos": 822,
+ "agora": 525,
+ "conc": 0.8571428571428571,
+ "conc_classificados": 0.7248104008667389,
+ "taxa_f3": 0.6543868153174988,
+ "taxa_f4": [
+  0.77,
+  0.69,
+  0.833,
+  2488
+ ],
+ "piso": 0.4679376083188908,
+ "teto": 0.7528596187175043,
+ "leitura": "A exclus\u00e3o alterava materialmente a taxa: os casos sem classe n\u00e3o eram uma amostra neutra. Parte da mudan\u00e7a vem tamb\u00e9m das regras novas e do recorte (s\u00f3 2019 em diante)."
+}

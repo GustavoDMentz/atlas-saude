@@ -1,0 +1,11 @@
+local,ano,substancia,valor,unidade,tipo_valor,agua,como_li,fonte
+Manaus (igarapés),2021,metformina,31000,ng/L,máximo,superficial urbana,só trecho de resultado de busca,https://doi.org/10.1016/j.envint.2021.106702
+Belém (igarapés),2021,metformina,24000,ng/L,máximo,superficial urbana,só trecho de resultado de busca,https://doi.org/10.1016/j.envint.2021.106702
+Região de Campinas,2020,psicofármacos (dez pesquisados),25–3530,ng/L,faixa,rio,resumo,https://bv.fapesp.br/en/publicacao/180546/tracking-the-occurrence-of-psychotropic-pharmaceuticals-in-b
+Curitiba,2020–2023,fluoxetina e sertralina,1118,ng/L,máximo,rio urbano,resumo em resultado de busca,https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_3115095102
+Rio dos Sinos (RS),2026,diclofenaco,11.89,ng/L,ver reportagem,rio,reportagem,https://www.opovo.com.br/agencia/trends/2026/11/16/remedio-para-o-coracao-aparece-nas-36-amostras-de-um-rio-brasileiro-e-intriga-pesquisadores.html
+Rio dos Sinos (RS),2026,ibuprofeno,41.74,ng/L,ver reportagem,rio,reportagem,https://www.opovo.com.br/agencia/trends/2026/11/16/remedio-para-o-coracao-aparece-nas-36-amostras-de-um-rio-brasileiro-e-intriga-pesquisadores.html
+Santa Maria (RS),2017,clozapina e olanzapina,,,detectadas; valor não transcrito,esgoto hospitalar,resumo,https://pubmed.ncbi.nlm.nih.gov/30576891
+Verona (Itália),,quetiapina,34–110,ng/L,faixa,esgoto bruto,trecho,https://www.researchgate.net/publication/239946683_Licit_and_illicit_drugs_in_a_wastewater_treatment_plant_in_Verona_Italy
+Verona (Itália),,clozapina,102–316,ng/L,faixa,esgoto bruto,trecho,https://www.researchgate.net/publication/239946683_Licit_and_illicit_drugs_in_a_wastewater_treatment_plant_in_Verona_Italy
+"Rio Seke, La Paz (Bolívia)",2022,paracetamol,227000,ng/L,máximo do estudo mundial,rio,trechos do texto completo,https://eprints.whiterose.ac.uk/183690/1/e2113947119.full.pdf

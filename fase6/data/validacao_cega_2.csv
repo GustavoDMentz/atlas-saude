@@ -1,0 +1,9 @@
+n,trio_correto,caso_base_correto,erro
+4,1,0,várias tecnologias no relatório
+5,1,0,linha de outro fármaco
+6,0,0,coincidência aritmética
+15,0,1,ΔC de outro cenário (0.5%)
+22,1,0,linha de outro fármaco
+25,0,1,custo total no lugar do incremental (0.25%)
+26,1,0,cenário alternativo
+29,0,0,RCEI impressa usa o custo total (erro do relatório)

@@ -1,0 +1,53 @@
+medicamento,primeira_lista,labs_2026,labs_max,originador,primeiro_concorrente,entrada_concorrente,concorrentes,tipos_2026
+eculizumabe,2019-04-01,4,4,alexion,astrazeneca,2025-04-01,astrazeneca 2025-04; amgen 2026-10; bionovis 2026-10,Biológico
+ravulizumabe,2023-04-01,2,2,alexion,astrazeneca,2025-04-01,astrazeneca 2025-04,Biológico
+ivacaftor/moduladores CFTR,2019-04-01,1,1,vertex,,,,Novo
+onasemnogeno,2021-04-01,1,1,novartis,,,,Produto de Terapia Avançada
+nusinersena,2018-04-01,1,1,biogen,,,,Novo
+risdiplam,2021-04-01,1,1,roche,,,,Novo
+vosoritida,2022-04-01,1,1,biomarin,,,,Biológico
+delandistrogeno,2025-04-01,1,1,roche,,,,Produto de Terapia Avançada
+trastuzumabe,2011-04-01,10,10,roche,libbs,2018-04-01,libbs 2018-04; amgen 2020-04; celltrion 2020-04; samsung 2020-04; wyeth 2020-04; fundacao 2021-10; pfizer 2022-10; eurofarma 2024-10; abbott 2026-04; dr 2026-12,Biológico|Novo
+trastuzumabe entansina,2014-10-01,1,1,roche,,,,Biológico
+trastuzumabe deruxtecana,2021-10-01,1,1,daiichi,,,,Biológico
+pertuzumabe,2013-10-01,1,1,roche,,,,Biológico
+nivolumabe,2016-10-01,1,1,bristol,,,,Biológico
+pembrolizumabe,2017-04-01,1,1,merck,organon,2021-10-01,organon 2021-10,Biológico
+ustequinumabe,2011-04-01,7,7,janssen,amgen,2024-10-01,amgen 2024-10; samsung 2026-04; biocon 2026-10; celltrion 2026-10; fresenius 2026-10; steincares 2026-10,Biológico
+dupilumabe,2018-10-01,1,1,sanofi,,,,Biológico
+emicizumabe,2019-04-01,1,1,roche,,,,Biológico
+eltrombopague,2011-04-01,4,4,glaxo,glaxosmithkline,2011-10-01,glaxosmithkline 2011-10; novartis 2017-10; natcofarma 2026-04; teva 2026-10; torrent 2026-12,Novo|Similar|Genérico
+burosumabe,2021-04-01,1,1,uno,ultragenyx,2021-10-01,ultragenyx 2021-10,Biológico
+nintedanibe,2016-04-01,4,4,boehringer,sun,2022-10-01,sun 2022-10; ranbaxy 2023-04; accord 2024-04,Novo|Similar|Genérico
+secuquinumabe,2016-10-01,1,1,novartis,,,,Biológico
+upadacitinibe,2020-10-01,1,1,abbvie,,,,Novo
+vedolizumabe,2015-10-01,1,1,takeda,,,,Biológico
+brentuximabe,2015-04-01,1,1,takeda,,,,Biológico
+inotersena,2020-10-01,1,1,ptc,,,,Novo
+ibrutinibe,2015-10-01,1,1,janssen,,,,Novo
+tofacitinibe,2015-04-01,4,4,pfizer,wyeth,2020-10-01,wyeth 2020-10; fundacao 2024-10; teva 2026-10; camber 2026-12,Genérico|Novo
+daratumumabe,2017-10-01,1,1,janssen,,,,Biológico
+risanquizumabe,2020-04-01,1,1,abbvie,,,,Biológico
+mepolizumabe,2018-04-01,1,1,glaxosmithkline,,,,Biológico
+tafamidis,2017-04-01,1,2,pfizer,wyeth,2020-04-01,wyeth 2020-04,Novo
+dolutegravir,2014-10-01,5,5,glaxosmithkline,blanver,2021-10-01,blanver 2021-10; fundacao 2022-04; estado 2023-10; cristalia 2026-10,Novo|Genérico
+abemaciclibe,2019-10-01,1,1,eli,,,,Novo
+dapagliflozina,2014-04-01,16,16,bristol,astrazeneca,2018-04-01,astrazeneca 2018-04; eurofarma 2025-10; medquimica 2025-10; legrand 2026-04; germed 2026-04; ems 2026-04; ache 2026-04; supera 2026-10; camber 2026-10; globo 2026-10; momenta 2026-10; multilab 2026-10,Genérico|Similar|Novo
+ruxolitinibe,2016-04-01,1,1,novartis,,,,Novo
+ocrelizumabe,2018-10-01,1,1,roche,,,,Biológico
+selexipague,2019-04-01,1,2,actelion,janssen,2020-04-01,janssen 2020-04,Novo
+semaglutida,2019-04-01,12,12,novo,avita,2026-10-01,avita 2026-10; brainfarma 2026-10; cosmed 2026-10; ems 2026-10; germed 2026-10; ranbaxy 2026-10; sun 2026-10; ache 2026-12; althaia 2026-12; dr 2026-12; libbs 2026-12,Novo|Similar|Biológico|Genérico
+natalizumabe,2011-04-01,1,1,biogen,,,,Biológico
+aflibercepte,2013-04-01,5,5,bayer,sanofi,2017-04-01,sanofi 2017-04; amgen 2026-04; biocon 2026-10; celltrion 2026-10,Biológico
+paliperidona,2011-04-01,2,2,janssen,adium,2025-04-01,adium 2025-04,Novo|Genérico|Similar
+olaparibe,2017-10-01,2,2,astrazeneca,natcofarma,2026-10-01,natcofarma 2026-10,Novo|Genérico
+belimumabe,2013-04-01,1,1,glaxosmithkline,,,,Biológico
+omalizumabe,2011-04-01,2,2,novartis,celltrion,2026-04-01,celltrion 2026-04,Biológico
+infliximabe,2011-04-01,6,6,schering,janssen,2012-10-01,janssen 2012-10; celltrion 2019-04; fundacao 2019-04; samsung 2019-04; wyeth 2020-04; amgen 2021-10; pfizer 2022-10,Biológico
+adalimumabe,2011-04-01,11,11,abbott,abbvie,2015-10-01,abbvie 2015-10; amgen 2020-04; sandoz 2020-10; fresenius 2021-04; wyeth 2021-04; pfizer 2022-10; mylan 2023-04; samsung 2023-04; celltrion 2024-04; fundacao 2024-04; instituto 2024-04; equilibrio 2024,Biológico
+etanercepte,2011-04-01,5,5,wyeth,pfizer,2017-10-01,pfizer 2017-10; samsung 2018-04; fundacao 2020-10; sandoz 2021-04; mylan 2022-10; equilibrio 2024-10; biocon 2026-04,Biológico
+rituximabe,2011-04-01,7,7,roche,sandoz,2019-10-01,sandoz 2019-10; celltrion 2020-04; libbs 2020-04; wyeth 2020-10; fundacao 2021-10; amgen 2022-04; pfizer 2022-10; bionovis 2026-04,Biológico
+bevacizumabe,2011-04-01,9,9,roche,libbs,2022-10-01,libbs 2022-10; pfizer 2022-10; amgen 2023-04; mylan 2023-04; celltrion 2024-10; equilibrio 2024-10; teuto 2024-10; viatris 2024-10; biomm 2025-04; bionovis 2025-04; biocon 2026-04,Biológico
+galsulfase,2013-10-01,1,1,biomarin,,,,Biológico
+idursulfase,2011-04-01,1,1,shire,takeda,2021-04-01,takeda 2021-04,Biológico
+imiglucerase,2011-04-01,1,2,genzyme,sanofi,2019-04-01,sanofi 2019-04,Biológico

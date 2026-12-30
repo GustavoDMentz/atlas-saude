@@ -1,0 +1,145 @@
+med,ano,valor_mi,moeda,fonte,cobertura
+nusinersena,2017,883.7,USD,"Biogen, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+nusinersena,2018,1724.2,USD,"Biogen, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+nusinersena,2019,2097.0,USD,"Biogen, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+nusinersena,2020,2052.1,USD,"Biogen, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+nusinersena,2021,1905.1,USD,"Biogen, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+nusinersena,2022,1793.5,USD,"Biogen, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+nusinersena,2023,1741.2,USD,"Biogen, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+nusinersena,2024,1573.2,USD,"Biogen, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+nusinersena,2025,1546.8,USD,"Biogen, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+elexacaftor,2019,420.1,USD,"Vertex, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+elexacaftor,2020,3863.8,USD,"Vertex, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+elexacaftor,2021,5697.2,USD,"Vertex, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+elexacaftor,2022,7686.8,USD,"Vertex, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+elexacaftor,2023,8944.7,USD,"Vertex, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+elexacaftor,2024,10238.6,USD,"Vertex, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+elexacaftor,2025,10312.7,USD,"Vertex, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+onasemnogeno,2019,361.0,USD,"Novartis, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+onasemnogeno,2020,920.0,USD,"Novartis, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+onasemnogeno,2021,1351.0,USD,"Novartis, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+onasemnogeno,2022,1370.0,USD,"Novartis, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+onasemnogeno,2023,1214.0,USD,"Novartis, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+onasemnogeno,2024,1214.0,USD,"Novartis, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+onasemnogeno,2025,1232.0,USD,"Novartis, relatório anual à SEC 2019/2022/2025",série contínua desde o lançamento
+eculizumabe,2007,66.4,USD,"Alexion, relatório anual à SEC 2011/2014/2017/2020; AstraZeneca 2022/2025",série parcial
+eculizumabe,2008,259.0,USD,"Alexion, relatório anual à SEC 2011/2014/2017/2020; AstraZeneca 2022/2025",série parcial
+eculizumabe,2009,386.8,USD,"Alexion, relatório anual à SEC 2011/2014/2017/2020; AstraZeneca 2022/2025",série parcial
+eculizumabe,2010,541.0,USD,"Alexion, relatório anual à SEC 2011/2014/2017/2020; AstraZeneca 2022/2025",série parcial
+eculizumabe,2011,783.4,USD,"Alexion, relatório anual à SEC 2011/2014/2017/2020; AstraZeneca 2022/2025",série parcial
+eculizumabe,2012,1134.1,USD,"Alexion, relatório anual à SEC 2011/2014/2017/2020; AstraZeneca 2022/2025",série parcial
+eculizumabe,2013,1551.3,USD,"Alexion, relatório anual à SEC 2011/2014/2017/2020; AstraZeneca 2022/2025",série parcial
+eculizumabe,2014,2233.7,USD,"Alexion, relatório anual à SEC 2011/2014/2017/2020; AstraZeneca 2022/2025",série parcial
+eculizumabe,2015,2590.2,USD,"Alexion, relatório anual à SEC 2011/2014/2017/2020; AstraZeneca 2022/2025",série parcial
+eculizumabe,2016,2843.2,USD,"Alexion, relatório anual à SEC 2011/2014/2017/2020; AstraZeneca 2022/2025",série parcial
+eculizumabe,2017,3144.1,USD,"Alexion, relatório anual à SEC 2011/2014/2017/2020; AstraZeneca 2022/2025",série parcial
+eculizumabe,2018,3563.0,USD,"Alexion, relatório anual à SEC 2011/2014/2017/2020; AstraZeneca 2022/2025",série parcial
+eculizumabe,2019,3946.4,USD,"Alexion, relatório anual à SEC 2011/2014/2017/2020; AstraZeneca 2022/2025",série parcial
+eculizumabe,2020,4064.2,USD,"Alexion, relatório anual à SEC 2011/2014/2017/2020; AstraZeneca 2022/2025",série parcial
+galsulfase,2008,132.7,USD,"BioMarin, relatório anual à SEC 2010 a 2025",série parcial
+galsulfase,2009,168.7,USD,"BioMarin, relatório anual à SEC 2010 a 2025",série parcial
+galsulfase,2010,192.7,USD,"BioMarin, relatório anual à SEC 2010 a 2025",série parcial
+galsulfase,2011,224.9,USD,"BioMarin, relatório anual à SEC 2010 a 2025",série parcial
+galsulfase,2012,257.0,USD,"BioMarin, relatório anual à SEC 2010 a 2025",série parcial
+galsulfase,2013,271.2,USD,"BioMarin, relatório anual à SEC 2010 a 2025",série parcial
+galsulfase,2014,334.4,USD,"BioMarin, relatório anual à SEC 2010 a 2025",série parcial
+galsulfase,2015,303.1,USD,"BioMarin, relatório anual à SEC 2010 a 2025",série parcial
+galsulfase,2016,296.5,USD,"BioMarin, relatório anual à SEC 2010 a 2025",série parcial
+galsulfase,2017,332.2,USD,"BioMarin, relatório anual à SEC 2010 a 2025",série parcial
+galsulfase,2018,345.9,USD,"BioMarin, relatório anual à SEC 2010 a 2025",série parcial
+galsulfase,2019,374.3,USD,"BioMarin, relatório anual à SEC 2010 a 2025",série parcial
+galsulfase,2020,391.3,USD,"BioMarin, relatório anual à SEC 2010 a 2025",série parcial
+galsulfase,2021,380.4,USD,"BioMarin, relatório anual à SEC 2010 a 2025",série parcial
+galsulfase,2022,443.8,USD,"BioMarin, relatório anual à SEC 2010 a 2025",série parcial
+galsulfase,2023,420.3,USD,"BioMarin, relatório anual à SEC 2010 a 2025",série parcial
+galsulfase,2024,479.6,USD,"BioMarin, relatório anual à SEC 2010 a 2025",série parcial
+galsulfase,2025,485.4,USD,"BioMarin, relatório anual à SEC 2010 a 2025",série parcial
+elosulfase,2014,77.3,USD,"BioMarin, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+elosulfase,2015,228.1,USD,"BioMarin, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+elosulfase,2016,354.1,USD,"BioMarin, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+elosulfase,2017,413.3,USD,"BioMarin, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+elosulfase,2018,482.0,USD,"BioMarin, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+elosulfase,2019,544.3,USD,"BioMarin, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+elosulfase,2020,544.4,USD,"BioMarin, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+elosulfase,2021,623.1,USD,"BioMarin, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+elosulfase,2022,663.8,USD,"BioMarin, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+elosulfase,2023,701.1,USD,"BioMarin, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+elosulfase,2024,739.8,USD,"BioMarin, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+elosulfase,2025,792.1,USD,"BioMarin, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+alfacerliponase,2017,8.6,USD,"BioMarin, relatório anual à SEC 2019 a 2025",série contínua desde o lançamento
+alfacerliponase,2018,39.9,USD,"BioMarin, relatório anual à SEC 2019 a 2025",série contínua desde o lançamento
+alfacerliponase,2019,72.0,USD,"BioMarin, relatório anual à SEC 2019 a 2025",série contínua desde o lançamento
+alfacerliponase,2020,110.2,USD,"BioMarin, relatório anual à SEC 2019 a 2025",série contínua desde o lançamento
+alfacerliponase,2021,128.0,USD,"BioMarin, relatório anual à SEC 2019 a 2025",série contínua desde o lançamento
+alfacerliponase,2022,154.3,USD,"BioMarin, relatório anual à SEC 2019 a 2025",série contínua desde o lançamento
+alfacerliponase,2023,161.9,USD,"BioMarin, relatório anual à SEC 2019 a 2025",série contínua desde o lançamento
+alfacerliponase,2024,169.1,USD,"BioMarin, relatório anual à SEC 2019 a 2025",série contínua desde o lançamento
+alfacerliponase,2025,186.4,USD,"BioMarin, relatório anual à SEC 2019 a 2025",série contínua desde o lançamento
+vosoritida,2022,169.1,USD,"BioMarin, relatório anual à SEC 2022/2025",série parcial
+vosoritida,2023,469.9,USD,"BioMarin, relatório anual à SEC 2022/2025",série parcial
+vosoritida,2024,735.1,USD,"BioMarin, relatório anual à SEC 2022/2025",série parcial
+vosoritida,2025,926.9,USD,"BioMarin, relatório anual à SEC 2022/2025",série parcial
+pembrolizumabe,2014,55.0,USD,"Merck & Co., relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+pembrolizumabe,2015,566.0,USD,"Merck & Co., relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+pembrolizumabe,2016,1402.0,USD,"Merck & Co., relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+pembrolizumabe,2017,3809.0,USD,"Merck & Co., relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+pembrolizumabe,2018,7171.0,USD,"Merck & Co., relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+pembrolizumabe,2019,11084.0,USD,"Merck & Co., relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+pembrolizumabe,2020,14380.0,USD,"Merck & Co., relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+pembrolizumabe,2021,17186.0,USD,"Merck & Co., relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+pembrolizumabe,2022,20937.0,USD,"Merck & Co., relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+pembrolizumabe,2023,25011.0,USD,"Merck & Co., relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+pembrolizumabe,2024,29482.0,USD,"Merck & Co., relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+pembrolizumabe,2025,31680.0,USD,"Merck & Co., relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+nivolumabe,2014,6.0,USD,"BMS, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+nivolumabe,2015,942.0,USD,"BMS, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+nivolumabe,2016,3774.0,USD,"BMS, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+nivolumabe,2017,4948.0,USD,"BMS, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+nivolumabe,2018,6735.0,USD,"BMS, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+nivolumabe,2019,7204.0,USD,"BMS, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+nivolumabe,2020,6992.0,USD,"BMS, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+nivolumabe,2021,7523.0,USD,"BMS, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+nivolumabe,2022,8249.0,USD,"BMS, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+nivolumabe,2023,9009.0,USD,"BMS, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+nivolumabe,2024,9304.0,USD,"BMS, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+nivolumabe,2025,10049.0,USD,"BMS, relatório anual à SEC 2016 a 2025",série contínua desde o lançamento
+tafamidis,2020,1288.0,USD,"Pfizer, relatório anual à SEC 2022/2025",série parcial
+tafamidis,2021,2015.0,USD,"Pfizer, relatório anual à SEC 2022/2025",série parcial
+tafamidis,2022,2447.0,USD,"Pfizer, relatório anual à SEC 2022/2025",série parcial
+tafamidis,2023,3321.0,USD,"Pfizer, relatório anual à SEC 2022/2025",série parcial
+tafamidis,2024,5451.0,USD,"Pfizer, relatório anual à SEC 2022/2025",série parcial
+tafamidis,2025,6380.0,USD,"Pfizer, relatório anual à SEC 2022/2025",série parcial
+delandistrogeno,2023,200.4,USD,"Sarepta, relatório anual à SEC 2025",série parcial
+delandistrogeno,2024,820.8,USD,"Sarepta, relatório anual à SEC 2025",série parcial
+delandistrogeno,2025,898.7,USD,"Sarepta, relatório anual à SEC 2025",série parcial
+atalureno,2020,191.9,USD,"PTC, relatório anual à SEC 2022/2025",série parcial
+atalureno,2021,236.0,USD,"PTC, relatório anual à SEC 2022/2025",série parcial
+atalureno,2022,288.6,USD,"PTC, relatório anual à SEC 2022/2025",série parcial
+atalureno,2023,332.8,USD,"PTC, relatório anual à SEC 2022/2025",série parcial
+atalureno,2024,321.1,USD,"PTC, relatório anual à SEC 2022/2025",série parcial
+vutrisirana,2024,970.5,USD,"Alnylam, resultados de 2025",série parcial
+vutrisirana,2025,2313.8,USD,"Alnylam, resultados de 2025",série parcial
+patisirana,2024,252.9,USD,"Alnylam, resultados de 2025",série parcial
+patisirana,2025,172.8,USD,"Alnylam, resultados de 2025",série parcial
+lumasirana,2024,167.1,USD,"Alnylam, resultados de 2025",série parcial
+lumasirana,2025,191.4,USD,"Alnylam, resultados de 2025",série parcial
+blinatumomabe,2023,861.0,USD,"Amgen, relatório anual à SEC 2025",série parcial
+blinatumomabe,2024,1216.0,USD,"Amgen, relatório anual à SEC 2025",série parcial
+blinatumomabe,2025,1559.0,USD,"Amgen, relatório anual à SEC 2025",série parcial
+risdiplam,2025,1757.0,CHF,"Roche, resultados de 2025",série parcial
+ravulizumabe,2019,338.9,USD,"Alexion, relatório anual à SEC 2020; AstraZeneca 2025",série parcial
+ravulizumabe,2020,1076.7,USD,"Alexion, relatório anual à SEC 2020; AstraZeneca 2025",série parcial
+mepolizumabe,2024,1784.0,GBP,"GSK, relatório anual à SEC 2019/2022/2025",série parcial
+mepolizumabe,2025,2008.0,GBP,"GSK, relatório anual à SEC 2019/2022/2025",série parcial
+eculizumabe,2022,3762.0,USD,"AstraZeneca, relatório anual à SEC 2022",série parcial
+eculizumabe,2025,1837.0,USD,"AstraZeneca, resultados de 2025",série parcial
+ravulizumabe,2022,1965.0,USD,"AstraZeneca, relatório anual à SEC 2022",série parcial
+ravulizumabe,2025,4718.0,USD,"AstraZeneca, resultados de 2025",série parcial
+durvalumabe,2025,6063.0,USD,"AstraZeneca, resultados de 2025",série parcial
+olaparibe,2025,3279.0,USD,"AstraZeneca, resultados de 2025",série parcial
+aflibercepte,2025,7891.0,USD,"Regeneron, relatório anual à SEC 2025 (Eylea + Eylea HD, mundo: EUA pela Regeneron, resto pela Bayer)",série parcial
+alfagalsidase,2025,80400.0,JPY,"Takeda, relatório anual à SEC ano fiscal até 03/2026",série parcial
+mepolizumabe,2019,768.0,GBP,"GSK, relatório anual à SEC 2019",série parcial
+mepolizumabe,2022,1423.0,GBP,"GSK, relatório anual à SEC 2022",série parcial
+mepolizumabe,2021,1142.0,GBP,"GSK, relatório anual à SEC 2022",série parcial
+burosumabe,2025,481.0,USD,"Ultragenyx, relatório anual à SEC 2025 (177 vendas + 304 royalties; não é a venda mundial, que é da Kyowa Kirin)",parcela da Ultragenyx

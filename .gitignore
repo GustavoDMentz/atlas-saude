@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.pyc
+logs/
+# acervo e microdados grandes ficam no HD
+/acervo
+bruto/
+proc/
+*.parquet
+*.zip
+*.gz
+*.dbc
+*.dbf
+*.xlsx
+# privacidade: nomes de pessoas, sal dos pseudônimos e tabelas linha a linha por processo ou decisão
+.sal*
+src/pessoas_fisicas.txt
+fase3/data/stj_decisoes.csv
+fase3/data/tjdft_decisoes.csv
+fase3/data/amostra_tjdft.csv
+fase3/data/validacao_tjdft.csv
+fase4/data/decisoes_economia.csv
+fase4/data/validacao_[abc].csv
+fase4/data/amostra_teste_[abc].csv
+*.duckdb
+.pytest_cache/

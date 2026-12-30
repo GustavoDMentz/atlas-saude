@@ -1,0 +1,173 @@
+<!DOCTYPE html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Atlas, Fase VI</title><style>body{font:16px/1.55 system-ui;max-width:980px;margin:2rem auto;padding:0 1rem;color:#222}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:14px}td,th{border-bottom:1px solid #ddd;padding:6px 9px;text-align:left}th[onclick]{cursor:pointer}td.n{text-align:right;font-variant-numeric:tabular-nums}img{max-width:100%}input{padding:7px;width:260px;font:inherit}</style><body><h1>Atlas, Fase VI: método, validação e limitações</h1>
+<h2>Extração</h2>
+<ol>
+<li>Em cada página que trata de QALY, procuro três números em que <strong>custo ÷ QALY = razão</strong>, dentro do arredondamento publicado.</li>
+<li>Escolho o caso-base por regras: coerência com os totais, nome do medicamento na linha e razão citada no resumo.</li>
+<li><strong>Li a linha de origem de todos os casos selecionados</strong> e abri a página quando havia dúvida.</li>
+</ol>
+<h2>Validação</h2>
+<table>
+<thead>
+<tr>
+<th>Amostra cega</th>
+<th>Trio correto</th>
+<th>Caso-base correto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1ª, 34 casos</td>
+<td>30 (88%)</td>
+<td>27 (79%)</td>
+</tr>
+<tr>
+<td>2ª, 30 casos inéditos, regras revistas</td>
+<td>26 (87%); 28 (93%) aceitando erro de custo até 0,5%</td>
+<td>24 (80%)</td>
+</tr>
+</tbody>
+</table>
+<p>O acerto do caso-base no automático ficou em cerca de 80%, por isso revisei tudo: 19 casos corrigidos ou incluídos à mão e 17 excluídos. <strong>A base final revisada não passou por nova amostra cega</strong>, e o revisor fui eu mesmo. As 105 avaliações só com a razão vêm da Fase I (precisão de 89%) e não foram relidas.</p>
+<ul>
+<li><strong>Teste de previsão:</strong> no nivolumabe, a reta de dois preços previu R$ 225.211 por QALY para um terceiro; o relatório publica R$ 225.200.</li>
+<li><strong>Testes automáticos:</strong> 10, em <code>testes/test_f6.py</code>.</li>
+</ul>
+<h2>Comparação com a Fase II</h2>
+<table>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Fase II, outros compradores</th>
+<th>Fase VI, administrativo</th>
+<th>Motivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Olaparibe 150 mg</td>
+<td>168 mil</td>
+<td>189 mil</td>
+<td>valores nominais, na Fase II; reais de nov/2026 e compras desde 2023, aqui</td>
+</tr>
+<tr>
+<td>Blinatumomabe</td>
+<td>200 mil</td>
+<td>247 mil</td>
+<td>valores nominais, na Fase II; reais de nov/2026 e compras desde 2023, aqui</td>
+</tr>
+<tr>
+<td>Mepolizumabe 40 mg</td>
+<td>495 mil</td>
+<td>506 mil</td>
+<td>valores nominais, na Fase II; reais de nov/2026 e compras desde 2023, aqui</td>
+</tr>
+<tr>
+<td>Finerenona</td>
+<td>10 mil</td>
+<td>9 mil</td>
+<td>valores nominais, na Fase II; reais de nov/2026 e compras desde 2023, aqui</td>
+</tr>
+<tr>
+<td>Edaravona</td>
+<td>65 mil</td>
+<td>182 mil</td>
+<td>valores nominais, na Fase II; reais de nov/2026 e compras desde 2023, aqui</td>
+</tr>
+<tr>
+<td>Nivolumabe 40 mg</td>
+<td>414 mil</td>
+<td>427 mil</td>
+<td>valores nominais, na Fase II; reais de nov/2026 e compras desde 2023, aqui</td>
+</tr>
+</tbody>
+</table>
+<p>A edaravona administrativa tem uma única compra; não deve ser interpretada.</p>
+<p>A Fase II usava retas de dois preços, que continuam válidas. No nivolumabe, ela partia de dois preços quase iguais; aqui uso dois mais distantes. Nada foi alterado naquela fase.</p>
+<h2>Excluídos na revisão</h2>
+<table>
+<thead>
+<tr>
+<th>Relatório</th>
+<th>Motivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12f8165f49</td>
+<td>QALY total 35-43: unidade implausível</td>
+</tr>
+<tr>
+<td>2352a670c2</td>
+<td>várias tecnologias</td>
+</tr>
+<tr>
+<td>2d302c9b44</td>
+<td>linha de outra tecnologia</td>
+</tr>
+<tr>
+<td>340383f4ce</td>
+<td>desfecho clínico lido como QALY</td>
+</tr>
+<tr>
+<td>42ae5d0e9f</td>
+<td>coincidência aritmética</td>
+</tr>
+<tr>
+<td>491fcd6e95</td>
+<td>linha de outra tecnologia</td>
+</tr>
+<tr>
+<td>794dd6cbb8</td>
+<td>razão média, não incremental</td>
+</tr>
+<tr>
+<td>84ea8e2a3d</td>
+<td>custo total lido como RCEI</td>
+</tr>
+<tr>
+<td>96c63985cb</td>
+<td>duplicata</td>
+</tr>
+<tr>
+<td>c2e0ff13fa</td>
+<td>cenário não identificado</td>
+</tr>
+<tr>
+<td>c91c649388</td>
+<td>estudo estrangeiro</td>
+</tr>
+<tr>
+<td>e2598d8306</td>
+<td>RCEI por ano de vida</td>
+</tr>
+<tr>
+<td>e5c04dfec7</td>
+<td>anos de vida lidos como QALY</td>
+</tr>
+<tr>
+<td>e7f5a75da3</td>
+<td>direção invertida</td>
+</tr>
+<tr>
+<td>f1ea00fd5b</td>
+<td>RCEI não confirmada</td>
+</tr>
+<tr>
+<td>f7098bd1a9</td>
+<td>linha de outra estratégia</td>
+</tr>
+<tr>
+<td>f808351c2c</td>
+<td>tecnologia é o comparador</td>
+</tr>
+</tbody>
+</table>
+<h2>O que não foi feito</h2>
+<ul>
+<li><strong>Parâmetros internos dos modelos</strong> (utilidades, adesão, eventos adversos, extrapolação de sobrevida): não estruturados. Horizonte, desconto e tipo de modelo vêm da Fase I.</li>
+<li><strong>Separação entre modelo do fabricante e reanálise da CONITEC:</strong> só a origem da demanda foi usada; muitos relatórios misturam os dois.</li>
+<li><strong>Modelos internacionais (NICE, CDA-AMC, PBAC):</strong> não coletados. Atalureno, volanesorsena, metreleptina, galsulfase e elosulfase seguem sem razão nacional utilizável.</li>
+<li><strong>Genéricos e biossimilares, PNCP estadual e raridade da doença:</strong> não entraram no recálculo.</li>
+<li><strong>QALYs esperados das obrigações judiciais por tribunal:</strong> a base do CNJ não informa o medicamento.</li>
+<li><strong>Economia de negociação em reais:</strong> não estimada; exigiria o número de pacientes por indicação.</li>
+</ul></body></html>

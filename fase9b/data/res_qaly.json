@@ -1,0 +1,48 @@
+{
+ "Ministério (mediana)": {
+  "n": 19,
+  "ate_120k": 0,
+  "ate_500k": 7,
+  "mediana": 845257.6722338136
+ },
+ "decil inferior nacional": {
+  "n": 22,
+  "ate_120k": 2,
+  "ate_500k": 10,
+  "mediana": 560247.9884196676
+ },
+ "descentralizado (mediana)": {
+  "n": 18,
+  "ate_120k": 1,
+  "ate_500k": 9,
+  "mediana": 500288.3629888596
+ },
+ "entrada de concorrentes (3º ano)": {
+  "n": 22,
+  "ate_120k": 4,
+  "ate_500k": 12,
+  "mediana": 397864.46831679245
+ },
+ "menor preço de lista estrangeiro": {
+  "n": 16,
+  "ate_120k": 1,
+  "ate_500k": 5,
+  "mediana": 1291453.9360085623
+ },
+ "preço proposto à CONITEC": {
+  "n": 22,
+  "ate_120k": 3,
+  "ate_500k": 10,
+  "mediana": 565641.0085112524
+ },
+ "renegociação: 5 anos no ritmo observado": {
+  "n": 22,
+  "ate_120k": 2,
+  "ate_500k": 11,
+  "mediana": 504352.12103595084
+ },
+ "pares_ms_desc": {
+  "n": 15,
+  "razao": 1.1600214728463842
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "decisoes": 12135,
+ "com_medicamento": 4380,
+ "com_custo": 1837,
+ "processos_med_custo": 1235,
+ "share_identificadas": 0.41940639269406393,
+ "custo_mediano_concedidas": 33900.0,
+ "custo_medio_concedidas": 128311.21650562898,
+ "top5_share": 0.6110032054606735,
+ "faixas": {
+  "até 12 mil": {
+   "n": 290,
+   "concedido": 0.679,
+   "share_custo": 0.01
+  },
+  "12–120 mil": {
+   "n": 434,
+   "concedido": 0.675,
+   "share_custo": 0.179
+  },
+  "120–600 mil": {
+   "n": 255,
+   "concedido": 0.671,
+   "share_custo": 0.506
+  },
+  "acima de 600 mil": {
+   "n": 22,
+   "concedido": 0.909,
+   "share_custo": 0.304
+  }
+ }
+}

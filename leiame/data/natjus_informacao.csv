@@ -1,0 +1,28 @@
+uf,modelo,Equipe por profissão,Experiência prévia,Especialização,Formação da equipe,Supervisão ou controle,Custo ou orçamento,total
+AC,Cessão/cooperação,0,1,0,1,1,1,4
+AL,Quadro próprio,0,0,0,1,0,0,1
+AM,Cessão/cooperação,1,0,0,0,0,0,1
+AP,Misto,1,0,0,1,0,0,2
+BA,Quadro próprio,1,0,0,0,0,0,1
+CE,Misto,0,1,0,1,1,1,4
+DF,Quadro próprio,1,0,0,0,1,0,2
+ES,Cessão/cooperação,1,0,0,1,0,0,2
+GO,Cessão/cooperação,1,0,0,0,0,0,1
+MA,Não determinado,1,0,0,1,1,0,3
+MG,Contratação institucional,0,1,1,0,1,1,4
+MS,Misto,1,0,0,1,0,0,2
+MT,Contratação institucional (só suplementar),0,1,1,0,0,0,2
+PA,Quadro próprio,1,0,0,0,1,0,2
+PB,Cessão/cooperação,1,0,0,0,0,0,1
+PE,Misto,1,1,1,0,0,1,4
+PI,Misto,0,1,0,0,1,0,2
+PR,Misto,1,0,0,0,1,0,2
+RJ,Cessão/cooperação,1,0,0,0,0,0,1
+RN,Cessão/cooperação,0,1,0,0,1,0,2
+RO,Contratação institucional,0,0,0,0,0,0,0
+RR,Misto,1,1,1,1,1,0,5
+RS,Misto,1,1,1,1,1,1,6
+SC,Contratação institucional,0,0,0,0,0,0,0
+SE,Não determinado,0,0,0,0,0,0,0
+SP,Misto,1,0,0,0,0,0,1
+TO,Cessão/cooperação,0,0,0,1,0,1,2

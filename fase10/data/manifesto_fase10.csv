@@ -1,0 +1,5 @@
+arquivo,url,coletado_em,bytes,sha256
+anvisa_medicamentos.csv,https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv,2026-12-29T11:02:03,46293417,db1a4cddbbe86e3f0c15badef8ccea476a7a7970f8ab4fc19f0f63e87bbbcfc2
+vigimed_medicamentos.csv,https://dados.anvisa.gov.br/dados/VigiMed_Medicamentos.csv,2026-12-29T11:04:21,157171368,19215bbde5896f6ed8719db0fba446f99490b83b27f34d62739f3ce684978021
+anvisa_ifa.csv,https://dados.anvisa.gov.br/dados/TA_FABRICANTE_MEDICAMENTO_IFA.CSV,2026-12-29T11:02:40,431825,e9d6394e8815652984437df8aa20cdd57bd507683e9a6ef4420ffd135a7396ea
+dic_medicamentos.pdf,https://dados.anvisa.gov.br/dados/Documentacao_e_Dicionario_de_Dados_MEDICAMENTOS.pdf,2026-12-29T11:02:45,2264248,e3ed0e2a3146ce66d6958376d80555034aed6b85ebd82737838ba50386ebe8a4

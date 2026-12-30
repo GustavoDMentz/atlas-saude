@@ -1,0 +1,121 @@
+id,parametro,resultado,extraido,referencia
+e50cc72c37,rcei_qaly,VN,,[]
+e50cc72c37,rcei_avg,VN,,[]
+e50cc72c37,io5a,VN,,[]
+e50cc72c37,io1a,VN,,[]
+c3d46836f5,rcei_qaly,VN,,[]
+c3d46836f5,rcei_avg,VN,,[]
+c3d46836f5,io5a,VN,,[]
+c3d46836f5,io1a,VN,,[]
+c3d46836f5,rec_inicial,VP,desfavoravel,desfavoravel
+d9df591bc0,rcei_qaly,VN,,[]
+d9df591bc0,rcei_avg,VN,,[]
+d9df591bc0,io5a,VN,,[]
+d9df591bc0,io1a,VN,,[]
+9cdf97a375,rcei_qaly,VN,,[]
+9cdf97a375,rcei_avg,VN,,[]
+9cdf97a375,io5a,VN,,[]
+9cdf97a375,io1a,VN,,[]
+5010bbabdd,rcei_qaly,VN,,[]
+5010bbabdd,rcei_avg,VN,,[]
+5010bbabdd,io5a,VN,,[]
+5010bbabdd,io1a,VN,,[]
+3cef4ac206,rcei_qaly,VN,,[]
+3cef4ac206,rcei_avg,VN,,[]
+3cef4ac206,io5a,VN,,[]
+3cef4ac206,io1a,VN,,[]
+3cef4ac206,rec_inicial,VP,favoravel,favoravel
+f82b09b6d9,rcei_qaly,VN,,[]
+f82b09b6d9,rcei_avg,VN,,[]
+f82b09b6d9,io5a,VN,,[]
+f82b09b6d9,io1a,VP,-600000.0,[-600000.0]
+db986f776e,rcei_qaly,VN,,[]
+db986f776e,rcei_avg,VP,2599.0,[2599]
+db986f776e,io5a,VN,,[]
+db986f776e,io1a,VP,101755.0,[101755]
+db986f776e,horizonte_ae,VP,10,10
+7b4ef75696,rcei_qaly,VN,,[]
+7b4ef75696,rcei_avg,VN,,[]
+7b4ef75696,io5a,VN,,[]
+7b4ef75696,io1a,VN,,[]
+c945519923,rcei_qaly,VN,,[]
+c945519923,rcei_avg,VN,,[]
+c945519923,io5a,VN,,[]
+c945519923,io1a,VN,,[]
+968ef3fe55,rcei_qaly,VN,,[]
+968ef3fe55,rcei_avg,VP,85987.0,[85987]
+968ef3fe55,io5a,VN,,[]
+968ef3fe55,io1a,VN,,[]
+fe15c5161d,rcei_qaly,VP,1547110.0,"[1547110, 6388640]"
+fe15c5161d,rcei_avg,VN,,[]
+fe15c5161d,io5a,VP,266000.0,"[40000000.0, 266000.0]"
+fe15c5161d,io1a,VN,,[]
+b756aca364,rcei_qaly,VN,,[]
+b756aca364,rcei_avg,VP,40478.0,"[52775.13, 40478]"
+b756aca364,io5a,VP,252000000.0,"[674000000.0, 252000000.0]"
+b756aca364,io1a,VP,18600000.0,"[103630000.0, 18600000.0]"
+b756aca364,horizonte_ae,VP,30,6|30
+b756aca364,rec_inicial,FN,,desfavoravel
+5a35901c5d,rcei_qaly,VN,,[]
+5a35901c5d,rcei_avg,VN,,[]
+5a35901c5d,io5a,VN,,[]
+5a35901c5d,io1a,VN,,[]
+5a35901c5d,horizonte_ae,VP,20,10|20
+93f7ade772,rcei_qaly,VP,21525.0,"[21525, 26537.94]"
+93f7ade772,rcei_avg,VN,,[]
+93f7ade772,io5a,VP,51937164.0,"[8850080120, 1539144368, 738096682, 1110650183, 193156553, 92628225, 5"
+93f7ade772,io1a,VN,,[]
+93f7ade772,rec_inicial,FN,,favoravel
+340383f4ce,rcei_qaly,VP,2401312.64,"[2401312.64, 2534873.52]"
+340383f4ce,rcei_avg,VN,,[]
+340383f4ce,io5a,VP,98624869.17,"[197249738.34, 224968284.47, 98624869.17, 67490485.34, 65209976.69, 48"
+340383f4ce,io1a,VN,,[]
+340383f4ce,horizonte_ae,VP,vida_toda,vida_toda
+340383f4ce,rec_inicial,VP,desfavoravel,desfavoravel
+90c826bde4,rcei_qaly,VP,304246.05,"[304246.05, 35560.62, 44000]"
+90c826bde4,rcei_avg,VN,,[]
+90c826bde4,io5a,VP,-7111803.71,"[-7111803.71, -23087989.95, 106000000.0]"
+90c826bde4,io1a,VP,-27308583.83,[-27308583.83]
+90c826bde4,horizonte_ae,VP,30,30
+90c826bde4,rec_inicial,VP,desfavoravel,desfavoravel
+870456618e,rcei_qaly,VP,1580752.23,"[1580752.23, 551274, 1745304.41]"
+870456618e,rcei_avg,VP,1549120.03,[1549120.03]
+870456618e,io5a,ERRO,-207586700.24,"[592270679.72, 698879402.07, 783574109.27, 384683979.48]"
+870456618e,io1a,VN,,[]
+870456618e,horizonte_ae,FN,,vida_toda
+870456618e,rec_inicial,VP,desfavoravel,desfavoravel
+58a5cfd01b,rcei_qaly,VP,4183998.35,[4183998.35]
+58a5cfd01b,rcei_avg,VN,,[]
+58a5cfd01b,io5a,ERRO,221000000.0,[944000000.0]
+58a5cfd01b,io1a,VP,153858178.64,"[154000000.0, 234076979.15, 153858178.64]"
+58a5cfd01b,rec_inicial,VP,desfavoravel,desfavoravel
+2ade7c87ef,rcei_qaly,VN,,[]
+2ade7c87ef,rcei_avg,VN,,[]
+2ade7c87ef,io5a,VP,8303232.52,[8303232.52]
+2ade7c87ef,io1a,VP,1459945.08,[1459945.08]
+2ade7c87ef,rec_inicial,VP,favoravel,favoravel
+23ad4ed7b5,rcei_qaly,VN,,[]
+23ad4ed7b5,rcei_avg,VN,,[]
+23ad4ed7b5,io5a,VP,82211968.36,"[10600000.0, 10100000.0, 81000000.0, 81119077.48, 82211968.36]"
+23ad4ed7b5,io1a,VP,1607737.6,"[1525807.36, 1607737.6]"
+23ad4ed7b5,rec_inicial,VP,desfavoravel,desfavoravel
+0ef7a83e2e,rcei_qaly,VN,,[]
+0ef7a83e2e,rcei_avg,VN,,[]
+0ef7a83e2e,io5a,VP,-276100000.0,"[764000000.0, -377000000.0, 863800000.0, -276100000.0, -320900000.0]"
+0ef7a83e2e,io1a,VP,-30600000.0,"[62000000.0, -30600000.0]"
+0ef7a83e2e,rec_inicial,VP,favoravel,favoravel
+3751821ce2,rcei_qaly,VP,119077.0,"[111000, 177000, 119077, 156022]"
+3751821ce2,rcei_avg,FN,,[112000]
+3751821ce2,io5a,VP,78000000.0,"[88000000.0, 78000000.0, 102000000.0]"
+3751821ce2,io1a,VP,10000000.0,[10000000.0]
+3751821ce2,rec_inicial,VP,desfavoravel,desfavoravel
+716d8018c9,rcei_qaly,VP,11227.0,"[11227, 121855]"
+716d8018c9,rcei_avg,VN,,[]
+716d8018c9,io5a,ERRO,-16321867.0,"[10300000.0, 146200000.0, 309300000.0, -1100000.0, 732000.0, 2150000.0"
+716d8018c9,io1a,FP,-1087047.0,[]
+716d8018c9,horizonte_ae,VP,2,2
+d9052b96de,rcei_qaly,VN,,[]
+d9052b96de,rcei_avg,VN,,[]
+d9052b96de,io5a,ERRO,9074822.4,"[36400000.0, 60400000.0, 143000000.0, 688000000.0]"
+d9052b96de,io1a,VP,6900000.0,"[2300000.0, 6900000.0]"
+d9052b96de,rec_inicial,VP,favoravel,favoravel

@@ -1,0 +1,68 @@
+,rc,lo,hi
+"C(U, Sum)[S.tjac]",0.872,0.655,1.16
+"C(U, Sum)[S.tjam]",1.518,0.851,2.71
+"C(U, Sum)[S.tjba]",1.773,1.161,2.709
+"C(U, Sum)[S.tjdft]",1.054,0.911,1.22
+"C(U, Sum)[S.tjes]",0.857,0.658,1.117
+"C(U, Sum)[S.tjes (1º grau)]",0.608,0.42,0.881
+"C(U, Sum)[S.tjms]",0.855,0.709,1.031
+"C(U, Sum)[S.tjpa]",2.097,1.362,3.229
+"C(U, Sum)[S.tjpi]",1.458,1.011,2.103
+"C(U, Sum)[S.tjpr]",0.614,0.464,0.814
+"C(U, Sum)[S.tjrs]",0.665,0.544,0.813
+C(ano)[T.2020],1.262,0.965,1.651
+C(ano)[T.2021],1.424,0.998,2.03
+C(ano)[T.2022],1.388,0.992,1.942
+C(ano)[T.2023],1.221,0.947,1.576
+C(ano)[T.2024],1.04,0.806,1.342
+C(ano)[T.2025],0.797,0.62,1.025
+C(ano)[T.2026],0.756,0.587,0.975
+C(medg)[T.ADALIMUMABE],1.005,0.204,4.958
+C(medg)[T.AFLIBERCEPTE],1.023,0.206,5.07
+C(medg)[T.ARIPIPRAZOL],0.52,0.115,2.355
+C(medg)[T.AZACITIDINA],0.851,0.168,4.321
+C(medg)[T.BELIMUMABE],0.83,0.19,3.621
+C(medg)[T.BEVACIZUMABE],0.853,0.193,3.769
+C(medg)[T.BORTEZOMIBE],0.737,0.156,3.475
+C(medg)[T.CANABIDIOL],0.512,0.138,1.901
+C(medg)[T.DENOSUMABE],0.363,0.087,1.515
+C(medg)[T.DULOXETINA],0.524,0.113,2.433
+C(medg)[T.DUPILUMABE],0.583,0.146,2.325
+C(medg)[T.ENOXAPARINA SODICA],0.94,0.214,4.122
+C(medg)[T.ESCITALOPRAM OXALATO],2.277,0.348,14.891
+C(medg)[T.LENALIDOMIDA],0.444,0.091,2.174
+C(medg)[T.LIRAGLUTIDA],0.415,0.096,1.802
+C(medg)[T.MICOFENOLATO],0.806,0.186,3.493
+C(medg)[T.NINTEDANIBE],0.615,0.159,2.381
+C(medg)[T.NIVOLUMABE],1.466,0.205,10.457
+C(medg)[T.OCRELIZUMABE],0.549,0.138,2.181
+C(medg)[T.OMALIZUMABE],0.976,0.239,3.977
+C(medg)[T.PEMBROLIZUMABE],0.556,0.117,2.644
+C(medg)[T.PIRFENIDONA],0.845,0.192,3.723
+C(medg)[T.PREGABALINA],0.456,0.105,1.981
+C(medg)[T.RANIBIZUMABE],1.095,0.259,4.632
+C(medg)[T.RIOCIGUATE],0.808,0.171,3.818
+C(medg)[T.RITUXIMABE],1.139,0.302,4.3
+C(medg)[T.RIVAROXABANA],0.594,0.15,2.344
+C(medg)[T.SEMAGLUTIDA],0.448,0.096,2.081
+C(medg)[T.SOMATROPINA],0.551,0.114,2.656
+C(medg)[T.SORAFENIBE TOSILATO],0.81,0.136,4.814
+C(medg)[T.TERIPARATIDA],0.874,0.199,3.839
+C(medg)[T.TIOTRÓPIO BROMETO],0.62,0.147,2.612
+C(medg)[T.USTEQUINUMABE],1.11,0.263,4.687
+C(medg)[T.VALSARTANA],0.387,0.089,1.681
+C(medg)[T.não identificado],0.69,0.194,2.459
+C(medg)[T.outro único],0.656,0.181,2.373
+C(medg)[T.vários],0.54,0.149,1.966
+"C(nat, Treatment('sem menção'))[T.desfavoravel]",0.325,0.244,0.432
+"C(nat, Treatment('sem menção'))[T.favoravel]",1.251,0.958,1.634
+"C(nat, Treatment('sem menção'))[T.indefinida]",0.632,0.506,0.791
+C(rep)[T.ministerio publico],1.1,0.757,1.598
+C(rep)[T.não identificada],0.776,0.646,0.933
+oncologico,1.808,1.42,2.302
+raro,1.414,1.009,1.98
+of_label,0.82,0.626,1.073
+conitec_desfavoravel,0.607,0.486,0.756
+alegou_nao_incorporado,0.939,0.829,1.063
+tutela,0.963,0.863,1.076
+Intercept,7.208,1.751,29.678

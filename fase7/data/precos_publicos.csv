@@ -1,0 +1,30 @@
+item,unidade,preco,natureza,fonte
+Vacina Covid-19,dose,43.87,aquisição,contratos do MS 2023-2026; último preço
+Vacina DTP acelular,dose,64.94,aquisição,contratos do MS 2023-2024; último preço
+Vacina Dengue,dose,105.0,aquisição,contratos do MS 2024-2026; último preço
+Vacina HPV,dose,60.81,aquisição,contratos do MS 2023-2024; último preço
+Vacina Hepatite A,dose,74.08,aquisição,contratos do MS 2023-2024; último preço
+Vacina Hepatite B,dose,3.37,aquisição,contratos do MS 2024-2024; último preço
+Vacina Influenza,dose,17.89,aquisição,contratos do MS 2023-2024; último preço
+Vacina Meningocócica ACWY,dose,100.07,aquisição,contratos do MS 2025-2025; último preço
+Vacina Meningocócica C,dose,45.17,aquisição,contratos do MS 2023-2026; último preço
+Vacina Pneumocócica 13,dose,84.22,aquisição,contratos do MS 2023-2026; último preço
+Vacina Raiva humana,dose,83.8,aquisição,contratos do MS 2023-2024; último preço
+Vacina VSR (gestante),dose,192.0,aquisição,contratos do MS 2025-2025; último preço
+Vacina Varicela,dose,98.94,aquisição,contratos do MS 2024-2024; último preço
+"Amoxicilina 500 mg, cápsula",unidade,0.36,aquisição,"mediana de 350 compras públicas, 2025-26"
+"Losartana 50 mg, comprimido",unidade,0.04,aquisição,"mediana de 209 compras públicas, 2025-26"
+"Metformina 850 mg, comprimido",unidade,0.13,aquisição,"mediana de 257 compras públicas, 2025-26"
+"Azitromicina 500 mg, comprimido",unidade,0.85,aquisição,"mediana de 1091 compras públicas, 2025-26"
+"Benzilpenicilina benzatina 1,2 mi UI",unidade,6.17,aquisição,"mediana de 177 compras públicas, 2025-26"
+Sessão de hemodiálise,procedimento,251.57,remuneração SUS,"SIGTAP 0305010107, nov/2026"
+Hemograma completo,procedimento,4.11,remuneração SUS,"SIGTAP 0202020380, nov/2026"
+Mamografia de rastreamento,procedimento,45.0,remuneração SUS,"SIGTAP 0204030188, nov/2026"
+Tomografia de crânio,procedimento,97.44,remuneração SUS,"SIGTAP 0206010079, nov/2026"
+Ressonância de crânio,procedimento,268.75,remuneração SUS,"SIGTAP 0207010064, nov/2026"
+Cirurgia de catarata,procedimento,771.6,remuneração SUS,"SIGTAP 0405050372, nov/2026"
+"Mês de quimioterapia (mama avançada, 1ª linha)",procedimento,1700.0,remuneração SUS,"SIGTAP 0304020133, nov/2026"
+Retirada de vesícula por vídeo,procedimento,992.45,remuneração SUS,"SIGTAP 0407030034, nov/2026"
+Prótese total de quadril,procedimento,5914.2300000000005,remuneração SUS,"SIGTAP 0408040092, nov/2026"
+Diária de UTI adulto tipo II,procedimento,600.0,remuneração SUS,"SIGTAP 0802010083, nov/2026"
+"Equipe de Saúde da Família, um ano (só componente fixo)",equipe-ano,192000.0,repasse federal,"Portaria 3.493/2024, estrato 2; não é o custo da equipe"

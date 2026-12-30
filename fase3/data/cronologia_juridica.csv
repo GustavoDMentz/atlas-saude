@@ -1,0 +1,13 @@
+data,marco,conteudo,fonte,verificacao
+2011-04-28,Lei 12.401,"Cria a CONITEC e veda dispensação de medicamento sem registro na Anvisa (Lei 8.080, art. 19-T)","Fase I, legislacao",documento oficial no acervo
+2018-04-25,STJ Tema 106 (REsp 1.657.156),"Exige laudo, ineficácia dos fármacos do SUS, incapacidade financeira e registro na Anvisa. Acórdão publicado em 04/05/2018",stj_temas.csv,documento oficial no acervo
+2019-05-22,STF Tema 500 (RE 657.718),"Sem registro na Anvisa, em regra não há fornecimento; exceções por mora da agência. Ações contra a União","conteúdo no guia do CNJ; data de julgamento de conhecimento geral, sem documento no acervo",conteúdo verificado; data não
+2019-05-23,STF Tema 793 (RE 855.178),"Responsabilidade solidária dos entes, com direcionamento pelo juiz","citado em decisões do STJ; data de conhecimento geral, sem documento no acervo",conteúdo verificado; data não
+2020-03-11,"STF Tema 6 (RE 566.471), mérito",Julgamento de mérito; tese fixada só em 2024,"voto conjunto (tema6_voto.pdf); data de conhecimento geral, sem documento no acervo",conteúdo verificado; data não
+2021-05-12,STF ADI 5529,"Derruba o prazo mínimo de 10 anos após a concessão (LPI, art. 40, par. único), com efeito retroativo para fármacos","correções do INPI de 25/05/2021 nas patentes lidas; data de conhecimento geral, sem documento no acervo",efeito verificado nas patentes; data não
+2023-04-17,"STF Tema 1234, decisão provisória",Regras provisórias de competência entre Justiça Federal e Estadual,"conhecimento geral, sem documento no acervo",não verificado
+2024-09-19,"STF Tema 1234 (RE 1.366.243), ata publicada",Competência federal se custo anual ≥210 salários mínimos; ressarcimento de 65% entre 7 e 210; vale para ações ajuizadas a partir desta data,tema1234_ata.pdf; cnj_guia_rapido.pdf; tjmg_nota17.pdf,documento oficial no acervo
+2024-09-20,STF Súmula Vinculante 61,Concessão de não incorporado deve observar as teses do Tema 6,sv61.pdf,documento oficial no acervo
+2024-09-20,"STF Tema 6, tese","Não incorporado só com seis requisitos cumulativos, consulta ao NatJus sempre que disponível e evidência de alto nível",tjes_temas_stf.pdf; cnj_guia_rapido.pdf,conteúdo verificado; data pela SV 61
+2024-09,STF Súmula Vinculante 60,Pedidos devem seguir os acordos homologados no Tema 1234,cnj_guia_rapido.pdf,conteúdo verificado; dia não
+2025-10-20,Portaria GM/MS 8.477,Cria componente de assistência farmacêutica em oncologia e reorganiza competências,cnj_guia_rapido.pdf,documento oficial no acervo

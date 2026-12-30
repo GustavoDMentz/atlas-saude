@@ -1,0 +1,610 @@
+despesa,valor,item,natureza,equivalente
+"Ano federal (2024, R$ de 2026)",3040000000.0,Vacina Covid-19,aquisição,69295646.22749032
+"Ano federal (2024, R$ de 2026)",3040000000.0,Vacina DTP acelular,aquisição,46812442.25438867
+"Ano federal (2024, R$ de 2026)",3040000000.0,Vacina Dengue,aquisição,28952380.95238095
+"Ano federal (2024, R$ de 2026)",3040000000.0,Vacina HPV,aquisição,49991777.668146685
+"Ano federal (2024, R$ de 2026)",3040000000.0,Vacina Hepatite A,aquisição,41036717.06263499
+"Ano federal (2024, R$ de 2026)",3040000000.0,Vacina Hepatite B,aquisição,902077151.3353115
+"Ano federal (2024, R$ de 2026)",3040000000.0,Vacina Influenza,aquisição,169927333.705981
+"Ano federal (2024, R$ de 2026)",3040000000.0,Vacina Meningocócica ACWY,aquisição,30378734.885580096
+"Ano federal (2024, R$ de 2026)",3040000000.0,Vacina Meningocócica C,aquisição,67301306.17666593
+"Ano federal (2024, R$ de 2026)",3040000000.0,Vacina Pneumocócica 13,aquisição,36095939.20683923
+"Ano federal (2024, R$ de 2026)",3040000000.0,Vacina Raiva humana,aquisição,36276849.64200477
+"Ano federal (2024, R$ de 2026)",3040000000.0,Vacina VSR (gestante),aquisição,15833333.333333334
+"Ano federal (2024, R$ de 2026)",3040000000.0,Vacina Varicela,aquisição,30725692.338791188
+"Ano federal (2024, R$ de 2026)",3040000000.0,"Amoxicilina 500 mg, cápsula",aquisição,8444444444.444445
+"Ano federal (2024, R$ de 2026)",3040000000.0,"Losartana 50 mg, comprimido",aquisição,76000000000.0
+"Ano federal (2024, R$ de 2026)",3040000000.0,"Metformina 850 mg, comprimido",aquisição,23384615384.615383
+"Ano federal (2024, R$ de 2026)",3040000000.0,"Azitromicina 500 mg, comprimido",aquisição,3576470588.2352943
+"Ano federal (2024, R$ de 2026)",3040000000.0,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,492706645.0567261
+"Ano federal (2024, R$ de 2026)",3040000000.0,Sessão de hemodiálise,remuneração SUS,12084111.778033948
+"Ano federal (2024, R$ de 2026)",3040000000.0,Hemograma completo,remuneração SUS,739659367.3965936
+"Ano federal (2024, R$ de 2026)",3040000000.0,Mamografia de rastreamento,remuneração SUS,67555555.55555555
+"Ano federal (2024, R$ de 2026)",3040000000.0,Tomografia de crânio,remuneração SUS,31198686.371100165
+"Ano federal (2024, R$ de 2026)",3040000000.0,Ressonância de crânio,remuneração SUS,11311627.906976745
+"Ano federal (2024, R$ de 2026)",3040000000.0,Cirurgia de catarata,remuneração SUS,3939865.215137377
+"Ano federal (2024, R$ de 2026)",3040000000.0,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,1788235.294117647
+"Ano federal (2024, R$ de 2026)",3040000000.0,Retirada de vesícula por vídeo,remuneração SUS,3063126.605874351
+"Ano federal (2024, R$ de 2026)",3040000000.0,Prótese total de quadril,remuneração SUS,514014.50400136615
+"Ano federal (2024, R$ de 2026)",3040000000.0,Diária de UTI adulto tipo II,remuneração SUS,5066666.666666667
+"Ano federal (2024, R$ de 2026)",3040000000.0,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,15833.333333333334
+"Ano dos estados (2025, nominal)",3860000000.0,Vacina Covid-19,aquisição,87987235.01253705
+"Ano dos estados (2025, nominal)",3860000000.0,Vacina DTP acelular,aquisição,59439482.59932245
+"Ano dos estados (2025, nominal)",3860000000.0,Vacina Dengue,aquisição,36761904.76190476
+"Ano dos estados (2025, nominal)",3860000000.0,Vacina HPV,aquisição,63476401.90758099
+"Ano dos estados (2025, nominal)",3860000000.0,Vacina Hepatite A,aquisição,52105831.53347732
+"Ano dos estados (2025, nominal)",3860000000.0,Vacina Hepatite B,aquisição,1145400593.47181
+"Ano dos estados (2025, nominal)",3860000000.0,Vacina Influenza,aquisição,215762996.08719954
+"Ano dos estados (2025, nominal)",3860000000.0,Vacina Meningocócica ACWY,aquisição,38572998.900769465
+"Ano dos estados (2025, nominal)",3860000000.0,Vacina Meningocócica C,aquisição,85454947.97431923
+"Ano dos estados (2025, nominal)",3860000000.0,Vacina Pneumocócica 13,aquisição,45832343.8613156
+"Ano dos estados (2025, nominal)",3860000000.0,Vacina Raiva humana,aquisição,46062052.50596659
+"Ano dos estados (2025, nominal)",3860000000.0,Vacina VSR (gestante),aquisição,20104166.666666668
+"Ano dos estados (2025, nominal)",3860000000.0,Vacina Varicela,aquisição,39013543.5617546
+"Ano dos estados (2025, nominal)",3860000000.0,"Amoxicilina 500 mg, cápsula",aquisição,10722222222.222223
+"Ano dos estados (2025, nominal)",3860000000.0,"Losartana 50 mg, comprimido",aquisição,96500000000.0
+"Ano dos estados (2025, nominal)",3860000000.0,"Metformina 850 mg, comprimido",aquisição,29692307692.30769
+"Ano dos estados (2025, nominal)",3860000000.0,"Azitromicina 500 mg, comprimido",aquisição,4541176470.588236
+"Ano dos estados (2025, nominal)",3860000000.0,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,625607779.5786061
+"Ano dos estados (2025, nominal)",3860000000.0,Sessão de hemodiálise,remuneração SUS,15343641.92868784
+"Ano dos estados (2025, nominal)",3860000000.0,Hemograma completo,remuneração SUS,939172749.3917274
+"Ano dos estados (2025, nominal)",3860000000.0,Mamografia de rastreamento,remuneração SUS,85777777.77777778
+"Ano dos estados (2025, nominal)",3860000000.0,Tomografia de crânio,remuneração SUS,39614121.51067323
+"Ano dos estados (2025, nominal)",3860000000.0,Ressonância de crânio,remuneração SUS,14362790.697674418
+"Ano dos estados (2025, nominal)",3860000000.0,Cirurgia de catarata,remuneração SUS,5002592.016588906
+"Ano dos estados (2025, nominal)",3860000000.0,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,2270588.2352941176
+"Ano dos estados (2025, nominal)",3860000000.0,Retirada de vesícula por vídeo,remuneração SUS,3889364.703511512
+"Ano dos estados (2025, nominal)",3860000000.0,Prótese total de quadril,remuneração SUS,652663.1531069978
+"Ano dos estados (2025, nominal)",3860000000.0,Diária de UTI adulto tipo II,remuneração SUS,6433333.333333333
+"Ano dos estados (2025, nominal)",3860000000.0,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,20104.166666666668
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Vacina Covid-19,aquisição,14178.911763423417
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Vacina DTP acelular,aquisição,9578.5164622942
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Vacina Dengue,aquisição,5924.084372013193
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Vacina HPV,aquisição,10229.055403081487
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Vacina Hepatite A,aquisição,8396.717859899909
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Vacina Hepatite B,aquisição,184578.29645738433
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Vacina Influenza,aquisição,34769.639969892974
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Vacina Meningocócica ACWY,aquisição,6215.937434409766
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Vacina Meningocócica C,aquisição,13770.840360004102
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Vacina Pneumocócica 13,aquisição,7385.761803151096
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Vacina Raiva humana,aquisição,7422.7787477492275
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Vacina VSR (gestante),aquisição,3239.733640944715
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Vacina Varicela,aquisição,6286.93004913468
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,"Amoxicilina 500 mg, cápsula",aquisição,1727857.9418371813
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,"Losartana 50 mg, comprimido",aquisição,15550721.476534631
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,"Metformina 850 mg, comprimido",aquisição,4784837.377395271
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,"Azitromicina 500 mg, comprimido",aquisição,731798.6577192768
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,100815.05009098627
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Sessão de hemodiálise,remuneração SUS,2472.587586204179
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Hemograma completo,remuneração SUS,151345.2211828188
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Mamografia de rastreamento,remuneração SUS,13822.86353469745
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Tomografia de crânio,remuneração SUS,6383.711607772838
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Ressonância de crânio,remuneração SUS,2314.5259872051547
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Cirurgia de catarata,remuneração SUS,806.154560732744
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,365.8993288596384
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Retirada de vesícula por vídeo,remuneração SUS,626.7609038857224
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Prótese total de quadril,remuneração SUS,105.17495245558344
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,Diária de UTI adulto tipo II,remuneração SUS,1036.7147651023088
+"Uma ação federal atendida, um ano (2024)",622028.8590613853,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,3.239733640944715
+"Atalureno 40 kg, 1 ano",1923958.8,Vacina Covid-19,aquisição,43855.910645087766
+"Atalureno 40 kg, 1 ano",1923958.8,Vacina DTP acelular,aquisição,29626.71388974438
+"Atalureno 40 kg, 1 ano",1923958.8,Vacina Dengue,aquisição,18323.417142857143
+"Atalureno 40 kg, 1 ano",1923958.8,Vacina HPV,aquisição,31638.85545140602
+"Atalureno 40 kg, 1 ano",1923958.8,Vacina Hepatite A,aquisição,25971.366090712745
+"Atalureno 40 kg, 1 ano",1923958.8,Vacina Hepatite B,aquisição,570907.6557863501
+"Atalureno 40 kg, 1 ano",1923958.8,Vacina Influenza,aquisição,107543.81218557853
+"Atalureno 40 kg, 1 ano",1923958.8,Vacina Meningocócica ACWY,aquisição,19226.12970920356
+"Atalureno 40 kg, 1 ano",1923958.8,Vacina Meningocócica C,aquisição,42593.73035200354
+"Atalureno 40 kg, 1 ano",1923958.8,Vacina Pneumocócica 13,aquisição,22844.44075041558
+"Atalureno 40 kg, 1 ano",1923958.8,Vacina Raiva humana,aquisição,22958.93556085919
+"Atalureno 40 kg, 1 ano",1923958.8,Vacina VSR (gestante),aquisição,10020.61875
+"Atalureno 40 kg, 1 ano",1923958.8,Vacina Varicela,aquisição,19445.71255306246
+"Atalureno 40 kg, 1 ano",1923958.8,"Amoxicilina 500 mg, cápsula",aquisição,5344330.0
+"Atalureno 40 kg, 1 ano",1923958.8,"Losartana 50 mg, comprimido",aquisição,48098970.0
+"Atalureno 40 kg, 1 ano",1923958.8,"Metformina 850 mg, comprimido",aquisição,14799683.076923076
+"Atalureno 40 kg, 1 ano",1923958.8,"Azitromicina 500 mg, comprimido",aquisição,2263480.941176471
+"Atalureno 40 kg, 1 ano",1923958.8,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,311824.7649918963
+"Atalureno 40 kg, 1 ano",1923958.8,Sessão de hemodiálise,remuneração SUS,7647.806972214494
+"Atalureno 40 kg, 1 ano",1923958.8,Hemograma completo,remuneração SUS,468116.49635036493
+"Atalureno 40 kg, 1 ano",1923958.8,Mamografia de rastreamento,remuneração SUS,42754.64
+"Atalureno 40 kg, 1 ano",1923958.8,Tomografia de crânio,remuneração SUS,19745.06157635468
+"Atalureno 40 kg, 1 ano",1923958.8,Ressonância de crânio,remuneração SUS,7158.916465116279
+"Atalureno 40 kg, 1 ano",1923958.8,Cirurgia de catarata,remuneração SUS,2493.4665629860033
+"Atalureno 40 kg, 1 ano",1923958.8,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,1131.7404705882352
+"Atalureno 40 kg, 1 ano",1923958.8,Retirada de vesícula por vídeo,remuneração SUS,1938.5951937125296
+"Atalureno 40 kg, 1 ano",1923958.8,Prótese total de quadril,remuneração SUS,325.31010799377094
+"Atalureno 40 kg, 1 ano",1923958.8,Diária de UTI adulto tipo II,remuneração SUS,3206.598
+"Atalureno 40 kg, 1 ano",1923958.8,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,10.02061875
+"Atalureno 40 kg, 5 anos",9619794.0,Vacina Covid-19,aquisição,219279.5532254388
+"Atalureno 40 kg, 5 anos",9619794.0,Vacina DTP acelular,aquisição,148133.56944872192
+"Atalureno 40 kg, 5 anos",9619794.0,Vacina Dengue,aquisição,91617.08571428571
+"Atalureno 40 kg, 5 anos",9619794.0,Vacina HPV,aquisição,158194.2772570301
+"Atalureno 40 kg, 5 anos",9619794.0,Vacina Hepatite A,aquisição,129856.83045356371
+"Atalureno 40 kg, 5 anos",9619794.0,Vacina Hepatite B,aquisição,2854538.2789317505
+"Atalureno 40 kg, 5 anos",9619794.0,Vacina Influenza,aquisição,537719.0609278927
+"Atalureno 40 kg, 5 anos",9619794.0,Vacina Meningocócica ACWY,aquisição,96130.6485460178
+"Atalureno 40 kg, 5 anos",9619794.0,Vacina Meningocócica C,aquisição,212968.6517600177
+"Atalureno 40 kg, 5 anos",9619794.0,Vacina Pneumocócica 13,aquisição,114222.2037520779
+"Atalureno 40 kg, 5 anos",9619794.0,Vacina Raiva humana,aquisição,114794.67780429595
+"Atalureno 40 kg, 5 anos",9619794.0,Vacina VSR (gestante),aquisição,50103.09375
+"Atalureno 40 kg, 5 anos",9619794.0,Vacina Varicela,aquisição,97228.56276531231
+"Atalureno 40 kg, 5 anos",9619794.0,"Amoxicilina 500 mg, cápsula",aquisição,26721650.0
+"Atalureno 40 kg, 5 anos",9619794.0,"Losartana 50 mg, comprimido",aquisição,240494850.0
+"Atalureno 40 kg, 5 anos",9619794.0,"Metformina 850 mg, comprimido",aquisição,73998415.38461538
+"Atalureno 40 kg, 5 anos",9619794.0,"Azitromicina 500 mg, comprimido",aquisição,11317404.705882354
+"Atalureno 40 kg, 5 anos",9619794.0,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,1559123.8249594814
+"Atalureno 40 kg, 5 anos",9619794.0,Sessão de hemodiálise,remuneração SUS,38239.03486107247
+"Atalureno 40 kg, 5 anos",9619794.0,Hemograma completo,remuneração SUS,2340582.4817518247
+"Atalureno 40 kg, 5 anos",9619794.0,Mamografia de rastreamento,remuneração SUS,213773.2
+"Atalureno 40 kg, 5 anos",9619794.0,Tomografia de crânio,remuneração SUS,98725.3078817734
+"Atalureno 40 kg, 5 anos",9619794.0,Ressonância de crânio,remuneração SUS,35794.582325581396
+"Atalureno 40 kg, 5 anos",9619794.0,Cirurgia de catarata,remuneração SUS,12467.332814930016
+"Atalureno 40 kg, 5 anos",9619794.0,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,5658.702352941176
+"Atalureno 40 kg, 5 anos",9619794.0,Retirada de vesícula por vídeo,remuneração SUS,9692.975968562647
+"Atalureno 40 kg, 5 anos",9619794.0,Prótese total de quadril,remuneração SUS,1626.5505399688545
+"Atalureno 40 kg, 5 anos",9619794.0,Diária de UTI adulto tipo II,remuneração SUS,16032.99
+"Atalureno 40 kg, 5 anos",9619794.0,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,50.10309375
+"Atalureno 40 kg, 10 anos",19239588.0,Vacina Covid-19,aquisição,438559.1064508776
+"Atalureno 40 kg, 10 anos",19239588.0,Vacina DTP acelular,aquisição,296267.13889744383
+"Atalureno 40 kg, 10 anos",19239588.0,Vacina Dengue,aquisição,183234.17142857143
+"Atalureno 40 kg, 10 anos",19239588.0,Vacina HPV,aquisição,316388.5545140602
+"Atalureno 40 kg, 10 anos",19239588.0,Vacina Hepatite A,aquisição,259713.66090712743
+"Atalureno 40 kg, 10 anos",19239588.0,Vacina Hepatite B,aquisição,5709076.557863501
+"Atalureno 40 kg, 10 anos",19239588.0,Vacina Influenza,aquisição,1075438.1218557854
+"Atalureno 40 kg, 10 anos",19239588.0,Vacina Meningocócica ACWY,aquisição,192261.2970920356
+"Atalureno 40 kg, 10 anos",19239588.0,Vacina Meningocócica C,aquisição,425937.3035200354
+"Atalureno 40 kg, 10 anos",19239588.0,Vacina Pneumocócica 13,aquisição,228444.4075041558
+"Atalureno 40 kg, 10 anos",19239588.0,Vacina Raiva humana,aquisição,229589.3556085919
+"Atalureno 40 kg, 10 anos",19239588.0,Vacina VSR (gestante),aquisição,100206.1875
+"Atalureno 40 kg, 10 anos",19239588.0,Vacina Varicela,aquisição,194457.12553062462
+"Atalureno 40 kg, 10 anos",19239588.0,"Amoxicilina 500 mg, cápsula",aquisição,53443300.0
+"Atalureno 40 kg, 10 anos",19239588.0,"Losartana 50 mg, comprimido",aquisição,480989700.0
+"Atalureno 40 kg, 10 anos",19239588.0,"Metformina 850 mg, comprimido",aquisição,147996830.76923075
+"Atalureno 40 kg, 10 anos",19239588.0,"Azitromicina 500 mg, comprimido",aquisição,22634809.411764707
+"Atalureno 40 kg, 10 anos",19239588.0,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,3118247.6499189627
+"Atalureno 40 kg, 10 anos",19239588.0,Sessão de hemodiálise,remuneração SUS,76478.06972214494
+"Atalureno 40 kg, 10 anos",19239588.0,Hemograma completo,remuneração SUS,4681164.963503649
+"Atalureno 40 kg, 10 anos",19239588.0,Mamografia de rastreamento,remuneração SUS,427546.4
+"Atalureno 40 kg, 10 anos",19239588.0,Tomografia de crânio,remuneração SUS,197450.6157635468
+"Atalureno 40 kg, 10 anos",19239588.0,Ressonância de crânio,remuneração SUS,71589.16465116279
+"Atalureno 40 kg, 10 anos",19239588.0,Cirurgia de catarata,remuneração SUS,24934.665629860032
+"Atalureno 40 kg, 10 anos",19239588.0,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,11317.404705882353
+"Atalureno 40 kg, 10 anos",19239588.0,Retirada de vesícula por vídeo,remuneração SUS,19385.951937125294
+"Atalureno 40 kg, 10 anos",19239588.0,Prótese total de quadril,remuneração SUS,3253.101079937709
+"Atalureno 40 kg, 10 anos",19239588.0,Diária de UTI adulto tipo II,remuneração SUS,32065.98
+"Atalureno 40 kg, 10 anos",19239588.0,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,100.2061875
+"Vosoritida, 1 ano",1143789.55,Vacina Covid-19,aquisição,26072.248689309326
+"Vosoritida, 1 ano",1143789.55,Vacina DTP acelular,aquisição,17613.020480443487
+"Vosoritida, 1 ano",1143789.55,Vacina Dengue,aquisição,10893.23380952381
+"Vosoritida, 1 ano",1143789.55,Vacina HPV,aquisição,18809.234500904455
+"Vosoritida, 1 ano",1143789.55,Vacina Hepatite A,aquisição,15439.923731101513
+"Vosoritida, 1 ano",1143789.55,Vacina Hepatite B,aquisição,339403.42729970324
+"Vosoritida, 1 ano",1143789.55,Vacina Influenza,aquisição,63934.575181665736
+"Vosoritida, 1 ano",1143789.55,Vacina Meningocócica ACWY,aquisição,11429.894573798343
+"Vosoritida, 1 ano",1143789.55,Vacina Meningocócica C,aquisição,25321.885100730575
+"Vosoritida, 1 ano",1143789.55,Vacina Pneumocócica 13,aquisição,13580.973046782237
+"Vosoritida, 1 ano",1143789.55,Vacina Raiva humana,aquisição,13649.039976133652
+"Vosoritida, 1 ano",1143789.55,Vacina VSR (gestante),aquisição,5957.237239583334
+"Vosoritida, 1 ano",1143789.55,Vacina Varicela,aquisição,11560.43612290277
+"Vosoritida, 1 ano",1143789.55,"Amoxicilina 500 mg, cápsula",aquisição,3177193.1944444445
+"Vosoritida, 1 ano",1143789.55,"Losartana 50 mg, comprimido",aquisição,28594738.75
+"Vosoritida, 1 ano",1143789.55,"Metformina 850 mg, comprimido",aquisição,8798381.153846154
+"Vosoritida, 1 ano",1143789.55,"Azitromicina 500 mg, comprimido",aquisição,1345634.7647058824
+"Vosoritida, 1 ano",1143789.55,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,185379.18152350083
+"Vosoritida, 1 ano",1143789.55,Sessão de hemodiálise,remuneração SUS,4546.605517351036
+"Vosoritida, 1 ano",1143789.55,Hemograma completo,remuneração SUS,278294.29440389294
+"Vosoritida, 1 ano",1143789.55,Mamografia de rastreamento,remuneração SUS,25417.545555555556
+"Vosoritida, 1 ano",1143789.55,Tomografia de crânio,remuneração SUS,11738.398501642037
+"Vosoritida, 1 ano",1143789.55,Ressonância de crânio,remuneração SUS,4255.96111627907
+"Vosoritida, 1 ano",1143789.55,Cirurgia de catarata,remuneração SUS,1482.360743908761
+"Vosoritida, 1 ano",1143789.55,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,672.8173823529412
+"Vosoritida, 1 ano",1143789.55,Retirada de vesícula por vídeo,remuneração SUS,1152.490855962517
+"Vosoritida, 1 ano",1143789.55,Prótese total de quadril,remuneração SUS,193.39619020565652
+"Vosoritida, 1 ano",1143789.55,Diária de UTI adulto tipo II,remuneração SUS,1906.3159166666667
+"Vosoritida, 1 ano",1143789.55,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,5.957237239583334
+"Vosoritida, 5 anos",5718947.75,Vacina Covid-19,aquisição,130361.24344654662
+"Vosoritida, 5 anos",5718947.75,Vacina DTP acelular,aquisição,88065.10240221744
+"Vosoritida, 5 anos",5718947.75,Vacina Dengue,aquisição,54466.16904761905
+"Vosoritida, 5 anos",5718947.75,Vacina HPV,aquisição,94046.17250452228
+"Vosoritida, 5 anos",5718947.75,Vacina Hepatite A,aquisição,77199.61865550755
+"Vosoritida, 5 anos",5718947.75,Vacina Hepatite B,aquisição,1697017.1364985162
+"Vosoritida, 5 anos",5718947.75,Vacina Influenza,aquisição,319672.8759083287
+"Vosoritida, 5 anos",5718947.75,Vacina Meningocócica ACWY,aquisição,57149.47286899171
+"Vosoritida, 5 anos",5718947.75,Vacina Meningocócica C,aquisição,126609.42550365286
+"Vosoritida, 5 anos",5718947.75,Vacina Pneumocócica 13,aquisição,67904.86523391119
+"Vosoritida, 5 anos",5718947.75,Vacina Raiva humana,aquisição,68245.19988066825
+"Vosoritida, 5 anos",5718947.75,Vacina VSR (gestante),aquisição,29786.186197916668
+"Vosoritida, 5 anos",5718947.75,Vacina Varicela,aquisição,57802.18061451385
+"Vosoritida, 5 anos",5718947.75,"Amoxicilina 500 mg, cápsula",aquisição,15885965.972222222
+"Vosoritida, 5 anos",5718947.75,"Losartana 50 mg, comprimido",aquisição,142973693.75
+"Vosoritida, 5 anos",5718947.75,"Metformina 850 mg, comprimido",aquisição,43991905.76923077
+"Vosoritida, 5 anos",5718947.75,"Azitromicina 500 mg, comprimido",aquisição,6728173.823529412
+"Vosoritida, 5 anos",5718947.75,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,926895.907617504
+"Vosoritida, 5 anos",5718947.75,Sessão de hemodiálise,remuneração SUS,22733.02758675518
+"Vosoritida, 5 anos",5718947.75,Hemograma completo,remuneração SUS,1391471.4720194647
+"Vosoritida, 5 anos",5718947.75,Mamografia de rastreamento,remuneração SUS,127087.72777777778
+"Vosoritida, 5 anos",5718947.75,Tomografia de crânio,remuneração SUS,58691.99250821018
+"Vosoritida, 5 anos",5718947.75,Ressonância de crânio,remuneração SUS,21279.80558139535
+"Vosoritida, 5 anos",5718947.75,Cirurgia de catarata,remuneração SUS,7411.803719543805
+"Vosoritida, 5 anos",5718947.75,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,3364.0869117647057
+"Vosoritida, 5 anos",5718947.75,Retirada de vesícula por vídeo,remuneração SUS,5762.454279812585
+"Vosoritida, 5 anos",5718947.75,Prótese total de quadril,remuneração SUS,966.9809510282826
+"Vosoritida, 5 anos",5718947.75,Diária de UTI adulto tipo II,remuneração SUS,9531.579583333334
+"Vosoritida, 5 anos",5718947.75,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,29.786186197916667
+"Vosoritida, 10 anos",11437895.500000002,Vacina Covid-19,aquisição,260722.4868930933
+"Vosoritida, 10 anos",11437895.500000002,Vacina DTP acelular,aquisição,176130.2048044349
+"Vosoritida, 10 anos",11437895.500000002,Vacina Dengue,aquisição,108932.33809523811
+"Vosoritida, 10 anos",11437895.500000002,Vacina HPV,aquisição,188092.3450090446
+"Vosoritida, 10 anos",11437895.500000002,Vacina Hepatite A,aquisição,154399.23731101514
+"Vosoritida, 10 anos",11437895.500000002,Vacina Hepatite B,aquisição,3394034.2729970333
+"Vosoritida, 10 anos",11437895.500000002,Vacina Influenza,aquisição,639345.7518166575
+"Vosoritida, 10 anos",11437895.500000002,Vacina Meningocócica ACWY,aquisição,114298.94573798343
+"Vosoritida, 10 anos",11437895.500000002,Vacina Meningocócica C,aquisição,253218.85100730576
+"Vosoritida, 10 anos",11437895.500000002,Vacina Pneumocócica 13,aquisição,135809.7304678224
+"Vosoritida, 10 anos",11437895.500000002,Vacina Raiva humana,aquisição,136490.39976133654
+"Vosoritida, 10 anos",11437895.500000002,Vacina VSR (gestante),aquisição,59572.37239583334
+"Vosoritida, 10 anos",11437895.500000002,Vacina Varicela,aquisição,115604.36122902771
+"Vosoritida, 10 anos",11437895.500000002,"Amoxicilina 500 mg, cápsula",aquisição,31771931.94444445
+"Vosoritida, 10 anos",11437895.500000002,"Losartana 50 mg, comprimido",aquisição,285947387.50000006
+"Vosoritida, 10 anos",11437895.500000002,"Metformina 850 mg, comprimido",aquisição,87983811.53846155
+"Vosoritida, 10 anos",11437895.500000002,"Azitromicina 500 mg, comprimido",aquisição,13456347.647058826
+"Vosoritida, 10 anos",11437895.500000002,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,1853791.8152350085
+"Vosoritida, 10 anos",11437895.500000002,Sessão de hemodiálise,remuneração SUS,45466.055173510365
+"Vosoritida, 10 anos",11437895.500000002,Hemograma completo,remuneração SUS,2782942.94403893
+"Vosoritida, 10 anos",11437895.500000002,Mamografia de rastreamento,remuneração SUS,254175.45555555559
+"Vosoritida, 10 anos",11437895.500000002,Tomografia de crânio,remuneração SUS,117383.98501642038
+"Vosoritida, 10 anos",11437895.500000002,Ressonância de crânio,remuneração SUS,42559.6111627907
+"Vosoritida, 10 anos",11437895.500000002,Cirurgia de catarata,remuneração SUS,14823.607439087613
+"Vosoritida, 10 anos",11437895.500000002,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,6728.173823529413
+"Vosoritida, 10 anos",11437895.500000002,Retirada de vesícula por vídeo,remuneração SUS,11524.908559625172
+"Vosoritida, 10 anos",11437895.500000002,Prótese total de quadril,remuneração SUS,1933.9619020565653
+"Vosoritida, 10 anos",11437895.500000002,Diária de UTI adulto tipo II,remuneração SUS,19063.159166666668
+"Vosoritida, 10 anos",11437895.500000002,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,59.57237239583334
+"Eculizumabe, HPN, 1 ano",1365120.0,Vacina Covid-19,aquisição,31117.39229541828
+"Eculizumabe, HPN, 1 ano",1365120.0,Vacina DTP acelular,aquisição,21021.250384970743
+"Eculizumabe, HPN, 1 ano",1365120.0,Vacina Dengue,aquisição,13001.142857142857
+"Eculizumabe, HPN, 1 ano",1365120.0,Vacina HPV,aquisição,22448.939319190922
+"Eculizumabe, HPN, 1 ano",1365120.0,Vacina Hepatite A,aquisição,18427.645788336933
+"Eculizumabe, HPN, 1 ano",1365120.0,Vacina Hepatite B,aquisição,405080.118694362
+"Eculizumabe, HPN, 1 ano",1365120.0,Vacina Influenza,aquisição,76306.31637786473
+"Eculizumabe, HPN, 1 ano",1365120.0,Vacina Meningocócica ACWY,aquisição,13641.650844408914
+"Eculizumabe, HPN, 1 ano",1365120.0,Vacina Meningocócica C,aquisição,30221.8286473323
+"Eculizumabe, HPN, 1 ano",1365120.0,Vacina Pneumocócica 13,aquisição,16208.97649014486
+"Eculizumabe, HPN, 1 ano",1365120.0,Vacina Raiva humana,aquisição,16290.21479713604
+"Eculizumabe, HPN, 1 ano",1365120.0,Vacina VSR (gestante),aquisição,7110.0
+"Eculizumabe, HPN, 1 ano",1365120.0,Vacina Varicela,aquisição,13797.453001819285
+"Eculizumabe, HPN, 1 ano",1365120.0,"Amoxicilina 500 mg, cápsula",aquisição,3792000.0
+"Eculizumabe, HPN, 1 ano",1365120.0,"Losartana 50 mg, comprimido",aquisição,34128000.0
+"Eculizumabe, HPN, 1 ano",1365120.0,"Metformina 850 mg, comprimido",aquisição,10500923.076923076
+"Eculizumabe, HPN, 1 ano",1365120.0,"Azitromicina 500 mg, comprimido",aquisição,1606023.5294117648
+"Eculizumabe, HPN, 1 ano",1365120.0,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,221251.21555915722
+"Eculizumabe, HPN, 1 ano",1365120.0,Sessão de hemodiálise,remuneração SUS,5426.402194220297
+"Eculizumabe, HPN, 1 ano",1365120.0,Hemograma completo,remuneração SUS,332145.98540145985
+"Eculizumabe, HPN, 1 ano",1365120.0,Mamografia de rastreamento,remuneração SUS,30336.0
+"Eculizumabe, HPN, 1 ano",1365120.0,Tomografia de crânio,remuneração SUS,14009.852216748768
+"Eculizumabe, HPN, 1 ano",1365120.0,Ressonância de crânio,remuneração SUS,5079.516279069768
+"Eculizumabe, HPN, 1 ano",1365120.0,Cirurgia de catarata,remuneração SUS,1769.2068429237947
+"Eculizumabe, HPN, 1 ano",1365120.0,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,803.0117647058823
+"Eculizumabe, HPN, 1 ano",1365120.0,Retirada de vesícula por vídeo,remuneração SUS,1375.5050632273665
+"Eculizumabe, HPN, 1 ano",1365120.0,Prótese total de quadril,remuneração SUS,230.81956569156085
+"Eculizumabe, HPN, 1 ano",1365120.0,Diária de UTI adulto tipo II,remuneração SUS,2275.2
+"Eculizumabe, HPN, 1 ano",1365120.0,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,7.11
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Vacina Covid-19,aquisição,152891.97303722036
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Vacina DTP acelular,aquisição,103285.66148972679
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Vacina Dengue,aquisição,63879.72244897959
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Vacina HPV,aquisição,110300.45810134611
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Vacina Hepatite A,aquisição,90542.26319037334
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Vacina Hepatite B,aquisição,1990317.761763459
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Vacina Influenza,aquisição,374922.90984588355
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Vacina Meningocócica ACWY,aquisição,67026.78981855558
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Vacina Meningocócica C,aquisição,148491.7170055979
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Vacina Pneumocócica 13,aquisição,79641.06930827425
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Vacina Raiva humana,aquisição,80040.2250255711
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Vacina VSR (gestante),aquisição,34934.22321428572
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Vacina Varicela,aquisição,67792.30702590315
+"Eculizumabe, HPN, 5 anos",6707370.857142857,"Amoxicilina 500 mg, cápsula",aquisição,18631585.714285716
+"Eculizumabe, HPN, 5 anos",6707370.857142857,"Losartana 50 mg, comprimido",aquisição,167684271.42857143
+"Eculizumabe, HPN, 5 anos",6707370.857142857,"Metformina 850 mg, comprimido",aquisição,51595160.439560436
+"Eculizumabe, HPN, 5 anos",6707370.857142857,"Azitromicina 500 mg, comprimido",aquisição,7891024.537815127
+"Eculizumabe, HPN, 5 anos",6707370.857142857,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,1087094.1421625377
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Sessão de hemodiálise,remuneração SUS,26662.045781066332
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Hemograma completo,remuneração SUS,1631963.7122002086
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Mamografia de rastreamento,remuneração SUS,149052.6857142857
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Tomografia de crânio,remuneração SUS,68835.90781140042
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Ressonância de crânio,remuneração SUS,24957.65900332226
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Cirurgia de catarata,remuneração SUS,8692.808264830037
+"Eculizumabe, HPN, 5 anos",6707370.857142857,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,3945.512268907563
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Retirada de vesícula por vídeo,remuneração SUS,6758.396752625177
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Prótese total de quadril,remuneração SUS,1134.1072053577316
+"Eculizumabe, HPN, 5 anos",6707370.857142857,Diária de UTI adulto tipo II,remuneração SUS,11178.951428571429
+"Eculizumabe, HPN, 5 anos",6707370.857142857,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,34.934223214285716
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Vacina Covid-19,aquisição,305110.198964473
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Vacina DTP acelular,aquisição,206116.17537067184
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Vacina Dengue,aquisição,127477.94693877551
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Vacina HPV,aquisição,220114.8565790401
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Vacina Hepatite A,aquisição,180685.53494291886
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Vacina Hepatite B,aquisição,3971864.8155998304
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Vacina Influenza,aquisição,748193.6516809071
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Vacina Meningocócica ACWY,aquisição,133758.21353623894
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Vacina Meningocócica C,aquisição,296329.0774534299
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Vacina Pneumocócica 13,aquisição,158931.185330936
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Vacina Raiva humana,aquisição,159727.7378111149
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Vacina VSR (gestante),aquisição,69714.50223214286
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Vacina Varicela,aquisição,135285.87455600797
+"Eculizumabe, HPN, 10 anos",13385184.42857143,"Amoxicilina 500 mg, cápsula",aquisição,37181067.85714286
+"Eculizumabe, HPN, 10 anos",13385184.42857143,"Losartana 50 mg, comprimido",aquisição,334629610.71428573
+"Eculizumabe, HPN, 10 anos",13385184.42857143,"Metformina 850 mg, comprimido",aquisição,102962957.14285715
+"Eculizumabe, HPN, 10 anos",13385184.42857143,"Azitromicina 500 mg, comprimido",aquisição,15747275.798319329
+"Eculizumabe, HPN, 10 anos",13385184.42857143,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,2169397.8004167634
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Sessão de hemodiálise,remuneração SUS,53206.60026462388
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Hemograma completo,remuneração SUS,3256735.8706986443
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Mamografia de rastreamento,remuneração SUS,297448.54285714286
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Tomografia de crânio,remuneração SUS,137368.477304715
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Ressonância de crânio,remuneração SUS,49805.337408637875
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Cirurgia de catarata,remuneração SUS,17347.31004221284
+"Eculizumabe, HPN, 10 anos",13385184.42857143,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,7873.637899159664
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Retirada de vesícula por vídeo,remuneração SUS,13487.01136437244
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Prótese total de quadril,remuneração SUS,2263.216754940445
+"Eculizumabe, HPN, 10 anos",13385184.42857143,Diária de UTI adulto tipo II,remuneração SUS,22308.640714285717
+"Eculizumabe, HPN, 10 anos",13385184.42857143,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,69.71450223214286
+"Trikafta, 1 ano",1005667.71,Vacina Covid-19,aquisição,22923.813767950764
+"Trikafta, 1 ano",1005667.71,Vacina DTP acelular,aquisição,15486.105789959964
+"Trikafta, 1 ano",1005667.71,Vacina Dengue,aquisição,9577.787714285714
+"Trikafta, 1 ano",1005667.71,Vacina HPV,aquisição,16537.867291563885
+"Trikafta, 1 ano",1005667.71,Vacina Hepatite A,aquisição,13575.42805075594
+"Trikafta, 1 ano",1005667.71,Vacina Hepatite B,aquisição,298417.71810089017
+"Trikafta, 1 ano",1005667.71,Vacina Influenza,aquisição,56213.958077138064
+"Trikafta, 1 ano",1005667.71,Vacina Meningocócica ACWY,aquisição,10049.642350354752
+"Trikafta, 1 ano",1005667.71,Vacina Meningocócica C,aquisição,22264.06265220279
+"Trikafta, 1 ano",1005667.71,Vacina Pneumocócica 13,aquisição,11940.960698171455
+"Trikafta, 1 ano",1005667.71,Vacina Raiva humana,aquisição,12000.80799522673
+"Trikafta, 1 ano",1005667.71,Vacina VSR (gestante),aquisição,5237.85265625
+"Trikafta, 1 ano",1005667.71,Vacina Varicela,aquisição,10164.419951485748
+"Trikafta, 1 ano",1005667.71,"Amoxicilina 500 mg, cápsula",aquisição,2793521.4166666665
+"Trikafta, 1 ano",1005667.71,"Losartana 50 mg, comprimido",aquisição,25141692.75
+"Trikafta, 1 ano",1005667.71,"Metformina 850 mg, comprimido",aquisição,7735905.461538461
+"Trikafta, 1 ano",1005667.71,"Azitromicina 500 mg, comprimido",aquisição,1183138.482352941
+"Trikafta, 1 ano",1005667.71,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,162993.14586709885
+"Trikafta, 1 ano",1005667.71,Sessão de hemodiálise,remuneração SUS,3997.566124736654
+"Trikafta, 1 ano",1005667.71,Hemograma completo,remuneração SUS,244688.00729927004
+"Trikafta, 1 ano",1005667.71,Mamografia de rastreamento,remuneração SUS,22348.171333333332
+"Trikafta, 1 ano",1005667.71,Tomografia de crânio,remuneração SUS,10320.891933497536
+"Trikafta, 1 ano",1005667.71,Ressonância de crânio,remuneração SUS,3742.0193860465115
+"Trikafta, 1 ano",1005667.71,Cirurgia de catarata,remuneração SUS,1303.3536936236392
+"Trikafta, 1 ano",1005667.71,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,591.5692411764705
+"Trikafta, 1 ano",1005667.71,Retirada de vesícula por vídeo,remuneração SUS,1013.31826288478
+"Trikafta, 1 ano",1005667.71,Prótese total de quadril,remuneração SUS,170.04203590323675
+"Trikafta, 1 ano",1005667.71,Diária de UTI adulto tipo II,remuneração SUS,1676.11285
+"Trikafta, 1 ano",1005667.71,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,5.237852656249999
+"Trikafta, 5 anos",5028338.55,Vacina Covid-19,aquisição,114619.06883975382
+"Trikafta, 5 anos",5028338.55,Vacina DTP acelular,aquisição,77430.52894979982
+"Trikafta, 5 anos",5028338.55,Vacina Dengue,aquisição,47888.93857142857
+"Trikafta, 5 anos",5028338.55,Vacina HPV,aquisição,82689.33645781943
+"Trikafta, 5 anos",5028338.55,Vacina Hepatite A,aquisição,67877.1402537797
+"Trikafta, 5 anos",5028338.55,Vacina Hepatite B,aquisição,1492088.590504451
+"Trikafta, 5 anos",5028338.55,Vacina Influenza,aquisição,281069.7903856903
+"Trikafta, 5 anos",5028338.55,Vacina Meningocócica ACWY,aquisição,50248.21175177376
+"Trikafta, 5 anos",5028338.55,Vacina Meningocócica C,aquisição,111320.31326101394
+"Trikafta, 5 anos",5028338.55,Vacina Pneumocócica 13,aquisição,59704.80349085727
+"Trikafta, 5 anos",5028338.55,Vacina Raiva humana,aquisição,60004.03997613365
+"Trikafta, 5 anos",5028338.55,Vacina VSR (gestante),aquisição,26189.263281249998
+"Trikafta, 5 anos",5028338.55,Vacina Varicela,aquisição,50822.09975742875
+"Trikafta, 5 anos",5028338.55,"Amoxicilina 500 mg, cápsula",aquisição,13967607.083333334
+"Trikafta, 5 anos",5028338.55,"Losartana 50 mg, comprimido",aquisição,125708463.75
+"Trikafta, 5 anos",5028338.55,"Metformina 850 mg, comprimido",aquisição,38679527.307692304
+"Trikafta, 5 anos",5028338.55,"Azitromicina 500 mg, comprimido",aquisição,5915692.411764706
+"Trikafta, 5 anos",5028338.55,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,814965.7293354943
+"Trikafta, 5 anos",5028338.55,Sessão de hemodiálise,remuneração SUS,19987.83062368327
+"Trikafta, 5 anos",5028338.55,Hemograma completo,remuneração SUS,1223440.0364963503
+"Trikafta, 5 anos",5028338.55,Mamografia de rastreamento,remuneração SUS,111740.85666666666
+"Trikafta, 5 anos",5028338.55,Tomografia de crânio,remuneração SUS,51604.45966748768
+"Trikafta, 5 anos",5028338.55,Ressonância de crânio,remuneração SUS,18710.096930232557
+"Trikafta, 5 anos",5028338.55,Cirurgia de catarata,remuneração SUS,6516.768468118195
+"Trikafta, 5 anos",5028338.55,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,2957.846205882353
+"Trikafta, 5 anos",5028338.55,Retirada de vesícula por vídeo,remuneração SUS,5066.5913144239
+"Trikafta, 5 anos",5028338.55,Prótese total de quadril,remuneração SUS,850.2101795161838
+"Trikafta, 5 anos",5028338.55,Diária de UTI adulto tipo II,remuneração SUS,8380.56425
+"Trikafta, 5 anos",5028338.55,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,26.18926328125
+"Trikafta, 10 anos",10056677.100000001,Vacina Covid-19,aquisição,229238.1376795077
+"Trikafta, 10 anos",10056677.100000001,Vacina DTP acelular,aquisição,154861.05789959966
+"Trikafta, 10 anos",10056677.100000001,Vacina Dengue,aquisição,95777.87714285716
+"Trikafta, 10 anos",10056677.100000001,Vacina HPV,aquisição,165378.6729156389
+"Trikafta, 10 anos",10056677.100000001,Vacina Hepatite A,aquisição,135754.28050755942
+"Trikafta, 10 anos",10056677.100000001,Vacina Hepatite B,aquisição,2984177.1810089024
+"Trikafta, 10 anos",10056677.100000001,Vacina Influenza,aquisição,562139.5807713807
+"Trikafta, 10 anos",10056677.100000001,Vacina Meningocócica ACWY,aquisição,100496.42350354754
+"Trikafta, 10 anos",10056677.100000001,Vacina Meningocócica C,aquisição,222640.62652202792
+"Trikafta, 10 anos",10056677.100000001,Vacina Pneumocócica 13,aquisição,119409.60698171458
+"Trikafta, 10 anos",10056677.100000001,Vacina Raiva humana,aquisição,120008.07995226732
+"Trikafta, 10 anos",10056677.100000001,Vacina VSR (gestante),aquisição,52378.52656250001
+"Trikafta, 10 anos",10056677.100000001,Vacina Varicela,aquisição,101644.19951485751
+"Trikafta, 10 anos",10056677.100000001,"Amoxicilina 500 mg, cápsula",aquisição,27935214.16666667
+"Trikafta, 10 anos",10056677.100000001,"Losartana 50 mg, comprimido",aquisição,251416927.50000003
+"Trikafta, 10 anos",10056677.100000001,"Metformina 850 mg, comprimido",aquisição,77359054.61538462
+"Trikafta, 10 anos",10056677.100000001,"Azitromicina 500 mg, comprimido",aquisição,11831384.823529413
+"Trikafta, 10 anos",10056677.100000001,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,1629931.458670989
+"Trikafta, 10 anos",10056677.100000001,Sessão de hemodiálise,remuneração SUS,39975.661247366545
+"Trikafta, 10 anos",10056677.100000001,Hemograma completo,remuneração SUS,2446880.072992701
+"Trikafta, 10 anos",10056677.100000001,Mamografia de rastreamento,remuneração SUS,223481.71333333338
+"Trikafta, 10 anos",10056677.100000001,Tomografia de crânio,remuneração SUS,103208.91933497539
+"Trikafta, 10 anos",10056677.100000001,Ressonância de crânio,remuneração SUS,37420.19386046512
+"Trikafta, 10 anos",10056677.100000001,Cirurgia de catarata,remuneração SUS,13033.536936236393
+"Trikafta, 10 anos",10056677.100000001,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,5915.692411764707
+"Trikafta, 10 anos",10056677.100000001,Retirada de vesícula por vídeo,remuneração SUS,10133.182628847802
+"Trikafta, 10 anos",10056677.100000001,Prótese total de quadril,remuneração SUS,1700.4203590323677
+"Trikafta, 10 anos",10056677.100000001,Diária de UTI adulto tipo II,remuneração SUS,16761.128500000003
+"Trikafta, 10 anos",10056677.100000001,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,52.37852656250001
+"Risdiplam, 1 ano",1312874.5833333335,Vacina Covid-19,aquisição,29926.477851227115
+"Risdiplam, 1 ano",1312874.5833333335,Vacina DTP acelular,aquisição,20216.732111692847
+"Risdiplam, 1 ano",1312874.5833333335,Vacina Dengue,aquisição,12503.567460317461
+"Risdiplam, 1 ano",1312874.5833333335,Vacina HPV,aquisição,21589.781011894975
+"Risdiplam, 1 ano",1312874.5833333335,Vacina Hepatite A,aquisição,17722.38908387329
+"Risdiplam, 1 ano",1312874.5833333335,Vacina Hepatite B,aquisição,389577.02769535116
+"Risdiplam, 1 ano",1312874.5833333335,Vacina Influenza,aquisição,73385.94652506056
+"Risdiplam, 1 ano",1312874.5833333335,Vacina Meningocócica ACWY,aquisição,13119.56213983545
+"Risdiplam, 1 ano",1312874.5833333335,Vacina Meningocócica C,aquisição,29065.188915947165
+"Risdiplam, 1 ano",1312874.5833333335,Vacina Pneumocócica 13,aquisição,15588.631955988287
+"Risdiplam, 1 ano",1312874.5833333335,Vacina Raiva humana,aquisição,15666.761137629279
+"Risdiplam, 1 ano",1312874.5833333335,Vacina VSR (gestante),aquisição,6837.888454861112
+"Risdiplam, 1 ano",1312874.5833333335,Vacina Varicela,aquisição,13269.401489117985
+"Risdiplam, 1 ano",1312874.5833333335,"Amoxicilina 500 mg, cápsula",aquisição,3646873.8425925933
+"Risdiplam, 1 ano",1312874.5833333335,"Losartana 50 mg, comprimido",aquisição,32821864.583333336
+"Risdiplam, 1 ano",1312874.5833333335,"Metformina 850 mg, comprimido",aquisição,10099035.256410258
+"Risdiplam, 1 ano",1312874.5833333335,"Azitromicina 500 mg, comprimido",aquisição,1544558.3333333335
+"Risdiplam, 1 ano",1312874.5833333335,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,212783.56293895195
+"Risdiplam, 1 ano",1312874.5833333335,Sessão de hemodiálise,remuneração SUS,5218.7247419538635
+"Risdiplam, 1 ano",1312874.5833333335,Hemograma completo,remuneração SUS,319434.20519059204
+"Risdiplam, 1 ano",1312874.5833333335,Mamografia de rastreamento,remuneração SUS,29174.990740740745
+"Risdiplam, 1 ano",1312874.5833333335,Tomografia de crânio,remuneração SUS,13473.671832238644
+"Risdiplam, 1 ano",1312874.5833333335,Ressonância de crânio,remuneração SUS,4885.1147286821715
+"Risdiplam, 1 ano",1312874.5833333335,Cirurgia de catarata,remuneração SUS,1701.4963495766374
+"Risdiplam, 1 ano",1312874.5833333335,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,772.2791666666668
+"Risdiplam, 1 ano",1312874.5833333335,Retirada de vesícula por vídeo,remuneração SUS,1322.8621928896503
+"Risdiplam, 1 ano",1312874.5833333335,Prótese total de quadril,remuneração SUS,221.98571637108014
+"Risdiplam, 1 ano",1312874.5833333335,Diária de UTI adulto tipo II,remuneração SUS,2188.124305555556
+"Risdiplam, 1 ano",1312874.5833333335,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,6.837888454861112
+"Risdiplam, 5 anos",6564372.916666668,Vacina Covid-19,aquisição,149632.3892561356
+"Risdiplam, 5 anos",6564372.916666668,Vacina DTP acelular,aquisição,101083.66055846425
+"Risdiplam, 5 anos",6564372.916666668,Vacina Dengue,aquisição,62517.837301587315
+"Risdiplam, 5 anos",6564372.916666668,Vacina HPV,aquisição,107948.90505947488
+"Risdiplam, 5 anos",6564372.916666668,Vacina Hepatite A,aquisição,88611.94541936647
+"Risdiplam, 5 anos",6564372.916666668,Vacina Hepatite B,aquisição,1947885.138476756
+"Risdiplam, 5 anos",6564372.916666668,Vacina Influenza,aquisição,366929.73262530286
+"Risdiplam, 5 anos",6564372.916666668,Vacina Meningocócica ACWY,aquisição,65597.81069917727
+"Risdiplam, 5 anos",6564372.916666668,Vacina Meningocócica C,aquisição,145325.94457973583
+"Risdiplam, 5 anos",6564372.916666668,Vacina Pneumocócica 13,aquisição,77943.15977994144
+"Risdiplam, 5 anos",6564372.916666668,Vacina Raiva humana,aquisição,78333.8056881464
+"Risdiplam, 5 anos",6564372.916666668,Vacina VSR (gestante),aquisição,34189.44227430556
+"Risdiplam, 5 anos",6564372.916666668,Vacina Varicela,aquisição,66347.00744558993
+"Risdiplam, 5 anos",6564372.916666668,"Amoxicilina 500 mg, cápsula",aquisição,18234369.212962966
+"Risdiplam, 5 anos",6564372.916666668,"Losartana 50 mg, comprimido",aquisição,164109322.9166667
+"Risdiplam, 5 anos",6564372.916666668,"Metformina 850 mg, comprimido",aquisição,50495176.28205129
+"Risdiplam, 5 anos",6564372.916666668,"Azitromicina 500 mg, comprimido",aquisição,7722791.666666668
+"Risdiplam, 5 anos",6564372.916666668,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,1063917.81469476
+"Risdiplam, 5 anos",6564372.916666668,Sessão de hemodiálise,remuneração SUS,26093.62370976932
+"Risdiplam, 5 anos",6564372.916666668,Hemograma completo,remuneração SUS,1597171.0259529604
+"Risdiplam, 5 anos",6564372.916666668,Mamografia de rastreamento,remuneração SUS,145874.95370370374
+"Risdiplam, 5 anos",6564372.916666668,Tomografia de crânio,remuneração SUS,67368.35916119322
+"Risdiplam, 5 anos",6564372.916666668,Ressonância de crânio,remuneração SUS,24425.57364341086
+"Risdiplam, 5 anos",6564372.916666668,Cirurgia de catarata,remuneração SUS,8507.481747883188
+"Risdiplam, 5 anos",6564372.916666668,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,3861.395833333334
+"Risdiplam, 5 anos",6564372.916666668,Retirada de vesícula por vídeo,remuneração SUS,6614.310964448252
+"Risdiplam, 5 anos",6564372.916666668,Prótese total de quadril,remuneração SUS,1109.9285818554008
+"Risdiplam, 5 anos",6564372.916666668,Diária de UTI adulto tipo II,remuneração SUS,10940.62152777778
+"Risdiplam, 5 anos",6564372.916666668,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,34.18944227430556
+"Risdiplam, 10 anos",13128745.833333336,Vacina Covid-19,aquisição,299264.7785122712
+"Risdiplam, 10 anos",13128745.833333336,Vacina DTP acelular,aquisição,202167.3211169285
+"Risdiplam, 10 anos",13128745.833333336,Vacina Dengue,aquisição,125035.67460317463
+"Risdiplam, 10 anos",13128745.833333336,Vacina HPV,aquisição,215897.81011894977
+"Risdiplam, 10 anos",13128745.833333336,Vacina Hepatite A,aquisição,177223.89083873294
+"Risdiplam, 10 anos",13128745.833333336,Vacina Hepatite B,aquisição,3895770.276953512
+"Risdiplam, 10 anos",13128745.833333336,Vacina Influenza,aquisição,733859.4652506057
+"Risdiplam, 10 anos",13128745.833333336,Vacina Meningocócica ACWY,aquisição,131195.62139835453
+"Risdiplam, 10 anos",13128745.833333336,Vacina Meningocócica C,aquisição,290651.88915947167
+"Risdiplam, 10 anos",13128745.833333336,Vacina Pneumocócica 13,aquisição,155886.3195598829
+"Risdiplam, 10 anos",13128745.833333336,Vacina Raiva humana,aquisição,156667.6113762928
+"Risdiplam, 10 anos",13128745.833333336,Vacina VSR (gestante),aquisição,68378.88454861112
+"Risdiplam, 10 anos",13128745.833333336,Vacina Varicela,aquisição,132694.01489117986
+"Risdiplam, 10 anos",13128745.833333336,"Amoxicilina 500 mg, cápsula",aquisição,36468738.42592593
+"Risdiplam, 10 anos",13128745.833333336,"Losartana 50 mg, comprimido",aquisição,328218645.8333334
+"Risdiplam, 10 anos",13128745.833333336,"Metformina 850 mg, comprimido",aquisição,100990352.56410258
+"Risdiplam, 10 anos",13128745.833333336,"Azitromicina 500 mg, comprimido",aquisição,15445583.333333336
+"Risdiplam, 10 anos",13128745.833333336,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,2127835.62938952
+"Risdiplam, 10 anos",13128745.833333336,Sessão de hemodiálise,remuneração SUS,52187.24741953864
+"Risdiplam, 10 anos",13128745.833333336,Hemograma completo,remuneração SUS,3194342.0519059207
+"Risdiplam, 10 anos",13128745.833333336,Mamografia de rastreamento,remuneração SUS,291749.9074074075
+"Risdiplam, 10 anos",13128745.833333336,Tomografia de crânio,remuneração SUS,134736.71832238644
+"Risdiplam, 10 anos",13128745.833333336,Ressonância de crânio,remuneração SUS,48851.14728682172
+"Risdiplam, 10 anos",13128745.833333336,Cirurgia de catarata,remuneração SUS,17014.963495766377
+"Risdiplam, 10 anos",13128745.833333336,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,7722.791666666668
+"Risdiplam, 10 anos",13128745.833333336,Retirada de vesícula por vídeo,remuneração SUS,13228.621928896504
+"Risdiplam, 10 anos",13128745.833333336,Prótese total de quadril,remuneração SUS,2219.8571637108016
+"Risdiplam, 10 anos",13128745.833333336,Diária de UTI adulto tipo II,remuneração SUS,21881.24305555556
+"Risdiplam, 10 anos",13128745.833333336,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,68.37888454861113
+"Pembrolizumabe, 1 ano",575391.6,Vacina Covid-19,aquisição,13115.833143378162
+"Pembrolizumabe, 1 ano",575391.6,Vacina DTP acelular,aquisição,8860.357252848784
+"Pembrolizumabe, 1 ano",575391.6,Vacina Dengue,aquisição,5479.92
+"Pembrolizumabe, 1 ano",575391.6,Vacina HPV,aquisição,9462.121361618154
+"Pembrolizumabe, 1 ano",575391.6,Vacina Hepatite A,aquisição,7767.165226781857
+"Pembrolizumabe, 1 ano",575391.6,Vacina Hepatite B,aquisição,170739.3471810089
+"Pembrolizumabe, 1 ano",575391.6,Vacina Influenza,aquisição,32162.75013974287
+"Pembrolizumabe, 1 ano",575391.6,Vacina Meningocócica ACWY,aquisição,5749.891076246628
+"Pembrolizumabe, 1 ano",575391.6,Vacina Meningocócica C,aquisição,12738.357316803187
+"Pembrolizumabe, 1 ano",575391.6,Vacina Pneumocócica 13,aquisição,6832.006649251959
+"Pembrolizumabe, 1 ano",575391.6,Vacina Raiva humana,aquisição,6866.248210023867
+"Pembrolizumabe, 1 ano",575391.6,Vacina VSR (gestante),aquisição,2996.8312499999997
+"Pembrolizumabe, 1 ano",575391.6,Vacina Varicela,aquisição,5815.560946027896
+"Pembrolizumabe, 1 ano",575391.6,"Amoxicilina 500 mg, cápsula",aquisição,1598310.0
+"Pembrolizumabe, 1 ano",575391.6,"Losartana 50 mg, comprimido",aquisição,14384790.0
+"Pembrolizumabe, 1 ano",575391.6,"Metformina 850 mg, comprimido",aquisição,4426089.23076923
+"Pembrolizumabe, 1 ano",575391.6,"Azitromicina 500 mg, comprimido",aquisição,676931.2941176471
+"Pembrolizumabe, 1 ano",575391.6,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,93256.33711507294
+"Pembrolizumabe, 1 ano",575391.6,Sessão de hemodiálise,remuneração SUS,2287.2027666255913
+"Pembrolizumabe, 1 ano",575391.6,Hemograma completo,remuneração SUS,139997.95620437956
+"Pembrolizumabe, 1 ano",575391.6,Mamografia de rastreamento,remuneração SUS,12786.48
+"Pembrolizumabe, 1 ano",575391.6,Tomografia de crânio,remuneração SUS,5905.086206896552
+"Pembrolizumabe, 1 ano",575391.6,Ressonância de crânio,remuneração SUS,2140.9919999999997
+"Pembrolizumabe, 1 ano",575391.6,Cirurgia de catarata,remuneração SUS,745.7122861586314
+"Pembrolizumabe, 1 ano",575391.6,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,338.4656470588235
+"Pembrolizumabe, 1 ano",575391.6,Retirada de vesícula por vídeo,remuneração SUS,579.7688548541488
+"Pembrolizumabe, 1 ano",575391.6,Prótese total de quadril,remuneração SUS,97.28935127649753
+"Pembrolizumabe, 1 ano",575391.6,Diária de UTI adulto tipo II,remuneração SUS,958.986
+"Pembrolizumabe, 1 ano",575391.6,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,2.99683125
+"Elevidys, dose única",14672200.0,Vacina Covid-19,aquisição,334447.230453613
+"Elevidys, dose única",14672200.0,Vacina DTP acelular,aquisição,225934.7089621189
+"Elevidys, dose única",14672200.0,Vacina Dengue,aquisição,139735.2380952381
+"Elevidys, dose única",14672200.0,Vacina HPV,aquisição,241279.39483637558
+"Elevidys, dose única",14672200.0,Vacina Hepatite A,aquisição,198058.85529157668
+"Elevidys, dose única",14672200.0,Vacina Hepatite B,aquisição,4353768.545994065
+"Elevidys, dose única",14672200.0,Vacina Influenza,aquisição,820134.1531581889
+"Elevidys, dose única",14672200.0,Vacina Meningocócica ACWY,aquisição,146619.36644348956
+"Elevidys, dose única",14672200.0,Vacina Meningocócica C,aquisição,324821.78437015717
+"Elevidys, dose única",14672200.0,Vacina Pneumocócica 13,aquisição,174212.77606269295
+"Elevidys, dose única",14672200.0,Vacina Raiva humana,aquisição,175085.91885441527
+"Elevidys, dose única",14672200.0,Vacina VSR (gestante),aquisição,76417.70833333333
+"Elevidys, dose única",14672200.0,Vacina Varicela,aquisição,148293.91550434608
+"Elevidys, dose única",14672200.0,"Amoxicilina 500 mg, cápsula",aquisição,40756111.11111111
+"Elevidys, dose única",14672200.0,"Losartana 50 mg, comprimido",aquisição,366805000.0
+"Elevidys, dose única",14672200.0,"Metformina 850 mg, comprimido",aquisição,112863076.92307691
+"Elevidys, dose única",14672200.0,"Azitromicina 500 mg, comprimido",aquisição,17261411.76470588
+"Elevidys, dose única",14672200.0,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,2377990.2755267425
+"Elevidys, dose única",14672200.0,Sessão de hemodiálise,remuneração SUS,58322.534483443975
+"Elevidys, dose única",14672200.0,Hemograma completo,remuneração SUS,3569878.345498783
+"Elevidys, dose única",14672200.0,Mamografia de rastreamento,remuneração SUS,326048.8888888889
+"Elevidys, dose única",14672200.0,Tomografia de crânio,remuneração SUS,150576.76518883416
+"Elevidys, dose única",14672200.0,Ressonância de crânio,remuneração SUS,54594.232558139534
+"Elevidys, dose única",14672200.0,Cirurgia de catarata,remuneração SUS,19015.292897874548
+"Elevidys, dose única",14672200.0,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,8630.70588235294
+"Elevidys, dose única",14672200.0,Retirada de vesícula por vídeo,remuneração SUS,14783.817824575544
+"Elevidys, dose única",14672200.0,Prótese total de quadril,remuneração SUS,2480.830133423962
+"Elevidys, dose única",14672200.0,Diária de UTI adulto tipo II,remuneração SUS,24453.666666666668
+"Elevidys, dose única",14672200.0,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,76.41770833333334
+"Zolgensma, dose única",5647616.65,Vacina Covid-19,aquisição,128735.27809436974
+"Zolgensma, dose única",5647616.65,Vacina DTP acelular,aquisição,86966.68694179243
+"Zolgensma, dose única",5647616.65,Vacina Dengue,aquisição,53786.82523809524
+"Zolgensma, dose única",5647616.65,Vacina HPV,aquisição,92873.1565531985
+"Zolgensma, dose única",5647616.65,Vacina Hepatite A,aquisição,76236.72583693305
+"Zolgensma, dose única",5647616.65,Vacina Hepatite B,aquisição,1675850.637982196
+"Zolgensma, dose única",5647616.65,Vacina Influenza,aquisição,315685.670765791
+"Zolgensma, dose única",5647616.65,Vacina Meningocócica ACWY,aquisição,56436.660837413816
+"Zolgensma, dose única",5647616.65,Vacina Meningocócica C,aquisição,125030.2557006863
+"Zolgensma, dose única",5647616.65,Vacina Pneumocócica 13,aquisição,67057.90370458324
+"Zolgensma, dose única",5647616.65,Vacina Raiva humana,aquisição,67393.99343675419
+"Zolgensma, dose única",5647616.65,Vacina VSR (gestante),aquisição,29414.670052083336
+"Zolgensma, dose única",5647616.65,Vacina Varicela,aquisição,57081.22751162321
+"Zolgensma, dose única",5647616.65,"Amoxicilina 500 mg, cápsula",aquisição,15687824.02777778
+"Zolgensma, dose única",5647616.65,"Losartana 50 mg, comprimido",aquisição,141190416.25
+"Zolgensma, dose única",5647616.65,"Metformina 850 mg, comprimido",aquisição,43443205.0
+"Zolgensma, dose única",5647616.65,"Azitromicina 500 mg, comprimido",aquisição,6644254.882352942
+"Zolgensma, dose única",5647616.65,"Benzilpenicilina benzatina 1,2 mi UI",aquisição,915334.9513776337
+"Zolgensma, dose única",5647616.65,Sessão de hemodiálise,remuneração SUS,22449.483841475536
+"Zolgensma, dose única",5647616.65,Hemograma completo,remuneração SUS,1374115.9732360097
+"Zolgensma, dose única",5647616.65,Mamografia de rastreamento,remuneração SUS,125502.59222222223
+"Zolgensma, dose única",5647616.65,Tomografia de crânio,remuneração SUS,57959.94098932677
+"Zolgensma, dose única",5647616.65,Ressonância de crânio,remuneração SUS,21014.38753488372
+"Zolgensma, dose única",5647616.65,Cirurgia de catarata,remuneração SUS,7319.358022291343
+"Zolgensma, dose única",5647616.65,"Mês de quimioterapia (mama avançada, 1ª linha)",remuneração SUS,3322.1274411764707
+"Zolgensma, dose única",5647616.65,Retirada de vesícula por vídeo,remuneração SUS,5690.580533024334
+"Zolgensma, dose única",5647616.65,Prótese total de quadril,remuneração SUS,954.9200234011867
+"Zolgensma, dose única",5647616.65,Diária de UTI adulto tipo II,remuneração SUS,9412.694416666667
+"Zolgensma, dose única",5647616.65,"Equipe de Saúde da Família, um ano (só componente fixo)",repasse federal,29.414670052083334

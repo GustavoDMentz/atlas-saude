@@ -1,0 +1,16 @@
+{
+ "linhas_originais": 993396,
+ "valor_original_bi": 582.2430805023125,
+ "preco_suspeito_bi": 332.9410104441,
+ "qtd_implausivel_n": 463,
+ "qtd_implausivel_bi": 54.696597410583394,
+ "duplicatas_exatas_n": 25,
+ "duplicatas_exatas_bi": 0.37844584402033277,
+ "repetidas_ms_n": 2,
+ "repetidas_ms_bi": 2.3915502832238897,
+ "extremos_n": 26,
+ "extremos_bi": 8.363621781057931,
+ "linhas_finais": 953350,
+ "valor_final_bi": 185.3557672387356,
+ "cobertura_fabricante_valor": 0.896942978533414
+}

@@ -1,0 +1,11 @@
+"""JSON da API Compras.gov.br -> data/compras_unificado.parquet (uma linha por item homologado)."""
+from c2 import *; import pandas as pd, json, gzip, glob
+K = dict(idCompraItem="id_item", idCompra="id_compra", dataCompra="data", dataResultado="data_resultado", forma="forma", modalidade="modalidade_cod", niFornecedor="cnpj_fornecedor", nomeFornecedor="fornecedor", marca="marca", codigoItemCatalogo="catmat", descricaoItem="descricao", codigoPdm="pdm", nomePdm="nome_pdm", quantidade="qtd", precoUnitario="preco", nomeUnidadeFornecimento="unidade", capacidadeUnidadeFornecimento="capacidade", siglaUnidadeMedida="un_medida", codigoUasg="uasg", nomeUasg="instituicao", nomeOrgao="orgao", codigoOrgao="orgao_cod", estado="uf", municipio="municipio", poder="poder", esfera="esfera", objetoCompra="objeto", descricaoDetalhadaItem="detalhe")
+P = []
+for f in glob.glob(str(BR / "compras_precos" / "*.json.gz")):
+    with gzip.open(f) as h: P.append(pd.DataFrame([{v: x.get(k) for k, v in K.items()} for x in json.load(h)["resultado"]]))
+d = pd.concat(P, ignore_index=True); n = len(d); d = d.drop_duplicates(["id_item", "cnpj_fornecedor", "preco", "qtd"]); d["data"] = pd.to_datetime(d.data, errors="coerce"); d["catmat"] = pd.to_numeric(d.catmat).astype("Int64")
+J = r"judicia|mandado de seguran|decis[ãa]o judic|a[çc][ãa]o judic|demanda[s]? jud|cumprimento de (?:senten|decis)|liminar|determina[çc][ãa]o jud"
+tx = d.objeto.fillna("") + " " + d.detalhe.fillna(""); d["judicial_texto"] = tx.str.contains(J, case=False, regex=True) & ~tx.str.contains(r"(?:recupera[çc][ãa]o|extra|n[ãa]o) ?-?judicia", case=False, regex=True)
+d["objeto"] = d.objeto.str.slice(0, 400); d["detalhe"] = d.detalhe.str.slice(0, 200); d["total_calc"] = d.qtd.astype(float) * d.preco.astype(float); d["esfera"] = d.esfera.map({"F": "FEDERAL", "E": "ESTADUAL", "M": "MUNICIPAL", "D": "DISTRITAL"}).fillna(d.esfera)
+d.to_parquet(D2 / "compras_unificado.parquet", index=False); print(n, len(d)); print(d.groupby([d.data.dt.year, "esfera"]).size().unstack(fill_value=0).to_string()); print("judicial", d.judicial_texto.mean().round(3), d[d.judicial_texto].esfera.value_counts().to_dict()); print(d[d.orgao_cod == 36000].instituicao.value_counts().head(8).to_dict())

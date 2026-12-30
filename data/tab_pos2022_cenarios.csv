@@ -1,0 +1,5 @@
+classe_limiar,positivas,n,taxa,ic_inf,ic_sup
+cenários cruzam um limiar,8,17,0.471,0.262,0.69
+todos >120 mil,23,71,0.324,0.227,0.439
+todos entre 40 e 120 mil,13,18,0.722,0.491,0.875
+todos ≤40 mil,30,36,0.833,0.681,0.921

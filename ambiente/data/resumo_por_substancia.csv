@@ -1,0 +1,45 @@
+substancia,classe,max_manancial_ng_l,situacao_manancial,n_manancial,max_tratada_ng_l,situacao_tratada,n_tratada,tratada_maior_que_manancial,um_so_estudo
+Paracetamol,analgésico e antitérmico,2147.0,detectado,132,453.6,detectado,121,,
+Loratadina,antialérgico,486.0,detectado,105,67.0,detectado,104,,
+Prometazina,antialérgico,77.4,detectado,23,30.84,detectado,20,,
+Amoxicilina,antibiótico,8.9,detectado,74,,não detectado,72,,
+Cefalexina,antibiótico,29.0,detectado,2,,sem dado,,,sim
+Ciprofloxacino,antibiótico,2.5,detectado,2,,sem dado,,,sim
+Claritromicina,antibiótico,,não detectado,72,,não detectado,72,,sim
+Enoxacino,antibiótico,386.0,detectado,72,,não detectado,72,,sim
+Enrofloxacino,antibiótico,71.0,detectado,72,219.0,detectado,72,sim,sim
+Linezolida,antibiótico,,não detectado,21,901.2,detectado,20,,
+Norfloxacino,antibiótico,285.0,detectado,74,210.0,detectado,72,,
+Sulfametoxazol,antibiótico,1826.3,detectado,74,2592.6,detectado,70,sim,
+Tetraciclina,antibiótico,11.0,detectado,2,,sem dado,,,sim
+Trimetoprima,antibiótico,1573.9,detectado,81,4381.2,detectado,78,sim,
+Metformina,antidiabético,203.0,detectado,138,111.2,detectado,138,,
+Fluconazol,antifúngico,1413.0,detectado,72,750.0,detectado,72,,sim
+Atenolol,anti-hipertensivo,,não detectado,72,,não detectado,72,,sim
+Diltiazem,anti-hipertensivo,,não detectado,21,,não detectado,20,,
+Losartana,anti-hipertensivo,926.0,detectado,66,576.4,detectado,66,,
+Propranolol,anti-hipertensivo,271.2,detectado,66,6837.0,detectado,66,sim,
+Atorvastatina,hipolipemiante,1020.0,detectado,72,654.0,detectado,72,,sim
+Bezafibrato,hipolipemiante,1365.0,detectado,75,1659.1,detectado,71,sim,
+Genfibrozila,hipolipemiante,2032.0,detectado,202,2253.0,detectado,193,sim,
+Triclosana,antisséptico,66.0,detectado,20,,não detectado,100,,
+Cimetidina,antiulceroso,13.9,detectado,74,,não detectado,72,,
+Omeprazol,antiulceroso,,não detectado,72,,não detectado,72,,sim
+Ranitidina,antiulceroso,15.8,detectado,74,,não detectado,72,,sim
+Aciclovir,antiviral,220.4,detectado,21,93.08,detectado,20,,
+Bisfenol A,insumo químico (não é remédio),64831.0,detectado,166,2549.1,detectado,227,,
+4-Nonilfenol,insumo químico (não é remédio),1918.0,detectado,145,2820.0,detectado,224,sim,
+4-Octilfenol,insumo químico (não é remédio),835.1,detectado,134,276.6,detectado,123,,
+Estradiol,estrogênio,6806.0,detectado,146,43.5,detectado,123,,
+Estriol,estrogênio,67.4,detectado,138,97.4,detectado,221,sim,
+Estrona,estrogênio,279.5,detectado,143,94.8,detectado,223,,
+Etinilestradiol,estrogênio,4390.0,detectado,153,623.0,detectado,223,,
+Levonorgestrel,contraceptivo hormonal,663.0,detectado,9,,não detectado,100,,
+Ácido acetilsalicílico,anti-inflamatório,15687.9,detectado,12,5286.9,detectado,6,,sim
+Diclofenaco,anti-inflamatório,723.2,detectado,72,1405.0,detectado,59,sim,
+Ibuprofeno,anti-inflamatório,4155.5,detectado,205,490.2,detectado,195,,
+Cetoprofeno,anti-inflamatório,1020.0,detectado,72,561.0,detectado,72,,sim
+Naproxeno,anti-inflamatório,22408.0,detectado,64,,ilegível na fonte,53,,
+Betametasona,corticoide,11960.0,detectado,72,2620.0,detectado,72,,sim
+Dexametasona,corticoide,2159.0,detectado,79,2271.0,detectado,78,sim,
+Prednisona,corticoide,8105.0,detectado,72,6323.0,detectado,72,,sim

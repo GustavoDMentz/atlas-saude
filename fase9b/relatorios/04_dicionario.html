@@ -1,0 +1,65 @@
+<meta charset=utf-8><meta name=viewport content='width=device-width'><style>body{font:16px/1.55 system-ui;max-width:900px;margin:2rem auto;padding:0 1rem;color:#191919;background:#fff}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:14px}td,th{border:1px solid #ddd;padding:.35rem .6rem;text-align:left}img{max-width:100%}</style><h1>Dicionário de dados</h1>
+<p>Arquivos em <code>data/</code>. Preços em reais de 2026; <code>coef</code> em logaritmo; <code>efeito_pct</code> em porcentagem.</p>
+<h3><code>painel_precos.parquet</code></h3>
+<p>Base comparativa de preços, uma linha por compra.</p>
+<p>Colunas: catmat, un_norm, ano, data, qtd, preco_real, valor_real, comprador, regiao, fonte, forma, modalidade, tipo_compra, judicial, g_fab, base_fab, g_forn, nat_forn, med, nome_pdm, uf, item, n_fab, n_forn, trim.</p>
+<h3><code>pares_centralizado.csv</code></h3>
+<p>Ministério e demais, por item e ano.</p>
+<p>Colunas: item, ano, p_ms, q_ms, v_ms, n_ms, p_out, q_out, v_out, n_out, p25_out, r, nivel, nome_pdm, med, n_fab, g_fab.</p>
+<h3><code>prioritarios_ms_x_outros.csv</code></h3>
+<p>O mesmo, medicamentos prioritários.</p>
+<p>Colunas: med, item, ms, ms_ultimo, adm, jud, est, n_ms, n_out, q_ms, q_out, v_ms_mi, v_out_mi, razao_adm_ms.</p>
+<h3><code>modelos_preco_a.csv</code></h3>
+<p>Regressões de preço (bloco a).</p>
+<p>Colunas: modelo, amostra, variavel, coef, ep, lo, hi, n, itens, r2_dentro, efeito_pct.</p>
+<h3><code>modelos_preco_b.csv</code></h3>
+<p>Regressões de preço (bloco b).</p>
+<p>Colunas: modelo, amostra, variavel, coef, ep, lo, hi, n, itens, r2_dentro, efeito_pct.</p>
+<h3><code>entradas_cmed.csv</code></h3>
+<p>Data do 2º, 3º e 4º grupo por substância.</p>
+<p>Colunas: s, inicio, n0, n_final, e2, e3, e4, incumbente, tipo.</p>
+<h3><code>evento_entrada.csv</code></h3>
+<p>Estudo de evento.</p>
+<p>Colunas: rel, efeito_pct, lo, hi, n, substancias, grupo, medida.</p>
+<h3><code>entrada_por_substancia.csv</code></h3>
+<p>Efeito por substância.</p>
+<p>Colunas: s, ef, itens, n, tipo, efeito_pct, incumbente, e2, n_final, primeira_compra_entrante.</p>
+<h3><code>licitacoes_itens.parquet</code></h3>
+<p>Itens de licitação.</p>
+<p>Colunas: idCompra, idCompraItem, unidadeOrgaoCodigoUnidade, orgaoEntidadeCnpj, numeroItemPncp, descricaoResumida, codItemCatalogo, codigoPdm, nomePdm, unidadeMedida, orcamentoSigiloso, criterioJulgamentoNome, situacaoCompraItemNome, tipoBeneficioNome, quantidade, valorUnitarioEstimado, temResultado, codFornecedor, nomeFornecedor, quantidadeResultado, valorUnitarioResultado, dataInclusaoPncp, dataResultado, mod, ano, sit.</p>
+<h3><code>estrategias.csv</code></h3>
+<p>Economia por estratégia.</p>
+<p>Colunas: estrategia, base_ano_mi, coberto, economia_ano_mi, pct_da_base, liquida_ano_mi, liquida_pct, pct_do_coberto, judicial_ano_mi, judicial_pct, judicial_coberto.</p>
+<h3><code>estrategias_recortes.csv</code></h3>
+<p>Economia por medicamento, estado e comprador.</p>
+<p>Colunas: estrategia, recorte, chave, economia_ano_mi, gasto_ano_mi.</p>
+<h3><code>trajetoria_ministerio.csv</code></h3>
+<p>Variação do preço do Ministério.</p>
+<p>Colunas: item, nome, anos, p0, p1, var, aa, um_fab, v_ano_mi.</p>
+<h3><code>monopolio_bilateral.csv</code></h3>
+<p>Fabricante único e Ministério como comprador principal.</p>
+<p>Colunas: item, v, nome, fab, vms, parc, aa, var, anos.</p>
+<h3><code>potencial_concorrencia.csv</code></h3>
+<p>Gasto, patente e economia potencial.</p>
+<p>Colunas: medicamento, gasto_ano_mi, parcela_ministerio, fabricantes, fabricantes_nas_compras, situacao, vencimento, concorrente_registrado, potencial_min_mi, potencial_mi, potencial_max_mi, classe.</p>
+<h3><code>estrategias_6_7.csv</code></h3>
+<p>Referência internacional e preço por QALY.</p>
+<p>Colunas: estrategia, medicamento, comprador, razao, gasto_ano_mi, economia_ano_mi, viavel.</p>
+<h3><code>acordos_risco.csv</code></h3>
+<p>Acordos, cláusulas e fonte.</p>
+<p>Colunas: pais, tecnologia, tipo, situacao, clausulas, fonte, qualidade_da_fonte.</p>
+<h3><code>contratos_simulados.csv</code></h3>
+<p>Contratos por resultado.</p>
+<p>Colunas: contrato, falha_anual, desconto, custo_adm, custo_vp, economia_pct, economia_por_risco_pct, falha_48m, custo_por_sucesso.</p>
+<h3><code>rcei_cenarios.csv</code></h3>
+<p>Custo por QALY, benefício líquido e preço máximo.</p>
+<p>Colunas: medicamento, fidelidade, cenario, preco, dq, dc, rcei, bmli_120k, bmli_500k, blis_120k, blis_500k, preco_max_120k, preco_max_500k, base_do_calculo.</p>
+<h3><code>orcamento_constante.csv</code></h3>
+<p>Tratamentos adicionais.</p>
+<p>Colunas: reducao, doenca, reducao_pct, tratados, tratamentos_adicionais, economia_mi, lacuna_p75, cobre_p75.</p>
+<h3><code>projecoes.csv</code></h3>
+<p>Projeções anuais.</p>
+<p>Colunas: bloco, cenario, ano, p5, p50, p95.</p>
+<h3><code>amostra_auditoria_pares.csv</code></h3>
+<p>Pares lidos na auditoria.</p>
+<p>Colunas: item, ano, fab, desc, un_ms, un_out, p_ms, p_out, r, n_out.</p>

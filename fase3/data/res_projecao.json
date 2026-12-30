@@ -1,0 +1,24 @@
+{
+ "base_anual_bi": 4.31933,
+ "economia_total_bi": [
+  12.474466480765292,
+  16.5599202444222,
+  21.49518451315146
+ ],
+ "sensibilidade_bi": {
+  "central (determinístico)": 18.12,
+  "concorrente entra logo no vencimento": 29.0,
+  "concorrente leva 5 anos": 20.25,
+  "preço nunca cai abaixo de 50%": 11.41,
+  "preço nunca cai abaixo de 30%": 15.5,
+  "demanda estável": 14.85,
+  "demanda +8% a.a.": 25.2,
+  "2 anos extras de exclusividade": 15.47,
+  "preço já cairia 5% ao ano sem concorrente": 12.35
+ },
+ "defasagem": {
+  "eventos": 4,
+  "censurados": 7,
+  "mediana_anos": 6.7
+ }
+}

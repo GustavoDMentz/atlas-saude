@@ -1,0 +1,92 @@
+<!DOCTYPE html><html lang="pt-BR"><meta charset="utf-8"><title>Atlas, Fase V</title><style>body{font:16px/1.55 system-ui;max-width:900px;margin:2rem auto;padding:0 1rem;color:#222}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:14px}td,th{border-bottom:1px solid #ddd;padding:6px 9px;text-align:left}img{max-width:100%}</style><body><h1>Atlas, Fase V: validação, errata e lacunas</h1>
+<h2>Errata da Fase II</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Fase II</th>
+<th>Correto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Elevidys em 2025</td>
+<td>R$ 3,99 bi (2 registros de 136 doses)</td>
+<td>R$ 102,7 mi com a Roche (contrato 159/2025), além de R$ 53 mi ou R$ 95 mi com a Uniphar</td>
+</tr>
+<tr>
+<td>Ministério em 2025, base Compras</td>
+<td>R$ 14,56 bi</td>
+<td>R$ 10,67 bi</td>
+</tr>
+<tr>
+<td>Recusados pela CONITEC ou antes da decisão, MS centralizado</td>
+<td>inclui o valor acima</td>
+<td>reduzir R$ 4,12 bi (reais)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Origem:</strong> um dos registros é ata de registro de preços, que fixa um teto. A ata 116/2025 mostra quantidade empenhada zero.</li>
+<li><strong>O contrato não é o gasto total com Elevidys:</strong> a imprensa relata R$ 352 mi empenhados até agosto de 2025, o que pode incluir depósitos judiciais. Não consegui conferir em fonte primária.</li>
+<li><strong>É mais amplo que o Elevidys:</strong> registros de preço são 19% a 40% do valor do Ministério de 2021 a 2025 e 88% em 2026. As somas da Fase II devem ser lidas como <strong>valor homologado, não gasto</strong>.</li>
+<li><strong>Outros repetidos:</strong> 21 registros acima de R$ 20 mi, somando R$ 1,25 bi, estão em <code>candidatos_duplicidade_grandes.csv</code>. São suspeitos, não confirmados.</li>
+<li><strong>Não muda:</strong> preços medianos, prêmio judicial e os 76% (que param em 2021).</li>
+<li><strong>Fase III:</strong> nenhum número muda. O relatório dela diz que um dos registros entrou nas projeções, mas a tabela publicada não inclui o Elevidys.</li>
+</ul>
+<h2>Validação</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Marcador de setor judicial</td>
+<td>O contrato 246/2023 define COPJUD como coordenação de demandas judiciais. 30 de 30 contratos sorteados são de medicamentos</td>
+</tr>
+<tr>
+<td>Itens x valor global do contrato</td>
+<td>99% dos contratos dentro de ±2%</td>
+</tr>
+<tr>
+<td>Contratos x empenho, 2024</td>
+<td>R$ 1,38 bi x R$ 1,43 bi (4%)</td>
+</tr>
+<tr>
+<td>Gasto federal anual</td>
+<td>AGU e CMED publicam os mesmos totais anuais</td>
+</tr>
+<tr>
+<td>Matriz contábil x balanço dos estados</td>
+<td>mediana 1,04</td>
+</tr>
+<tr>
+<td>Posologias</td>
+<td>29 de 37 lidas em relatório da CONITEC; as demais vêm de conhecimento de bula, não conferido</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Não validado de forma independente:</strong> eu mesmo codifiquei e conferi as posologias; não houve segunda leitura.</p>
+<h2>Resultados negativos</h2>
+<ul>
+<li>Não foi possível ligar processo a compra.</li>
+<li>O prêmio judicial não aparece nos medicamentos caros.</li>
+<li>A concessão não varia com o custo até R$ 600 mil por ano; acima disso há só 22 processos.</li>
+<li>O efeito fiscal dos Temas 6 e 1234 não foi identificado.</li>
+</ul>
+<h2>Lacunas</h2>
+<ul>
+<li><strong>Estados:</strong> AM, BA, CE, MA, PA, PE, RJ, RR, SE, SP quase não usam o elemento contábil de sentenças na Saúde; para eles o valor foi suposto. A série dos 27 cobre só 2023 a 2025. Os portais de transparência estaduais não foram varridos um a um.</li>
+<li><strong>Bloqueios e depósitos:</strong> só valores parciais de MG, MS e RS.</li>
+<li><strong>Fora de medicamentos:</strong> cirurgias, internações, fórmulas e insumos não foram estimados.</li>
+<li><strong>Custos:</strong> faltam administração, exames e perdas; medicamentos de menor custo não estão na base.</li>
+<li><strong>CATMAT:</strong> não separa seringas de 45 e 90 mg de ustequinumabe nem frascos de 40 e 100 mg de nivolumabe.</li>
+<li><strong>Fontes não acessadas:</strong> PNCP estadual, SIOPS detalhado, auditorias do TCU posteriores a 2017.</li>
+</ul>
+<h2>Minutas de pedido de acesso à informação (não enviadas)</h2>
+<p><strong>Ao Ministério da Saúde (DJUD):</strong> "Solicito, em formato aberto e sem dados pessoais, de 2015 a 2026: gasto anual com decisões judiciais por medicamento e forma de cumprimento (compra, depósito, estoque regular, ressarcimento); número de ações e de pacientes atendidos; quantidade entregue; e a metodologia que explica a diferença entre os R$ 2,73 bi informados para 2024 e a execução do plano orçamentário 'atendimento de sentenças judiciais'."</p>
+<p><strong>Às secretarias estaduais de saúde:</strong> "Solicito, em formato aberto e sem dados pessoais, de 2019 a 2026: despesa empenhada, liquidada e paga com decisões judiciais, separada em medicamentos, procedimentos e outros; valores bloqueados ou depositados; valores ressarcidos pela União; número de pacientes ativos por medicamento; e datas de decisão, compra e entrega."</p>
+<p><strong>Ao Fundo Nacional de Saúde:</strong> "Solicito a relação, por ano, dos pagamentos no elemento 91 da ação 8585 em 2023–2025, com a natureza das ações, sem dados pessoais."</p></body></html>

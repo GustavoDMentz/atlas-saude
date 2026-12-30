@@ -1,0 +1,74 @@
+{
+ "trastuzumabe": {
+  "entrada": "2018-04",
+  "quem": "libbs"
+ },
+ "infliximabe": {
+  "entrada": "2019-04",
+  "quem": "celltrion/samsung"
+ },
+ "adalimumabe": {
+  "entrada": "2020-04",
+  "quem": "amgen"
+ },
+ "etanercepte": {
+  "entrada": "2018-04",
+  "quem": "samsung"
+ },
+ "rituximabe": {
+  "entrada": "2019-10",
+  "quem": "sandoz"
+ },
+ "bevacizumabe": {
+  "entrada": "2022-10",
+  "quem": "libbs/pfizer"
+ },
+ "ustequinumabe": {
+  "entrada": "2024-10",
+  "quem": "amgen"
+ },
+ "omalizumabe": {
+  "entrada": "2026-04",
+  "quem": "celltrion"
+ },
+ "aflibercepte": {
+  "entrada": "2026-04",
+  "quem": "amgen"
+ },
+ "eculizumabe": {
+  "entrada": "2026-10",
+  "quem": "amgen/bionovis"
+ },
+ "nintedanibe": {
+  "entrada": "2022-10",
+  "quem": "sun"
+ },
+ "dapagliflozina": {
+  "entrada": "2025-10",
+  "quem": "eurofarma/medquimica"
+ },
+ "eltrombopague": {
+  "entrada": "2026-04",
+  "quem": "natcofarma"
+ },
+ "tofacitinibe": {
+  "entrada": "2026-10",
+  "quem": "teva"
+ },
+ "olaparibe": {
+  "entrada": "2026-10",
+  "quem": "natcofarma"
+ },
+ "semaglutida": {
+  "entrada": "2026-10",
+  "quem": "ems e outros"
+ },
+ "paliperidona": {
+  "entrada": "2025-04",
+  "quem": "adium"
+ },
+ "dolutegravir": {
+  "entrada": "2026-10",
+  "quem": "cristalia"
+ }
+}

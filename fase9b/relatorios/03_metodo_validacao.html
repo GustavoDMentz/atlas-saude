@@ -1,0 +1,118 @@
+<meta charset=utf-8><meta name=viewport content='width=device-width'><style>body{font:16px/1.55 system-ui;max-width:900px;margin:2rem auto;padding:0 1rem;color:#191919;background:#fff}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:14px}td,th{border:1px solid #ddd;padding:.35rem .6rem;text-align:left}img{max-width:100%}</style><h1>Método, validação e limites</h1>
+<h2>Integridade</h2>
+<p>Fases I a IX-A conferidas por hash, sem alteração. A IX-A foi congelada antes do fechamento desta fase; a IX-B começou enquanto terminava a coleta de pagamentos da IX-A, que não alimenta estes cálculos.</p>
+<h2>Métodos</h2>
+<ul>
+<li><strong>Preços:</strong> logaritmo do preço real, efeito fixo de apresentação e ano, erro agrupado por apresentação.</li>
+<li><strong>Entrada:</strong> imputação. Efeitos de item e ano são ajustados só em observações sem concorrente; o efeito é o observado menos o previsto. Intervalo por 300 reamostragens de substâncias.</li>
+<li><strong>QALY:</strong> custo incremental = parte fixa + parte do remédio × preço novo ÷ preço do modelo. Nunca multipliquei a razão inteira.</li>
+<li><strong>Projeções:</strong> Fase VII para a judicialização e Fase VIII para as 11 doenças. Estratégias entram como fator de preço, com implantação em três anos. Preço menor só age nos 64% pagos por estados e municípios.</li>
+</ul>
+<h2>Premissas minhas (SUP)</h2>
+<ul>
+<li>Queda com concorrentes nas projeções: 10% a 50%, centro 31%.</li>
+<li>Parte do gasto judicial que ganha concorrente até 2035: 10% a 40%.</li>
+<li>Renegociação: ritmo observado entre os quartis, por até dez anos; metade do ritmo na judicialização.</li>
+<li>Falhas das terapias gênicas: cenários de 0 a 30% ao ano.</li>
+</ul>
+<h2>Auditoria</h2>
+<ul>
+<li><strong>Leitura de 40 pares sorteados</strong> Ministério × demais: apresentação e unidade coincidem em 40. Em 3 (omalizumabe, burosumabe 10 mg e bosentana), o preço sugere cadastro trocado. Leitura minha, não independente.</li>
+<li><strong>Fiocruz</strong> foi retirada da base descentralizada depois da primeira rodada.</li>
+<li><strong>Suspeita descartada:</strong> os preços muito baixos do Ministério não eram erro de unidade; repetem-se por vários anos.</li>
+<li><strong>Testes automáticos:</strong> <code>testes/testes.py</code>.</li>
+</ul>
+<h3>Sensibilidade</h3>
+<table>
+<thead>
+<tr>
+<th>Amostra</th>
+<th>Ministério</th>
+<th>Judicial</th>
+<th>Dobrar o volume</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>central (corte 20x)</td>
+<td>-13,9%</td>
+<td>12,2%</td>
+<td>-4,5%</td>
+</tr>
+<tr>
+<td>corte 5x</td>
+<td>-12,7%</td>
+<td>8,2%</td>
+<td>-3,9%</td>
+</tr>
+<tr>
+<td>corte 2x</td>
+<td>-7,6%</td>
+<td>0,3%</td>
+<td>-2,3%</td>
+</tr>
+<tr>
+<td>sem atas de registro</td>
+<td>-4,5%</td>
+<td>15,3%</td>
+<td>-4,4%</td>
+</tr>
+<tr>
+<td>≥10 compras no item-ano</td>
+<td>-12,4%</td>
+<td>14,5%</td>
+<td>-4,5%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Duas conclusões são frágeis.</strong> A vantagem do Ministério líquida de volume depende das atas de registro, que são preço-teto. E o prêmio judicial some quando se cortam preços a mais de 2 vezes da mediana: ele vem de poucas compras muito caras.</p>
+<h2>Divergências com fases anteriores</h2>
+<ul>
+<li><strong>Prêmio judicial:</strong> a Fase V achou 16% com o mesmo volume; aqui são 13%, com base mais limpa.</li>
+<li><strong>Onze doenças:</strong> R$ 95 bi e R$ 118 bi diferem só pela concorrência suposta.</li>
+<li>Nada foi alterado retroativamente.</li>
+</ul>
+<h2>O que ficou de fora</h2>
+<ul>
+<li><strong>Número de participantes e propostas válidas, aditivos, multas e atrasos:</strong> a API não informa.</li>
+<li><strong>Licitações de maio a setembro de 2026:</strong> quase vazias na origem. Itens anteriores à Lei 14.133 não entram.</li>
+<li><strong>Tributação, frete e prazo:</strong> não constam do registro de compra.</li>
+<li><strong>Resultado do acordo do Zolgensma e avaliação final do piloto da nusinersena:</strong> não encontrei publicados.</li>
+<li><strong>Espanha, França e Alemanha:</strong> não achei cláusulas em fonte oficial.</li>
+<li><strong>Economia por município:</strong> a base permite por estado e tipo de comprador; ver o painel.</li>
+</ul>
+<h2>O que pode ser publicado</h2>
+<table>
+<thead>
+<tr>
+<th>Resultado</th>
+<th>Força</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Queda após a entrada de concorrentes</td>
+<td>alta, com o intervalo</td>
+</tr>
+<tr>
+<td>Falhas em pregão por número de fabricantes</td>
+<td>alta como descrição</td>
+</tr>
+<tr>
+<td>Preço do Ministério menor no mesmo item</td>
+<td>alta como descrição; imposto não separado</td>
+</tr>
+<tr>
+<td>Vantagem do Ministério líquida de volume</td>
+<td>baixa</td>
+</tr>
+<tr>
+<td>Economia com precedente</td>
+<td>média</td>
+</tr>
+<tr>
+<td>Centralização de tudo e projeções</td>
+<td>cenário; não citar como previsão</td>
+</tr>
+</tbody>
+</table>

@@ -1,0 +1,15 @@
+{
+ "n_tribunais": 33,
+ "comuns": 30,
+ "rho": 0.71,
+ "dif_media": 0.06,
+ "dif_abs_mediana": 0.034,
+ "rho_tutela": 0.83,
+ "faixa": [
+  0.158,
+  0.618,
+  0.74,
+  0.803,
+  0.937
+ ]
+}

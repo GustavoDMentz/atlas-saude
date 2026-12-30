@@ -1,0 +1,108 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Atlas IV – 04_dicionario</title><style>body{max-width:940px;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#191919}table{border-collapse:collapse;font-size:.84rem;display:block;overflow-x:auto}td,th{border:1px solid #ddd;padding:.35rem .55rem;text-align:left}img{max-width:100%}h2{margin-top:2.2rem}</style><h1>Dicionário de dados, Fase IV</h1>
+<table>
+<thead>
+<tr>
+<th>Arquivo (fase4/data)</th>
+<th>Unidade</th>
+<th>Conteúdo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>processos.parquet</td>
+<td>processo</td>
+<td>Tutela, sentença, recurso, encerramento, prazos, peso amostral</td>
+</tr>
+<tr>
+<td>decisoes.parquet</td>
+<td>decisão</td>
+<td>Resultado, evidências usadas, NatJus, CONITEC, menções, medicamentos</td>
+</tr>
+<tr>
+<td>decisoes_analise.parquet, decisoes_economia.csv</td>
+<td>decisão</td>
+<td>Versões analíticas; economia só com um medicamento identificado</td>
+</tr>
+<tr>
+<td>prob_tribunal.csv, incidencia_tribunal.csv</td>
+<td>tribunal</td>
+<td>Probabilidades com IC e n; incidência acumulada</td>
+</tr>
+<tr>
+<td>serie_processos.csv, mencoes_tribunal_semestre.csv</td>
+<td>período</td>
+<td>Séries</td>
+</tr>
+<tr>
+<td>matriz_cobertura.csv</td>
+<td>tribunal</td>
+<td>Fontes, período, qualidade</td>
+</tr>
+<tr>
+<td>medicamento_economia.csv</td>
+<td>medicamento</td>
+<td>Decisões, preço, valor mediano de compra, taxa</td>
+</tr>
+<tr>
+<td>mapa_movimentos.json, tpu_movimentos.json</td>
+<td>código</td>
+<td>Uso na análise; nome e hierarquia oficiais</td>
+</tr>
+<tr>
+<td>validacao_<em>.csv, res_</em>.json</td>
+<td>–</td>
+<td>Validações e resultados</td>
+</tr>
+<tr>
+<td>manifesto_fase4.csv</td>
+<td>arquivo</td>
+<td>URL, SHA-256, data</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Variável</th>
+<th>Definição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>peso</td>
+<td>Processos representados por cada processo da amostra</td>
+</tr>
+<tr>
+<td>tut1</td>
+<td>Primeira decisão de tutela antes da sentença: sim, parcial, nao</td>
+</tr>
+<tr>
+<td>sent</td>
+<td>Primeira sentença de mérito: proc, parc, improc</td>
+</tr>
+<tr>
+<td>g2</td>
+<td>Primeiro resultado de recurso de mesmo número</td>
+</tr>
+<tr>
+<td>obito</td>
+<td>Extinção por morte ou ação intransmissível</td>
+</tr>
+<tr>
+<td>exec_autonoma</td>
+<td>Execução sem fase de conhecimento registrada; fora da análise</td>
+</tr>
+<tr>
+<td>acesso</td>
+<td>Resultado para o paciente após a decisão; vazio = não classificado</td>
+</tr>
+<tr>
+<td>via</td>
+<td>Evidências que sustentam a classificação</td>
+</tr>
+<tr>
+<td>pbar</td>
+<td>Probabilidade média de concessão após a imputação</td>
+</tr>
+</tbody>
+</table></html>

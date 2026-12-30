@@ -1,0 +1,4 @@
+tipo,positivas,n,taxa,ic_inf,ic_sup
+Medicamento,388,712,0.545,0.508,0.581
+Procedimento,145,161,0.901,0.845,0.938
+Produto,36,61,0.59,0.465,0.705
